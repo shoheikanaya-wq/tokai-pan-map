@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -404,6 +404,28 @@
       ],
       "verify": true,
       "checkedAt": "2026-11-28"
+    },
+    {
+      "placeId": "meisho-okazaki-jo",
+      "name": "岡崎城",
+      "area": "岡崎市",
+      "type": "絶景・名所",
+      "address": "愛知県岡崎市康生町561-1",
+      "openingHours": [
+        "開館時間 9:00〜17:00(入館は16:30まで)",
+        "休館日 12月29日〜31日",
+        "入館料 大人(中学生以上)300円、小人(5歳以上)150円",
+        "三河武士のやかた家康館との共通券 大人650円、小人320円"
+      ],
+      "website": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/riyouannai",
+      "catchphrase": "徳川家康が生まれた城。2023年に新しくなった展示と天守からの眺めを楽しめる",
+      "highlights": [
+        "天守の最上階から岡崎の町と矢作川を見わたせる",
+        "となりの三河武士のやかた家康館で家康と家臣の歴史がわかる",
+        "岡崎公園は桜・藤の名所"
+      ],
+      "verify": false,
+      "checkedAt": "2026-11-29"
     }
   ]
 }
