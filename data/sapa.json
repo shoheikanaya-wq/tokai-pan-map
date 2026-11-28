@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "attribution": "公開情報(NEXCO中日本・ドラぷら・るるぶKids)を基に作成。営業時間やお店は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {"placeId":"sapa-ashigara-up","name":"足柄SA(上り)","kind":"SA","pref":"静岡県","road":"東名高速道路","direction":"上り","area":"御殿場市","address":"静岡県御殿場市","website":"https://kids.rurubu.jp/article/sapa/80022587/","catchphrase":"富士山を望める、設備が充実した大きなSA","highlights":["24時間営業のガソリンスタンド","24時間営業のコンビニ(ローソン)","富士山が見える","ドッグラン","スマートIC","宿泊・入浴できる休憩施設"],"verify":true},
@@ -83,6 +83,8 @@
     {"placeId":"sapa-yui-up","name":"由比PA(上り)","kind":"PA","pref":"静岡県","road":"東名高速道路","direction":"上り","area":"静岡市清水区","address":"静岡県静岡市清水区","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=43","catchphrase":"駿河湾のすぐそば、天気がよければ正面に富士山が見える海沿いのPA","highlights":["駐車は大型10台・小型34台、身障者用の小型1台","トイレは男性大4・小4、女性7、身障者用1","公式ページに店舗の案内がないため、売店があるかは要確認","次のEXPASA富士川(上り)まで約12.2km"],"verify":true,"checkedAt":"2026-11-28"},
     {"placeId":"sapa-yui-down","name":"由比PA(下り)","kind":"PA","pref":"静岡県","road":"東名高速道路","direction":"下り","area":"静岡市清水区","address":"静岡県静岡市清水区","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=44","catchphrase":"富士川SAを過ぎてすぐ、海沿いでひと息つける名古屋方面のPA","highlights":["駐車は大型10台・小型38台(大型との兼用を含む)、身障者用の小型2台","自動販売機は24時間。店舗の登録はなし","ベビーチェア付きトイレ、オストメイト対応トイレ、喫煙所あり","次の日本平PA(下り)まで約17.2km"],"verify":true,"checkedAt":"2026-11-28"},
     {"placeId":"sapa-shinshiro-up","name":"新城PA(上り)","kind":"PA","pref":"愛知県","road":"東名高速道路","direction":"上り","area":"新城市","address":"愛知県新城市","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=21","catchphrase":"豊川ICを過ぎて静岡県に入る手前、東京方面でひと息つける奥三河のPA","highlights":["駐車は大型27台・小型11台、身障者用の小型1台","お店と営業時間は、公式ページを確かめられなかったため要確認","トイレは男性 大2・小5、女性5、多機能トイレ1(オストメイト対応)","次の浜名湖SA(上り)まで約13.1km"],"verify":true,"checkedAt":"2026-11-28"},
-    {"placeId":"sapa-shinshiro-down","name":"新城PA(下り)","kind":"PA","pref":"愛知県","road":"東名高速道路","direction":"下り","area":"新城市","address":"愛知県新城市","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=22","catchphrase":"静岡県から愛知県に入ってすぐ、名古屋方面で休める奥三河のPA","highlights":["駐車は大型24台・小型23台、身障者用の小型1台","お店と営業時間は、公式ページを確かめられなかったため要確認","トイレは男性 大2・小5、女性5、多機能トイレ1(オストメイト対応)","次の赤塚PA(下り)まで約13km"],"verify":true,"checkedAt":"2026-11-28"}
+    {"placeId":"sapa-shinshiro-down","name":"新城PA(下り)","kind":"PA","pref":"愛知県","road":"東名高速道路","direction":"下り","area":"新城市","address":"愛知県新城市","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=22","catchphrase":"静岡県から愛知県に入ってすぐ、名古屋方面で休める奥三河のPA","highlights":["駐車は大型24台・小型23台、身障者用の小型1台","お店と営業時間は、公式ページを確かめられなかったため要確認","トイレは男性 大2・小5、女性5、多機能トイレ1(オストメイト対応)","次の赤塚PA(下り)まで約13km"],"verify":true,"checkedAt":"2026-11-28"},
+    {"placeId":"sapa-taki-up","name":"多気PA(上り)","kind":"PA","pref":"三重県","road":"伊勢自動車道","direction":"上り","area":"多気町","address":"三重県多気郡多気町","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=141","catchphrase":"伊勢からの帰り道、津・名古屋方面へ走り出してすぐに休める小さなPA","highlights":["駐車は大型7台・小型25台、身障者用の小型1台","トイレは男性 大3・小5、女性10、身障者用1(オストメイト対応)","お店はなく自動販売機だけ。公式ページを開けなかったため、くわしくは要確認","次の嬉野PA(上り)まで約24km"],"verify":true,"checkedAt":"2026-11-29"},
+    {"placeId":"sapa-taki-down","name":"多気PA(下り)","kind":"PA","pref":"三重県","road":"伊勢自動車道","direction":"下り","area":"多気町","address":"三重県多気郡多気町","website":"https://sapa.c-nexco.co.jp/sapa?sapainfoid=142","catchphrase":"伊勢神宮まであと少し、勢和多気JCTを過ぎてから休める静かなPA","highlights":["駐車は大型7台・小型26台、身障者用の小型1台","トイレは男性 大3・小9、女性12、身障者用1(オストメイト対応)","お店はなく自動販売機だけ。公式ページを開けなかったため、くわしくは要確認","手前の嬉野PA(下り)から約24km、次の玉城ICまで約4.5km"],"verify":true,"checkedAt":"2026-11-29"}
   ]
 }
