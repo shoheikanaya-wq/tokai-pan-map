@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -404,6 +404,26 @@
       ],
       "verify": true,
       "checkedAt": "2026-11-28"
+    },
+    {
+      "placeId": "michi-kaikoku-shimoda-minato",
+      "name": "道の駅 開国下田みなと",
+      "area": "下田市",
+      "type": "道の駅",
+      "address": "静岡県下田市外ケ岡1-1",
+      "openingHours": [
+        "営業時間 9:00〜17:00(お店や施設によってちがう)",
+        "定休日 公式の案内に書かれていないため要確認"
+      ],
+      "website": "https://www.kaikokushimodaminato.co.jp/",
+      "catchphrase": "黒船が来た下田港の前にある、海の幸と港町の歴史を楽しめる道の駅",
+      "highlights": [
+        "地元の魚を使う回転寿司や、干物・野菜の直売所がある",
+        "ハーバーミュージアムで下田の開港の歴史を映像や模型で学べる",
+        "普通車207台・大型13台の駐車場"
+      ],
+      "verify": true,
+      "checkedAt": "2026-11-29"
     }
   ]
 }
