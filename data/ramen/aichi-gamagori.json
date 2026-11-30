@@ -1,0 +1,126 @@
+{
+ "source": "static-public-info",
+ "updatedAt": "2026-12-01",
+ "attribution": "ぷらっと東海が、公式の案内や地元の公開情報で営業を確かめられたお店です。最初に出る「10選」は、ぷらっと東海が選んだ人気店です(順位ではありません)。営業時間は、公式の案内で確かめられたお店だけのせています。「要確認」のお店は、確かめられなかった理由をそえています。閉店や移転がありえるので、お出かけ前に「地図」ボタンや各店の公式情報で確かめてください。",
+ "shops": [
+  {
+   "name": "だし・麺 未蕾",
+   "catchphrase": "だしの味をいかした、やさしい味のラーメン",
+   "openingHours": [
+    "公式サイト・公式SNSで営業時間を確かめられなかったため要確認"
+   ],
+   "address": "愛知県蒲郡市本町1-25",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "蒲郡",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "麺Lab 千賀商店",
+   "catchphrase": "塩そばと醤油そばが人気の、11席の小さなお店",
+   "openingHours": [
+    "公式サイト・公式SNSで営業時間を確かめられなかったため要確認"
+   ],
+   "address": "愛知県蒲郡市竹谷町浜田11-1",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "塩津",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "Omotenashi Noodles まつじ",
+   "catchphrase": "蒲郡駅の近くの、ていねいな味のラーメン店",
+   "openingHours": [
+    "公式サイト・公式SNSで営業時間を確かめられなかったため要確認"
+   ],
+   "address": "愛知県蒲郡市旭町12-9",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中部",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "麺屋しずる 蒲郡駅前店",
+   "catchphrase": "蒲郡で生まれたラーメン店の、駅前のお店",
+   "openingHours": [
+    "11:00〜22:00(ラストオーダー21:45)"
+   ],
+   "address": "愛知県蒲郡市神明町1-1",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "蒲郡",
+   "landmark": "蒲郡駅前",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "台湾ラーメン えんゆうや",
+   "catchphrase": "台湾ラーメンが看板。子ども部屋があり家族で行きやすい",
+   "openingHours": [
+    "公式サイト・公式SNSで営業時間を確かめられなかったため要確認"
+   ],
+   "address": "愛知県蒲郡市竹谷町油井浜15-15",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "塩津",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "横浜家系ラーメン 町田商店 蒲郡店",
+   "catchphrase": "こってりした家系ラーメンのお店",
+   "openingHours": [
+    "11:00〜0:00(月〜日)"
+   ],
+   "address": "愛知県蒲郡市八百富町2-226",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "蒲郡",
+   "landmark": "蒲郡駅北口から歩いて11分",
+   "checkedAt": "2026-12-01",
+   "pick": true
+  },
+  {
+   "name": "来来亭 蒲郡店",
+   "catchphrase": "夜おそくまで開いている、京都生まれのラーメン店",
+   "openingHours": [
+    "11:00〜24:00",
+    "定休日 火曜(祝日のときは次の営業日が休み)"
+   ],
+   "address": "愛知県蒲郡市竹谷町油井浜1-4",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "塩津",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "name": "伝丸 23号蒲郡竹谷店",
+   "catchphrase": "朝早くから食べられる、みそラーメンのお店",
+   "openingHours": [
+    "5:00〜翌4:00"
+   ],
+   "address": "愛知県蒲郡市竹谷町浜田5-2",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "塩津",
+   "landmark": "国道23号沿い",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "name": "スガキヤ 蒲郡アピタ店",
+   "catchphrase": "買い物のついでに食べられる、東海でおなじみのラーメン",
+   "openingHours": [
+    "10:00〜21:00(ラストオーダー20:30)"
+   ],
+   "address": "愛知県蒲郡市港町17-10 アピタ蒲郡店2F",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "蒲郡",
+   "landmark": "アピタ蒲郡店の2階",
+   "checkedAt": "2026-12-01"
+  }
+ ]
+}
