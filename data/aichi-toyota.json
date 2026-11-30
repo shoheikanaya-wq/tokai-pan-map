@@ -1,6 +1,6 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-01",
   "attribution": "店舗情報は公開情報を基にした復旧用スナップショット。来店前に公式情報をご確認ください。 ジャックは店舗公式サイトで住所・営業時間・定休日を再確認。 ペンギンベーカリー豊田浄水店は公式店舗一覧で住所・電話・営業時間を再確認。 HORNはフジパンストアー公式、Picoはメグリア井上店公式施設情報を確認。Google Maps導線は店名・住所検索URLで全店舗に付与。 実店舗写真は権利・利用条件を確認できたものだけをphoto/photoAttribution/photoSource/photoLicenseへ登録し、旧tokai-pan-apiには依存しない。 サンクス洋菓子店は2026-09-20に公開情報で店名・住所・営業時間を再確認。 2026-09-23に豊田市公式パンマルシェおよび地域公式情報で現役店舗候補を再照合。Risoを現役確認済み店舗として追加。 Risoは地域公式掲載と第三者掲載保留が競合するため確定掲載から除外し再確認対象へ変更。ジャックは店舗公式の商品情報を反映。 2026-09-23にcoripan・ミカヅキ・サンクス洋菓子店を公開情報で再照合し営業時間・特色を補完。 Cantevole豊田店は2026-09-23に現行公開情報で店名・電話・営業時間を再照合。 ホルン高橋店はフジパンストアー公式、ピコはメグリア井上店の現行公式案内を優先して2026-09-23再照合。 ペンギンベーカリー豊田浄水店・ミッチのパン工房豊田店は2026-09-23に店舗公式情報で再確認し、営業時間・商品特色を更新。 幸せのパンは2026-09-23に店舗公式サイトの現行情報（住所・電話・営業時間・定休日・商品情報）を確認し10店目として追加。",
   "shops": [
     {
@@ -30,7 +30,10 @@
       "photoSource": "",
       "photoLicense": "",
       "representativeProduct": "ピッコロ",
-      "representativeLabel": "公式サイト掲載の人気No.1商品"
+      "representativeLabel": "公式サイト掲載の人気No.1商品",
+      "area": "崇化館",
+      "checkedAt": "2026-12-01",
+      "pick": true
     },
     {
       "placeId": "ChIJxXddO4xfA2ARO4Qc__g87lE",
@@ -58,7 +61,9 @@
       "photoSource": "",
       "photoLicense": "",
       "representativeProduct": "かねふくの明太フランス",
-      "representativeLabel": "公式店舗情報掲載の人気商品"
+      "representativeLabel": "公式店舗情報掲載の人気商品",
+      "area": "浄水",
+      "pick": true
     },
     {
       "placeId": "ChIJ61TViH5gA2ARIP25jDVoimQ",
@@ -85,7 +90,9 @@
       ],
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "浄水",
+      "pick": true
     },
     {
       "placeId": "ChIJg7lDtPqgBGARZgyxOYO8nk0",
@@ -112,7 +119,10 @@
       ],
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "美里",
+      "landmark": "グリーンシティの中",
+      "pick": true
     },
     {
       "placeId": "ChIJhxjKG5KfBGAR1ufOi71UYoA",
@@ -139,7 +149,10 @@
       ],
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "逢妻",
+      "checkedAt": "2026-12-01",
+      "pick": true
     },
     {
       "placeId": "ChIJIz1uBUagBGAR0pFggt_g700",
@@ -165,7 +178,10 @@
       ],
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "崇化館",
+      "landmark": "イオンスタイル豊田1階",
+      "pick": true
     },
     {
       "placeId": "ChIJZ5kLG_FfA2ARr0hYaoeMQQY",
@@ -192,7 +208,9 @@
       ],
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "井郷",
+      "pick": true
     },
     {
       "placeId": "ChIJfdZhtN46rKERKChPRq5x0oU",
@@ -220,7 +238,9 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "specialNotice": "GW・夏季・年末年始は休業日あり。来店前に最新情報を要確認。"
+      "specialNotice": "GW・夏季・年末年始は休業日あり。来店前に最新情報を要確認。",
+      "area": "崇化館",
+      "pick": true
     },
     {
       "placeId": "ChIJB7nKugpfA2ARNr7BOZoe0Y4",
@@ -247,7 +267,9 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "specialNotice": "営業日は公式営業日カレンダーで要確認。"
+      "specialNotice": "営業日は公式営業日カレンダーで要確認。",
+      "area": "井郷",
+      "pick": true
     },
     {
       "placeId": "static-toyota-shiawasenopan",
@@ -277,7 +299,9 @@
       "specialNotice": "売り切れ次第終了。前日までの予約推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "area": "朝日丘",
+      "pick": true
     }
   ]
 }
