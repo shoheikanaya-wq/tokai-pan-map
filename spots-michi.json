@@ -445,6 +445,26 @@
       ],
       "verify": true,
       "checkedAt": "2026-12-01"
+    },
+    {
+      "placeId": "michi-shino-oribe",
+      "name": "道の駅 志野・織部",
+      "area": "土岐市",
+      "type": "道の駅",
+      "address": "岐阜県土岐市泉北山町2丁目13-1",
+      "openingHours": [
+        "営業時間 9:00〜18:00(駐車場・トイレは24時間)",
+        "定休日 1月1日"
+      ],
+      "website": "https://www.pref.gifu.lg.jp/shakai-kiban/doro/michinoeki/11657/shino-oribe.html",
+      "catchphrase": "美濃焼の町・土岐で、お気に入りのうつわをさがせる道の駅",
+      "highlights": [
+        "約3500種類の美濃焼の中から選んで買える",
+        "となりの織部ヒルズで陶芸体験ができる",
+        "土岐市の北の入り口にあり、道や観光の案内ももらえる"
+      ],
+      "verify": false,
+      "checkedAt": "2026-12-01"
     }
   ]
 }
