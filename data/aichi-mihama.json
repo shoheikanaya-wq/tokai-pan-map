@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-02",
   "attribution": "美浜町公開資料および公開店舗情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -26,7 +26,69 @@
         "焼きたてパン",
         "福祉施設併設"
       ],
-      "representativeProduct": "焼きたてパン各種"
+      "representativeProduct": "焼きたてパン各種",
+      "area": "布土",
+      "pick": true
+    },
+    {
+      "placeId": "static-mihama-mam",
+      "name": "M.A.M(マム)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡美浜町北方3-23-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–18:00",
+        "営業日 木・金・土(売り切れ次第終了)"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/m.a.m_bread_sweets/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国産小麦だけで焼く、週3日だけ開くパン屋",
+      "highlights": [
+        "国産小麦使用",
+        "ハード系パンが多い",
+        "木金土の週3日営業",
+        "駐車場あり"
+      ],
+      "area": "北方",
+      "checkedAt": "2026-12-02",
+      "pick": true
+    },
+    {
+      "placeId": "static-mihama-beebread",
+      "name": "パンとカフェ Bee Bread(ビーブレッド)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡美浜町上野間",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–15:00",
+        "定休日 水曜"
+      ],
+      "phone": "050-8889-0830",
+      "website": "https://www.instagram.com/beebread0107/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "2026年1月に開いた、カフェもあるクロワッサンが人気のパン屋",
+      "highlights": [
+        "クロワッサンサンド",
+        "惣菜パン・菓子パン・ハード系",
+        "朝8時からのモーニング",
+        "イートインできる",
+        "駐車場あり"
+      ],
+      "representativeProduct": "クロワッサンサンド",
+      "area": "上野間",
+      "checkedAt": "2026-12-02",
+      "pick": true
     }
   ]
 }
