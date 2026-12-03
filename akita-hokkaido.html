@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com https://overpass-api.de https://overpass.private.coffee; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1565a0"><title>ぷらっと秋田青森北海道｜旅のあみだ</title>
+<style>
+/* ── Hokkaido palette: sea · forest · amber ── */
+:root {
+  --bg:          #f0f6fc;
+  --card:        #ffffff;
+  --fg:          #182535;
+  --fg2:         #4a6080;
+  --muted:       #56697f;
+  --on-accent:   #fff;
+  --border:      rgba(0,0,0,0.07);
+
+  --sea:         #1565a0;
+  --sea-lt:      #e3f0fb;
+  --forest:      #2a6e4c;
+  --forest-lt:   #e3f4ec;
+  --amber:       #c27010;
+  --amber-lt:    #fdf3e0;
+
+  --thread:      #c8d8e8;
+  --thread-done: #1565a0;
+  --thread-cur:  #c27010;
+
+  --radius:      11px;
+  --shadow:      0 1px 3px rgba(0,0,0,0.06),0 4px 14px rgba(0,0,0,0.04);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:          #0c1a2a;
+    --card:        #122032;
+    --fg:          #d8eef8;
+    --fg2:         #7a9abc;
+    --muted:       #8aa6c4;
+    --on-accent:   #0c1a2a;
+    --border:      rgba(255,255,255,0.07);
+    --sea:         #4aa0dc;
+    --sea-lt:      #0d2238;
+    --forest:      #48a870;
+    --forest-lt:   #0d2318;
+    --amber:       #e8a030;
+    --amber-lt:    #251a08;
+    --thread:      #1e3050;
+    --thread-done: #4aa0dc;
+    --thread-cur:  #e8a030;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg:          #0c1a2a;
+  --card:        #122032;
+  --fg:          #d8eef8;
+  --fg2:         #7a9abc;
+  --muted:       #8aa6c4;
+  --on-accent:   #0c1a2a;
+  --border:      rgba(255,255,255,0.07);
+  --sea:         #4aa0dc;
+  --sea-lt:      #0d2238;
+  --forest:      #48a870;
+  --forest-lt:   #0d2318;
+  --amber:       #e8a030;
+  --amber-lt:    #251a08;
+  --thread:      #1e3050;
+  --thread-done: #4aa0dc;
+  --thread-cur:  #e8a030;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  padding-left:  max(16px, env(safe-area-inset-left,  0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 max(48px, env(safe-area-inset-bottom, 0px));
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+/* ── HEADER ── */
+.hdr {
+  padding: 20px 0 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0;
+}
+.hdr-title {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -.5px;
+  color: var(--sea);
+  line-height: 1.2;
+}
+.hdr-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.hdr-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.clock {
+  font-size: 24px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--fg);
+  letter-spacing: -.5px;
+}
+.hint {
+  font-size: 12px;
+  color: var(--fg2);
+  background: var(--sea-lt);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ── SCHEDULE OVERVIEW ── */
+.sched {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin: 14px 0 4px;
+  box-shadow: var(--shadow);
+}
+.sched-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.sched-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+}
+.sched-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.sched-day .sd-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  padding: 2px 4px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.sched-day .sd-desc {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  text-align: center;
+  line-height: 1.3;
+}
+.sched-day.start .sd-label {
+  background: var(--amber-lt);
+  border-color: var(--amber);
+  color: var(--amber);
+}
+.sched-day.goal .sd-label {
+  background: var(--forest-lt);
+  border-color: var(--forest);
+  color: var(--forest);
+}
+.sched-arrow {
+  color: var(--muted);
+  font-size: 10px;
+  padding: 5px 1px 0;
+  flex-shrink: 0;
+  line-height: 1.4;
+}
+
+.how{
+  font-size:12px;color:var(--fg2);line-height:1.6;
+  background:var(--sea-lt);border-radius:var(--radius);
+  padding:9px 12px;margin-top:8px;
+}
+.how.warn{background:var(--amber-lt);color:var(--fg2)}
+.branch-tag{
+  display:inline-block;font-size:11px;font-weight:700;
+  padding:1px 8px;border-radius:10px;margin-bottom:6px;
+  background:var(--forest-lt);color:var(--forest);
+}
+.branch-tag.sea{background:var(--sea-lt);color:var(--sea)}
+
+/* ── PROGRESS DOTS ── */
+.prog {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+.prog-dot {
+  width:8px;height:8px;border-radius:50%;
+  background:var(--thread);flex-shrink:0;
+  transition:background .3s;
+}
+.prog-dot.done{background:var(--thread-done)}
+.prog-dot.cur {background:var(--thread-cur);width:10px;height:10px}
+.prog-line{flex:1;height:2px;background:var(--thread);border-radius:1px;min-width:4px}
+.prog-line.done{background:var(--thread-done)}
+
+/* ── DAY BADGE ── */
+.day-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 0 6px;
+}
+.db-pill {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  background: var(--sea-lt);
+  color: var(--sea);
+  border: 1.5px solid color-mix(in srgb,var(--sea) 30%,transparent);
+  border-radius: 20px;
+  padding: 2px 11px;
+  flex-shrink: 0;
+}
+.db-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── STAGE LIST ── */
+.stages{display:flex;flex-direction:column}
+
+.stage{
+  display:grid;
+  grid-template-columns:28px 1fr;
+  gap:0 14px;
+}
+
+/* thread column */
+.tc{display:flex;flex-direction:column;align-items:center;padding-top:22px}
+.tl{width:2px;flex:1;min-height:12px;background:var(--thread);transition:background .4s}
+.tl.done{background:var(--thread-done)}
+.td{
+  width:18px;height:18px;border-radius:50%;
+  background:var(--card);border:2.5px solid var(--thread);
+  flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  font-size:9px;font-weight:700;transition:all .3s;
+}
+.td.done{background:var(--thread-done);border-color:var(--thread-done);color:var(--on-accent)}
+.td.cur {background:var(--amber);border-color:var(--amber);color:var(--on-accent);
+         box-shadow:0 0 0 4px var(--amber-lt)}
+
+/* stage content */
+.sc{padding:16px 0 20px 11px;border-left:3px solid transparent}
+.stage.cur .sc{border-left-color:var(--amber)}
+
+.sh{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.si{font-size:24px;line-height:1;padding-top:2px;flex-shrink:0}
+.st{font-size:17px;font-weight:800;line-height:1.25;color:var(--fg)}
+.sw{font-size:12px;color:var(--fg2);margin-top:2px}
+.sd{font-size:13px;color:var(--fg2);margin-bottom:12px}
+
+/* locked state: show header, hide choices */
+.lock-msg{
+  display:none;
+  align-items:center;gap:8px;
+  background:var(--bg);border:1px dashed var(--border);
+  border-radius:var(--radius);padding:11px 14px;
+  font-size:12px;color:var(--muted);
+  margin-bottom:4px;
+}
+.stage.locked .lock-msg{display:flex}
+.stage.locked .choices{display:none}
+.stage.locked .st{color:var(--fg2)}
+
+/* ── CHOICES ── */
+.choices{display:flex;flex-direction:column;gap:8px}
+
+.cbtn{
+  display:grid;grid-template-columns:38px 1fr;align-items:start;
+  gap:10px;padding:12px 14px;
+  background:var(--card);border:1.5px solid var(--border);
+  border-radius:var(--radius);cursor:pointer;text-align:left;
+  color:var(--fg);box-shadow:var(--shadow);
+  transition:border-color .2s,background .2s,box-shadow .2s;
+  width:100%;font-family:inherit;
+}
+.cbtn:active{transform:scale(.98)}
+.cbtn.sel-sea   {border-color:var(--sea);   background:var(--sea-lt);   box-shadow:0 0 0 2px color-mix(in srgb,var(--sea) 20%,transparent),var(--shadow)}
+.cbtn.sel-forest{border-color:var(--forest);background:var(--forest-lt);box-shadow:0 0 0 2px color-mix(in srgb,var(--forest) 20%,transparent),var(--shadow)}
+.cbtn.sel-amber {border-color:var(--amber); background:var(--amber-lt); box-shadow:0 0 0 2px color-mix(in srgb,var(--amber) 20%,transparent),var(--shadow)}
+
+.cem{font-size:26px;line-height:1;padding-top:0}
+.cl {font-size:14px;font-weight:700;line-height:1.3}
+.cd {font-size:12px;color:var(--fg2);margin-top:2px}
+.cn {font-size:12.5px;color:var(--fg2);margin-top:4px;line-height:1.5}
+
+.done-tag{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:12px;color:var(--thread-done);font-weight:700;
+  margin-bottom:8px;
+}
+
+/* ── SUMMARY ── */
+.sum-card{
+  background:var(--card);border:1.5px solid var(--border);
+  border-radius:var(--radius);padding:16px;
+  margin-top:16px;box-shadow:var(--shadow);
+}
+.sum-card h3{font-size:14px;font-weight:800;color:var(--sea);margin-bottom:12px}
+.sum-rows{display:flex;flex-direction:column;gap:7px}
+.sum-row{display:grid;grid-template-columns:22px minmax(72px,auto) 1fr;gap:6px 8px;align-items:start;font-size:12px}
+.sum-row .r-icon{font-size:16px;line-height:1}
+.sum-row .r-lbl{color:var(--muted);padding-top:1px}
+.sum-row .r-val{font-weight:700;color:var(--fg)}
+
+.reset-btn{
+  display:block;width:100%;margin-top:14px;
+  padding:10px 14px;background:none;
+  border:1px solid var(--border);border-radius:var(--radius);
+  color:var(--muted);font-size:12px;cursor:pointer;text-align:center;
+  font-family:inherit;transition:color .2s,border-color .2s;
+}
+.reset-btn.confirm{color:var(--amber);border-color:var(--amber);font-weight:700}
+.cbtn:focus-visible,.reset-btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.route-warn{
+  font-size:13px;font-weight:700;color:var(--amber);
+  background:var(--amber-lt);border:1.5px solid var(--amber);
+  border-radius:var(--radius);padding:9px 12px;margin-bottom:8px;
+}
+@media (max-width:360px){
+  .sched{padding:12px 10px}
+  .sched-arrow{display:none}
+}
+.reset-btn:active{opacity:.7}
+
+.hdr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.home{flex:none;padding:11px 14px;border-radius:999px;background:var(--sea);color:var(--on-accent);text-decoration:none;font-weight:800;font-size:13px}
+.home:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.banner{margin:10px 0 2px;border-radius:14px;aspect-ratio:767/345;background:var(--sea-lt) url(home-main.webp) no-repeat;background-size:221.121% auto;background-position:93.541% 98.779%;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.site-foot{margin:22px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:var(--muted)}
+.site-foot b{font-size:14px;color:var(--fg)}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head><body>
+<!-- ── HEADER ── -->
+<header class="hdr">
+  <div class="hdr-top"><h1 class="hdr-title">ぷらっと秋田青森北海道</h1><a class="home" href="index.html">← ホーム</a></div>
+  <div class="banner" role="img" aria-label="ぷらっと秋田青森北海道"></div>
+  <div class="hdr-sub">金曜の夜に秋田での用事がすんだら、土曜から火曜の4日で北海道へ。その場で道を選んで進む旅</div>
+  <div class="hdr-row">
+    <span class="sw">いまの時刻</span>
+    <span class="clock" id="clock">--:--</span>
+    <span class="hint" id="hint">出発準備</span>
+  </div>
+  <!-- schedule overview -->
+  <div class="sched">
+    <div class="sched-title">日程の流れ</div>
+    <div class="sched-row">
+      <div class="sched-day start">
+        <span class="sd-label">金夜</span>
+        <span class="sd-desc">用事が<br>すむ</span>
+      </div>
+      <div class="sched-arrow">→</div>
+      <div class="sched-day">
+        <span class="sd-label">土</span>
+        <span class="sd-desc">秋田を<br>出る</span>
+      </div>
+      <div class="sched-arrow">→</div>
+      <div class="sched-day">
+        <span class="sd-label">日</span>
+        <span class="sd-desc">札幌へ</span>
+      </div>
+      <div class="sched-arrow">→</div>
+      <div class="sched-day">
+        <span class="sd-label">月</span>
+        <span class="sd-desc">札幌</span>
+      </div>
+      <div class="sched-arrow">→</div>
+      <div class="sched-day">
+        <span class="sd-label">火</span>
+        <span class="sd-desc">家へ<br>帰る</span>
+      </div>
+      <div class="sched-arrow">→</div>
+      <div class="sched-day goal">
+        <span class="sd-label">水朝</span>
+        <span class="sd-desc">いつも<br>の日</span>
+      </div>
+    </div>
+  </div>
+  <div class="how">
+    <b>つかい方</b>：上から順に、いまの場所で1つ選ぶ。選ぶと次が開く。最初の「どちらの道で北海道へ？」で、その先の道が分かれます。選び直しもできます。
+  </div>
+  <div class="how warn">
+    ⚠️ フェリーと飛行機の日・時刻、お店の営業、かかる時間は、このページでは確かめていません。とくにAの道は、フェリーの出る時刻しだいで土曜のすごし方が変わります。予約の前に公式で確認を。選んだものは、この端末の中だけに残ります（選んだ中身はどこにも送りません。ページが開かれた回数だけを数えています）。
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<!-- ── STAGES ── -->
+<main>
+  <div class="stages" id="stages"></div>
+
+  <div class="sum-card" id="sum-card" hidden>
+    <h3>🗺 私のルートまとめ</h3>
+    <div class="sum-rows" id="sum-rows"></div>
+    <button type="button" class="reset-btn" id="reset-btn">↺ 最初からやり直す</button>
+  </div>
+</main>
+<footer class="site-foot">
+ <div><b>ぷらっと秋田青森北海道</b></div>
+ <div>Ver.1.0</div>
+ <div>Created &amp; Managed by S.K.</div>
+ <div>&copy; 2026 S.K. All Rights Reserved.</div>
+</footer>
+
+<script>
+const STAGES = [
+  {
+    id:'route-choice', day:'土', icon:'🗺️', short:'北海道への道',
+    title:'土曜：どちらの道で北海道へ？',
+    time:'土曜の朝（金曜の夜に秋田での用事がすんだ次の日）',
+    desc:'ここで道が2つに分かれます。選んだ道によって、このあと出てくるステージが変わります（どちらも全部で9ステップ）。',
+    choices:[
+      {id:'ferry-direct', icon:'⛴️', color:'sea',
+       label:'A：秋田港からフェリーで苫小牧へ（そのまま）',
+       desc:'秋田港 → 新日本海フェリー → 苫小牧東港。乗ってしまえば楽',
+       note:'秋田に寄る便は毎日ではないかもしれません。土曜に便があるか、公式で確かめる'},
+      {id:'via-aomori',  icon:'🍎', color:'forest',
+       label:'B：青森に寄ってから函館へ（寄り道）',
+       desc:'秋田 → 青森（電車がおすすめ）→ 津軽海峡フェリー → 函館でレンタカー',
+       note:'青森と函館も楽しめる。そのぶん函館→札幌の運転が長い（4〜5時間くらい。確かめていない）'}
+    ]
+  },
+
+  /* ── A：苫小牧の道 ── */
+  {
+    id:'akita-prep', when:'ferry-direct', day:'土', icon:'🏮', short:'秋田 出発前',
+    title:'土曜：秋田での最後の食事',
+    time:'フェリーに乗る前',
+    desc:'秋田港へ向かう前に、何か食べていく？',
+    choices:[
+      {id:'akita-grume', icon:'🍗', color:'amber',
+       label:'秋田名物で腹ごしらえ',
+       desc:'比内地鶏・きりたんぽ・稲庭うどんなど',
+       note:'フェリーが朝に出るなら、開いている店は少なめ。前の日に調べておく'},
+      {id:'ferry-food',  icon:'⛴️', color:'sea',
+       label:'フェリーの中で食べる',
+       desc:'船のレストランに期待',
+       note:'船内の食事の時間は決まっていることが多い'},
+      {id:'konbini',     icon:'🏪', color:'',
+       label:'コンビニで軽くすませる',
+       desc:'時間を使わず、早めに港へ',
+       note:'船に持ちこむ飲み物やおやつもここで'}
+    ]
+  },
+  {
+    id:'ferry', when:'ferry-direct', day:'土', icon:'⛴️', short:'フェリーの中',
+    title:'土曜：フェリーの中ですごす',
+    time:'日本海の上（長い時間の船旅）',
+    desc:'着くまでの時間を、どうすごす？',
+    choices:[
+      {id:'ferry-sleep',  icon:'😴', color:'sea',
+       label:'ゆっくり寝て、つかれを取る',
+       desc:'北海道で運転するので、ここで休んでおく',
+       note:'部屋の種類は予約で決まる。早めの予約がおすすめ'},
+      {id:'ferry-deck',   icon:'🌊', color:'forest',
+       label:'デッキで日本海をながめる',
+       desc:'水平線。時刻しだいで夕日や星空も',
+       note:'外は寒くて風が強い。上着を忘れずに'},
+      {id:'ferry-dining', icon:'🍺', color:'amber',
+       label:'船のレストランで北海道に乾杯',
+       desc:'船旅らしい楽しみ方',
+       note:'次の日に運転するなら、飲みすぎない'}
+    ]
+  },
+  {
+    id:'tomakomai', when:'ferry-direct', day:'土夜〜日', icon:'🏔️', short:'苫小牧 上陸',
+    title:'苫小牧に上陸！ まず何をする？',
+    time:'着く時刻は便による（夜に着くなら苫小牧で1泊）',
+    desc:'北海道に着きました。',
+    choices:[
+      {id:'hokki',     icon:'🦪', color:'amber',
+       label:'ホッキ貝を食べる',
+       desc:'苫小牧はホッキ貝が有名。ホッキカレーなど',
+       note:'夜や早朝は閉まっている店が多い。日曜の朝〜昼がねらい目'},
+      {id:'yamaoka',   icon:'🍜', color:'sea',
+       label:'山岡家に行く',
+       desc:'北海道に店が多いラーメン店。苫小牧の店はGoogleマップで',
+       note:'北海道だけのメニューやグッズがあるかは、店で聞いてみる（確かめていない）'},
+      {id:'leave-now', icon:'🚗', color:'',
+       label:'すぐレンタカーで出発',
+       desc:'食事はあとで。早めに動く',
+       note:'港の近くで借りられるか、新千歳で返せる（乗り捨て）か、予約のときに確かめる'}
+    ]
+  },
+  {
+    id:'route', when:'ferry-direct', day:'日', icon:'🛣️', short:'札幌への道',
+    title:'日曜：苫小牧 → 札幌 どの道で行く？',
+    time:'日曜の朝〜昼',
+    desc:'苫小牧から札幌まで、車で1〜2時間くらい（道による。確かめていない）。',
+    choices:[
+      {id:'shikotsu', icon:'🏔️', color:'forest',
+       label:'支笏湖をまわる（自然の道）',
+       desc:'すきとおった湖と森の道',
+       note:'時間は少し多めにかかる。景色を楽しみたいならこれ'},
+      {id:'highway',  icon:'🛣️', color:'sea',
+       label:'高速道路でまっすぐ',
+       desc:'いちばん早く札幌へ',
+       note:'札幌で長くすごしたいならこれ'},
+      {id:'utonai',   icon:'🦢', color:'forest',
+       label:'ウトナイ湖の道の駅に寄る',
+       desc:'野鳥の多い湖。休けいにちょうどよい',
+       note:'苫小牧のすぐ近く。おみやげも見られる'}
+    ]
+  },
+
+  /* ── B：青森・函館の道 ── */
+  {
+    id:'aomori', when:'via-aomori', day:'土', icon:'🍎', short:'青森で',
+    title:'土曜：青森で何をする？',
+    time:'土曜の昼（秋田から青森まで3時間以上かかるかも。確かめていない）',
+    desc:'函館行きのフェリーに乗る前に、青森を少し楽しむ。',
+    choices:[
+      {id:'nokke',    icon:'🍚', color:'amber',
+       label:'のっけ丼・ホタテを食べる',
+       desc:'市場で好きな刺身をごはんにのせる「のっけ丼」',
+       note:'市場は朝〜昼が中心。昼すぎに閉まる店もあるので、時間を確かめる'},
+      {id:'aomori-bay', icon:'🌉', color:'sea',
+       label:'青森駅の近くの海辺を歩く',
+       desc:'ベイブリッジや、りんごのお店など',
+       note:'港までの時間に合わせて'},
+      {id:'aomori-skip', icon:'⏩', color:'',
+       label:'すぐフェリー乗り場へ',
+       desc:'早い便に乗って、函館で時間を使う',
+       note:''}
+    ]
+  },
+  {
+    id:'tsugaru', when:'via-aomori', day:'土', icon:'⛴️', short:'津軽海峡',
+    title:'土曜：津軽海峡フェリーで函館へ',
+    time:'船はおよそ3〜4時間（目安）。便の時刻は公式で確かめる',
+    desc:'青森から函館へ。船の中でどうすごす？',
+    choices:[
+      {id:'tg-sleep', icon:'😴', color:'sea',
+       label:'ひと休みする',
+       desc:'明日は長い運転。ここで休む',
+       note:''},
+      {id:'tg-deck',  icon:'🌊', color:'forest',
+       label:'デッキで海峡をながめる',
+       desc:'本州と北海道の両方が見えることも',
+       note:'風が強い。上着を'},
+      {id:'tg-night', icon:'🌃', color:'amber',
+       label:'函館に着いたら夜景を見に行く',
+       desc:'函館山の夜景',
+       note:'函館で1泊する前提。山の上は寒い'}
+    ]
+  },
+  {
+    id:'hakodate', when:'via-aomori', day:'日', icon:'🐟', short:'函館の朝',
+    title:'日曜：函館の朝、何をする？',
+    time:'日曜の朝',
+    desc:'札幌まで長い運転の前に、函館を楽しむ。',
+    choices:[
+      {id:'asaichi',  icon:'🦑', color:'amber',
+       label:'函館朝市で朝ごはん',
+       desc:'海鮮丼・イカなど',
+       note:'朝早くから開く店が多い（確かめていない）'},
+      {id:'lucky',    icon:'🍔', color:'sea',
+       label:'函館だけのお店をまわる',
+       desc:'函館のあたりにしかない、地元のお店',
+       note:'開く時間を確かめておく'},
+      {id:'hk-go',    icon:'🚗', color:'',
+       label:'早めに札幌へ出発',
+       desc:'札幌で長くすごしたいなら',
+       note:'レンタカーを函館で借りて、新千歳で返せるか（乗り捨て料金も）を予約のときに確かめる'}
+    ]
+  },
+  {
+    id:'hk-route', when:'via-aomori', day:'日', icon:'🛣️', short:'函館→札幌',
+    title:'日曜：函館 → 札幌 どの道で行く？',
+    time:'4〜5時間くらい（休けいを入れるともっと。確かめていない）',
+    desc:'いちばん長い運転です。',
+    choices:[
+      {id:'onuma',   icon:'🏞️', color:'forest',
+       label:'大沼公園に寄る',
+       desc:'函館のすぐ北。湖と山の景色',
+       note:'朝のうちに寄るとよい'},
+      {id:'hk-hw',   icon:'🛣️', color:'sea',
+       label:'高速道路を使う',
+       desc:'下の道より早くて楽',
+       note:'高速が途中までの所もあるかも（確かめていない）。こまめに休けいを'},
+      {id:'funka',   icon:'🌊', color:'forest',
+       label:'海ぞいを走る（噴火湾）',
+       desc:'海を見ながらのドライブ',
+       note:'時間は多めにかかる'}
+    ]
+  },
+
+  /* ── ここから合流 ── */
+  {
+    id:'sapporo', day:'日〜月', icon:'🏙️', short:'札幌',
+    title:'日曜〜月曜：札幌で何をする？',
+    time:'日曜の夕方〜月曜',
+    desc:'2つの道がここで1つになります。札幌に2泊できる計算です。',
+    choices:[
+      {id:'ramen',      icon:'🍜', color:'amber',
+       label:'札幌みそラーメン',
+       desc:'ラーメン横丁や有名店',
+       note:'人気店は行列。昼どきをずらすと少し楽'},
+      {id:'soup-curry', icon:'🍛', color:'amber',
+       label:'スープカレー',
+       desc:'札幌生まれの料理',
+       note:'昼どきは混む'},
+      {id:'kanko',      icon:'⏰', color:'sea',
+       label:'大通公園・時計台・テレビ塔',
+       desc:'歩いてまわれる',
+       note:''},
+      {id:'shopping',   icon:'🛍️', color:'',
+       label:'狸小路でおみやげさがし',
+       desc:'長いアーケードの商店街',
+       note:'夜まで開いている店が多い'}
+    ]
+  },
+  {
+    id:'roadster', day:'月', icon:'🚗', short:'ロードスター',
+    title:'月曜：ロードスターのグッズをさがす',
+    time:'月曜（祝日や定休日でないか、前もって確かめる）',
+    desc:'北海道でしか手に入らないものがあるか、さがしてみる。',
+    choices:[
+      {id:'mazda-dealer', icon:'🏪', color:'sea',
+       label:'札幌のマツダのお店に行く',
+       desc:'限定グッズや展示がないか聞いてみる',
+       note:'前もって電話で聞くと、むだ足にならない'},
+      {id:'club-search',  icon:'🔍', color:'forest',
+       label:'SNSで北海道のロードスター仲間をさがす',
+       desc:'「北海道 ロードスター」で検索',
+       note:'集まりがあれば、のぞけるかも'},
+      {id:'skip-rd',      icon:'⏭️', color:'',
+       label:'今回はやめておく',
+       desc:'次の北海道のときに',
+       note:''}
+    ]
+  },
+  {
+    id:'return', day:'火', icon:'✈️', short:'帰りの便',
+    title:'火曜：何時の飛行機で帰る？',
+    time:'新千歳 → セントレア → 家（セントレアから先の時間も入れて考える）',
+    desc:'帰りは火曜のうち。その時間に便があるかは、予約サイトで確かめる。',
+    choices:[
+      {id:'am-flight',  icon:'🌄', color:'forest',
+       label:'午前の便（早めに帰って休む）',
+       desc:'明るいうちに家。夜はゆっくり休める',
+       note:'いちばん楽。次の日にやさしい'},
+      {id:'pm-flight',  icon:'🌅', color:'sea',
+       label:'昼〜夕方の便（午前は札幌）',
+       desc:'夕方〜夜に家',
+       note:'楽しむ時間と休む時間のバランスがよい'},
+      {id:'eve-flight', icon:'🌆', color:'amber',
+       label:'夜の便（最後まで楽しむ）',
+       desc:'帰りは夜おそく',
+       note:'次の日の朝がきつくなる。最終便の時刻を確かめる'}
+    ]
+  },
+  {
+    id:'airport', day:'火', icon:'🛫', short:'新千歳空港',
+    title:'火曜：新千歳空港で最後の北海道',
+    time:'レンタカーを返してから。乗る2時間くらい前に着くと安心',
+    desc:'北海道の最後を、何でしめる？ 朝の便なら、まだ開いていないお店もあります。',
+    choices:[
+      {id:'airport-ramen', icon:'🍜', color:'amber',
+       label:'空港のラーメン道場',
+       desc:'北海道のラーメン店が集まっている',
+       note:'混みやすい。先に食べてから、おみやげへ'},
+      {id:'omiyage',       icon:'🎁', color:'sea',
+       label:'おみやげを買う',
+       desc:'白い恋人・ロイズ・じゃがポックルなど',
+       note:'人気のものは売り切れることがある'},
+      {id:'onsen',         icon:'♨️', color:'forest',
+       label:'空港の温泉でさっぱり',
+       desc:'旅のつかれを流してから帰る',
+       note:'料金と時間は公式で確かめる'}
+    ]
+  }
+];
+
+// ── State ──
+let choices = {};
+try {
+  const s = localStorage.getItem('puratto-akita-hokkaido-v1');
+  const raw = s ? JSON.parse(s) : null;
+  if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
+    STAGES.forEach(st => { if (st.choices.some(c => c.id === raw[st.id])) choices[st.id] = raw[st.id]; });
+  }
+} catch(e){}
+
+let pendingRoute = null, pendingTimer = 0;
+
+// 札幌から先(合流後)と、選ばなかった道の記録
+function clearAfterRouteChange(){
+  STAGES.forEach(st=>{ if(st.id!=='route-choice') delete choices[st.id]; });
+}
+
+function save(){ try{localStorage.setItem('puratto-akita-hokkaido-v1', JSON.stringify(choices))}catch(e){} }
+
+// 道を選ぶ前は、分かれ道のステージは出さない
+function visibleStages(){
+  const r = choices['route-choice'];
+  return STAGES.filter(st => !st.when || st.when === r);
+}
+
+function activeIdx(list){
+  for(let i=0;i<list.length;i++) if(!choices[list[i].id]) return i;
+  return list.length;
+}
+
+function selClass(color){
+  if(color==='forest') return 'sel-forest';
+  if(color==='amber')  return 'sel-amber';
+  return 'sel-sea';
+}
+
+// ── Render ──
+function render(){
+  const list = visibleStages();
+  const ai = activeIdx(list);
+  renderStages(list, ai);
+  renderProg(list, ai);
+  renderSummary(list);
+}
+
+function renderStages(list, ai){
+  const c = document.getElementById('stages');
+  c.innerHTML = '';
+  let prevDay = null;
+
+  list.forEach((st,i)=>{
+    const done   = !!choices[st.id];
+    const cur    = i===ai;
+    const locked = i>ai;
+    const first  = i===0;
+    const last   = i===list.length-1;
+
+    if(st.day !== prevDay){
+      const badge = document.createElement('div');
+      badge.className = 'day-badge';
+      badge.innerHTML = `<div class="db-pill">${st.day}</div><div class="db-line"></div>`;
+      c.appendChild(badge);
+      prevDay = st.day;
+    }
+
+    const sel = done ? st.choices.find(ch=>ch.id===choices[st.id]) : null;
+
+    const el = document.createElement('div');
+    el.className = `stage${locked?' locked':''}${cur?' cur':''}`;
+    el.id = 'st-'+st.id;
+
+    const tc = document.createElement('div');
+    tc.className = 'tc';
+    const tl1 = document.createElement('div');
+    tl1.className = `tl${i<=ai?' done':''}`;
+    if(first) tl1.style.visibility='hidden';
+    const td = document.createElement('div');
+    td.className = `td${done?' done':''}${cur?' cur':''}`;
+    if(done) td.textContent='✓';
+    else if(cur) td.textContent='▶';
+    const tl2 = document.createElement('div');
+    tl2.className = `tl${done?' done':''}`;
+    if(last) tl2.style.visibility='hidden';
+    tc.append(tl1,td,tl2);
+
+    const sc = document.createElement('div');
+    sc.className='sc';
+    const tag = st.when==='ferry-direct' ? '<span class="branch-tag sea">A：苫小牧の道</span>'
+              : st.when==='via-aomori'   ? '<span class="branch-tag">B：青森・函館の道</span>' : '';
+    sc.innerHTML=`
+      ${tag}
+      <div class="sh">
+        <span class="si">${st.icon}</span>
+        <div>
+          <div class="st">${st.title}</div>
+          <div class="sw">⏱ ${st.time}</div>
+        </div>
+      </div>
+      <div class="sd">${st.desc}</div>`;
+
+    const lockMsg = document.createElement('div');
+    lockMsg.className = 'lock-msg';
+    lockMsg.textContent = '🔒 上のステップを選ぶと、ここが開きます';
+    sc.appendChild(lockMsg);
+
+    if(done && sel){
+      const dt = document.createElement('div');
+      dt.className='done-tag';
+      dt.textContent=`✓ えらんだ：${sel.icon} ${sel.label}（ほかを押すと選び直し）`;
+      sc.appendChild(dt);
+    }
+
+    if(st.id==='route-choice' && pendingRoute){
+      const w = document.createElement('div');
+      w.className='route-warn';
+      w.textContent='⚠️ 道を変えると、このあと選んだものが消えます。変えるなら、もう一度押してください。';
+      sc.appendChild(w);
+    }
+
+    const ch = document.createElement('div');
+    ch.className='choices';
+    st.choices.forEach(opt=>{
+      const isSel = choices[st.id]===opt.id;
+      const btn = document.createElement('button');
+      btn.type='button';
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.className=`cbtn${isSel?' '+selClass(opt.color):''}`;
+      btn.innerHTML=`
+        <span class="cem">${opt.icon}</span>
+        <div>
+          <div class="cl">${opt.label}</div>
+          <div class="cd">${opt.desc}</div>
+          ${opt.note?`<div class="cn">📌 ${opt.note}</div>`:''}
+        </div>`;
+      if(!locked){
+        btn.addEventListener('click',()=>{
+          const wasDone = !!choices[st.id];
+          const routeChanged = st.id==='route-choice' && wasDone && choices[st.id]!==opt.id;
+          const hasLater = Object.keys(choices).length > 1;
+          if(routeChanged && hasLater && pendingRoute!==opt.id){
+            pendingRoute = opt.id;
+            clearTimeout(pendingTimer);
+            pendingTimer = setTimeout(()=>{ pendingRoute=null; render(); }, 5000);
+            render();
+            return;
+          }
+          pendingRoute = null;
+          clearTimeout(pendingTimer);
+          if(routeChanged) clearAfterRouteChange();
+          choices[st.id]=opt.id;
+          save();
+          render();
+          if(wasDone && !routeChanged) return;
+          const list2 = visibleStages();
+          const ni = activeIdx(list2);
+          setTimeout(()=>{
+            const target = ni<list2.length
+              ? document.getElementById('st-'+list2[ni].id)
+              : document.getElementById('sum-card');
+            if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+          },80);
+        });
+      }
+      ch.appendChild(btn);
+    });
+
+    sc.appendChild(ch);
+    el.append(tc,sc);
+    c.appendChild(el);
+  });
+}
+
+function renderProg(list, ai){
+  const p=document.getElementById('prog');
+  p.innerHTML='';
+  list.forEach((s,i)=>{
+    if(i>0){
+      const l=document.createElement('div');
+      l.className=`prog-line${i<=ai?' done':''}`;
+      p.appendChild(l);
+    }
+    const d=document.createElement('div');
+    d.className=`prog-dot${i<ai?' done':''}${i===ai?' cur':''}`;
+    p.appendChild(d);
+  });
+  const h=document.getElementById('hint');
+  if(h) h.textContent = ai<list.length ? `いまここ：${list[ai].short}` : '旅のルート完成！🎉';
+}
+
+function renderSummary(list){
+  const card=document.getElementById('sum-card');
+  const rows=document.getElementById('sum-rows');
+  const picked = list.filter(st=>choices[st.id]);
+  if(picked.length===0){card.hidden=true;return;}
+  card.hidden=false;
+  rows.innerHTML='';
+  picked.forEach(st=>{
+    const opt=st.choices.find(c=>c.id===choices[st.id]);
+    if(!opt) return;
+    const row=document.createElement('div');
+    row.className='sum-row';
+    row.innerHTML=`
+      <span class="r-icon">${st.icon}</span>
+      <span class="r-lbl">${st.day}｜${st.short}</span>
+      <span class="r-val">${opt.icon} ${opt.label}</span>`;
+    rows.appendChild(row);
+  });
+}
+
+// ── Reset (double-tap) ──
+let resetPending=false, resetTimer=0;
+function tryReset(){
+  const btn=document.getElementById('reset-btn');
+  if(!resetPending){
+    resetPending=true;
+    btn.classList.add('confirm');
+    btn.textContent='⚠️ もう一度押すとリセット';
+    resetTimer=setTimeout(()=>{
+      resetPending=false;
+      btn.classList.remove('confirm');
+      btn.textContent='↺ 最初からやり直す';
+    },3000);
+    return;
+  }
+  clearTimeout(resetTimer);
+  choices={};save();render();
+  window.scrollTo({top:0,behavior:'smooth'});
+  resetPending=false;
+  btn.classList.remove('confirm');
+  btn.textContent='↺ 最初からやり直す';
+}
+
+// ── Clock ──
+function tick(){
+  const el=document.getElementById('clock');
+  if(!el) return;
+  const n=new Date();
+  el.textContent=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`;
+}
+tick();
+setInterval(tick,15000);
+
+document.getElementById('reset-btn').addEventListener('click', tryReset);
+
+render();
+
+// 途中まで選んでいたら、開いたときに「いまここ」へ
+(function(){
+  const list = visibleStages();
+  const ai = activeIdx(list);
+  if(ai>0 && ai<list.length){
+    const t = document.getElementById('st-'+list[ai].id);
+    if(t) setTimeout(()=>t.scrollIntoView({block:'start'}),50);
+  }
+})();
+</script>
+</body></html>
