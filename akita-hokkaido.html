@@ -395,7 +395,7 @@ body {
       <div class="sched-arrow">→</div>
       <div class="sched-day">
         <span class="sd-label">月</span>
-        <span class="sd-desc">札幌</span>
+        <span class="sd-desc">日帰り<br>の旅</span>
       </div>
       <div class="sched-arrow">→</div>
       <div class="sched-day">
@@ -413,7 +413,7 @@ body {
     <b>つかい方</b>：上から順に、いまの場所で1つ選ぶ。選ぶと次が開く。最初の「どちらの道で北海道へ？」で、その先の道が分かれます。選び直しもできます。
   </div>
   <div class="how warn">
-    ⚠️ フェリーと飛行機の日・時刻、お店の営業、かかる時間は、このページでは確かめていません。とくにAの道は、フェリーの出る時刻しだいで土曜のすごし方が変わります。予約の前に公式で確認を。選んだものは、この端末の中だけに残ります（選んだ中身はどこにも送りません。ページが開かれた回数だけを数えています）。
+    ⚠️ フェリーと飛行機の日・時刻、お店の営業、かかる時間は、このページでは確かめていません。とくにAの道は、フェリーの出る時刻しだいで土曜のすごし方が変わります。「冬だけ」と書いた候補は、旅の日によってはできません。予約の前に公式で確認を。選んだものは、この端末の中だけに残ります（選んだ中身はどこにも送りません。ページが開かれた回数だけを数えています）。
   </div>
   <div class="prog" id="prog"></div>
 </header>
@@ -441,7 +441,7 @@ const STAGES = [
     id:'route-choice', day:'土', icon:'🗺️', short:'北海道への道',
     title:'土曜：どちらの道で北海道へ？',
     time:'土曜の朝（金曜の夜に秋田での用事がすんだ次の日）',
-    desc:'ここで道が2つに分かれます。選んだ道によって、このあと出てくるステージが変わります（どちらも全部で9ステップ）。',
+    desc:'ここで道が2つに分かれます。選んだ道によって、このあと出てくるステージが変わります（どちらも全部で8ステップ）。',
     choices:[
       {id:'ferry-direct', icon:'⛴️', color:'sea',
        label:'A：秋田港からフェリーで苫小牧へ（そのまま）',
@@ -456,23 +456,23 @@ const STAGES = [
 
   /* ── A：苫小牧の道 ── */
   {
-    id:'akita-prep', when:'ferry-direct', day:'土', icon:'🏮', short:'秋田 出発前',
-    title:'土曜：秋田での最後の食事',
-    time:'フェリーに乗る前',
-    desc:'秋田港へ向かう前に、何か食べていく？',
+    id:'akita-prep', when:'ferry-direct', day:'土', icon:'🏮', short:'秋田の朝',
+    title:'土曜：フェリーの前に、秋田で何をする？',
+    time:'フェリーに乗る前の朝',
+    desc:'港へ向かう前の短い時間です。',
     choices:[
-      {id:'akita-grume', icon:'🍗', color:'amber',
-       label:'秋田名物で腹ごしらえ',
-       desc:'比内地鶏・きりたんぽ・稲庭うどんなど',
-       note:'フェリーが朝に出るなら、開いている店は少なめ。前の日に調べておく'},
-      {id:'ferry-food',  icon:'⛴️', color:'sea',
-       label:'フェリーの中で食べる',
-       desc:'船のレストランに期待',
-       note:'船内の食事の時間は決まっていることが多い'},
-      {id:'konbini',     icon:'🏪', color:'',
-       label:'コンビニで軽くすませる',
-       desc:'時間を使わず、早めに港へ',
-       note:'船に持ちこむ飲み物やおやつもここで'}
+      {id:'akita-ichiba', icon:'🐟', color:'amber',
+       label:'秋田市民市場で朝ごはん',
+       desc:'市場の中の食堂で、秋田の魚や地元の食べもの',
+       note:'店ごとに時間が違う。日曜休みとされる。朝の早さは確かめる'},
+      {id:'selion',       icon:'🗼', color:'sea',
+       label:'港のセリオン展望台から日本海を見る',
+       desc:'秋田港のすぐそばの道の駅。高い所から港と海が見える',
+       note:'展望は無料とされる（確かめていない）。フェリー乗り場の近く'},
+      {id:'go-port',      icon:'⛴️', color:'',
+       label:'そのまま港へ',
+       desc:'時間に余裕をもって乗る。食事は船の中で',
+       note:''}
     ]
   },
   {
@@ -499,40 +499,40 @@ const STAGES = [
     id:'tomakomai', when:'ferry-direct', day:'土夜〜日', icon:'🏔️', short:'苫小牧 上陸',
     title:'苫小牧に上陸！ まず何をする？',
     time:'着く時刻は便による（夜に着くなら苫小牧で1泊）',
-    desc:'北海道に着きました。',
+    desc:'北海道に着きました。苫小牧はホッキ貝の水揚げが多い港町です。',
     choices:[
-      {id:'hokki',     icon:'🦪', color:'amber',
-       label:'ホッキ貝を食べる',
-       desc:'苫小牧はホッキ貝が有名。ホッキカレーなど',
-       note:'夜や早朝は閉まっている店が多い。日曜の朝〜昼がねらい目'},
-      {id:'yamaoka',   icon:'🍜', color:'sea',
-       label:'山岡家に行く',
-       desc:'北海道に店が多いラーメン店。苫小牧の店はGoogleマップで',
-       note:'北海道だけのメニューやグッズがあるかは、店で聞いてみる（確かめていない）'},
-      {id:'leave-now', icon:'🚗', color:'',
+      {id:'hokki',          icon:'🦪', color:'amber',
+       label:'マルトマ食堂のホッキカレー',
+       desc:'港のそばの食堂。ホッキ貝がたっぷり',
+       note:'営業時間と休みの情報が食い違っている。日曜に行くなら電話で確かめる'},
+      {id:'minato-shokudo', icon:'🐚', color:'sea',
+       label:'港の市場（海の駅ぷらっとみなと市場）の食堂',
+       desc:'市場の中の食堂で、港の魚や貝を',
+       note:'開く時間と休みの日は確かめていない'},
+      {id:'leave-now',      icon:'🚗', color:'',
        label:'すぐレンタカーで出発',
-       desc:'食事はあとで。早めに動く',
+       desc:'寄り道の時間を多くとる',
        note:'港の近くで借りられるか、新千歳で返せる（乗り捨て）か、予約のときに確かめる'}
     ]
   },
   {
-    id:'route', when:'ferry-direct', day:'日', icon:'🛣️', short:'札幌への道',
-    title:'日曜：苫小牧 → 札幌 どの道で行く？',
-    time:'日曜の朝〜昼',
-    desc:'苫小牧から札幌まで、車で1〜2時間くらい（道による。確かめていない）。',
+    id:'route', when:'ferry-direct', day:'日', icon:'🛣️', short:'札幌への寄り道',
+    title:'日曜：札幌へ向かう途中、どこに寄る？',
+    time:'日曜の朝〜夕方',
+    desc:'苫小牧から札幌まで、まっすぐなら車で1〜2時間くらい（確かめていない）。',
     choices:[
-      {id:'shikotsu', icon:'🏔️', color:'forest',
-       label:'支笏湖をまわる（自然の道）',
-       desc:'すきとおった湖と森の道',
-       note:'時間は少し多めにかかる。景色を楽しみたいならこれ'},
+      {id:'upopoy',   icon:'🪶', color:'forest',
+       label:'ウポポイ（白老）でアイヌ文化にふれる',
+       desc:'アイヌ民族の博物館と体験の場。ここにしかない',
+       note:'月曜休みなので日曜がちょうどよい（フェリーの着く時刻しだいで、間に合わないことも）。冬は9〜17時、大人1,200円（公式）。札幌とは別の方向への遠回り'},
+      {id:'shikotsu', icon:'❄️', color:'forest',
+       label:'支笏湖へ（冬は氷濤まつり）',
+       desc:'湖と森の道。冬は湖の水で作る氷の祭りがある',
+       note:'氷濤まつりは例年1月末〜2月の冬だけ。2027年の日はまだ出ていない。冬の山道は気をつけて'},
       {id:'highway',  icon:'🛣️', color:'sea',
-       label:'高速道路でまっすぐ',
-       desc:'いちばん早く札幌へ',
-       note:'札幌で長くすごしたいならこれ'},
-      {id:'utonai',   icon:'🦢', color:'forest',
-       label:'ウトナイ湖の道の駅に寄る',
-       desc:'野鳥の多い湖。休けいにちょうどよい',
-       note:'苫小牧のすぐ近く。おみやげも見られる'}
+       label:'高速道路でまっすぐ札幌へ',
+       desc:'月曜の日帰り旅に力を残す',
+       note:''}
     ]
   },
 
@@ -543,17 +543,13 @@ const STAGES = [
     time:'土曜の昼（秋田から青森まで3時間以上かかるかも。確かめていない）',
     desc:'函館行きのフェリーに乗る前に、青森を少し楽しむ。',
     choices:[
-      {id:'nokke',    icon:'🍚', color:'amber',
-       label:'のっけ丼・ホタテを食べる',
-       desc:'市場で好きな刺身をごはんにのせる「のっけ丼」',
-       note:'市場は朝〜昼が中心。昼すぎに閉まる店もあるので、時間を確かめる'},
-      {id:'aomori-bay', icon:'🌉', color:'sea',
-       label:'青森駅の近くの海辺を歩く',
-       desc:'ベイブリッジや、りんごのお店など',
-       note:'港までの時間に合わせて'},
+      {id:'nokke',       icon:'🍚', color:'amber',
+       label:'魚菜センターの「のっけ丼」',
+       desc:'券を買って市場の店をまわり、好きな魚をご飯にのせる',
+       note:'火曜休みとされる（火曜以外は開くはず）。ご飯がなくなると終わり'},
       {id:'aomori-skip', icon:'⏩', color:'',
        label:'すぐフェリー乗り場へ',
-       desc:'早い便に乗って、函館で時間を使う',
+       desc:'早い便に乗って、函館で早めに休む',
        note:''}
     ]
   },
@@ -561,7 +557,7 @@ const STAGES = [
     id:'tsugaru', when:'via-aomori', day:'土', icon:'⛴️', short:'津軽海峡',
     title:'土曜：津軽海峡フェリーで函館へ',
     time:'船はおよそ3〜4時間（目安）。便の時刻は公式で確かめる',
-    desc:'青森から函館へ。船の中でどうすごす？',
+    desc:'青森から函館へ。函館で1泊します。',
     choices:[
       {id:'tg-sleep', icon:'😴', color:'sea',
        label:'ひと休みする',
@@ -570,97 +566,65 @@ const STAGES = [
       {id:'tg-deck',  icon:'🌊', color:'forest',
        label:'デッキで海峡をながめる',
        desc:'本州と北海道の両方が見えることも',
-       note:'風が強い。上着を'},
-      {id:'tg-night', icon:'🌃', color:'amber',
-       label:'函館に着いたら夜景を見に行く',
-       desc:'函館山の夜景',
-       note:'函館で1泊する前提。山の上は寒い'}
+       note:'風が強い。上着を'}
     ]
   },
   {
-    id:'hakodate', when:'via-aomori', day:'日', icon:'🐟', short:'函館の朝',
-    title:'日曜：函館の朝、何をする？',
+    id:'hakodate', when:'via-aomori', day:'日', icon:'🏞️', short:'函館を出て',
+    title:'日曜：函館を出て、まず何をする？',
     time:'日曜の朝',
-    desc:'札幌まで長い運転の前に、函館を楽しむ。',
+    desc:'札幌まで長い運転の前に。大沼は函館のすぐ北です。',
     choices:[
-      {id:'asaichi',  icon:'🦑', color:'amber',
-       label:'函館朝市で朝ごはん',
-       desc:'海鮮丼・イカなど',
-       note:'朝早くから開く店が多い（確かめていない）'},
-      {id:'lucky',    icon:'🍔', color:'sea',
-       label:'函館だけのお店をまわる',
-       desc:'函館のあたりにしかない、地元のお店',
-       note:'開く時間を確かめておく'},
+      {id:'wakasagi', icon:'🎣', color:'forest',
+       label:'大沼で、凍った湖のワカサギ釣り',
+       desc:'氷に穴をあけて釣る。冬の北海道ならでは',
+       note:'冬だけ。氷の上は例年1月中旬〜3月上旬が目安。暖かい年は短い（確かめる）'},
       {id:'hk-go',    icon:'🚗', color:'',
-       label:'早めに札幌へ出発',
-       desc:'札幌で長くすごしたいなら',
+       label:'すぐ札幌へ出発',
+       desc:'途中の寄り道に時間を回す',
        note:'レンタカーを函館で借りて、新千歳で返せるか（乗り捨て料金も）を予約のときに確かめる'}
     ]
   },
   {
     id:'hk-route', when:'via-aomori', day:'日', icon:'🛣️', short:'函館→札幌',
-    title:'日曜：函館 → 札幌 どの道で行く？',
-    time:'4〜5時間くらい（休けいを入れるともっと。確かめていない）',
-    desc:'いちばん長い運転です。',
+    title:'日曜：函館 → 札幌 途中でどこに寄る？',
+    time:'まっすぐでも4〜5時間くらい（確かめていない）',
+    desc:'いちばん長い運転です。大沼に寄った人は、ここは高速でまっすぐがおすすめ。',
     choices:[
-      {id:'onuma',   icon:'🏞️', color:'forest',
-       label:'大沼公園に寄る',
-       desc:'函館のすぐ北。湖と山の景色',
-       note:'朝のうちに寄るとよい'},
+      {id:'usuzan',  icon:'🌋', color:'amber',
+       label:'有珠山ロープウェイで、生きている火山を見る',
+       desc:'洞爺湖のそば。今も活動する火山を上から',
+       note:'冬は整備で運休する日がある。料金と時間は公式で確かめる'},
+      {id:'muroran', icon:'🍢', color:'amber',
+       label:'室蘭の「やきとり」（中身は豚肉）',
+       desc:'豚肉と玉ねぎを、洋がらしで食べる室蘭の名物',
+       note:'17時ごろから開く店がある（古い情報）。そのぶん札幌に着くのが夜になる'},
       {id:'hk-hw',   icon:'🛣️', color:'sea',
-       label:'高速道路を使う',
+       label:'高速道路で札幌へ',
        desc:'下の道より早くて楽',
-       note:'高速が途中までの所もあるかも（確かめていない）。こまめに休けいを'},
-      {id:'funka',   icon:'🌊', color:'forest',
-       label:'海ぞいを走る（噴火湾）',
-       desc:'海を見ながらのドライブ',
-       note:'時間は多めにかかる'}
+       note:'高速が途中までの所もあるかも（確かめていない）。こまめに休けいを'}
     ]
   },
 
   /* ── ここから合流 ── */
   {
-    id:'sapporo', day:'日〜月', icon:'🏙️', short:'札幌',
-    title:'日曜〜月曜：札幌で何をする？',
-    time:'日曜の夕方〜月曜',
-    desc:'2つの道がここで1つになります。札幌に2泊できる計算です。',
+    id:'monday', day:'月', icon:'🚙', short:'月曜の日帰り',
+    title:'月曜：まる1日あく。どこへ行く？',
+    time:'札幌に2泊。車で日帰り',
+    desc:'2つの道がここで1つになります。北海道博物館や開拓の村は月曜休みなので、ここには入れていません。',
     choices:[
-      {id:'ramen',      icon:'🍜', color:'amber',
-       label:'札幌みそラーメン',
-       desc:'ラーメン横丁や有名店',
-       note:'人気店は行列。昼どきをずらすと少し楽'},
-      {id:'soup-curry', icon:'🍛', color:'amber',
-       label:'スープカレー',
-       desc:'札幌生まれの料理',
-       note:'昼どきは混む'},
-      {id:'kanko',      icon:'⏰', color:'sea',
-       label:'大通公園・時計台・テレビ塔',
-       desc:'歩いてまわれる',
-       note:''},
-      {id:'shopping',   icon:'🛍️', color:'',
-       label:'狸小路でおみやげさがし',
-       desc:'長いアーケードの商店街',
-       note:'夜まで開いている店が多い'}
-    ]
-  },
-  {
-    id:'roadster', day:'月', icon:'🚗', short:'ロードスター',
-    title:'月曜：ロードスターのグッズをさがす',
-    time:'月曜（祝日や定休日でないか、前もって確かめる）',
-    desc:'北海道でしか手に入らないものがあるか、さがしてみる。',
-    choices:[
-      {id:'mazda-dealer', icon:'🏪', color:'sea',
-       label:'札幌のマツダのお店に行く',
-       desc:'限定グッズや展示がないか聞いてみる',
-       note:'前もって電話で聞くと、むだ足にならない'},
-      {id:'club-search',  icon:'🔍', color:'forest',
-       label:'SNSで北海道のロードスター仲間をさがす',
-       desc:'「北海道 ロードスター」で検索',
-       note:'集まりがあれば、のぞけるかも'},
-      {id:'skip-rd',      icon:'⏭️', color:'',
-       label:'今回はやめておく',
-       desc:'次の北海道のときに',
-       note:''}
+      {id:'yoichi',   icon:'🥃', color:'amber',
+       label:'ニッカの余市蒸溜所',
+       desc:'創業の地の蒸溜所。石炭で焚く昔のやり方が見られる',
+       note:'月曜は開いている。12/23〜1/7は休み（公式）。ガイドは予約制。運転する人は試飲できない'},
+      {id:'shakotan', icon:'🌊', color:'sea',
+       label:'積丹半島・神威岬',
+       desc:'札幌から車で90分ほど。海と岬の道',
+       note:'冬は10〜15時ごろで、天気が悪いと閉まる。雪と風の道に注意'},
+      {id:'hyotou',   icon:'❄️', color:'forest',
+       label:'支笏湖の氷濤まつり（冬だけ）',
+       desc:'湖の水を凍らせた氷の世界',
+       note:'例年1月末〜2月。2027年の日はまだ出ていない'}
     ]
   },
   {
@@ -672,9 +636,9 @@ const STAGES = [
       {id:'am-flight',  icon:'🌄', color:'forest',
        label:'午前の便（早めに帰って休む）',
        desc:'明るいうちに家。夜はゆっくり休める',
-       note:'いちばん楽。次の日にやさしい'},
+       note:'いちばん楽で、次の日にやさしい。寄り道の時間はない'},
       {id:'pm-flight',  icon:'🌅', color:'sea',
-       label:'昼〜夕方の便（午前は札幌）',
+       label:'昼〜夕方の便（午前は寄り道）',
        desc:'夕方〜夜に家',
        note:'楽しむ時間と休む時間のバランスがよい'},
       {id:'eve-flight', icon:'🌆', color:'amber',
@@ -684,23 +648,23 @@ const STAGES = [
     ]
   },
   {
-    id:'airport', day:'火', icon:'🛫', short:'新千歳空港',
-    title:'火曜：新千歳空港で最後の北海道',
-    time:'レンタカーを返してから。乗る2時間くらい前に着くと安心',
-    desc:'北海道の最後を、何でしめる？ 朝の便なら、まだ開いていないお店もあります。',
+    id:'tue-am', day:'火', icon:'🛫', short:'空港への途中',
+    title:'火曜：空港へ向かう途中で',
+    time:'レンタカーを返す前。乗る2時間くらい前には空港へ',
+    desc:'千歳や恵庭は空港のすぐそばです。午前の便の人は、まっすぐ空港へ。',
     choices:[
-      {id:'airport-ramen', icon:'🍜', color:'amber',
-       label:'空港のラーメン道場',
-       desc:'北海道のラーメン店が集まっている',
-       note:'混みやすい。先に食べてから、おみやげへ'},
-      {id:'omiyage',       icon:'🎁', color:'sea',
-       label:'おみやげを買う',
-       desc:'白い恋人・ロイズ・じゃがポックルなど',
-       note:'人気のものは売り切れることがある'},
-      {id:'onsen',         icon:'♨️', color:'forest',
-       label:'空港の温泉でさっぱり',
-       desc:'旅のつかれを流してから帰る',
-       note:'料金と時間は公式で確かめる'}
+      {id:'salmon',       icon:'🐟', color:'sea',
+       label:'サケのふるさと千歳水族館',
+       desc:'川の中の窓から、泳ぐ魚が見える',
+       note:'冬は10〜16時（公式）。火曜の休みと、1月の休館は確かめる'},
+      {id:'sapporo-beer', icon:'🍺', color:'amber',
+       label:'サッポロビール北海道工場（恵庭）',
+       desc:'北海道だけで売るビールの工場見学',
+       note:'予約制。火曜に見学があるか、時間も確かめる。運転する人は試飲できない'},
+      {id:'straight',     icon:'✈️', color:'',
+       label:'まっすぐ空港へ',
+       desc:'レンタカーを返して、早めに搭乗口へ',
+       note:''}
     ]
   }
 ];
