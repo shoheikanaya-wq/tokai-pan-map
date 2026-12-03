@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-03",
   "attribution": "愛知県公開資料・店舗公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -27,7 +27,36 @@
         "米粉パン",
         "米農家"
       ],
-      "representativeProduct": "米粉ベーグル"
+      "representativeProduct": "米粉ベーグル",
+      "area": "鯏浦",
+      "pick": true
+    },
+    {
+      "placeId": "static-yatomi-akirapan",
+      "name": "こむぎ工房あきらぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県弥富市鯏浦町西前新田48-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–14:00",
+        "定休日 月曜"
+      ],
+      "phone": "0567-55-8161",
+      "website": "https://www.instagram.com/komugi_koubou_akirapan/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "弥富市鯏浦町にある、昼過ぎまで開くまちのパン屋さん",
+      "highlights": [
+        "午前9時から午後2時まで営業",
+        "月曜定休"
+      ],
+      "area": "鯏浦",
+      "checkedAt": "2026-12-03",
+      "pick": true
     }
   ]
 }
