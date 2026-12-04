@@ -142,6 +142,42 @@
       ],
       "checkedAt": "2026-12-04",
       "verify": true
+    },
+    {
+      "placeId": "fudosan-aichi-nagakute",
+      "name": "長久手市",
+      "pref": "愛知県",
+      "area": "長久手市",
+      "address": "愛知県長久手市",
+      "style": "名古屋に通いながら",
+      "landPrice": "2025年(令和7年)の愛知県地価調査(基準地価)で、住宅地の平均変動率は+5.0%(県内の市町村の住宅地で2位)。2024年は+6.3%(3位)でした。地価公示2025年の標準地「長久手-7」(野田農、戸建住宅地)は1㎡あたり170,000円(前年比+4.9%)です。市の統計ページには、住宅地162,100円/㎡(令和7年愛知県地価調査)とあります。市全体の平均かどうかは書かれておらず要確認です。",
+      "hazard": "市の防災マップは、河川の洪水だけを作った水害ハザードマップです(内水は未策定)。市の資料では、津波・高潮の想定はありません。降る雨の大きさと浸水の深さは確かめられず要確認です。土砂災害の警戒区域は、県の「マップ愛知」で土地ごとに確かめる必要があります。地震は、市の計画(県の平成23〜25年度の被害予測をもとにしたもの)で、南海トラフの想定でも最大震度6強です。液状化の予測図は市の防災マップにありますが、地区ごとの危険度は読み取れず要確認です。公園西駅の周辺には国土地理院が2003年に公表した推定活断層があり、市は区画整理で断層の中心幅30mを公共用地にする計画です。",
+      "life": "名古屋市の東にとなり合い、面積は約21.55k㎡、人口は約6.1万人です(市の概要)。市の中央をリニモ(東部丘陵線)が走り、西の藤が丘駅で地下鉄東山線、東の八草駅で愛知環状鉄道に乗りかえられます。愛知県の資料では、名古屋駅から地下鉄とリニモで愛・地球博記念公園駅まで41分・670円(乗りかえ時間は含まず)です。車は東名の名古屋ICと名古屋瀬戸道路の長久手ICが近いと市が紹介しています。西部は住宅地と商業施設が多く、東部は田園が残るそうです。買い物・病院・学校の様子は確かめられず要確認です。",
+      "climate": "長久手市だけの平年値は確かめていません。名古屋地方気象台(名古屋)の平年値(1991〜2020年)では、年平均気温16.2℃、8月28.2℃、1月4.8℃、年降水量1,578.9mmです(気象庁)。",
+      "support": "「令和8年度 長久手市住宅用地球温暖化対策設備導入促進費補助金」は、HEMS・蓄電池・V2Hの費用の4分の1を補助し、上限はHEMS1万円、蓄電池5万円、V2H5万円です。着工前の申請が必要で、市のページでは令和8年8月6日に受付が終わっています(予算60万円)。木造住宅の耐震改修などの補助は旧い木造が対象で、新築の平屋には基本的に関係しません。感震ブレーカーは新築で上限1万円とありますが、年度は要確認です。移住・定住の補助金は、市の補助金のページに見つからず要確認です。",
+      "catchphrase": "名古屋の東どなりで、リニモが通る人気の住宅地。地価の上がり方と活断層の位置を見てから土地を選びたい",
+      "highlights": [
+        "住宅地の地価は上がっている(2025年の基準地価で平均+5.0%、県内2位)",
+        "リニモで藤が丘・八草に出て、地下鉄や愛知環状鉄道に乗りかえられる",
+        "南海トラフの想定で最大震度6強。公園西駅周辺には推定活断層がある",
+        "令和8年度の設備補助は8月に受付終了。新築の平屋向けの市の補助は要確認"
+      ],
+      "website": "https://www.city.nagakute.lg.jp/",
+      "sources": [
+        "https://www.reinfolib.mlit.go.jp/landPrices_/realEstateAppraisalReport/2025/23/2025232380007.html",
+        "https://www.pref.aichi.jp/uploaded/attachment/581351.pdf",
+        "https://www.city.nagakute.lg.jp/soshiki/shichokoshitsu/johoka/2/2/toukei/mobile_statistics/16367.html",
+        "https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/anshinanzenka/1/2/bosai_category/bosai_map/1129.html",
+        "https://www.city.nagakute.lg.jp/material/files/group/12/R6siryo14.pdf",
+        "https://www.city.nagakute.lg.jp/material/files/group/2/2bousai.pdf",
+        "https://www.city.nagakute.lg.jp/soshiki/shichokoshitsu/hisyokouhouka/gyouseijyouhou/nagakutesigaiyou/2372.html",
+        "https://www.pref.aichi.jp/uploaded/attachment/435131.pdf",
+        "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=51&block_no=47636",
+        "https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/kankyoka/kurashi/gomi/josei/1564.html",
+        "https://www.city.nagakute.lg.jp/soshiki/somubu/zaiseika/1/1/1429.html"
+      ],
+      "checkedAt": "2026-12-04",
+      "verify": true
     }
   ]
 }
