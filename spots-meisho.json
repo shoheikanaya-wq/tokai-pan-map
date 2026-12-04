@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -493,6 +493,7 @@
       ],
       "verify": true,
       "checkedAt": "2026-12-03"
-    }
+    },
+    {"placeId":"meisho-gifu-park","name":"岐阜公園","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市大宮町","openingHours":["休み:無休(岐阜の旅ガイドの掲載情報)","入園無料。乗用車で堤外駐車場を使うときは1日310円(1時間までは無料)","開園時間は確かめられなかったため要確認"],"website":"http://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00002","catchphrase":"信長ゆかりの庭と、金華山のふもとをゆっくり歩く公園","highlights":["信長公居館跡や信長の庭がある","春は桜ごしの岐阜城、秋は紅葉が見どころ","ぎふ金華山ロープウェーの山麓駅と登山道の入口がある"],"verify":true,"checkedAt":"2026-12-05"}
   ]
 }
