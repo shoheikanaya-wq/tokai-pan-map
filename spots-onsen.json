@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "attribution": "公開情報(下呂市・アクアイグニス・愛知県観光サイト・各公式サイト)を基に作成。営業時間や料金は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {"placeId":"onsen-gero-quagarden","name":"下呂温泉 クアガーデン露天風呂","area":"下呂市","type":"日帰り温泉","address":"岐阜県下呂市湯之島894-2","openingHours":["8:00〜20:45(受付は20:00まで)","定休日:毎週木曜(祝日の場合は翌日休業)","大人700円・小学生400円・幼児200円"],"website":"https://www.city.gero.lg.jp/site/kanko/1226.html","catchphrase":"日本三名泉・下呂温泉の露天風呂に気軽に入れる施設","highlights":["日本三名泉の下呂温泉","露天風呂","朝8時から入れる"],"verify":true},
@@ -36,6 +36,7 @@
     {"placeId":"onsen-obu-megumi-no-yu","name":"天然温泉 めぐみの湯(げんきの郷)","area":"大府市","type":"日帰り温泉","address":"愛知県大府市吉田町正右エ門新田1-1(JAあぐりタウン げんきの郷内)","openingHours":["9:00〜21:00(最終入館は20:30)","休み:毎月1日(月初が土日祝のときは翌平日)","入浴料は公式ページで金額を読み取れなかったため要確認(電話 0562-45-4084)"],"website":"https://agritown.co.jp/megumi/","catchphrase":"地下1,500mからわく加水なしの湯に、陶器の湯船や炭酸泉が楽しめる、直売所そばの日帰り温泉","highlights":["常滑焼の湯船と炭酸泉があり、和風・洋風の大浴場は男女で週替わり","低めの温度の「ヒーリングサウナ」(貸着300円)","同じ建物で野菜やおみやげの買い物、食事ができる"],"verify":true,"checkedAt":"2026-12-02"},
     {"placeId":"onsen-hamamatsu-minaminoyu","name":"遠州 みなみの湯","area":"浜松市","type":"日帰り温泉","address":"静岡県浜松市中央区松島町1960","openingHours":["10:00〜21:00(閉館30分前に受付終了)","定休日:毎週火・水曜(特定日は営業)。2025年11月1日〜2026年2月28日は木曜も休館","冬の休館日は変わることがあるため、料金とあわせて要確認"],"website":"https://hamamatsu-daisuki.net/flowerfestival/topics/5090/","catchphrase":"浜松の街なかにある、露天風呂が自慢の日帰り温泉","highlights":["露天風呂がある","浜松市街から近い","火・水曜は休み(冬は木曜も)"],"verify":true,"checkedAt":"2026-12-02"},
     {"placeId":"onsen-matsusaka-iitaka-no-yu","name":"香肌峡温泉 いいたかの湯","area":"松阪市","type":"日帰り温泉","address":"三重県松阪市飯高町宮前177","openingHours":["10:00〜20:00(入湯受付。閉館20:45)","定休日:毎週水曜(祝日の場合は営業し翌平日休み)、12/31〜1/1","料金は公式サイトで確かめられなかったため要確認"],"website":"https://www.iitakaeki.com/","catchphrase":"道の駅に併設、櫛田川を望む奥伊勢の湯","highlights":["露天・内湯から櫛田川と山の景色を楽しめる","18槽11種類の湯舟がある","男湯と女湯が奇数日・偶数日で入れ替わる"],"verify":true,"checkedAt":"2026-12-03"},
-    {"placeId":"onsen-komono-shika-no-yu","name":"鹿の湯ホテル","area":"菰野町","type":"日帰り温泉","address":"三重県三重郡菰野町菰野8520-1","openingHours":["日帰り入浴 11:00〜14:30(観光三重の掲載情報)","定休日:不定休","料金・冬季の営業は公式サイトで確かめられなかったため要確認(問い合わせ 059-392-3141)"],"website":"http://www.sikanoyu.co.jp/","catchphrase":"湯の山温泉で入る、美人の湯の日帰り入浴","highlights":["三重県菰野町の湯の山温泉エリアにある温泉宿","日帰り入浴は昼の時間帯に受け付けている","観光三重では美肌効果のある「美人の湯」と紹介されている"],"verify":true,"checkedAt":"2026-12-04"}
+    {"placeId":"onsen-komono-shika-no-yu","name":"鹿の湯ホテル","area":"菰野町","type":"日帰り温泉","address":"三重県三重郡菰野町菰野8520-1","openingHours":["日帰り入浴 11:00〜14:30(観光三重の掲載情報)","定休日:不定休","料金・冬季の営業は公式サイトで確かめられなかったため要確認(問い合わせ 059-392-3141)"],"website":"http://www.sikanoyu.co.jp/","catchphrase":"湯の山温泉で入る、美人の湯の日帰り入浴","highlights":["三重県菰野町の湯の山温泉エリアにある温泉宿","日帰り入浴は昼の時間帯に受け付けている","観光三重では美肌効果のある「美人の湯」と紹介されている"],"verify":true,"checkedAt":"2026-12-04"},
+    {"placeId": "onsen-sakakibara-yunosho", "name": "湯元榊原舘 日帰り温泉 湯の庄", "area": "津市", "type": "日帰り温泉", "address": "三重県津市榊原町5970", "openingHours": ["9:00〜20:00(最終受付19:00)(三重県観光連盟の掲載情報)", "定休日:不定休", "日帰り料金は情報により食い違うため要確認。公式サイトを開けなかったため、最新の営業状況も要確認"], "website": "https://www.yumoto-sakaki.co.jp", "catchphrase": "榊原温泉の湯につかる、三重・津の日帰り入浴", "highlights": ["三重県津市の榊原温泉にある温泉宿の日帰り入浴", "予約なしで入れ、最終受付は19:00", "別料金で貸切風呂を使える(るるぶ&more.の掲載情報)"], "verify": true, "checkedAt": "2026-12-05"}
   ]
 }
