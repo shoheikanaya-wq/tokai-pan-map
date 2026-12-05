@@ -128,7 +128,6 @@ body {
 }
 
 /* ── SCHEDULE OVERVIEW ── */
-.sched {
   background: var(--card);
   border: 1.5px solid var(--border);
   border-radius: var(--radius);
@@ -136,7 +135,6 @@ body {
   margin: 14px 0 4px;
   box-shadow: var(--shadow);
 }
-.sched-title {
   font-size: 11px;
   font-weight: 700;
   color: var(--muted);
@@ -144,19 +142,16 @@ body {
   text-transform: uppercase;
   margin-bottom: 10px;
 }
-.sched-row {
   display: flex;
   align-items: flex-start;
   gap: 0;
 }
-.sched-day {
   display: flex;
   flex-direction: column;
   align-items: center;
   flex: 1 1 0;
   min-width: 0;
 }
-.sched-day .sd-label {
   font-size: 12px;
   font-weight: 800;
   color: var(--fg);
@@ -167,24 +162,20 @@ body {
   line-height: 1.4;
   white-space: nowrap;
 }
-.sched-day .sd-desc {
   font-size: 11px;
   color: var(--muted);
   margin-top: 4px;
   text-align: center;
   line-height: 1.3;
 }
-.sched-day.start .sd-label {
   background: var(--amber-lt);
   border-color: var(--amber);
   color: var(--amber);
 }
-.sched-day.goal .sd-label {
   background: var(--forest-lt);
   border-color: var(--forest);
   color: var(--forest);
 }
-.sched-arrow {
   color: var(--muted);
   font-size: 10px;
   padding: 5px 1px 0;
@@ -350,10 +341,52 @@ body {
   border-radius:var(--radius);padding:9px 12px;margin-bottom:8px;
 }
 @media (max-width:360px){
-  .sched{padding:12px 10px}
-  .sched-arrow{display:none}
 }
 .reset-btn:active{opacity:.7}
+/* ── v3：条件・タブ・日程案・時刻表 ── */
+.cond{background:var(--card);border:1.5px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:14px 0 4px;box-shadow:var(--shadow);font-size:13px;color:var(--fg2)}
+.cond label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;color:var(--fg);font-size:14px;margin-bottom:8px}
+.cond input[type=date]{font:inherit;font-size:15px;padding:6px 8px;border:1.5px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg);min-height:40px}
+#cond-info>div{margin-top:6px;line-height:1.55}
+.fchips{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
+.fchip{flex:0 0 auto;font-size:11px;text-align:center;line-height:1.35;padding:4px 6px;border-radius:8px;background:var(--bg);color:var(--muted);border:1px solid var(--border)}
+.fchip.on{background:var(--sea-lt);color:var(--sea);border-color:var(--sea);font-weight:700}
+.tabs{display:flex;gap:6px;margin:14px 0 4px;position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0}
+.tabb{flex:1;font:inherit;font-size:14px;font-weight:800;padding:10px 8px;border-radius:var(--radius);border:1.5px solid var(--border);background:var(--card);color:var(--fg2);cursor:pointer;min-height:44px}
+.tabb.on{background:var(--sea);border-color:var(--sea);color:var(--on-accent)}
+.tabb:focus-visible,.pb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.pat-count{font-size:12px;color:var(--muted);margin:8px 0}
+.pcard{background:var(--card);border:1.5px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin-bottom:10px;box-shadow:var(--shadow)}
+.pcard.ng{opacity:.72}
+.ph{display:flex;gap:8px;align-items:baseline}
+.pno{font-size:12px;font-weight:800;color:var(--on-accent);background:var(--sea);border-radius:10px;padding:0 8px;flex-shrink:0}
+.pn{font-size:15px;font-weight:800;line-height:1.35}
+.ptags{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 4px}
+.ptag{font-size:11px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--forest-lt);color:var(--forest)}
+.ptag.rec{background:var(--amber-lt);color:var(--amber)}
+.pw{font-size:12.5px;color:var(--fg2)}
+.png{font-size:12.5px;color:var(--amber);font-weight:700;margin-top:6px}
+.pbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.pb{font:inherit;font-size:13px;font-weight:700;padding:8px 12px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--fg);cursor:pointer;min-height:40px}
+.pb.go{background:var(--sea);border-color:var(--sea);color:var(--on-accent)}
+.ptl{margin-top:10px}
+.tl-day{margin-bottom:8px}
+.tl-dh{font-size:12px;font-weight:800;color:var(--sea);border-bottom:1px solid var(--border);padding-bottom:2px;margin-bottom:4px}
+.tl-dh span{font-size:11px;color:var(--amber);margin-left:4px}
+.tl-row{display:grid;grid-template-columns:44px 1fr;gap:6px;font-size:12.5px;line-height:1.5;padding:1px 0}
+.tl-t{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700;text-align:right}
+.tl-row.goal .tl-x{font-weight:800;color:var(--forest)}
+.tl-empty{font-size:12px;color:var(--muted)}
+.cbtn.off{opacity:.55;cursor:not-allowed;box-shadow:none}
+.cno{display:block;font-size:12px;color:var(--amber);font-weight:700;margin-top:4px}
+.rec{font-size:10.5px;font-weight:800;color:var(--amber);background:var(--amber-lt);border-radius:8px;padding:0 6px;vertical-align:1px;white-space:nowrap}
+.cd,.cn{display:block}
+.prog{font-size:12px;color:var(--fg2);font-weight:700;margin-top:8px}
+.src{font-size:11.5px;color:var(--fg2);margin-top:20px;line-height:1.6}
+.src summary{cursor:pointer;font-weight:700;color:var(--sea);font-size:13px;min-height:32px}
+.src li{margin-left:18px}
+.src a{color:var(--sea)}
+
 
 .hdr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .home{flex:none;padding:11px 14px;border-radius:999px;background:var(--sea);color:var(--on-accent);text-decoration:none;font-weight:800;font-size:13px}
@@ -364,565 +397,811 @@ body {
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head><body>
-<!-- ── HEADER ── -->
 <header class="hdr">
   <div class="hdr-top"><h1 class="hdr-title">ぷらっと秋田青森北海道</h1><a class="home" href="index.html">← ホーム</a></div>
   <div class="banner" role="img" aria-label="ぷらっと秋田青森北海道"></div>
-  <div class="hdr-sub">金曜の夜に秋田での用事がすんだら、土曜から火曜の4日で北海道へ。その場で道を選んで進む旅</div>
+  <div class="hdr-sub">スタート → 秋田のレトロ自販機 → 船 → ひとつ寄り道 → 札幌 → 新千歳からセントレア → 水曜7:00 ゴール</div>
   <div class="hdr-row">
     <span class="sw">いまの時刻</span>
     <span class="clock" id="clock">--:--</span>
     <span class="hint" id="hint">出発準備</span>
   </div>
-  <!-- schedule overview -->
-  <div class="sched">
-    <div class="sched-title">日程の流れ</div>
-    <div class="sched-row">
-      <div class="sched-day start">
-        <span class="sd-label">金夜</span>
-        <span class="sd-desc">用事が<br>すむ</span>
-      </div>
-      <div class="sched-arrow">→</div>
-      <div class="sched-day">
-        <span class="sd-label">土</span>
-        <span class="sd-desc">秋田を<br>出る</span>
-      </div>
-      <div class="sched-arrow">→</div>
-      <div class="sched-day">
-        <span class="sd-label">日</span>
-        <span class="sd-desc">札幌へ</span>
-      </div>
-      <div class="sched-arrow">→</div>
-      <div class="sched-day">
-        <span class="sd-label">月</span>
-        <span class="sd-desc">日帰り<br>の旅</span>
-      </div>
-      <div class="sched-arrow">→</div>
-      <div class="sched-day">
-        <span class="sd-label">火</span>
-        <span class="sd-desc">家へ<br>帰る</span>
-      </div>
-      <div class="sched-arrow">→</div>
-      <div class="sched-day goal">
-        <span class="sd-label">水朝</span>
-        <span class="sd-desc">いつも<br>の日</span>
-      </div>
-    </div>
+  <div class="cond">
+    <label for="d0">スタートする日 <input type="date" id="d0" min="2026-12-01" max="2027-03-31"></label>
+    <div id="cond-info"></div>
   </div>
   <div class="how">
-    <b>つかい方</b>：上から順に、いまの場所で1つ選ぶ。選ぶと次が開く。最初の「どちらの道で北海道へ？」で、その先の道が分かれます。選び直しもできます。
+    <b>つかい方</b>：日付を入れると、その日に動く船・休みの店に合わせて選択肢が変わります。「日程案」で全体を見くらべ、「その場で選ぶ」で1つずつ決めます。その日の状況に合わせて、いつでも選び直せます。
   </div>
   <div class="how warn">
-    ⚠️ フェリーと飛行機の日・時刻、お店の営業、かかる時間は、このページでは確かめていません。とくにAの道は、フェリーの出る時刻しだいで土曜のすごし方が変わります。「冬だけ」と書いた候補は、旅の日によってはできません。予約の前に公式で確認を。選んだものは、この端末の中だけに残ります（選んだ中身はどこにも送りません。ページが開かれた回数だけを数えています）。
+    ⚠️ 船の運航日は新日本海フェリーの配船表（12〜3月）、飛行機はANAの公式時刻表（10/25〜1/31）から入れました。電車の時刻は乗換案内の例です。「確かめていない」と書いたものは、予約の前に公式で確認を。冬は雪で船・電車・飛行機が止まることがあります。選んだものは、この端末の中だけに残ります（選んだ中身はどこにも送りません。ページが開かれた回数だけを数えています）。
   </div>
-  <div class="prog" id="prog"></div>
 </header>
 
-<!-- ── STAGES ── -->
-<main>
-  <div class="stages" id="stages"></div>
+<nav class="tabs" id="tabs" role="tablist">
+  <button type="button" class="tabb" data-tab="plan" role="tab">📋 日程案</button>
+  <button type="button" class="tabb" data-tab="amida" role="tab">🧭 その場で選ぶ</button>
+</nav>
 
-  <div class="sum-card" id="sum-card" hidden>
-    <h3>🗺 私のルートまとめ</h3>
-    <div class="sum-rows" id="sum-rows"></div>
-    <button type="button" class="reset-btn" id="reset-btn">↺ 最初からやり直す</button>
-  </div>
+<main>
+  <section id="pane-plan">
+    <div class="pat-count" id="pat-count"></div>
+    <div id="patterns"></div>
+  </section>
+  <section id="pane-amida" hidden>
+    <div class="prog" id="prog"></div>
+    <div class="stages" id="stages"></div>
+    <div class="sum-card" id="sum-card" hidden>
+      <h3>🗺 私の日程（時刻つき）</h3>
+      <div id="sum-tl"></div>
+      <button type="button" class="reset-btn" id="reset-btn">↺ 選んだものを全部消す</button>
+    </div>
+  </section>
+
+  <details class="src">
+    <summary>調べた出どころ（2026年12月5日に見たもの）</summary>
+    <ul>
+      <li>秋田港→苫小牧東港：<a href="https://www.snf.jp/guide/list/?post_id=2393,2391,2387,2382,2378&checked=tab-schedule" target="_blank" rel="noopener">新日本海フェリー 時刻・配船表</a>（火・木・土 6:15→16:45。運休 12/19・24・29・31、1/2・5・9。臨時 12/30）</li>
+      <li>苫小牧東港の連絡バス：<a href="https://www.snf.jp/route/tomakomai/" target="_blank" rel="noopener">新日本海フェリー 苫小牧東港</a></li>
+      <li>特急つがる：<a href="https://jr-group.jp/tsugaru-timetable/" target="_blank" rel="noopener">JRグループ</a></li>
+      <li>セリオン：<a href="https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1002683/1002255.html" target="_blank" rel="noopener">秋田市</a>／自販機：<a href="https://www.jreast.co.jp/akita/meettheheart/column/article29.html" target="_blank" rel="noopener">JR東日本の記事</a></li>
+      <li>青森→函館：<a href="https://www.tsugarukaikyo.co.jp/service/timetable/hakodate-aomori/" target="_blank" rel="noopener">津軽海峡フェリー</a>・<a href="https://www.seikan-ferry.co.jp/schedule/" target="_blank" rel="noopener">青函フェリー</a></li>
+      <li>飛行機：<a href="https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf" target="_blank" rel="noopener">ANA 札幌発着の時刻表（2026年8月25日現在）</a></li>
+      <li>ウポポイ：<a href="https://ainu-upopoy.go.jp/en/guide/" target="_blank" rel="noopener">公式</a>／ニッカ余市：<a href="https://www.nikka.com/distilleries/yoichi/" target="_blank" rel="noopener">公式</a></li>
+      <li>JR北海道・新幹線・名鉄などの時刻：Yahoo!乗換案内で 2026年12月12〜16日を指定して出した例（公式の時刻表と照らしていない）</li>
+      <li>確かめていないこと：バスの時刻と運賃、タクシー料金、ルートインからターミナルまでの距離、自販機の動く時間、JALやピーチの時刻、店の営業時間（非公式の情報）</li>
+    </ul>
+  </details>
 </main>
 <footer class="site-foot">
  <div><b>ぷらっと秋田青森北海道</b></div>
- <div>Ver.1.0</div>
+ <div>Ver.2.0</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 
 <script>
-const STAGES = [
-  {
-    id:'route-choice', day:'土', icon:'🗺️', short:'北海道への道',
-    title:'土曜：どちらの道で北海道へ？',
-    time:'土曜の朝（金曜の夜に秋田での用事がすんだ次の日）',
-    desc:'ここで道が2つに分かれます。選んだ道によって、このあと出てくるステージが変わります（どちらも全部で8ステップ）。',
-    choices:[
-      {id:'ferry-direct', icon:'⛴️', color:'sea',
-       label:'A：秋田港からフェリーで苫小牧へ（そのまま）',
-       desc:'秋田港 → 新日本海フェリー → 苫小牧東港。乗ってしまえば楽',
-       note:'秋田に寄る便は毎日ではないかもしれません。土曜に便があるか、公式で確かめる'},
-      {id:'via-aomori',  icon:'🍎', color:'forest',
-       label:'B：青森に寄ってから函館へ（寄り道）',
-       desc:'秋田 → 青森（電車がおすすめ）→ 津軽海峡フェリー → 函館でレンタカー',
-       note:'青森と函館も楽しめる。そのぶん函館→札幌の運転が長い（4〜5時間くらい。確かめていない）'}
-    ]
-  },
+/* ── データ（時刻の出どころはページ下の「調べた出どころ」） ── */
 
-  /* ── A：苫小牧の道 ── */
-  {
-    id:'akita-prep', when:'ferry-direct', day:'土', icon:'🏮', short:'秋田の朝',
-    title:'土曜：フェリーの前に、秋田で何をする？',
-    time:'フェリーに乗る前の朝',
-    desc:'港へ向かう前の短い時間です。',
-    choices:[
-      {id:'akita-ichiba', icon:'🐟', color:'amber',
-       label:'秋田市民市場で朝ごはん',
-       desc:'市場の中の食堂で、秋田の魚や地元の食べもの',
-       note:'店ごとに時間が違う。日曜休みとされる。朝の早さは確かめる'},
-      {id:'selion',       icon:'🗼', color:'sea',
-       label:'港のセリオン展望台から日本海を見る',
-       desc:'秋田港のすぐそばの道の駅。高い所から港と海が見える',
-       note:'展望は無料とされる（確かめていない）。フェリー乗り場の近く'},
-      {id:'go-port',      icon:'⛴️', color:'',
-       label:'そのまま港へ',
-       desc:'時間に余裕をもって乗る。食事は船の中で',
-       note:''}
-    ]
-  },
-  {
-    id:'ferry', when:'ferry-direct', day:'土', icon:'⛴️', short:'フェリーの中',
-    title:'土曜：フェリーの中ですごす',
-    time:'日本海の上（長い時間の船旅）',
-    desc:'着くまでの時間を、どうすごす？',
-    choices:[
-      {id:'ferry-sleep',  icon:'😴', color:'sea',
-       label:'ゆっくり寝て、つかれを取る',
-       desc:'北海道で運転するので、ここで休んでおく',
-       note:'部屋の種類は予約で決まる。早めの予約がおすすめ'},
-      {id:'ferry-deck',   icon:'🌊', color:'forest',
-       label:'デッキで日本海をながめる',
-       desc:'水平線。時刻しだいで夕日や星空も',
-       note:'外は寒くて風が強い。上着を忘れずに'},
-      {id:'ferry-dining', icon:'🍺', color:'amber',
-       label:'船のレストランで北海道に乾杯',
-       desc:'船旅らしい楽しみ方',
-       note:'次の日に運転するなら、飲みすぎない'}
-    ]
-  },
-  {
-    id:'tomakomai', when:'ferry-direct', day:'土夜〜日', icon:'🏔️', short:'苫小牧 上陸',
-    title:'苫小牧に上陸！ まず何をする？',
-    time:'着く時刻は便による（夜に着くなら苫小牧で1泊）',
-    desc:'北海道に着きました。苫小牧はホッキ貝の水揚げが多い港町です。',
-    choices:[
-      {id:'hokki',          icon:'🦪', color:'amber',
-       label:'マルトマ食堂のホッキカレー',
-       desc:'港のそばの食堂。ホッキ貝がたっぷり',
-       note:'営業時間と休みの情報が食い違っている。日曜に行くなら電話で確かめる'},
-      {id:'minato-shokudo', icon:'🐚', color:'sea',
-       label:'港の市場（海の駅ぷらっとみなと市場）の食堂',
-       desc:'市場の中の食堂で、港の魚や貝を',
-       note:'開く時間と休みの日は確かめていない'},
-      {id:'leave-now',      icon:'🚗', color:'',
-       label:'すぐレンタカーで出発',
-       desc:'寄り道の時間を多くとる',
-       note:'港の近くで借りられるか、新千歳で返せる（乗り捨て）か、予約のときに確かめる'}
-    ]
-  },
-  {
-    id:'route', when:'ferry-direct', day:'日', icon:'🛣️', short:'札幌への寄り道',
-    title:'日曜：札幌へ向かう途中、どこに寄る？',
-    time:'日曜の朝〜夕方',
-    desc:'苫小牧から札幌まで、まっすぐなら車で1〜2時間くらい（確かめていない）。',
-    choices:[
-      {id:'upopoy',   icon:'🪶', color:'forest',
-       label:'ウポポイ（白老）でアイヌ文化にふれる',
-       desc:'アイヌ民族の博物館と体験の場。ここにしかない',
-       note:'月曜休みなので日曜がちょうどよい（フェリーの着く時刻しだいで、間に合わないことも）。冬は9〜17時、大人1,200円（公式）。札幌とは別の方向への遠回り'},
-      {id:'shikotsu', icon:'❄️', color:'forest',
-       label:'支笏湖へ（冬は氷濤まつり）',
-       desc:'湖と森の道。冬は湖の水で作る氷の祭りがある',
-       note:'氷濤まつりは例年1月末〜2月の冬だけ。2027年の日はまだ出ていない。冬の山道は気をつけて'},
-      {id:'highway',  icon:'🛣️', color:'sea',
-       label:'高速道路でまっすぐ札幌へ',
-       desc:'月曜の日帰り旅に力を残す',
-       note:''}
-    ]
-  },
+/* 秋田港 6:15 → 苫小牧東港 16:45（新日本海フェリー 配船表 2026年12月〜2027年3月） */
+const FERRY_CANCEL = ['2026-12-19','2026-12-24','2026-12-29','2026-12-31','2027-01-02','2027-01-05','2027-01-09'];
+const FERRY_EXTRA  = ['2026-12-30'];
+function ferryKnown(d){ const s=ymd(d); return s>='2026-12-01' && s<='2027-03-31'; }
+function ferryRuns(d){
+  const s=ymd(d);
+  if(FERRY_EXTRA.includes(s)) return true;
+  if(FERRY_CANCEL.includes(s)) return false;
+  return [2,4,6].includes(d.getDay());
+}
+const HOLIDAYS=['2026-11-23','2027-01-01','2027-01-11','2027-02-11','2027-02-23','2027-03-21','2027-03-22'];
+const isHoliday=d=>HOLIDAYS.includes(ymd(d));
+function upopoyOpen(d){
+  const s=ymd(d);
+  if((s>='2026-12-28'&&s<='2027-01-04')||(s>='2027-02-27'&&s<='2027-03-08')) return false;
+  if(d.getDay()===1 && !isHoliday(d)) return false;
+  if(d.getDay()===2 && isHoliday(addDays(d,-1))) return false;
+  return true;
+}
+function nikkaOpen(d){
+  const m=d.getMonth()+1, day=d.getDate();
+  if((m===12&&day>=23)||(m===1&&day<=7)) return false;
+  if(d.getDay()===3 && day>=15 && day<=21) return false;
+  return true;
+}
+const toMin=t=>{ if(!t) return NaN; const [h,m]=t.split(':').map(Number); return h*60+m; };
+const NEED_AO='先に「青森からの船」を選ぶ';
 
-  /* ── B：青森・函館の道 ── */
-  {
-    id:'aomori', when:'via-aomori', day:'土', icon:'🍎', short:'青森で',
-    title:'土曜：青森で何をする？',
-    time:'土曜の昼（秋田から青森まで3時間以上かかるかも。確かめていない）',
-    desc:'函館行きのフェリーに乗る前に、青森を少し楽しむ。',
-    choices:[
-      {id:'nokke',       icon:'🍚', color:'amber',
-       label:'魚菜センターの「のっけ丼」',
-       desc:'券を買って市場の店をまわり、好きな魚をご飯にのせる',
-       note:'火曜休みとされる（火曜以外は開くはず）。ご飯がなくなると終わり'},
-      {id:'aomori-skip', icon:'⏩', color:'',
-       label:'すぐフェリー乗り場へ',
-       desc:'早い便に乗って、函館で早めに休む',
-       note:''}
-    ]
-  },
-  {
-    id:'tsugaru', when:'via-aomori', day:'土', icon:'⛴️', short:'津軽海峡',
-    title:'土曜：津軽海峡フェリーで函館へ',
-    time:'船はおよそ3〜4時間（目安）。便の時刻は公式で確かめる',
-    desc:'青森から函館へ。函館で1泊します。',
-    choices:[
-      {id:'tg-sleep', icon:'😴', color:'sea',
-       label:'ひと休みする',
-       desc:'明日は長い運転。ここで休む',
-       note:''},
-      {id:'tg-deck',  icon:'🌊', color:'forest',
-       label:'デッキで海峡をながめる',
-       desc:'本州と北海道の両方が見えることも',
-       note:'風が強い。上着を'}
-    ]
-  },
-  {
-    id:'hakodate', when:'via-aomori', day:'日', icon:'🏞️', short:'函館を出て',
-    title:'日曜：函館を出て、まず何をする？',
-    time:'日曜の朝',
-    desc:'札幌まで長い運転の前に。大沼は函館のすぐ北です。',
-    choices:[
-      {id:'wakasagi', icon:'🎣', color:'forest',
-       label:'大沼で、凍った湖のワカサギ釣り',
-       desc:'氷に穴をあけて釣る。冬の北海道ならでは',
-       note:'冬だけ。氷の上は例年1月中旬〜3月上旬が目安。暖かい年は短い（確かめる）'},
-      {id:'hk-go',    icon:'🚗', color:'',
-       label:'すぐ札幌へ出発',
-       desc:'途中の寄り道に時間を回す',
-       note:'レンタカーを函館で借りて、新千歳で返せるか（乗り捨て料金も）を予約のときに確かめる'}
-    ]
-  },
-  {
-    id:'hk-route', when:'via-aomori', day:'日', icon:'🛣️', short:'函館→札幌',
-    title:'日曜：函館 → 札幌 途中でどこに寄る？',
-    time:'まっすぐでも4〜5時間くらい（確かめていない）',
-    desc:'いちばん長い運転です。大沼に寄った人は、ここは高速でまっすぐがおすすめ。',
-    choices:[
-      {id:'usuzan',  icon:'🌋', color:'amber',
-       label:'有珠山ロープウェイで、生きている火山を見る',
-       desc:'洞爺湖のそば。今も活動する火山を上から',
-       note:'冬は整備で運休する日がある。料金と時間は公式で確かめる'},
-      {id:'muroran', icon:'🍢', color:'amber',
-       label:'室蘭の「やきとり」（中身は豚肉）',
-       desc:'豚肉と玉ねぎを、洋がらしで食べる室蘭の名物',
-       note:'17時ごろから開く店がある（古い情報）。そのぶん札幌に着くのが夜になる'},
-      {id:'hk-hw',   icon:'🛣️', color:'sea',
-       label:'高速道路で札幌へ',
-       desc:'下の道より早くて楽',
-       note:'高速が途中までの所もあるかも（確かめていない）。こまめに休けいを'}
-    ]
-  },
-
-  /* ── ここから合流 ── */
-  {
-    id:'monday', day:'月', icon:'🚙', short:'月曜の日帰り',
-    title:'月曜：まる1日あく。どこへ行く？',
-    time:'札幌に2泊。車で日帰り',
-    desc:'2つの道がここで1つになります。北海道博物館や開拓の村は月曜休みなので、ここには入れていません。',
-    choices:[
-      {id:'yoichi',   icon:'🥃', color:'amber',
-       label:'ニッカの余市蒸溜所',
-       desc:'創業の地の蒸溜所。石炭で焚く昔のやり方が見られる',
-       note:'月曜は開いている。12/23〜1/7は休み（公式）。ガイドは予約制。運転する人は試飲できない'},
-      {id:'shakotan', icon:'🌊', color:'sea',
-       label:'積丹半島・神威岬',
-       desc:'札幌から車で90分ほど。海と岬の道',
-       note:'冬は10〜15時ごろで、天気が悪いと閉まる。雪と風の道に注意'},
-      {id:'hyotou',   icon:'❄️', color:'forest',
-       label:'支笏湖の氷濤まつり（冬だけ）',
-       desc:'湖の水を凍らせた氷の世界',
-       note:'例年1月末〜2月。2027年の日はまだ出ていない'}
-    ]
-  },
-  {
-    id:'return', day:'火', icon:'✈️', short:'帰りの便',
-    title:'火曜：何時の飛行機で帰る？',
-    time:'新千歳 → セントレア → 家（セントレアから先の時間も入れて考える）',
-    desc:'帰りは火曜のうち。その時間に便があるかは、予約サイトで確かめる。',
-    choices:[
-      {id:'am-flight',  icon:'🌄', color:'forest',
-       label:'午前の便（早めに帰って休む）',
-       desc:'明るいうちに家。夜はゆっくり休める',
-       note:'いちばん楽で、次の日にやさしい。寄り道の時間はない'},
-      {id:'pm-flight',  icon:'🌅', color:'sea',
-       label:'昼〜夕方の便（午前は寄り道）',
-       desc:'夕方〜夜に家',
-       note:'楽しむ時間と休む時間のバランスがよい'},
-      {id:'eve-flight', icon:'🌆', color:'amber',
-       label:'夜の便（最後まで楽しむ）',
-       desc:'帰りは夜おそく',
-       note:'次の日の朝がきつくなる。最終便の時刻を確かめる'}
-    ]
-  },
-  {
-    id:'tue-am', day:'火', icon:'🛫', short:'空港への途中',
-    title:'火曜：空港へ向かう途中で',
-    time:'レンタカーを返す前。乗る2時間くらい前には空港へ',
-    desc:'千歳や恵庭は空港のすぐそばです。午前の便の人は、まっすぐ空港へ。',
-    choices:[
-      {id:'salmon',       icon:'🐟', color:'sea',
-       label:'サケのふるさと千歳水族館',
-       desc:'川の中の窓から、泳ぐ魚が見える',
-       note:'冬は10〜16時（公式）。火曜の休みと、1月の休館は確かめる'},
-      {id:'sapporo-beer', icon:'🍺', color:'amber',
-       label:'サッポロビール北海道工場（恵庭）',
-       desc:'北海道だけで売るビールの工場見学',
-       note:'予約制。火曜に見学があるか、時間も確かめる。運転する人は試飲できない'},
-      {id:'straight',     icon:'✈️', color:'',
-       label:'まっすぐ空港へ',
-       desc:'レンタカーを返して、早めに搭乗口へ',
-       note:''}
-    ]
+/* 道すじの見分け */
+const side=ch=> ch.cross==='ferry'?'tomako' : (ch.cross==='aomori'||ch.cross==='shinkansen')?'hako' : ch.cross==='fly'?'fly' : null;
+/* 函館に着く時刻（青森の船・新幹線） */
+const AOFERRY={
+  'tk230': {name:'津軽海峡フェリー 2:30発（深夜便）', dep:'2:30', arr:'6:10', night:true},
+  'sk200': {name:'青函フェリー 2:00発（深夜便）',     dep:'2:00', arr:'5:50', night:true},
+  'sk430': {name:'青函フェリー 4:30発',               dep:'4:30', arr:'8:30', night:true},
+  'tk625': {name:'津軽海峡フェリー 6:25発',           dep:'6:25', arr:'10:05'},
+  'sk810': {name:'青函フェリー 8:10発',               dep:'8:10', arr:'12:10'},
+  'tk1015':{name:'津軽海峡フェリー 10:15発',          dep:'10:15',arr:'13:55'},
+};
+function hkArr(ch){ // 1日目(D1)の何時から函館で動けるか
+  if(ch.cross==='shinkansen') return '7:00';
+  const f=AOFERRY[ch.aoferry]; return f?f.arr:null;
+}
+/* 函館から札幌方面の特急北斗（JR北海道。2026年12月の平日・休日の例） */
+function hokutoFrom(arr){
+  const a=toMin(arr);
+  if(a<=toMin('9:35'))  return {dep:'10:05',arr:'14:01',name:'北斗7号'};
+  if(a<=toMin('13:00')) return {dep:'13:31',arr:'17:30',name:'北斗13号'};
+  return {dep:'18:43',arr:'22:41',name:'北斗21号'};
+}
+/* 札幌に泊まる日（0=スタートの日） */
+function sDay(ctx,ch){
+  const y=ch.yori; if(!y) return null;
+  const k=ctx.ferry;
+  switch(y){
+    case 'tk-direct': return k;
+    case 'tk-ichiba': case 'tk-noboribetsu': case 'tk-muroran': case 'tk-upopoy': case 'tk-shikotsu': return k+1;
+    case 'hk-asaichi': case 'hk-onuma': case 'hk-oshamambe': case 'hk-direct': return 1;
+    case 'hk-toya': case 'hk-muroran': return 2;
+    case 'fl-direct': return 0;
+    case 'fl-chitose': return 1;
   }
+  return null;
+}
+function sapArr(ctx,ch){ // 札幌に着く時刻（分かるものだけ）
+  if(['hk-asaichi','hk-direct'].includes(ch.yori) && hkArr(ch)) return hokutoFrom(hkArr(ch)).arr;
+  return null;
+}
+function sapPlan(ctx,ch,txt){
+  const a=sapArr(ctx,ch);
+  if(a && toMin(a)>=toMin('21:00')) return [[sDay(ctx,ch),'22:50',`札幌（${a}着）：夜おそいので短めに。${txt}`]];
+  return [[sDay(ctx,ch),'19:00',`札幌：${txt}`]];
+}
+const freeDays=(ctx,ch)=>{ const s=sDay(ctx,ch); return s===null?0:ctx.ret-s-1; };
+const yoriDay=(ctx,ch)=> side(ch)==='tomako'?ctx.ferry : side(ch)==='hako'?1 : 0;
+function sOk(ctx,s){ return s<=ctx.ret-1 ? true : '札幌に泊まる日がなくなり、火曜に帰れない'; }
+const FLIGHTS={
+  'nh706':{dep:'10:05',arr:'11:55',name:'ANA706'},
+  'nh710':{dep:'11:10',arr:'13:00',name:'ANA710'},
+  'nh712':{dep:'18:35',arr:'20:25',name:'ANA712'},
+  'nh714':{dep:'20:05',arr:'21:55',name:'ANA714'},
+};
+
+/* ── ステップ ── */
+const STEPS=[
+  { id:'go', icon:'🚶', short:'スタート', day:()=>0,
+    title:'スタートしたら、どう動く？',
+    time:'10:00ごろ　スタート地点から',
+    desc:'まずはセリオン（秋田港）のレトロ自販機をめざします。',
+    choices:[
+      {id:'yotsugoya', icon:'🚃', color:'sea', rec:true, label:'歩いて最寄り駅 → 電車で秋田駅',
+       desc:'JRの普通で秋田駅へ',
+       note:'いちばん安い。駅まで歩く時間と電車の時刻は確かめる',
+       plan:()=>[[0,'10:20','最寄り駅 → 秋田駅（JR普通。時刻は確かめる）'],[0,'10:45','秋田駅西口からバス（セリオン線）でセリオンへ（約25〜30分）']]},
+      {id:'aeon-bus', icon:'🚌', color:'sea', label:'近くのバス停から路線バスで秋田駅',
+       desc:'秋田駅西口へ',
+       note:'バスの時刻と運賃は確かめていない',
+       plan:()=>[[0,'10:30','路線バス → 秋田駅西口（時刻は確かめる）'],[0,'11:15','秋田駅西口からバス（セリオン線）でセリオンへ（約25〜30分）']]},
+      {id:'taxi-eki', icon:'🚕', color:'amber', label:'タクシーで秋田駅まで',
+       desc:'荷物が多いときに楽。秋田駅からはバスでセリオンへ',
+       note:'料金は確かめていない',
+       plan:()=>[[0,'10:15','タクシーで秋田駅へ'],[0,'10:45','秋田駅西口からバス（セリオン線）でセリオンへ']]},
+      {id:'taxi-selion', icon:'🚖', color:'amber', label:'タクシーでセリオンへ直行',
+       desc:'いちばん早くて楽。秋田港の近くまで一気に行く',
+       note:'料金は確かめていない（遠いので高め）',
+       plan:()=>[[0,'10:15','タクシーでセリオン（道の駅あきた港）へ直行']]},
+    ]},
+
+  { id:'selion', icon:'🍜', short:'レトロ自販機', day:()=>0,
+    title:'セリオンのレトロ自販機で、何を食べる？',
+    time:'昼まえ　道の駅あきた港（ポートタワー・セリオン）',
+    desc:'自販機はガラス張りの「セリオンリスタ」の中。リスタは冬（11〜3月）は9:00〜17:00。',
+    choices:[
+      {id:'udon', icon:'🍜', color:'amber', label:'うどん', desc:'昔ながらの自販機うどん',
+       note:'自販機の動く時間は確かめていない（記事では10〜17時）',
+       plan:()=>[[0,'11:30','セリオン：レトロ自販機のうどん']]},
+      {id:'soba', icon:'🥢', color:'amber', label:'そば', desc:'自販機そば',
+       plan:()=>[[0,'11:30','セリオン：レトロ自販機のそば']]},
+      {id:'both', icon:'🗼', color:'forest', rec:true, label:'両方食べて、展望台にものぼる',
+       desc:'胃袋に自信があるなら両方。タワーの上から秋田港をながめる',
+       plan:()=>[[0,'11:30','セリオン：自販機のうどんとそばを両方 → 展望台']]},
+    ],
+  },
+
+  { id:'cross', icon:'🗺️', short:'北海道へのわたり方', day:()=>0,
+    title:'北海道へ、どうわたる？',
+    time:'ここで道が分かれます',
+    desc:ctx=> ctx.ferry
+      ? `秋田港の船は火・木・土の朝6:15発だけ。この日程なら <b>${ctx.label(ctx.ferry)}</b> に乗れます。`
+      : '秋田港の船は火・木・土の朝6:15発だけ。この日程では乗れないので、ほかの道から選びます。',
+    choices:[
+      {id:'ferry', icon:'⛴️', color:'sea', rec:true, label:'秋田港の船で苫小牧へ（6:15 → 16:45）',
+       desc:'新日本海フェリー。約10時間半の船旅。ネットなしの時間を楽しむ',
+       note:'ツーリスト 7,400円〜（12〜3月・大人）。前の晩は港の近くに泊まる',
+       avail:ctx=> ctx.ferry ? true : '秋田港の船がない日（火・木・土のみ。運休日あり）',
+       plan:ctx=>{
+         const k=ctx.ferry, r=[];
+         for(let d=1; d<k; d++) r.push([d,'','秋田でもう1日（船の日を待つ）']);
+         r.push([k,'5:15','フェリーターミナルへ（土崎港西。受付の時刻は予約のとき確かめる）']);
+         r.push([k,'6:15','秋田港 出港（新日本海フェリー）']);
+         r.push([k,'16:45','苫小牧東港 着']);
+         return r; }},
+      {id:'aomori', icon:'🍎', color:'forest', label:'電車で青森 → 青森から船で函館へ',
+       desc:'特急つがる（約2時間半）→ 津軽海峡フェリー・青函フェリー（約3時間40分〜4時間）',
+       note:'船の便が多く、深夜便もある。函館から札幌は特急北斗で約4時間',
+       plan:()=>[]},
+      {id:'shinkansen', icon:'🚄', color:'sea', label:'新幹線で函館へ（船なし）',
+       desc:'こまち → 盛岡で はやぶさ → 新函館北斗。秋田13:06発なら17:47着',
+       note:'船には乗らない。いちばん確実で速い',
+       plan:()=>[[0,'13:06','秋田 こまち24号 → 14:48 盛岡 / 15:37 はやぶさ25号 → 17:47 新函館北斗'],[0,'18:29','新函館北斗 → 19:01 / 19:23 函館（乗りかえの例）'],[0,'20:00','函館に泊まる（夜は函館の夜景・塩ラーメン）']]},
+      {id:'fly', icon:'✈️', color:'amber', label:'飛行機で新千歳へ（船なし）',
+       desc:'ANA1833便 秋田14:35 → 新千歳15:45',
+       note:'船には乗らない。秋田空港までの行き方と時間は確かめる',
+       plan:()=>[[0,'13:00','秋田駅から秋田空港へ（バスの時刻は確かめる）'],[0,'14:35','秋田空港 ANA1833 → 15:45 新千歳空港']]},
+    ]},
+
+  /* ── 秋田港の船の道 ── */
+  { id:'akyoru', icon:'🍲', short:'秋田の夜ごはん', day:()=>0, show:(c,ch)=>ch.cross==='ferry',
+    title:'船の前の夜、秋田で何を食べる？', time:'夕方〜夜', desc:'明日は朝が早いので、早めに食べて早めに寝ます。',
+    choices:[
+      {id:'kiritanpo', icon:'🍲', color:'amber', rec:true, label:'きりたんぽ鍋と比内地鶏', desc:'秋田の冬の代表。地酒も',
+       plan:()=>[[0,'18:00','夜ごはん：きりたんぽ鍋・比内地鶏']]},
+      {id:'hatahata', icon:'🐟', color:'sea', label:'ハタハタとしょっつる鍋', desc:'冬の秋田の魚。地元の居酒屋で',
+       note:'ハタハタは冬が旬。店によってある・なしがある',
+       plan:()=>[[0,'18:00','夜ごはん：ハタハタ・しょっつる鍋']]},
+      {id:'inaniwa', icon:'🍜', color:'forest', label:'稲庭うどんで軽めに', desc:'昼に自販機を食べたので、軽くしたいとき',
+       plan:()=>[[0,'18:00','夜ごはん：稲庭うどん']]},
+    ]},
+  { id:'night0', icon:'🏨', short:'船の前の宿', day:()=>0, show:(c,ch)=>ch.cross==='ferry',
+    title:'船の前の夜、どこに泊まる？', time:'朝5:15ごろにはターミナルへ',
+    choices:[
+      {id:'routein', icon:'🏨', color:'sea', rec:true, label:'ホテルルートイン秋田土崎（港の近く）',
+       desc:'ターミナルと同じ土崎港西。歩いて行ける距離のよう',
+       note:'歩く時間は地図で確かめる。朝食は6:15出港だと間に合わない見こみ',
+       plan:()=>[[0,'20:00','ホテルルートイン秋田土崎に泊まる']]},
+      {id:'ekimae', icon:'🌃', color:'amber', label:'秋田駅前のホテル → 朝タクシー',
+       desc:'夜の街で食べるなら便利。港まではタクシーで約20分',
+       note:'朝4時台のタクシーは前の日に予約しておく',
+       plan:()=>[[0,'20:00','秋田駅前のホテルに泊まる（朝のタクシーを予約）']]},
+    ]},
+
+  /* ── 青森の道 ── */
+  { id:'tsugaru', icon:'🚃', short:'青森への特急', day:()=>0, show:(c,ch)=>ch.cross==='aomori',
+    title:'秋田から青森へ、どの特急に乗る？', time:'セリオンのあと、秋田駅から',
+    choices:[
+      {id:'tg1249', icon:'⚡', color:'amber', label:'スーパーつがる1号 12:49 → 青森 15:20',
+       desc:'青森で夕方から動ける', note:'セリオンから秋田駅に12:40までに戻る必要あり（タクシーなら安心）',
+       plan:()=>[[0,'12:49','秋田 スーパーつがる1号 → 15:20 青森']]},
+      {id:'tg1552', icon:'🚃', color:'sea', rec:true, label:'つがる43号 15:52 → 青森 18:38',
+       desc:'セリオンでゆっくりできる', note:'青森は夜に着く',
+       plan:()=>[[0,'15:52','秋田 つがる43号 → 18:38 青森']]},
+    ]},
+  { id:'aoferry', icon:'⛴️', short:'青森からの船', day:()=>0, show:(c,ch)=>ch.cross==='aomori',
+    title:'青森から函館へ、どの船に乗る？',
+    time:'青森駅から各ターミナルへはタクシー約10分',
+    desc:'深夜便なら宿代がいらず、函館の朝市に朝から行けます。翌朝の便なら青森に泊まります。',
+    choices:Object.entries(AOFERRY).map(([id,f])=>({
+      id, icon:f.night?'🌙':'🌅', color:f.night?'sea':'forest', rec:id==='tk230',
+      label:`${f.name} → 函館 ${f.arr}`,
+      desc:f.night?'青森の夜をすごしてから乗る。船の中で少し寝る':'青森に泊まって、朝に乗る',
+      note: id==='tk1015' ? '朝に青森の古川市場で「のっけ丼」を食べてから乗れる（市場の時間は確かめる）'
+          : id==='tk230' ? '函館に6:10着。そのまま朝市へ。年末年始は時刻が変わる日あり'
+          : f.night ? '夜中の青森はバスがないのでタクシーで' : '',
+      avail:ctx=>{ const s=ymd(ctx.date(1));
+        if(id==='tk625'&&s>='2026-12-31'&&s<='2027-01-04') return 'この便は年末年始に運休';
+        return true; },
+      plan:(ctx,ch)=>{
+        const r=[];
+        if(f.night){ r.push([0,'19:30','青森で夜ごはん → 温泉などで時間をつぶす']); r.push([1,f.dep,`青森 ${f.name} → ${f.arr} 函館`]); }
+        else { r.push([0,'20:00','青森に泊まる']); if(id==='tk1015') r.push([1,'7:30','古川市場で のっけ丼']); r.push([1,f.dep,`青森 ${f.name} → ${f.arr} 函館`]); }
+        return r; }
+    }))},
+
+  /* ── 札幌までにひとつ寄る ── */
+  { id:'yori', icon:'📍', short:'札幌までに寄る所', day:yoriDay, show:(c,ch)=>!!side(ch),
+    title:(ctx,ch)=> side(ch)==='tomako'?'苫小牧に着いた。札幌までに、どこへ寄る？' : side(ch)==='hako'?'函館に着いた。札幌までに、どこへ寄る？' : '新千歳に着いた。札幌までに、どこへ寄る？',
+    time:(ctx,ch)=> side(ch)==='tomako'?'16:45 苫小牧東港に着いたあと' : side(ch)==='hako'?`函館で動けるのは ${hkArr(ch)||'—'} から` : '15:45 新千歳空港に着いたあと',
+    desc:'北海道でひとつ、札幌の前に寄り道します。札幌に泊まる日は、ここで決まります。',
+    choices:[
+      /* 苫小牧側 */
+      {id:'tk-noboribetsu', side:'tomako', icon:'♨️', color:'forest', rec:true, label:'登別温泉に泊まる',
+       desc:'苫小牧駅から普通で41分。地獄谷と温泉で船旅のつかれを取る',
+       note:'登別駅から温泉街まではバスかタクシー（時刻は確かめる）',
+       avail:(ctx,ch)=> side(ch)!=='tomako' ? '苫小牧に着く道だけ' : sOk(ctx,ctx.ferry+1),
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:40','苫小牧 普通 → 19:21 登別 → 登別温泉に泊まる'],[k+1,'10:15','登別 特急北斗3号 → 11:29 札幌']];}},
+      {id:'tk-muroran', side:'tomako', icon:'🍢', color:'amber', label:'室蘭で「室蘭やきとり」の夜',
+       desc:'豚肉と玉ねぎを洋がらしで食べる、室蘭ならではのやきとり。東室蘭に泊まる',
+       note:'翌朝、白鳥大橋や地球岬を見てから札幌へも行ける',
+       avail:(ctx,ch)=> side(ch)!=='tomako' ? '苫小牧に着く道だけ' : sOk(ctx,ctx.ferry+1),
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:40','苫小牧 普通 → 19:38 東室蘭 → 室蘭やきとり → 東室蘭に泊まる'],[k+1,'10:03','東室蘭 特急北斗3号 → 11:29 札幌']];}},
+      {id:'tk-ichiba', side:'tomako', icon:'🐚', color:'sea', label:'苫小牧に泊まって、朝は港の市場でホッキ',
+       desc:'苫小牧はホッキ貝の水あげ日本一の町。朝は港の市場の食堂へ',
+       note:(ctx)=>{ const d=ctx.ferry?ctx.date(ctx.ferry+1):null; return d&&(d.getDay()===0||isHoliday(d)) ? '翌日は日曜・祝日なので、マルトマ食堂は休み（日・祝休み）。市場のほかの店にする' : 'マルトマ食堂は5:00〜14:00、日・祝休み（情報は非公式）'; },
+       avail:(ctx,ch)=> side(ch)!=='tomako' ? '苫小牧に着く道だけ' : sOk(ctx,ctx.ferry+1),
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:00','苫小牧駅の近くに泊まる'],[k+1,'7:30','苫小牧の港の市場で朝ごはん（ホッキ）'],[k+1,'10:30','苫小牧 → 札幌（特急で約50分）']];}},
+      {id:'tk-upopoy', side:'tomako', icon:'🪶', color:'forest', label:'白老のウポポイでアイヌ文化にふれる',
+       desc:'国立アイヌ民族博物館がある。苫小牧に泊まって翌朝行く',
+       note:'冬は9:00〜17:00。月曜休み（祝日なら翌日休み）。12/28〜1/4、2/27〜3/8は休館',
+       avail:(ctx,ch)=>{ if(side(ch)!=='tomako') return '苫小牧に着く道だけ'; const d=ctx.date(ctx.ferry+1); if(!upopoyOpen(d)) return `${md(d)}はウポポイが休み`; return sOk(ctx,ctx.ferry+1); },
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:00','苫小牧駅の近くに泊まる'],[k+1,'9:00','苫小牧 → 白老（JR）→ ウポポイ'],[k+1,'14:00','白老 → 札幌（JR。時刻は確かめる）']];}},
+      {id:'tk-shikotsu', side:'tomako', icon:'🏞️', color:'sea', label:'千歳に泊まって、支笏湖へ',
+       desc:'港からバスで南千歳へ。翌日、凍らない湖・支笏湖へ（1月末〜2月は氷濤まつり）',
+       note:'冬の支笏湖へのバスの時刻は確かめていない',
+       avail:(ctx,ch)=> side(ch)!=='tomako' ? '苫小牧に着く道だけ' : sOk(ctx,ctx.ferry+1),
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:30','千歳に泊まる'],[k+1,'9:30','千歳 → 支笏湖（バス。時刻は確かめる）'],[k+1,'15:00','千歳 → 札幌（快速エアポート）']];}},
+      {id:'tk-direct', side:'tomako', icon:'🏙️', color:'amber', label:'寄らずに、その夜すぐ札幌へ',
+       desc:'港からバスで南千歳 → 快速エアポート18:09 → 札幌18:43（目安）',
+       note:'寄り道は、札幌の次の日や帰る日に回す',
+       avail:(ctx,ch)=> side(ch)!=='tomako' ? '苫小牧に着く道だけ' : sOk(ctx,ctx.ferry),
+       plan:ctx=>{const k=ctx.ferry; return [[k,'18:09','南千歳 快速エアポート → 18:43 札幌']];}},
+      /* 函館側 */
+      {id:'hk-asaichi', side:'hako', icon:'🦑', color:'amber', rec:true, label:'函館朝市と函館の味 → 特急北斗で札幌',
+       desc:'朝市のイカ・海鮮丼、塩ラーメン、ご当地バーガー',
+       note:(ctx,ch)=>{ const a=hkArr(ch); if(!a) return ''; const h=hokutoFrom(a); return `函館 ${h.dep} ${h.name} → 札幌 ${h.arr}`; },
+       avail:(ctx,ch)=> side(ch)!=='hako' ? '函館に着く道だけ' : (hkArr(ch) ? true : NEED_AO),
+       plan:(ctx,ch)=>{const h=hokutoFrom(hkArr(ch)); const a=hkArr(ch); return [[1,a,toMin(a)<toMin('12:00')?'函館朝市で朝ごはん・函館の町を歩く':'函館の町を歩く（朝市は昼で閉まる店が多い）・塩ラーメン'],[1,h.dep,`函館 特急${h.name} → ${h.arr} 札幌`]];}},
+      {id:'hk-onuma', side:'hako', icon:'🏔️', color:'forest', label:'大沼公園で途中下車',
+       desc:'駒ヶ岳と湖の景色。冬は湖の上で遊べることも',
+       note:'函館10:05の北斗7号に乗れる人だけ（函館に9:35までに着く）',
+       avail:(ctx,ch)=>{ if(side(ch)!=='hako') return '函館に着く道だけ'; if(!hkArr(ch)) return NEED_AO; return toMin(hkArr(ch))<=toMin('9:35') ? true : '函館に着くのがおそく、10:05の特急に乗れない'; },
+       plan:()=>[[1,'7:00','函館朝市で朝ごはん'],[1,'10:05','函館 北斗7号 → 10:33 大沼公園'],[1,'12:43','大沼公園 北斗11号 → 16:03 札幌']]},
+      {id:'hk-oshamambe', side:'hako', icon:'🦀', color:'sea', label:'長万部で「かにめし」',
+       desc:'駅弁で有名な長万部で途中下車',
+       note:'函館10:05の北斗7号に乗れる人だけ。かにめしの店の時間は確かめる',
+       avail:(ctx,ch)=>{ if(side(ch)!=='hako') return '函館に着く道だけ'; if(!hkArr(ch)) return NEED_AO; return toMin(hkArr(ch))<=toMin('9:35') ? true : '函館に着くのがおそく、10:05の特急に乗れない'; },
+       plan:()=>[[1,'7:00','函館朝市で朝ごはん'],[1,'10:05','函館 北斗7号 → 11:33 長万部（かにめし）'],[1,'12:13','長万部 北斗9号 → 14:41 札幌']]},
+      {id:'hk-toya', side:'hako', icon:'♨️', color:'forest', label:'洞爺湖温泉に泊まる',
+       desc:'函館から北斗で約2時間。湖と有珠山の温泉地',
+       note:'洞爺駅から温泉街まではバス（時刻は確かめる）',
+       avail:(ctx,ch)=>{ if(side(ch)!=='hako') return '函館に着く道だけ'; if(!hkArr(ch)) return NEED_AO; if(toMin(hkArr(ch))>toMin('13:00')) return '函館に着くのがおそい'; return sOk(ctx,2); },
+       plan:()=>[[1,'12:00','函館で昼ごはん'],[1,'13:31','函館 北斗13号 → 洞爺（約2時間）→ 洞爺湖温泉に泊まる'],[2,'10:49','洞爺 北斗5号 → 12:41 札幌']]},
+      {id:'hk-muroran', side:'hako', icon:'🍢', color:'amber', label:'東室蘭で「室蘭やきとり」の夜',
+       desc:'函館から北斗で東室蘭へ。室蘭ならではのやきとり',
+       note:'東室蘭に着く時刻は確かめる',
+       avail:(ctx,ch)=>{ if(side(ch)!=='hako') return '函館に着く道だけ'; if(!hkArr(ch)) return NEED_AO; if(toMin(hkArr(ch))>toMin('13:00')) return '函館に着くのがおそい'; return sOk(ctx,2); },
+       plan:()=>[[1,'12:00','函館で昼ごはん'],[1,'13:31','函館 北斗13号 → 東室蘭 → 室蘭やきとり → 東室蘭に泊まる'],[2,'10:03','東室蘭 北斗3号 → 11:29 札幌']]},
+      {id:'hk-direct', side:'hako', icon:'🏙️', color:'sea', label:'函館から寄らずに札幌へ',
+       desc:'函館の町だけ少し見て、特急北斗へ',
+       note:(ctx,ch)=>{ const a=hkArr(ch); if(!a) return ''; const h=hokutoFrom(a); return `函館 ${h.dep} ${h.name} → 札幌 ${h.arr}`; },
+       avail:(ctx,ch)=> side(ch)!=='hako' ? '函館に着く道だけ' : (hkArr(ch) ? true : NEED_AO),
+       plan:(ctx,ch)=>{const h=hokutoFrom(hkArr(ch)); return [[1,h.dep,`函館 特急${h.name} → ${h.arr} 札幌`]];}},
+      /* 飛行機 */
+      {id:'fl-chitose', side:'fly', icon:'🏞️', color:'forest', rec:true, label:'千歳に泊まって、支笏湖へ',
+       desc:'翌日、支笏湖を見てから札幌へ',
+       note:'冬の支笏湖へのバスの時刻は確かめていない',
+       avail:(ctx,ch)=> side(ch)!=='fly' ? '飛行機の道だけ' : sOk(ctx,1),
+       plan:()=>[[0,'16:30','千歳に泊まる'],[1,'9:30','千歳 → 支笏湖（バス）'],[1,'15:00','千歳 → 札幌']]},
+      {id:'fl-direct', side:'fly', icon:'🏙️', color:'amber', label:'寄らずに、その夜すぐ札幌へ',
+       desc:'新千歳空港 → 快速エアポートで約40分',
+       avail:(ctx,ch)=> side(ch)!=='fly' ? '飛行機の道だけ' : true,
+       plan:()=>[[0,'16:30','新千歳空港 快速エアポート → 札幌']]},
+    ]},
+
+  { id:'tmove', icon:'🚕', short:'港からの移動', day:c=>c.ferry, show:(c,ch)=>ch.cross==='ferry'&&!!ch.yori,
+    title:'苫小牧東港から、どう動く？', time:'16:45着。港は町から約30km はなれている',
+    desc:'レンタカーは、港で借りられるか確かめられなかったので、この表では電車とバスで組んでいます。車にするなら、新千歳で借りて新千歳で返すと乗り捨て料金がかかりません。',
+    choices:[
+      {id:'bus', icon:'🚌', color:'sea', label:'バスで南千歳駅へ（約45分・1,500円）',
+       desc:'船が着いたら、乗りおわりしだい出発する連絡バス',
+       note:'ネット予約で船をとった人は、前日までにバスの申込が必要（電話かフォーム）',
+       rec:true,
+       avail:(ctx,ch)=> ['tk-direct','tk-shikotsu'].includes(ch.yori) ? true : 'このバスは南千歳行き。苫小牧の町・登別・室蘭へはタクシーで',
+       plan:ctx=>[[ctx.ferry,'17:10','連絡バス 苫小牧東港 → 南千歳駅（約45分）']]},
+      {id:'taxi', icon:'🚕', color:'amber', label:'タクシーで苫小牧駅へ（約40分）',
+       avail:(ctx,ch)=> ['tk-direct','tk-shikotsu'].includes(ch.yori) ? 'この寄り道は南千歳へ行くバスが合う（苫小牧駅からでは18:09の快速に乗れない）' : true,
+       desc:'苫小牧の町・登別・室蘭へ行くならこれ',
+       note:'料金は確かめていない。船の中から予約できるかは確かめる',
+       plan:ctx=>[[ctx.ferry,'17:10','タクシー 苫小牧東港 → 苫小牧駅（約40分）']]},
+    ]},
+
+  /* ── 札幌 ── */
+  { id:'sapporo', icon:'🐑', short:'札幌の夜', day:(c,ch)=>sDay(c,ch), show:(c,ch)=>sDay(c,ch)!==null,
+    title:'札幌の夜、何を食べる？', time:(ctx,ch)=>{ const a=sapArr(ctx,ch); return a?`札幌に ${a} 着。すすきの・札幌駅のあたりに泊まる`:'すすきの・札幌駅のあたりに泊まる'; },
+    desc:'札幌は大きな町なので、昼のビル街は名古屋と変わりません。夜ごはんで北海道を味わいます。',
+    choices:[
+      {id:'zenbu', icon:'🔥', color:'amber', rec:true, label:'はしご：ジンギスカン → 味噌ラーメン → シメパフェ',
+       desc:'胃袋全開。札幌の夜の名物を一晩で',
+       note:(ctx,ch)=>{ const a=sapArr(ctx,ch); return a&&toMin(a)>=toMin('21:00') ? `${a}着なので、はしごは時間が足りないかも。ジンギスカンの店の閉店時刻を確かめる` : ''; },
+       plan:(ctx,ch)=>sapPlan(ctx,ch,'ジンギスカン → 味噌ラーメン → シメパフェ')},
+      {id:'jingisukan', icon:'🐑', color:'forest', label:'ジンギスカンをじっくり', desc:'生ラムを炭火で',
+       plan:(ctx,ch)=>sapPlan(ctx,ch,'ジンギスカン')},
+      {id:'kani', icon:'🦀', color:'sea', label:'カニと海鮮の店', desc:'毛ガニ・タラバ・ズワイ。ちょっとぜいたく',
+       plan:(ctx,ch)=>sapPlan(ctx,ch,'カニ・海鮮')},
+      {id:'soupcurry', icon:'🍛', color:'amber', label:'スープカレー', desc:'札幌生まれ。寒い夜にちょうどよい',
+       plan:(ctx,ch)=>sapPlan(ctx,ch,'スープカレー')},
+    ]},
+
+  ...[1,2,3].map(n=>({ id:'free'+n, icon:'🗓️', short:`まる1日の日（${n}）`,
+    day:(c,ch)=>sDay(c,ch)+n, show:(c,ch)=>freeDays(c,ch)>=n,
+    title:'まる1日あいている。どこへ行く？', time:'札幌から日帰り（夜は札幌に泊まる）',
+    choices:[
+      {id:'otaru', icon:'🍣', color:'sea', rec:n===1, label:'小樽：三角市場の海鮮丼と寿司、運河',
+       desc:'札幌から快速エアポートで約41分。札幌近くで海鮮を食べるならここ',
+       note:'市場の時間は店による（6:00〜17:00ごろ。非公式）',
+       plan:(ctx,ch)=>{const d=sDay(ctx,ch)+n; return [[d,'8:30','札幌 → 小樽（約41分）'],[d,'9:30','三角市場で海鮮丼 → 運河 → 寿司']];}},
+      {id:'yoichi', icon:'🥃', color:'amber', label:'余市：ニッカの蒸溜所 → 帰りに小樽で寿司',
+       desc:'小樽から普通で25分。電車なら試飲もできる',
+       note:'見学は予約制（9:30〜14:30ごろ。非公式）。12/23〜1/7と毎月第3水曜は休み',
+       avail:(ctx,ch)=>{ const d=ctx.date(sDay(ctx,ch)+n); return nikkaOpen(d) ? true : `${md(d)}は見学が休み`; },
+       plan:(ctx,ch)=>{const d=sDay(ctx,ch)+n; return [[d,'9:00','札幌 → 小樽 → 余市'],[d,'10:30','ニッカ余市蒸溜所の見学（予約）'],[d,'15:00','小樽で寿司']];}},
+      {id:'asahikawa', icon:'🐧', color:'forest', label:'旭川：旭山動物園と旭川ラーメン',
+       desc:'札幌から特急で約1時間半。冬はペンギンの散歩が有名',
+       note:'特急と動物園の冬の時間は確かめていない',
+       plan:(ctx,ch)=>{const d=sDay(ctx,ch)+n; return [[d,'8:30','札幌 → 旭川（特急）→ 旭山動物園'],[d,'14:00','旭川ラーメン → 札幌へもどる']];}},
+      {id:'jozankei', icon:'♨️', color:'sea', label:'定山渓温泉で日帰り湯',
+       desc:'札幌の奥座敷。雪見の露天風呂',
+       note:'バスの時刻は確かめていない',
+       plan:(ctx,ch)=>{const d=sDay(ctx,ch)+n; return [[d,'10:00','札幌 → 定山渓温泉（バス）で日帰り湯']];}},
+      {id:'tabearuki', icon:'🍽️', color:'amber', label:'札幌で食べ歩き（二条市場 → スープカレー → 海鮮）',
+       desc:'胃袋全開の日。市場の朝ごはんから一日中',
+       plan:(ctx,ch)=>{const d=sDay(ctx,ch)+n; return [[d,'7:30','二条市場で朝ごはん'],[d,'12:00','スープカレー'],[d,'18:00','海鮮・カニの店']];}},
+    ]})),
+
+  /* ── 帰る日 ── */
+  { id:'last', icon:'🧳', short:'帰る日の午前', day:c=>c.ret, show:(c,ch)=>sDay(c,ch)!==null,
+    title:'帰る日、空港へ行くまでに何をする？', time:'札幌 → 新千歳空港は快速エアポートで約40〜50分',
+    choices:[
+      {id:'nijo', icon:'🐟', color:'sea', rec:true, label:'二条市場で海鮮の朝ごはん',
+       desc:'札幌の町なかの市場', note:'飲食店は朝6時ごろから（店による。非公式）',
+       plan:ctx=>[[ctx.ret,'8:00','二条市場で海鮮の朝ごはん']]},
+      {id:'jogai', icon:'🦀', color:'amber', label:'札幌場外市場で朝ごはん',
+       desc:'カニや海鮮丼の店が多い', note:'営業時間は確かめていない',
+       plan:ctx=>[[ctx.ret,'8:00','札幌場外市場で朝ごはん']]},
+      {id:'otaru-am', icon:'🍣', color:'forest', label:'朝から小樽で寿司 → 空港へ',
+       desc:'小樽から新千歳空港へは快速エアポートで1本', note:'時間に余裕のある便で',
+       plan:ctx=>[[ctx.ret,'9:00','小樽で海鮮・寿司 → 快速エアポートで空港へ']]},
+      {id:'airport', icon:'🍜', color:'amber', label:'早めに空港へ：ラーメン道場・おみやげ',
+       desc:'新千歳空港の中だけで北海道の味がそろう',
+       plan:(ctx,ch)=>{ const f=FLIGHTS[ch.flight]; const t=f?toMin(f.dep)-150:14*60; return [[ctx.ret,`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`,'新千歳空港：ラーメン道場・おみやげ']]; }},
+    ]},
+
+  { id:'flight', icon:'✈️', short:'帰りの飛行機', day:c=>c.ret, show:(c,ch)=>sDay(c,ch)!==null,
+    title:'新千歳 → セントレア、どの便にする？',
+    time:ctx=> ymd(ctx.date(ctx.ret))>'2027-01-31' ? '⚠️ 2月からの時刻は確かめていない。下は1月31日までの時刻' : 'ANAの公式時刻表（2026/10/25〜2027/1/31）',
+    desc:'冬の新千歳は大雪で欠航や遅れが出ることがあります。ゴールの駅への終電は、セントレア駅22:47発です（この旅の例）。',
+    choices:[
+      {id:'nh712', icon:'🌆', color:'sea', rec:true, label:'ANA712 18:35 → 20:25',
+       desc:'夕方までたっぷり遊べて、終電まで2時間ほどゆとりがある',
+       plan:ctx=>[[ctx.ret,'18:35','新千歳 ANA712 → 20:25 セントレア']]},
+      {id:'nh714', icon:'🌙', color:'amber', label:'ANA714 20:05 → 21:55（最終）',
+       desc:'いちばん長く北海道にいられる',
+       note:'30分ほど遅れると終電（22:47）に間に合わない。そのときは空港の近くに泊まる',
+       plan:ctx=>[[ctx.ret,'20:05','新千歳 ANA714 → 21:55 セントレア']]},
+      {id:'nh710', icon:'☀️', color:'forest', label:'ANA710 11:10 → 13:00',
+       avail:(ctx,ch)=> ch.last==='otaru-am' ? '朝から小樽だと間に合わない（小樽→空港 約1時間20分）' : true,
+       desc:'昼に帰って、家でゆっくり。次の日がいちばん楽',
+       plan:ctx=>[[ctx.ret,'11:10','新千歳 ANA710 → 13:00 セントレア']]},
+      {id:'nh706', icon:'🌅', color:'forest', label:'ANA706 10:05 → 11:55',
+       avail:(ctx,ch)=> ch.last==='otaru-am' ? '朝から小樽だと間に合わない（小樽→空港 約1時間20分）' : true,
+       note:(ctx,ch)=> ['nijo','jogai'].includes(ch.last) ? '市場で8時に朝ごはんだと、空港に9時すぎ着でぎりぎり。朝ごはんを空港にするほうが安心' : '',
+       desc:'朝の便。雪で欠航しても、その日の夜の便に回れる',
+       plan:ctx=>[[ctx.ret,'10:05','新千歳 ANA706 → 11:55 セントレア']]},
+    ]},
+
+  { id:'home', icon:'🏠', short:'セントレアから家へ', day:c=>c.ret, show:(c,ch)=>!!ch.flight,
+    title:'セントレアから、どう帰る？', time:'セントレア駅 → ゴールの駅（電車）',
+    choices:[
+      {id:'train', icon:'🚃', color:'sea', rec:true, label:'その日のうちに電車でゴールへ',
+       desc:'電車で約1時間40分（乗りかえあり）',
+       note:'最終はセントレア駅22:47発（平日。乗換案内で12/15の例）',
+       avail:(ctx,ch)=>{ const f=FLIGHTS[ch.flight]; return f && toMin(f.arr)+20<=toMin('22:47') ? true : '終電に間に合わない'; },
+       plan:(ctx,ch)=>{ const f=FLIGHTS[ch.flight]; const t=toMin(f.arr)+25; const hh=Math.floor(t/60), mm=t%60;
+         return [[ctx.ret,`${hh}:${String(mm).padStart(2,'0')}`,'セントレア駅 → 電車でゴールへ（約1時間40分）']]; }},
+      {id:'tokoname', icon:'🏨', color:'amber', label:'空港の近くに泊まって、朝いちばんで帰る',
+       desc:'遅れたときの予備の道',
+       note:'始発（セントレア5:24発）でもゴールは7:10着。7:00には間に合わない',
+       plan:ctx=>[[ctx.ret,'22:30','空港・常滑の近くに泊まる'],[ctx.ret+1,'5:24','セントレア駅 → 7:10 ゴール（始発）']]},
+    ]},
 ];
 
-// ── State ──
-let choices = {};
-try {
-  const s = localStorage.getItem('puratto-akita-hokkaido-v1');
-  const raw = s ? JSON.parse(s) : null;
-  if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
-    STAGES.forEach(st => { if (st.choices.some(c => c.id === raw[st.id])) choices[st.id] = raw[st.id]; });
+/* ── 日程案（12以上） ── */
+const BASE_T={go:'yotsugoya',selion:'both',cross:'ferry',akyoru:'kiritanpo',night0:'routein',tmove:'taxi',sapporo:'zenbu',free1:'otaru',free2:'tabearuki',last:'nijo',flight:'nh712',home:'train'};
+const BASE_A={go:'yotsugoya',selion:'both',cross:'aomori',tsugaru:'tg1552',aoferry:'tk230',sapporo:'zenbu',free1:'otaru',free2:'tabearuki',last:'nijo',flight:'nh712',home:'train'};
+const PATTERNS=[
+  {id:'p1',no:1,name:'王道：秋田港の船 → 登別温泉 → 札幌 → 小樽',tags:['おすすめ','船','温泉'],
+   why:'希望の流れにいちばん近い。船旅のつかれを温泉でとってから札幌へ。',
+   choices:{...BASE_T,yori:'tk-noboribetsu'}},
+  {id:'p2',no:2,name:'室蘭やきとりの夜',tags:['船','ご当地の味'],
+   why:'名古屋では食べられない「室蘭やきとり」。翌朝は特急で札幌へ。',
+   choices:{...BASE_T,yori:'tk-muroran'}},
+  {id:'p3',no:3,name:'苫小牧に泊まって、港の市場でホッキ',tags:['船','海鮮'],
+   why:'ホッキ貝の町・苫小牧で朝ごはん。日・祝はマルトマ食堂が休みなので、ほかの店で。',
+   choices:{...BASE_T,yori:'tk-ichiba'}},
+  {id:'p4',no:4,name:'ウポポイでアイヌ文化',tags:['船','文化'],
+   why:'北海道でしか見られない文化にふれる。月曜は休みなので日付に注意。',
+   choices:{...BASE_T,yori:'tk-upopoy'}},
+  {id:'p5',no:5,name:'船のあと即札幌、まる1日は余市',tags:['船','ウイスキー'],
+   why:'寄り道はせず札幌に早く入り、あいた日を余市と小樽に使う。',
+   choices:{...BASE_T,yori:'tk-direct',tmove:'bus',free1:'yoichi',free2:'otaru'}},
+  {id:'p6',no:6,name:'千歳に泊まって支笏湖',tags:['船','景色'],
+   why:'凍らない湖・支笏湖。1月末〜2月なら氷濤まつりも。',
+   choices:{...BASE_T,yori:'tk-shikotsu',tmove:'bus'}},
+  {id:'p7',no:7,name:'胃袋全開：室蘭やきとり → 札幌はしご → 食べ歩き',tags:['船','食べ歩き'],
+   why:'北海道の代表の味を、できるだけ多く食べる。',
+   choices:{...BASE_T,yori:'tk-muroran',free1:'tabearuki',free2:'otaru',last:'jogai'}},
+  {id:'p8',no:8,name:'深夜の船で函館の朝市へ → 大沼公園',tags:['おすすめ','船','青森'],
+   why:'土曜にスタートして秋田港の船に乗れない日の本命。青森から深夜の船で函館に朝着く。',
+   choices:{...BASE_A,yori:'hk-onuma'}},
+  {id:'p9',no:9,name:'深夜の船 → 長万部かにめし → 札幌',tags:['船','青森','駅弁'],
+   why:'函館朝市で朝ごはん、長万部でかにめし。札幌には昼すぎに着く。',
+   choices:{...BASE_A,aoferry:'sk430',yori:'hk-oshamambe'}},
+  {id:'p10',no:10,name:'青森に泊まって、のっけ丼 → 昼の船 → 函館',tags:['船','青森','海鮮'],
+   why:'青森の朝の名物「のっけ丼」を食べてから船へ。札幌には夜おそく着く。',
+   choices:{...BASE_A,tsugaru:'tg1249',aoferry:'tk1015',yori:'hk-asaichi'}},
+  {id:'p11',no:11,name:'深夜の船 → 函館 → 洞爺湖温泉',tags:['船','青森','温泉'],
+   why:'函館で朝市、洞爺湖温泉に泊まってから札幌へ。',
+   choices:{...BASE_A,yori:'hk-toya'}},
+  {id:'p12',no:12,name:'新幹線で函館泊 → 朝市 → 大沼公園',tags:['新幹線','船なし'],
+   why:'船は乗らないが、いちばん確実。函館の夜と朝を楽しめる。',
+   choices:{...BASE_A,cross:'shinkansen',yori:'hk-onuma'}},
+  {id:'p13',no:13,name:'飛行機で新千歳 → 千歳泊 → 支笏湖',tags:['飛行機','船なし'],
+   why:'船に乗れないうえに、急ぎたいとき。移動の時間がいちばん短い。',
+   choices:{go:'taxi-eki',selion:'both',cross:'fly',yori:'fl-chitose',sapporo:'zenbu',free1:'otaru',free2:'tabearuki',last:'nijo',flight:'nh712',home:'train'}},
+  {id:'p14',no:14,name:'最終便ぎりぎりまで北海道',tags:['船','攻め'],
+   why:'帰る日も小樽で寿司。最終便なので、遅れたら空港の近くに泊まる覚悟で。',
+   choices:{...BASE_T,yori:'tk-noboribetsu',last:'otaru-am',flight:'nh714'}},
+  {id:'p15',no:15,name:'深夜の船 → 函館 → 東室蘭で室蘭やきとり',tags:['船','青森','ご当地の味'],
+   why:'函館で朝市と昼ごはん、夜は室蘭やきとり。札幌には次の日の昼前に着く。',
+   choices:{...BASE_A,yori:'hk-muroran'}},
+  {id:'p16',no:16,name:'青森に泊まって朝の船 → 函館朝市 → 札幌',tags:['船','青森'],
+   why:'夜中に起きなくてよい、ゆったり型。青森の夜を楽しんで、朝の船で函館へ。',
+   choices:{...BASE_A,aoferry:'tk625',yori:'hk-asaichi'}},
+  {id:'p17',no:17,name:'深夜の青函フェリー → 札幌に早く入って旭川へ',tags:['船','青森','動物園'],
+   why:'函館は朝ごはんだけで札幌へ。あいた日を旭山動物園と旭川ラーメンに使う。',
+   choices:{...BASE_A,aoferry:'sk200',yori:'hk-direct',free1:'asahikawa',free2:'otaru'}},
+  {id:'p18',no:18,name:'新幹線で函館泊 → 洞爺湖温泉',tags:['新幹線','船なし','温泉'],
+   why:'函館の夜景と朝市、洞爺湖温泉。移動はいちばん安定。',
+   choices:{...BASE_A,cross:'shinkansen',yori:'hk-toya'}},
+  {id:'p19',no:19,name:'新幹線で函館泊 → 長万部かにめし',tags:['新幹線','船なし','駅弁'],
+   why:'函館の朝市のあと、長万部で途中下車してかにめし。',
+   choices:{...BASE_A,cross:'shinkansen',yori:'hk-oshamambe'}},
+  {id:'p20',no:20,name:'飛行機で一気に札幌 → まる1日を余市と小樽',tags:['飛行機','船なし','ウイスキー'],
+   why:'その日の夜に札幌へ。北海道にいる時間がいちばん長い。',
+   choices:{go:'taxi-eki',selion:'both',cross:'fly',yori:'fl-direct',sapporo:'zenbu',free1:'yoichi',free2:'otaru',free3:'tabearuki',last:'nijo',flight:'nh712',home:'train'}},
+];
+
+/* ── しくみ（データは data.js） ── */
+const WD = ['日','月','火','水','木','金','土'];
+function addDays(d,n){ const x=new Date(d.getTime()); x.setDate(x.getDate()+n); return x; }
+function ymd(d){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+function md(d){ return `${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})`; }
+function parseYmd(s){ const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); if(!m) return null; const d=new Date(+m[1],+m[2]-1,+m[3]); return isNaN(d)?null:d; }
+function val(x,ctx,ch){ return typeof x==='function' ? x(ctx,ch) : x; }
+
+function makeCtx(dateStr){
+  const d0 = parseYmd(dateStr);
+  if(!d0) return null;
+  let ret = 1; while(addDays(d0,ret).getDay()!==2) ret++;   // つぎの火曜
+  const date = k => addDays(d0,k);
+  let ferry = null;
+  for(let k=1;k<ret;k++){ if(ferryRuns(date(k))){ ferry=k; break; } }
+  return { d0, ret, date, ferry, label:k=>md(date(k)) };
+}
+
+/* 前のステップの選び方しだいで、出る・出ないが決まる。順番にたしかめる */
+function stepVisible(st,ctx,ch){ return !st.show || !!st.show(ctx,ch); }
+function optAvail(opt,ctx,ch){ if(!opt.avail) return true; const r=opt.avail(ctx,ch); return r===undefined?true:r; }
+function cleanChoices(raw,ctx){
+  const out={};
+  if(!ctx || !raw || typeof raw!=='object' || Array.isArray(raw)) return out;
+  for(const st of STEPS){
+    if(!stepVisible(st,ctx,out)) continue;
+    const opt = st.choices.find(c=>c.id===raw[st.id]);
+    if(opt && optAvail(opt,ctx,out)===true) out[st.id]=opt.id;
   }
-} catch(e){}
-
-let pendingRoute = null, pendingTimer = 0;
-
-// 札幌から先(合流後)と、選ばなかった道の記録
-function clearAfterRouteChange(){
-  STAGES.forEach(st=>{ if(st.id!=='route-choice') delete choices[st.id]; });
+  return out;
 }
-
-function save(){ try{localStorage.setItem('puratto-akita-hokkaido-v1', JSON.stringify(choices))}catch(e){} }
-
-// 道を選ぶ前は、分かれ道のステージは出さない
-function visibleStages(){
-  const r = choices['route-choice'];
-  return STAGES.filter(st => !st.when || st.when === r);
+function visibleSteps(ctx,ch){
+  const list=[];
+  for(const st of STEPS){ if(stepVisible(st,ctx,ch)) list.push(st); }
+  return list;
 }
+function firstOpen(list,ch){ const i=list.findIndex(s=>!ch[s.id]); return i<0?list.length:i; }
 
-function activeIdx(list){
-  for(let i=0;i<list.length;i++) if(!choices[list[i].id]) return i;
-  return list.length;
+/* 日程（時刻つき）を集める */
+function buildPlan(ctx,ch){
+  const rows=[];
+  for(const st of visibleSteps(ctx,ch)){
+    const opt=st.choices.find(c=>c.id===ch[st.id]);
+    if(!opt || !opt.plan) continue;
+    for(const [d,t,txt] of opt.plan(ctx,ch)) rows.push({d,t,txt});
+  }
+  const tm=t=>{ if(!t) return 9999; const [h,m]=t.split(':').map(Number); return h*60+m; };
+  rows.sort((a,b)=> a.d-b.d || tm(a.t)-tm(b.t));
+  return rows;
 }
-
-function selClass(color){
-  if(color==='forest') return 'sel-forest';
-  if(color==='amber')  return 'sel-amber';
-  return 'sel-sea';
-}
-
-// ── Render ──
-function render(){
-  const list = visibleStages();
-  const ai = activeIdx(list);
-  renderStages(list, ai);
-  renderProg(list, ai);
-  renderSummary(list);
-}
-
-function renderStages(list, ai){
-  const c = document.getElementById('stages');
-  c.innerHTML = '';
-  let prevDay = null;
-
-  list.forEach((st,i)=>{
-    const done   = !!choices[st.id];
-    const cur    = i===ai;
-    const locked = i>ai;
-    const first  = i===0;
-    const last   = i===list.length-1;
-
-    if(st.day !== prevDay){
-      const badge = document.createElement('div');
-      badge.className = 'day-badge';
-      badge.innerHTML = `<div class="db-pill">${st.day}</div><div class="db-line"></div>`;
-      c.appendChild(badge);
-      prevDay = st.day;
+function planHTML(ctx,rows){
+  if(!rows.length) return '<div class="tl-empty">まだ何も選んでいません</div>';
+  let html='', cur=null;
+  rows.forEach(r=>{
+    if(r.d!==cur){
+      if(cur!==null) html+='</div>';
+      cur=r.d;
+      const tag = r.d===ctx.ret ? '帰る日' : (r.d===0 ? 'スタートの日' : '');
+      html+=`<div class="tl-day"><div class="tl-dh">${ctx.label(r.d)}${tag?` <span>${tag}</span>`:''}</div>`;
     }
+    html+=`<div class="tl-row"><span class="tl-t">${r.t||''}</span><span class="tl-x">${r.txt}</span></div>`;
+  });
+  html+='</div>';
+  html+=`<div class="tl-row goal"><span class="tl-t">7:00</span><span class="tl-x">${ctx.label(ctx.ret+1)} ゴール！</span></div>`;
+  return html;
+}
 
-    const sel = done ? st.choices.find(ch=>ch.id===choices[st.id]) : null;
+/* ── 状態 ── */
+const KEY='puratto-akita-hokkaido-v2';
+let state={date:'',choices:{}};
+try{
+  const raw=JSON.parse(localStorage.getItem(KEY)||'null');
+  if(raw && typeof raw==='object'){
+    if(typeof raw.date==='string' && parseYmd(raw.date)) state.date=raw.date;
+    if(raw.choices && typeof raw.choices==='object' && !Array.isArray(raw.choices)) state.choices=raw.choices;
+  }
+}catch(e){}
+if(!state.date){ // はじめは「つぎの金曜」
+  const t=new Date(); let k=1; while(addDays(t,k).getDay()!==5) k++; state.date=ymd(addDays(t,k));
+}
+let tab='plan';
+function save(){ try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){} }
 
-    const el = document.createElement('div');
-    el.className = `stage${locked?' locked':''}${cur?' cur':''}`;
-    el.id = 'st-'+st.id;
+/* ── 条件の欄 ── */
+function renderCond(ctx){
+  const box=document.getElementById('cond-info');
+  if(!ctx){ box.innerHTML='<b>日付を入れてください</b>'; return; }
+  let chips='';
+  for(let k=0;k<=ctx.ret;k++){
+    const runs = k>0 && k<ctx.ret && ferryRuns(ctx.date(k));
+    const sub = k===0 ? 'スタート' : k===ctx.ret ? '帰る日' : (runs?'⛴ 船あり':'船なし');
+    chips+=`<span class="fchip${runs?' on':''}">${ctx.label(k)}<br>${sub}</span>`;
+  }
+  const ferryTxt = ctx.ferry
+    ? `秋田港の船にいちばん早く乗れるのは <b>${ctx.label(ctx.ferry)} 6:15</b>（前の晩は港の近くに泊まる）`
+    : `<b>この日程では、秋田港の船に乗れません</b>（青森まわり・新幹線・飛行機の道を使う）`;
+  box.innerHTML=`
+    <div>スタート：<b>${ctx.label(0)} 10:00ごろ</b> ／ 帰る日：<b>${ctx.label(ctx.ret)}</b> ／ ゴール：${ctx.label(ctx.ret+1)} 7:00</div>
+    <div class="fchips">${chips}</div>
+    <div>${ferryTxt}</div>`;
+}
 
-    const tc = document.createElement('div');
-    tc.className = 'tc';
-    const tl1 = document.createElement('div');
-    tl1.className = `tl${i<=ai?' done':''}`;
-    if(first) tl1.style.visibility='hidden';
-    const td = document.createElement('div');
-    td.className = `td${done?' done':''}${cur?' cur':''}`;
-    if(done) td.textContent='✓';
-    else if(cur) td.textContent='▶';
-    const tl2 = document.createElement('div');
-    tl2.className = `tl${done?' done':''}`;
-    if(last) tl2.style.visibility='hidden';
-    tc.append(tl1,td,tl2);
-
-    const sc = document.createElement('div');
-    sc.className='sc';
-    const tag = st.when==='ferry-direct' ? '<span class="branch-tag sea">A：苫小牧の道</span>'
-              : st.when==='via-aomori'   ? '<span class="branch-tag">B：青森・函館の道</span>' : '';
-    sc.innerHTML=`
-      ${tag}
-      <div class="sh">
-        <span class="si">${st.icon}</span>
-        <div>
-          <div class="st">${st.title}</div>
-          <div class="sw">⏱ ${st.time}</div>
-        </div>
+/* ── 日程案 ── */
+function patternResult(p,ctx){
+  const ch=cleanChoices(p.choices,ctx);
+  for(const st of STEPS){
+    if(!(st.id in p.choices) || !stepVisible(st,ctx,ch)) continue;
+    if(ch[st.id]===p.choices[st.id]) continue;
+    const opt=st.choices.find(c=>c.id===p.choices[st.id]);
+    const r=opt?optAvail(opt,ctx,ch):'データのまちがい';
+    return {ok:false,why:`「${st.short}」で ${r===true?'使えない組み合わせ':r}`,ch};
+  }
+  return {ok:true,ch};
+}
+const openPlans=new Set();
+function renderPatterns(ctx){
+  const box=document.getElementById('patterns');
+  box.innerHTML='';
+  if(!ctx) return;
+  const results=PATTERNS.map(p=>({p,r:patternResult(p,ctx)}));
+  results.sort((a,b)=>(b.r.ok-a.r.ok));
+  const okN=results.filter(x=>x.r.ok).length;
+  document.getElementById('pat-count').textContent=`${PATTERNS.length}案のうち、この日付で使えるのは ${okN}案`;
+  results.forEach(({p,r})=>{
+    const el=document.createElement('div');
+    el.className='pcard'+(r.ok?'':' ng');
+    const tags=(p.tags||[]).map(t=>`<span class="ptag${t==='おすすめ'?' rec':''}">${t}</span>`).join('');
+    el.innerHTML=`
+      <div class="ph"><span class="pno">${p.no}</span><span class="pn">${p.name}</span></div>
+      <div class="ptags">${tags}</div>
+      <div class="pw">${p.why}</div>
+      ${r.ok?'':`<div class="png">✕ この日付ではむり：${r.why}</div>`}
+      <div class="pbtns">
+        <button type="button" class="pb see">${openPlans.has(p.id)?'▲ とじる':'▼ 時刻つきの日程を見る'}</button>
+        ${r.ok?'<button type="button" class="pb go">この案ではじめる →</button>':''}
       </div>
-      <div class="sd">${st.desc}</div>`;
-
-    const lockMsg = document.createElement('div');
-    lockMsg.className = 'lock-msg';
-    lockMsg.textContent = '🔒 上のステップを選ぶと、ここが開きます';
-    sc.appendChild(lockMsg);
-
-    if(done && sel){
-      const dt = document.createElement('div');
-      dt.className='done-tag';
-      dt.textContent=`✓ えらんだ：${sel.icon} ${sel.label}（ほかを押すと選び直し）`;
-      sc.appendChild(dt);
-    }
-
-    if(st.id==='route-choice' && pendingRoute){
-      const w = document.createElement('div');
-      w.className='route-warn';
-      w.textContent='⚠️ 道を変えると、このあと選んだものが消えます。変えるなら、もう一度押してください。';
-      sc.appendChild(w);
-    }
-
-    const ch = document.createElement('div');
-    ch.className='choices';
-    st.choices.forEach(opt=>{
-      const isSel = choices[st.id]===opt.id;
-      const btn = document.createElement('button');
-      btn.type='button';
-      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
-      btn.className=`cbtn${isSel?' '+selClass(opt.color):''}`;
-      btn.innerHTML=`
-        <span class="cem">${opt.icon}</span>
-        <div>
-          <div class="cl">${opt.label}</div>
-          <div class="cd">${opt.desc}</div>
-          ${opt.note?`<div class="cn">📌 ${opt.note}</div>`:''}
-        </div>`;
-      if(!locked){
-        btn.addEventListener('click',()=>{
-          const wasDone = !!choices[st.id];
-          const routeChanged = st.id==='route-choice' && wasDone && choices[st.id]!==opt.id;
-          const hasLater = Object.keys(choices).length > 1;
-          if(routeChanged && hasLater && pendingRoute!==opt.id){
-            pendingRoute = opt.id;
-            clearTimeout(pendingTimer);
-            pendingTimer = setTimeout(()=>{ pendingRoute=null; render(); }, 5000);
-            render();
-            return;
-          }
-          pendingRoute = null;
-          clearTimeout(pendingTimer);
-          if(routeChanged) clearAfterRouteChange();
-          choices[st.id]=opt.id;
-          save();
-          render();
-          if(wasDone && !routeChanged) return;
-          const list2 = visibleStages();
-          const ni = activeIdx(list2);
-          setTimeout(()=>{
-            const target = ni<list2.length
-              ? document.getElementById('st-'+list2[ni].id)
-              : document.getElementById('sum-card');
-            if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
-          },80);
-        });
-      }
-      ch.appendChild(btn);
+      <div class="ptl" ${openPlans.has(p.id)?'':'hidden'}></div>`;
+    const tl=el.querySelector('.ptl');
+    if(openPlans.has(p.id)) tl.innerHTML=planHTML(ctx,buildPlan(ctx,r.ch))+(r.ok?'':'<div class="tl-empty">（使えない所から先は出ていません）</div>');
+    el.querySelector('.see').addEventListener('click',()=>{
+      if(openPlans.has(p.id)) openPlans.delete(p.id); else openPlans.add(p.id);
+      renderPatterns(ctx);
     });
+    const go=el.querySelector('.go');
+    if(go) go.addEventListener('click',()=>{
+      state.choices={...r.ch}; save(); setTab('amida');
+      window.scrollTo({top:document.getElementById('tabs').offsetTop-8,behavior:'smooth'});
+    });
+    box.appendChild(el);
+  });
+}
 
-    sc.appendChild(ch);
-    el.append(tc,sc);
+/* ── その場で選ぶ（あみだ） ── */
+function selClass(color){ return color==='forest'?'sel-forest':color==='amber'?'sel-amber':'sel-sea'; }
+function renderStages(ctx,ch){
+  const c=document.getElementById('stages');
+  c.innerHTML='';
+  const list=visibleSteps(ctx,ch);
+  const ai=firstOpen(list,ch);
+  let lastDay=null;
+  list.forEach((st,i)=>{
+    const dk = st.day(ctx,ch);
+    if(dk!==lastDay){
+      lastDay=dk;
+      const b=document.createElement('div');
+      b.className='day-badge';
+      b.innerHTML=`<span class="db-pill">${ctx.label(dk)}${dk===ctx.ret?' 帰る日':''}</span><span class="db-line"></span>`;
+      c.appendChild(b);
+    }
+    const done=!!ch[st.id], cur=i===ai, locked=i>ai;
+    const el=document.createElement('div');
+    el.className=`stage${cur?' cur':''}${locked?' locked':''}`;
+    el.id='st-'+st.id;
+    el.innerHTML=`
+      <div class="tc"><div class="td${done?' done':''}${cur?' cur':''}">${done?'✓':i+1}</div><div class="tl${done?' done':''}"></div></div>
+      <div class="sc">
+        <div class="sh"><span class="si" aria-hidden="true">${st.icon}</span><div>
+          <h2 class="st">${val(st.title,ctx,ch)}</h2>
+          <div class="sw">${val(st.time,ctx,ch)||''}</div></div></div>
+        ${st.desc?`<div class="sd">${val(st.desc,ctx,ch)}</div>`:''}
+        ${done&&!locked?'<div class="done-tag">✓ 選んだ（ほかを押すと選び直し。あとの選び方は合うものだけ残ります）</div>':''}
+        <div class="lock-msg">🔒 上のステップを選ぶと、ここが開きます</div>
+        <div class="choices"></div>
+      </div>`;
+    const box=el.querySelector('.choices');
+    st.choices.forEach(opt=>{
+      if(opt.side && opt.side!==side(ch)) return;
+      const av=optAvail(opt,ctx,ch);
+      const sel=ch[st.id]===opt.id;
+      const b=document.createElement('button');
+      b.type='button';
+      b.className='cbtn'+(sel?' '+selClass(opt.color):'')+(av===true?'':' off');
+      b.setAttribute('aria-pressed',sel?'true':'false');
+      if(av!==true) b.disabled=true;
+      const note=val(opt.note,ctx,ch);
+      b.innerHTML=`
+        <span class="cem" aria-hidden="true">${opt.icon}</span>
+        <span><span class="cl">${val(opt.label,ctx,ch)}${opt.rec?' <span class="rec">おすすめ</span>':''}</span>
+        ${opt.desc?`<span class="cd">${val(opt.desc,ctx,ch)}</span>`:''}
+        ${av!==true?`<span class="cno">✕ ${av}</span>`:(note?`<span class="cn">${note}</span>`:'')}</span>`;
+      b.addEventListener('click',()=>{
+        const was=ch[st.id];
+        state.choices={...ch,[st.id]:opt.id};
+        state.choices=cleanChoices(state.choices,ctx);
+        save(); render();
+        if(was) return;
+        const nl=visibleSteps(ctx,state.choices); const ni=firstOpen(nl,state.choices);
+        if(ni<nl.length){ const t=document.getElementById('st-'+nl[ni].id); if(t) setTimeout(()=>t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),60); }
+      });
+      box.appendChild(b);
+    });
     c.appendChild(el);
   });
-}
-
-function renderProg(list, ai){
+  // 進みぐあい
   const p=document.getElementById('prog');
-  p.innerHTML='';
-  list.forEach((s,i)=>{
-    if(i>0){
-      const l=document.createElement('div');
-      l.className=`prog-line${i<=ai?' done':''}`;
-      p.appendChild(l);
-    }
-    const d=document.createElement('div');
-    d.className=`prog-dot${i<ai?' done':''}${i===ai?' cur':''}`;
-    p.appendChild(d);
-  });
-  const h=document.getElementById('hint');
-  if(h) h.textContent = ai<list.length ? `いまここ：${list[ai].short}` : '旅のルート完成！🎉';
-}
-
-function renderSummary(list){
+  p.textContent = ai<list.length ? `いま ${ai+1} / ${list.length} ステップ目：${list[ai].short}` : `全 ${list.length} ステップ、選び終わり 🎉`;
+  document.getElementById('hint').textContent = ai<list.length ? `いまここ：${list[ai].short}` : '旅の道ができた！';
+  // まとめ
   const card=document.getElementById('sum-card');
-  const rows=document.getElementById('sum-rows');
-  const picked = list.filter(st=>choices[st.id]);
-  if(picked.length===0){card.hidden=true;return;}
-  card.hidden=false;
-  rows.innerHTML='';
-  picked.forEach(st=>{
-    const opt=st.choices.find(c=>c.id===choices[st.id]);
-    if(!opt) return;
-    const row=document.createElement('div');
-    row.className='sum-row';
-    row.innerHTML=`
-      <span class="r-icon">${st.icon}</span>
-      <span class="r-lbl">${st.day}｜${st.short}</span>
-      <span class="r-val">${opt.icon} ${opt.label}</span>`;
-    rows.appendChild(row);
-  });
+  card.hidden = Object.keys(ch).length===0;
+  document.getElementById('sum-tl').innerHTML=planHTML(ctx,buildPlan(ctx,ch));
 }
 
-// ── Reset (double-tap) ──
+function setTab(t){ tab=t; render(); }
+function render(){
+  const ctx=makeCtx(state.date);
+  state.choices=cleanChoices(state.choices,ctx);
+  renderCond(ctx);
+  document.querySelectorAll('.tabb').forEach(b=>{ const on=b.dataset.tab===tab; b.classList.toggle('on',on); b.setAttribute('aria-selected',on?'true':'false'); });
+  document.getElementById('pane-plan').hidden = tab!=='plan';
+  document.getElementById('pane-amida').hidden = tab!=='amida';
+  if(!ctx) return;
+  if(tab==='plan') renderPatterns(ctx); else renderStages(ctx,state.choices);
+}
+
+/* リセット（2回押し） */
 let resetPending=false, resetTimer=0;
 function tryReset(){
   const btn=document.getElementById('reset-btn');
   if(!resetPending){
-    resetPending=true;
-    btn.classList.add('confirm');
-    btn.textContent='⚠️ もう一度押すとリセット';
-    resetTimer=setTimeout(()=>{
-      resetPending=false;
-      btn.classList.remove('confirm');
-      btn.textContent='↺ 最初からやり直す';
-    },3000);
+    resetPending=true; btn.classList.add('confirm'); btn.textContent='⚠️ もう一度押すとリセット';
+    resetTimer=setTimeout(()=>{resetPending=false;btn.classList.remove('confirm');btn.textContent='↺ 選んだものを全部消す';},3000);
     return;
   }
   clearTimeout(resetTimer);
-  choices={};save();render();
-  window.scrollTo({top:0,behavior:'smooth'});
-  resetPending=false;
-  btn.classList.remove('confirm');
-  btn.textContent='↺ 最初からやり直す';
+  state.choices={}; save(); render();
+  resetPending=false; btn.classList.remove('confirm'); btn.textContent='↺ 選んだものを全部消す';
+  window.scrollTo({top:document.getElementById('tabs').offsetTop-8,behavior:'smooth'});
 }
 
-// ── Clock ──
-function tick(){
-  const el=document.getElementById('clock');
-  if(!el) return;
-  const n=new Date();
-  el.textContent=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`;
+function tick(){ const el=document.getElementById('clock'); if(!el) return; const n=new Date(); el.textContent=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`; }
+
+function boot(){
+  const inp=document.getElementById('d0');
+  inp.value=state.date;
+  inp.addEventListener('change',()=>{ if(parseYmd(inp.value)){ state.date=inp.value; save(); render(); } });
+  document.querySelectorAll('.tabb').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
+  document.getElementById('reset-btn').addEventListener('click',tryReset);
+  tick(); setInterval(tick,15000);
+  if(Object.keys(state.choices).length) tab='amida';
+  render();
 }
-tick();
-setInterval(tick,15000);
+boot();
 
-document.getElementById('reset-btn').addEventListener('click', tryReset);
-
-render();
-
-// 途中まで選んでいたら、開いたときに「いまここ」へ
-(function(){
-  const list = visibleStages();
-  const ai = activeIdx(list);
-  if(ai>0 && ai<list.length){
-    const t = document.getElementById('st-'+list[ai].id);
-    if(t) setTimeout(()=>t.scrollIntoView({block:'start'}),50);
-  }
-})();
 </script>
 </body></html>
