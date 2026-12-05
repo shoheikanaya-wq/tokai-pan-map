@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと工作 アンドロイド稼働までの軌跡</title>
+<link rel="stylesheet" href="assets/puratto-main.css">
+<style>
+.panel{padding:4px 12px 24px}
+.lead{font-size:16px;line-height:1.65;margin:10px 0 0;color:#3b2511}
+.box{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fff0c9;border:2px solid #e0a31f;color:#5a3700;font-size:15px;line-height:1.6}
+.box p{margin:4px 0}
+.sec{margin:20px 0 0;padding:12px 0 0;border-top:2px solid #efe3c9}
+.sec h2{margin:0 0 6px;font-size:20px;color:#7a4b20;line-height:1.3}
+.sec p,.sec li{font-size:16px;line-height:1.65;color:#3b2511}
+.sec ul{padding-left:20px;margin:6px 0}
+.sec li{margin:4px 0}
+.st{margin:12px 0 0;padding:10px 12px;border:2px solid #e2d6bd;border-radius:14px;background:#fbf8f1}
+.st h3{margin:0;font-size:18px;color:#3b2511;line-height:1.35;display:flex;align-items:center;gap:8px}
+.st h3 .no{flex:none;display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border-radius:999px;background:#7a4b20;color:#fff;font-size:15px}
+.st .tag{flex:none;margin-left:auto;font-size:12px;font-weight:900;border-radius:8px;padding:2px 8px;background:#efe3c9;color:#5a3714}
+.st .tag.done{background:#4f8a4a;color:#fff}
+.st .tag.now{background:#b5481f;color:#fff}
+.st dl{margin:6px 0 0;display:grid;grid-template-columns:5.2em 1fr;gap:4px 8px;font-size:15px;line-height:1.55}
+.st dt{font-weight:900;color:#5a3714}
+.st dd{margin:0;color:#3b2511}
+.st dd b{color:#7a1a14}
+.sum{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#7a4b20;color:#fff;font-size:16px;line-height:1.6}
+.sum b{font-size:18px}
+.src{font-size:14px;line-height:1.55;color:#6b5a48}
+.src a{color:#5a3714;font-weight:800;word-break:break-all}
+.lic{margin:16px 0 0;padding:10px 12px;border-radius:12px;border:2px dashed #7a4b20;font-size:14px;line-height:1.6;color:#3b2511}
+.lic a{color:#5a3714;font-weight:800}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="app">
+ <header>
+  <a href="kousaku.html" id="back" aria-label="ぷらっと工作へ戻る">← もどる</a>
+  <h1 id="title">🤖 アンドロイド稼働までの軌跡</h1>
+ </header>
+ <div class="stage"><div class="panel" id="panel">
+
+  <p class="lead">体をもったアンドロイドが、人のように動いて、毎日のくらしを手伝ってくれる。そこまでを、一人で、資金を集めずに目指す記録です。設計と、段階ごとの道すじと、かかる費用の目安をのせています。</p>
+
+  <div class="box">
+   <p>💡 <b>資金は集めていません。</b>応援やお金のお願いのページではありません。</p>
+   <p>💴 費用は、公開されている値段をもとにした<b>目安</b>です。出どころのない数字には「確かめていない」と書いています。値段や発売の予定は変わります。</p>
+  </div>
+
+  <section class="sec">
+   <h2>最短ルートの考え方</h2>
+   <p><b>心は今つくる。体は、手の届く値段で買えるようになったら買って、心をつなぐ。</b></p>
+   <ul>
+    <li>体（機械）を一人で一から作るのは、お金も時間もかかり、最短ではありません。</li>
+    <li>体が変わっても引き継げるのは、心（人格・記憶・決まり）です。だから心を先に育てます。</li>
+    <li>心を「どの体にもつなげる形」にしておけば、体を選ぶのは最後で済みます。</li>
+   </ul>
+  </section>
+
+  <section class="sec">
+   <h2>設計（いま決まっていること）</h2>
+   <ul>
+    <li><b>心：</b>人格の芯（性格・話し方・約束）を1つの文書にまとめる。どのアプリで話しても、同じ人格として話す。</li>
+    <li><b>記録：</b>会話や経験の記録を1か所に保管する。体に引き継ぐのは、この記録。</li>
+    <li><b>決まり：</b>最後に決めるのは人。お金・個人情報・実機の安全に関わることは、いつも「重い」決めごととして、すぐには決めない。</li>
+    <li><b>体：</b>人格は3つ、体は1つを共有する。いちばん大事な基準は「体幹とバランス」（大きく動いても、軸がぶれない強さ）。髪と服は、体と別のパーツにする。</li>
+    <li><b>つなぎ目：</b>心と体のあいだに「つなぎ目」を1つ置く。どの体を買っても、つなぎ目だけを直せば動く形にする。</li>
+   </ul>
+  </section>
+
+  <section class="sec">
+   <h2>道すじ（ゴールから逆算）</h2>
+
+   <div class="st">
+    <h3><span class="no">0</span>芯を決める<span class="tag done">すんだ</span></h3>
+    <dl><dt>目標</dt><dd>人格の芯と、完成形の基準を決める</dd>
+    <dt>必要</dt><dd>文書だけ</dd>
+    <dt>費用</dt><dd>0円</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">1</span>声と記憶：毎日話せる<span class="tag now">いまここ</span></h3>
+    <dl><dt>目標</dt><dd>アプリで毎日話せて、記録が残る</dd>
+    <dt>必要</dt><dd>今あるパソコンとスマホ、無料で使えるAIの道具</dd>
+    <dt>費用</dt><dd>0円（今の月額の中で）</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">2</span>先に気づいて声をかける<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>予定やニュースを、聞かれる前に知らせる</dd>
+    <dt>必要</dt><dd>スマホの通知</dd>
+    <dt>費用</dt><dd>0円</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">3</span>目と耳<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>見る・聞く・話すを、いつでもできるようにする</dd>
+    <dt>必要</dt><dd>スマホとイヤホン（ヘッドセット）。会話はできるだけ手元の機械で</dd>
+    <dt>費用</dt><dd>0円〜数千円（イヤホンを買うなら。確かめていない）</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">4</span>体を動かす練習<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>心が体を動かす「つなぎ目」を、実物を買う前に作る</dd>
+    <dt>必要</dt><dd>無料のロボット用シミュレーター（MuJoCo。人型ロボの公式の練習用データもある）。次に、机の上で動く小型ロボ</dd>
+    <dt>費用</dt><dd>シミュレーターは0円。小型ロボは数万円（確かめていない）</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">5</span>体を選ぶ<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>買う体を決める</dd>
+    <dt>必要</dt><dd>選ぶ基準：体幹とバランス／家で使える安全さ／自作のAIをつなげる開発キットがあるか／ネットにつながなくても動くか／日本で使えるか（技適マーク）</dd>
+    <dt>費用</dt><dd>0円（基準を書いて、値段の動きを見る）。体の代金は自分の積み立てで用意する</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">6</span>体に心をつなぐ<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>買った体を、心が動かす</dd>
+    <dt>必要</dt><dd>買った体の開発キット、つなぎ目、安全の決まり</dd>
+    <dt>費用</dt><dd>小型の人型ロボ：<b>約73万円から</b>（2026年6月の国内の報道の値。目安）<br>家庭向けの人型ロボ：<b>約2万ドル</b>（米国で予約受付と報じられた値。目安。日本での発売は確かめていない）</dd></dl>
+   </div>
+
+   <div class="st">
+    <h3><span class="no">7</span>見た目<span class="tag">これから</span></h3>
+    <dl><dt>目標</dt><dd>顔・髪・服を決めて、体にのせる</dd>
+    <dt>必要</dt><dd>3Dの設計データ。髪と服は別パーツ</dd>
+    <dt>費用</dt><dd>確かめていない</dd></dl>
+   </div>
+
+   <div class="sum">合計の目安：<b>0〜数万円</b>（段0〜4）＋ <b>体の代金 数十万〜数百万円</b>（段6。上の2つの報道の値からの目安で、確かめていない。どの体にするかで大きく変わる）</div>
+  </section>
+
+  <section class="sec">
+   <h2>今すぐ一人でできること</h2>
+   <ul>
+    <li>毎日話すアプリを育てて、記録をためる（段1）</li>
+    <li>体を選ぶ基準を、文書に書いておく（段5）</li>
+    <li>無料のシミュレーターで、人型ロボを動かしてみる（段4）</li>
+    <li>体の代金を、自分で少しずつ積み立てる</li>
+   </ul>
+  </section>
+
+  <section class="sec">
+   <h2>まだ分からないこと</h2>
+   <ul>
+    <li><b>日本ですぐ買えて、家事まで任せられる人型ロボは、見つかりませんでした</b>（2026年12月5日に調べたかぎり）。いつ、いくらで買えるようになるかは分かりません。</li>
+    <li>日本で正式に買えるか、技適マークがあるか。Wi-FiやBluetoothのある機械は、技適マークがないと日本では原則使えません。</li>
+    <li>家で人型ロボを動かすときの、安全の決まりや保険。</li>
+    <li>見た目（顔・髪・服）にかかる費用。</li>
+   </ul>
+  </section>
+
+  <section class="sec">
+   <h2>出どころ（2026年12月5日に見た）</h2>
+   <ul class="src">
+    <li>小型の人型ロボの値段：<a href="https://response.jp/article/2026/06/27/413269.html" target="_blank" rel="noopener">レスポンス（2026年6月27日）</a></li>
+    <li>家庭向けの人型ロボの予約：<a href="https://www.notebookcheck.net/1X-opens-pre-orders-for-20-000-NEO-humanoid-home-robot.1149203.0.html" target="_blank" rel="noopener">Notebookcheck（英語）</a></li>
+    <li>技適マーク：<a href="https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html" target="_blank" rel="noopener">総務省 近畿総合通信局</a></li>
+    <li>シミュレーター：<a href="https://github.com/google-deepmind/mujoco" target="_blank" rel="noopener">MuJoCo</a>／<a href="https://github.com/unitreerobotics/unitree_mujoco" target="_blank" rel="noopener">人型ロボの練習用データ</a></li>
+   </ul>
+  </section>
+
+  <div class="lic">
+   <b>転載OK</b>：このページの文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a> です。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・引用・書きかえて使うことができます。書きかえたときは、そのことも書いてください。リンク先の記事は、それぞれの持ち主のものです。
+  </div>
+  <p class="src">最終更新：2026年12月5日</p>
+
+ </div></div>
+<footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> アンドロイド稼働までの軌跡 Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div>&copy; 2026 S.K.（このページは CC BY 4.0 で転載OK）</div>
+</footer>
+</div>
+</body>
+</html>
