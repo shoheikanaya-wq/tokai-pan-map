@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと工作 A3設計図（しくみ編）</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#f3efe6;color:#2b2118;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
+.bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;padding:8px 12px;background:#7a4b20;color:#fff}
+.bar a,.bar button{color:#fff;text-decoration:none;font-weight:900;font-size:15px;padding:6px 10px;border:2px solid #fff;border-radius:12px;background:transparent;font-family:inherit}
+.bar h1{margin:0;flex:1;font-size:clamp(16px,4.6vw,20px);line-height:1.2}
+.note{max-width:760px;margin:8px auto 0;padding:0 12px;font-size:14px;line-height:1.55;color:#5a3714}
+.sheet{max-width:760px;margin:8px auto 24px;padding:12px;background:#fff;border:2px solid #e2d6bd;border-radius:12px;display:grid;grid-template-columns:1fr;gap:10px}
+.ttl{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-bottom:4px solid #7a4b20;padding-bottom:6px}
+.ttl h2{margin:0;font-size:24px;color:#7a4b20}
+.ttl span{font-size:13px;color:#6b5a48}
+.blk{border:2px solid #cdb995;border-radius:10px;padding:8px 10px;break-inside:avoid}
+.blk h3{margin:0 0 6px;font-size:16px;color:#fff;background:#7a4b20;border-radius:6px;padding:3px 8px;display:inline-block}
+.blk p,.blk li,.blk td,.blk th{font-size:13px;line-height:1.5}
+.blk ul{margin:4px 0;padding-left:18px}
+.blk li{margin:2px 0}
+.wide{grid-column:1/-1}
+svg{display:block;width:100%;height:auto}
+.fig{overflow-x:auto}
+.fig svg{min-width:600px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #d9caa9;padding:3px 6px;text-align:left;vertical-align:top}
+th{background:#f6eedc;color:#5a3714}
+td.n{white-space:nowrap}
+.cb li{list-style:none;margin-left:-18px}
+.cb li::before{content:"□ ";font-weight:900;color:#7a4b20}
+.memo{min-height:120px;background:repeating-linear-gradient(#fff 0 23px,#e8dcc2 23px 24px)}
+.foot{grid-column:1/-1;font-size:11px;line-height:1.5;color:#6b5a48;border-top:2px solid #efe3c9;padding-top:6px}
+.foot a{color:#5a3714}
+@media (min-width:700px){.sheet{grid-template-columns:1fr 1fr}}
+@page{size:A3 portrait;margin:8mm}
+@media print{
+ .bar,.note{display:none}
+ html,body{background:#fff}
+ .sheet{width:auto;max-width:none;margin:0;padding:0;border:0;border-radius:0;grid-template-columns:1fr 1fr 1fr;gap:3mm}
+ .ttl h2{font-size:22pt}.ttl span{font-size:9pt}
+ .blk{padding:2mm 3mm}.blk h3{font-size:11pt}
+ .blk p,.blk li,.blk td,.blk th{font-size:9.6pt;line-height:1.45}
+ .s2{grid-column:span 2}
+ .memo{min-height:55mm}
+ .foot{font-size:7.5pt}
+ .fig{overflow:visible}.fig svg{min-width:0}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="bar">
+ <a href="kousaku-kiseki.html" aria-label="アンドロイド稼働までの軌跡へ戻る">← もどる</a>
+ <h1>🗺 A3設計図（しくみ編）</h1>
+ <button type="button" id="print">🖨 印刷</button>
+</div>
+<p class="note">A3（たて）で印刷する用の設計図です。印刷の画面で「用紙サイズ：A3」「倍率：100%（または用紙に合わせる）」「背景のグラフィック：オン」にしてください。スマホでは、読みやすい形で表示しています。</p>
+
+<main class="sheet">
+ <div class="ttl">
+  <h2>アンドロイド稼働までの設計図（しくみ編）</h2>
+  <span>ぷらっと工作 ・ 版 1.0 ・ 2026年12月5日 ・ 一人で、資金を集めずに目指す記録 ・ 値段はすべて目安</span>
+ </div>
+
+ <section class="blk s2 wide">
+  <h3>① 全体のしくみ</h3>
+  <div class="fig"><svg viewBox="0 0 640 230" role="img" aria-label="心・つなぎ目・体のしくみ図">
+   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#7a4b20"/></marker></defs>
+   <rect x="8" y="10" width="190" height="210" rx="12" fill="#fff6e0" stroke="#7a4b20" stroke-width="2"/>
+   <text x="103" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#7a4b20">心（ソフト）</text>
+   <g font-size="13" fill="#2b2118">
+    <rect x="22" y="46" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="68" text-anchor="middle">人格の芯（性格・約束）</text>
+    <rect x="22" y="88" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="110" text-anchor="middle">記憶・記録（引き継ぐ物）</text>
+    <rect x="22" y="130" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="152" text-anchor="middle">決まり（人が最後に決める）</text>
+    <rect x="22" y="172" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="194" text-anchor="middle">会話・判断（AI）</text>
+   </g>
+   <rect x="240" y="70" width="150" height="90" rx="12" fill="#7a4b20"/>
+   <text x="315" y="104" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">つなぎ目</text>
+   <text x="315" y="126" text-anchor="middle" font-size="12" fill="#fff">体が変わっても</text>
+   <text x="315" y="143" text-anchor="middle" font-size="12" fill="#fff">ここだけ直す</text>
+   <line x1="200" y1="115" x2="236" y2="115" stroke="#7a4b20" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
+   <line x1="392" y1="115" x2="428" y2="115" stroke="#7a4b20" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
+   <rect x="432" y="10" width="200" height="210" rx="12" fill="#eef4f7" stroke="#2f6b8f" stroke-width="2"/>
+   <text x="532" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#2f6b8f">体（買う）</text>
+   <g font-size="13" fill="#2b2118">
+    <text x="448" y="62">👁 センサー：カメラ・マイク・傾き</text>
+    <text x="448" y="90">🧠 頭脳：小型コンピューター</text>
+    <text x="448" y="118">🦾 動き：関節のモーター</text>
+    <text x="448" y="146">🔋 電源：バッテリー</text>
+    <text x="448" y="174">🛑 安全：非常停止・力の制限</text>
+    <text x="448" y="202">📶 通信：Wi-Fi（技適が要る）</text>
+   </g>
+  </svg></div>
+  <p>心は先に育て、体は最後に選ぶ。体を買いかえても、心と記録はそのまま引き継ぐ。</p>
+ </section>
+
+ <section class="blk">
+  <h3>② 最短ルートの考え方</h3>
+  <ul>
+   <li><b>心は今つくる。</b>今あるパソコンとスマホで、0円から。</li>
+   <li><b>体は買う。</b>一人で一から作るのは、お金と時間がかかりすぎる。</li>
+   <li><b>つなぎ目を先に作る。</b>無料のシミュレーターで練習しておけば、どの体にも早くつなげる。</li>
+   <li><b>資金は集めない。</b>体の代金は自分で積み立てる。</li>
+  </ul>
+ </section>
+
+ <section class="blk s2 wide">
+  <h3>③ 道すじ（段0〜7）</h3>
+  <div class="fig"><svg viewBox="0 0 640 120" role="img" aria-label="段0から段7までの道すじ">
+   <line x1="30" y1="40" x2="610" y2="40" stroke="#cdb995" stroke-width="6"/>
+   <line x1="30" y1="40" x2="140" y2="40" stroke="#4f8a4a" stroke-width="6"/>
+   <g font-size="12" text-anchor="middle">
+    <circle cx="30" cy="40" r="15" fill="#4f8a4a"/><text x="30" y="45" fill="#fff" font-weight="900">0</text><text x="30" y="76">芯を決める</text><text x="30" y="92" fill="#4f8a4a" font-weight="900">すんだ</text>
+    <circle cx="113" cy="40" r="15" fill="#b5481f"/><text x="113" y="45" fill="#fff" font-weight="900">1</text><text x="113" y="76">毎日話す</text><text x="113" y="92" fill="#b5481f" font-weight="900">いまここ</text>
+    <circle cx="196" cy="40" r="15" fill="#7a4b20"/><text x="196" y="45" fill="#fff" font-weight="900">2</text><text x="196" y="76">先に気づく</text>
+    <circle cx="279" cy="40" r="15" fill="#7a4b20"/><text x="279" y="45" fill="#fff" font-weight="900">3</text><text x="279" y="76">目と耳</text>
+    <circle cx="362" cy="40" r="15" fill="#7a4b20"/><text x="362" y="45" fill="#fff" font-weight="900">4</text><text x="362" y="76">動かす練習</text>
+    <circle cx="445" cy="40" r="15" fill="#7a4b20"/><text x="445" y="45" fill="#fff" font-weight="900">5</text><text x="445" y="76">体を選ぶ</text>
+    <circle cx="528" cy="40" r="15" fill="#2f6b8f"/><text x="528" y="45" fill="#fff" font-weight="900">6</text><text x="528" y="76">心をつなぐ</text><text x="528" y="92" fill="#2f6b8f" font-weight="900">稼働</text>
+    <circle cx="610" cy="40" r="15" fill="#7a4b20"/><text x="610" y="45" fill="#fff" font-weight="900">7</text><text x="610" y="76">見た目</text>
+   </g>
+   <text x="30" y="114" font-size="11" fill="#6b5a48">段0〜4：0〜数万円</text>
+   <text x="610" y="114" font-size="11" fill="#6b5a48" text-anchor="end">段6：体の代金（数十万〜数百万円の目安）</text>
+  </svg></div>
+ </section>
+
+ <section class="blk">
+  <h3>④ 費用の目安</h3>
+  <table>
+   <tr><th>段</th><th>費用</th></tr>
+   <tr><td class="n">0〜2</td><td>0円</td></tr>
+   <tr><td class="n">3</td><td>0円〜数千円（イヤホン。確かめていない）</td></tr>
+   <tr><td class="n">4</td><td>シミュレーター0円／小型ロボ数万円（確かめていない）</td></tr>
+   <tr><td class="n">6</td><td>小型の人型 約73万円から／家庭向け 約2万ドル（報道の値。目安）</td></tr>
+   <tr><td class="n">7</td><td>確かめていない</td></tr>
+  </table>
+  <p>送料・関税・修理代は入っていない。</p>
+ </section>
+
+ <section class="blk">
+  <h3>⑤ 体の部品の種類</h3>
+  <table>
+   <tr><th>部分</th><th>役目</th></tr>
+   <tr><td>センサー</td><td>見る・聞く・傾きや力を感じる</td></tr>
+   <tr><td>頭脳</td><td>体の中で動きを計算する</td></tr>
+   <tr><td>関節</td><td>モーターと減速機で動く</td></tr>
+   <tr><td>電源</td><td>バッテリー。動ける時間が決まる</td></tr>
+   <tr><td>外側</td><td>髪・服は体と別パーツ</td></tr>
+  </table>
+ </section>
+
+ <section class="blk">
+  <h3>⑥ 体を選ぶ基準</h3>
+  <ul class="cb">
+   <li>体幹とバランス（大きく動いても軸がぶれない）</li>
+   <li>家で使える安全さ（非常停止・力の制限）</li>
+   <li>自作のAIをつなげる開発キットがある</li>
+   <li>ネットにつながなくても動く</li>
+   <li>日本で使える（技適マーク）</li>
+   <li>修理と部品の手に入りやすさ</li>
+   <li>値段が積み立ての範囲</li>
+  </ul>
+ </section>
+
+ <section class="blk">
+  <h3>⑦ 安全の決まり</h3>
+  <ul>
+   <li>非常停止は、いつも手の届く所に。</li>
+   <li>初めての動きは、人のいない所で、ゆっくり試す。</li>
+   <li>人のそばでは、力と速さをおさえる。</li>
+   <li>心の更新や体への移し入れは、人が目の前で確かめてから。</li>
+   <li>お金・個人情報・実機の安全は、いつも「重い」決めごと。</li>
+  </ul>
+ </section>
+
+ <section class="blk">
+  <h3>⑧ まだ分からないこと</h3>
+  <ul>
+   <li>日本ですぐ買えて、家事まで任せられる人型ロボは、見つかっていない（2026年12月5日）。</li>
+   <li>日本での正式な発売と技適。</li>
+   <li>家で動かすときの安全の決まりと保険。</li>
+   <li>見た目にかかる費用。</li>
+  </ul>
+ </section>
+
+ <section class="blk">
+  <h3>⑨ 今すぐ一人でできること</h3>
+  <ul class="cb">
+   <li>毎日話すアプリを育て、記録をためる</li>
+   <li>⑥の基準を自分の言葉で書く</li>
+   <li>無料のシミュレーターで人型ロボを動かす</li>
+   <li>体の代金を少しずつ積み立てる</li>
+  </ul>
+ </section>
+
+ <section class="blk">
+  <h3>⑩ ことばの説明</h3>
+  <ul>
+   <li><b>シミュレーター</b>：パソコンの中で、ロボットの体を動かして試せる道具。</li>
+   <li><b>開発キット</b>：自分で作ったプログラムで、ロボットを動かすための道具。</li>
+   <li><b>技適マーク</b>：日本の電波のきまりに合っているしるし。</li>
+   <li><b>体幹</b>：体の軸。ここが強いと、たおれにくい。</li>
+   <li><b>つなぎ目</b>：心と体のあいだの、通訳のような部分。</li>
+  </ul>
+ </section>
+
+ <section class="blk wide">
+  <h3>⑪ 気づいた不備・直すこと（手書き用）</h3>
+  <div class="memo"></div>
+ </section>
+
+ <div class="foot">
+  出どころ（2026年12月5日に見た）：小型の人型ロボの値段＝レスポンス（2026年6月27日）https://response.jp/article/2026/06/27/413269.html ／ 家庭向けの予約＝Notebookcheck https://www.notebookcheck.net/1X-opens-pre-orders-for-20-000-NEO-humanoid-home-robot.1149203.0.html ／ 技適＝総務省 近畿総合通信局 ／ シミュレーター＝MuJoCo。<br>
+  転載OK：この設計図の文と図は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・書きかえができます（書きかえたときは、そのことも書く）。&copy; 2026 S.K. ・ 最新の情報は「アンドロイド稼働までの軌跡」のページで。
+ </div>
+</main>
+<script>
+(function(){
+  document.getElementById('print').addEventListener('click',function(){window.print()});
+})();
+</script>
+</body>
+</html>
