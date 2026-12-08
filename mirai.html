@@ -126,8 +126,8 @@ var ITEMS=[
  {t:'リニア中央新幹線(品川〜名古屋)',p:'名古屋駅',when:'開業時期は未定',date:null,e:'🚄',k:1,
   d:'JR東海は開業時期の年内公表を見送りました。品川〜名古屋の開業は2036年以降と見込まれています。',
   s:'https://news.web.nhk/newsweb/na/nd-20261117de77431'},
- {t:'国道260号 船越バイパス 開通',p:'三重県南伊勢町(船越)',when:'2026年12月6日 13時 開通予定',date:'2026-12-06',e:'🛣',r:'mie',k:1,
-  d:'幅のせまい区間をなくす約700mのバイパスで、2車線に歩道がつきます。近くの2つの学校に通う子どもたちの歩く道が、車と分けられます。',
+ {t:'国道260号 船越バイパス 開通',p:'三重県南伊勢町(船越)',when:'2026年12月6日 開通',date:'2026-12-06',done:true,e:'🛣',r:'mie',k:1,
+  d:'幅のせまい区間をなくす約700mのバイパスが開通しました。2車線に歩道がつき、近くの2つの学校に通う子どもたちの歩く道が車と分けられます。',
   s:'https://www.pref.mie.lg.jp/TOPICS/m0039300112.htm'},
  {t:'西知多道路(東海市〜常滑市)',p:'愛知県東海市〜常滑市(約18.5km)',when:'全線の開通時期は未発表(工事中)',date:null,e:'🛣',r:'owari',k:1,
   d:'中部国際空港(セントレア)と伊勢湾岸道路などを結ぶ、自動車専用の新しい道路です。県と国が区間をわけて工事をしていて、土地の取得や基礎工事がまだ続いています。',
@@ -147,7 +147,10 @@ var ITEMS=[
   s:'https://www.pref.mie.lg.jp/common/content/001264278.pdf'},
  {t:'矢作川 白浜地区の水辺整備(橋)',p:'豊田市(矢作川・名鉄豊田市駅とスタジアムの間)',when:'2031年度 完成予定(月日は未発表)',date:'2032-03-31',e:'🌉',a:'t',r:'mikawa',
   d:'矢作川の豊田市側で、川ぞいの散策路やサイクリングロードをとぎれず通れるように、水路の部分に橋をかける工事です。名鉄豊田市駅の中心部とスタジアムのあいだにあたり、国が令和13年度の完成予定としています。',
-  s:'https://www.cbr.mlit.go.jp/guidance/yosan/R80423_R8jigyoukeikaku/pdf/R8_aichiken.pdf'}
+  s:'https://www.cbr.mlit.go.jp/guidance/yosan/R80423_R8jigyoukeikaku/pdf/R8_aichiken.pdf'},
+ {t:'国営木曽三川公園の整備',p:'岐阜県など(木曽三川の流域)',when:'令和10年代後半 完成予定(2030年代・時期は確定前)',date:null,e:'🌳',r:'gifu',
+  d:'国が少しずつ整備している大きな公園です。2026年度は木曽三川公園センターの管理施設をつくり直し、展示や桜堤サブセンターの整備方法を検討します。完成時期は、用地の取得などの条件がそろってから決まります。',
+  s:'https://www.cbr.mlit.go.jp/guidance/yosan/R80423_R8jigyoukeikaku/pdf/R8_gifuken.pdf'}
 ];
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})}
