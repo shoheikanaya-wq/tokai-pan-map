@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -494,6 +494,8 @@
       "verify": true,
       "checkedAt": "2026-12-03"
     },
-    {"placeId":"meisho-gifu-park","name":"岐阜公園","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市大宮町","openingHours":["休み:無休(岐阜の旅ガイドの掲載情報)","入園無料。乗用車で堤外駐車場を使うときは1日310円(1時間までは無料)","開園時間は確かめられなかったため要確認"],"website":"http://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00002","catchphrase":"信長ゆかりの庭と、金華山のふもとをゆっくり歩く公園","highlights":["信長公居館跡や信長の庭がある","春は桜ごしの岐阜城、秋は紅葉が見どころ","ぎふ金華山ロープウェーの山麓駅と登山道の入口がある"],"verify":true,"checkedAt":"2026-12-05"}
+    {"placeId":"meisho-gifu-park","name":"岐阜公園","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市大宮町","openingHours":["休み:無休(岐阜の旅ガイドの掲載情報)","入園無料。乗用車で堤外駐車場を使うときは1日310円(1時間までは無料)","開園時間は確かめられなかったため要確認"],"website":"http://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00002","catchphrase":"信長ゆかりの庭と、金華山のふもとをゆっくり歩く公園","highlights":["信長公居館跡や信長の庭がある","春は桜ごしの岐阜城、秋は紅葉が見どころ","ぎふ金華山ロープウェーの山麓駅と登山道の入口がある"],"verify":true,"checkedAt":"2026-12-05"},
+    {"placeId": "meisho-anorisaki-lighthouse", "name": "安乗埼灯台", "area": "志摩市", "type": "絶景・名所", "address": "三重県志摩市阿児町安乗794-1", "openingHours": ["9:00〜12:00、13:00〜16:00(3〜10月の土日祝は16:30まで)。入場は終了15分前まで", "年中無休(荒天などで中止や時間変更あり)", "参観寄付金 中学生以上300円、小学生以下無料"], "website": "https://www.kankomie.or.jp/spot/2241", "catchphrase": "太平洋に突き出た岬に立つ、四角い白い灯台", "highlights": ["全国でもめずらしい四角形の灯台に登れる", "まわりは芝生の広い岬の園地", "入館無料の灯台資料館がある"], "verify": false, "checkedAt": "2026-12-08"},
+    {"placeId": "meisho-higashiyama-sky-tower", "name": "東山スカイタワー", "area": "名古屋市", "type": "絶景・名所", "address": "愛知県名古屋市千種区田代町瓶杁1-8", "openingHours": ["9:00〜21:30(入館は21:00まで)", "休み:月曜(祝日の場合は翌日)と年末年始", "入館料はトップページで確かめられなかったため要確認"], "website": "https://higashiyamaskytower.jp/", "catchphrase": "名古屋の街を高いところから見渡すタワー", "highlights": ["東山動植物園のとなりにある", "360度のパノラマ展望室がある", "上の階にスカイラウンジがある"], "verify": true, "checkedAt": "2026-12-08"}
   ]
 }
