@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -766,6 +766,68 @@
         "https://www.busan.go.kr/eng/container-processing"
       ],
       "checkedAt": "2026-12-05",
+      "verify": true
+    },
+    {
+      "placeId": "minato-rotterdam",
+      "name": "ロッテルダム港",
+      "pref": "世界",
+      "area": "オランダ・ロッテルダム",
+      "address": "Port of Rotterdam, Rotterdam, Netherlands",
+      "kind": "港と工業地帯の管理者は、ロッテルダム港湾公社です。株を上場していない株式会社で、株主はロッテルダム市(約70%)とオランダ政府(約30%)です。港の種類の分け方は、読んだ公式ページに書かれておらず要確認です。",
+      "catchphrase": "原油もコンテナも集まる、長さ40km以上のヨーロッパの大きな港",
+      "highlights": [
+        "2025年の貨物は約4億2,840万トンで、前の年より1.7%へりました。",
+        "2025年のコンテナは約1,420万TEUで、3.1%ふえました(重さでは0.2%減)。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "2025年の原油は約1億120万トン、LNG(液化天然ガス)は約1,300万トンでした。",
+        "港の広さは約1万2,500ヘクタールで、そのうち6,000ヘクタール以上が工業用地です(2026年12月に確認)。"
+      ],
+      "stops": [],
+      "exports": "主な輸出品と相手国ごとの割合は、読んだ公式ページでは確かめられず要確認です。港湾公社によると、2025年はアジア向けのコンテナ輸出が4%へりました。",
+      "imports": "主な輸入品と相手国ごとの割合は、読んだ公式ページでは確かめられず要確認です。港湾公社によると、2025年はアジアから来るコンテナが9.3%ふえました。",
+      "routes": "アジア、北アメリカ、中東の湾岸地域などと結ばれています。2025年の紹介では、湾岸地域への定期航路は3つでした。航路全体の数は要確認です。",
+      "how": "港の長さは40km以上です。コンテナのほか、原油などの液体、鉄鉱石や石炭などのばら積み、車ごと船に乗せる輸送(RoRo)などの貨物をあつかいます。港湾公社は、港の開発と管理、船が安全にとどこおりなく通れるようにする仕事をしています。",
+      "when": "2025年: 貨物約4億2,840万トン、コンテナ約1,420万TEU、石炭約1,730万トン、RoRo貨物約2,560万トン。2026年1〜9月の貨物は約3億2,320万トンで、前の年の同じ時期より0.9%ふえました。出典はロッテルダム港湾公社の公式ページで、ぷらっと東海が要約・加工して作成しました。",
+      "website": "https://www.portofrotterdam.com/en/about-port-authority",
+      "sources": [
+        "https://www.portofrotterdam.com/en/about-port-authority",
+        "https://www.portofrotterdam.com/en/about-port-authority/our-organisation",
+        "https://www.portofrotterdam.com/en/news-and-press-releases/throughput-port-rotterdam-shows-slight-decline",
+        "https://www.portofrotterdam.com/en/experience-online/facts-and-figures",
+        "https://www.portofrotterdam.com/en/news-and-press-releases/between-growth-and-pressure-rotterdams-2025-container-year-under-review"
+      ],
+      "checkedAt": "2026-12-08",
+      "verify": true
+    },
+    {
+      "placeId": "minato-losangeles",
+      "name": "ロサンゼルス港",
+      "pref": "世界",
+      "area": "アメリカ・カリフォルニア州ロサンゼルス市",
+      "address": "Port of Los Angeles, San Pedro, Los Angeles, CA, USA",
+      "kind": "ロサンゼルス市の一部門(港湾局)が管理する港です。市長が任命する港湾委員会が方針を決め、市の税金ではなく、貸付料や船の利用料などで運営しています。国の港の種類の分け方は要確認です。",
+      "catchphrase": "アジアとの行き来が中心の、アメリカ西海岸のコンテナ港",
+      "highlights": [
+        "2025年のコンテナは約1,024万TEUでした。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "2025年にあつかった貨物の金額は約3,010億ドルでした。",
+        "2025年の金額で見た相手は、中国・香港、ベトナム、日本の順に多いです。",
+        "場所はロサンゼルス中心部から南へ約40kmのサンペドロ湾です。"
+      ],
+      "stops": [],
+      "exports": "2025年のコンテナ輸出の上位は、古紙(約21万TEU)、ペットや家畜のえさ(約14万TEU)、大豆(約12万TEU)、リサイクル金属(約10万TEU)、自動車(約7.6万TEU)です。品目ごとの相手国は要確認です。",
+      "imports": "2025年のコンテナ輸入の上位は、家具(約68万TEU)、自動車部品(約36万TEU)、プラスチック製品(約34万TEU)、衣類(約32万TEU)、電子機器(約22万TEU)です。品目ごとの相手国は要確認です。公式資料の表の見出しを機械で読み取ったため、輸出と輸入の区分は資料でも確かめてください(要確認)。",
+      "routes": "2025年の相手(輸出入を合わせた金額)は、中国・香港約820億ドル、ベトナム約480億ドル、日本約450億ドル、韓国約210億ドル、台湾約180億ドルです。航路の方面の割合は北東アジア59%、東南アジア30%でした。定期航路の数は要確認です。",
+      "how": "貨物などのターミナルは25あり、そのうちコンテナ用は7つです。ほかに自動車、ばら積み、液体、客船などのターミナルがあります。港の広さは約7,500エーカー(約30平方km。陸と水面の合計)です。",
+      "when": "2025年(1〜12月): コンテナ10,239,318TEU、貨物の金額約3,010億ドル。出典はロサンゼルス港の公式ページと資料で、ぷらっと東海が要約・加工して作成しました。",
+      "website": "https://portoflosangeles.org/about",
+      "sources": [
+        "https://portoflosangeles.org/about",
+        "https://portoflosangeles.org/business/statistics/container-statistics",
+        "https://kentico.portoflosangeles.org/getmedia/243c4fc4-d694-40b0-8e33-e2c6171c2cf1/2025-facts-figures",
+        "https://portoflosangeles.org/business/statistics/facts-and-figures",
+        "https://kentico.portoflosangeles.org/getmedia/16a9576f-7966-44f0-82c3-a5ebfaa8a7a4/port-101-digital-brochure"
+      ],
+      "checkedAt": "2026-12-08",
       "verify": true
     }
   ]
