@@ -1,11 +1,61 @@
 {
-  "source":"static-free-verified","updatedAt":"2026-09-19",
-  "attribution":"ペンギンベーカリー公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
-  "shops":[{
-    "placeId":"static-kani-penguin","name":"ペンギンベーカリー可児広見店","rating":0,"reviews":0,
-    "address":"岐阜県可児市広見5-28","type":"パン屋","types":["bakery"],
-    "openingHours":["10:00–19:00（パンがなくなり次第終了）"],"phone":"",
-    "website":"https://www.penguinbakery.com/news/202604031796/","googleMaps":"","photo":"",
-    "catchphrase":"北海道産小麦を使う焼きたてベーカリー","highlights":["2026年4月10日開店","とべない食パン"]
-  }]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-08",
+  "attribution": "ペンギンベーカリー公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-kani-penguin",
+      "name": "ペンギンベーカリー可児広見店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県可児市広見5-28",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00（パンがなくなり次第終了）"
+      ],
+      "phone": "",
+      "website": "https://www.penguinbakery.com/news/202604031796/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北海道産小麦を使う焼きたてベーカリー",
+      "highlights": [
+        "2026年4月10日開店",
+        "とべない食パン"
+      ],
+      "area": "広見",
+      "pick": true
+    },
+    {
+      "placeId": "static-kani-maejima",
+      "name": "マエジマ製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県可児市今渡2499-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00（完売次第終了）",
+        "定休日 日・月・火"
+      ],
+      "phone": "0574-62-8408",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ハード系の食感が楽しめる今渡のパン屋",
+      "highlights": [
+        "ハード系パン",
+        "駐車場あり",
+        "予約は電話で"
+      ],
+      "representativeProduct": "ミルクフランス",
+      "area": "今渡",
+      "checkedAt": "2026-12-08",
+      "pick": true
+    }
+  ]
 }

@@ -1,11 +1,60 @@
 {
- "source":"static-free-verified","updatedAt":"2026-09-19",
- "attribution":"岐阜県観光公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops":[{
-  "placeId":"static-gujo-atsu","name":"ブーランジェリー アツ","rating":0,"reviews":0,
-  "address":"岐阜県郡上市白鳥町向小駄良735-3","type":"パン屋","types":["bakery"],
-  "openingHours":["09:00–18:00","定休日 月（その他不定休あり）"],"phone":"0575-82-3678",
-  "website":"https://www.kankou-gifu.jp/pantabi-sekigujyo","googleMaps":"","photo":"",
-  "catchphrase":"ハード系やデニッシュなど30〜40種類を焼く本格ベーカリー","highlights":["クロワッサン","バゲット"]
- }]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-08",
+  "attribution": "岐阜県観光公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-gujo-atsu",
+      "name": "ブーランジェリー アツ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県郡上市白鳥町向小駄良735-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00",
+        "定休日 月（その他不定休あり）"
+      ],
+      "phone": "0575-82-3678",
+      "website": "https://www.kankou-gifu.jp/pantabi-sekigujyo",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ハード系やデニッシュなど30〜40種類を焼く本格ベーカリー",
+      "highlights": [
+        "クロワッサン",
+        "バゲット"
+      ],
+      "area": "白鳥",
+      "pick": true
+    },
+    {
+      "placeId": "static-gujo-yamato-bakery",
+      "name": "YAMATO BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県郡上市大和町徳永268 大和リバーサイドタウンPio内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.gujo-pio.info/archives/shop",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "商業施設Pioの中で焼きたてパンと菓子を売るベーカリー",
+      "highlights": [
+        "高級生食パン",
+        "特大メロンパン",
+        "2026年6月リニューアル"
+      ],
+      "representativeProduct": "特大メロンパン",
+      "area": "大和",
+      "landmark": "大和リバーサイドタウンPio内",
+      "checkedAt": "2026-12-08",
+      "pick": true
+    }
+  ]
 }
