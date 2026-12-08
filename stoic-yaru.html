@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっとストイック きょうやる</title>
+<link rel="stylesheet" href="assets/puratto-main.css">
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+.box{flex:1;min-height:0;overflow:auto;background:#fff;border-radius:16px;border:2px solid #e2d6bd;padding:12px}
+.step{margin:0 0 10px;font-size:14px;font-weight:900;color:#8a7c6b}
+.q{margin:0 0 12px;font-size:20px;color:#5a3714}
+.big{display:block;width:100%;min-height:62px;margin:0 0 10px;border-radius:14px;border:2px solid #cdb995;background:#fffaf0;color:#3b2511;font-size:20px;font-weight:900;font-family:inherit;text-align:left;padding:10px 14px}
+.big small{display:block;font-size:13px;color:#8a7c6b;font-weight:700}
+.again{background:#efe3c9;border-color:#7a4b20}
+.stat{display:flex;gap:8px;margin:0 0 12px}
+.stat div{flex:1;background:#f6efe0;border-radius:12px;padding:8px;text-align:center;font-size:13px;font-weight:800;color:#7a4b20}
+.stat b{display:block;font-size:24px;color:#3b2511}
+.ex{border-bottom:1px solid #eee3cc;padding:9px 0}
+.ex .nm{font-size:18px;font-weight:900;color:#3b2511}
+.ex .rp{float:right;font-size:16px;font-weight:900;color:#b5481f}
+.ex p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#5d4a36;clear:both}
+.note{margin:10px 0;font-size:13px;color:#8a5a2b;background:#fff4e0;border-radius:10px;padding:8px}
+.done{display:block;width:100%;min-height:60px;border:0;border-radius:14px;background:#b5481f;color:#fff;font-size:22px;font-weight:900;font-family:inherit;margin:10px 0 8px}
+.done[disabled]{background:#4f8a4a}
+.sub{display:block;width:100%;min-height:46px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#5a3714;font-size:16px;font-weight:900;font-family:inherit}
+</style>
+</head>
+<body>
+<div class="app">
+ <header>
+  <a href="stoic.html" aria-label="ぷらっとストイックへ戻る">← もどる</a>
+  <h1>💪 きょうやる</h1>
+ </header>
+ <div class="stage"><div class="box" id="box"></div></div>
+<footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
+ <div><b style="color:#5d3a1a">ぷらっとストイック きょうやる</b> Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div>&copy; 2026 S.K. All Rights Reserved.</div>
+</footer>
+</div>
+<script>
+(function(){
+var PLACES={home:'🏠 家',park:'🌳 公園',gym:'🏋️ ジム'};
+var GOALS={power:'💪 筋力',stamina:'🏃 体力',ease:'🙆 肩こり・腰痛'};
+// [名前, 回数, やり方]
+var MENU={
+ home:{
+  power:[['スクワット','10回×2','足を肩はばに開き、イスに座るようにお尻を下げる。ひざがつま先より前に出すぎないように。'],
+         ['ひざつき腕立て','8回×2','ひざを床につけて腕立て。胸を床に近づけるつもりで、ゆっくり下ろす。'],
+         ['ヒップリフト','10回×2','あお向けでひざを立て、お尻を持ち上げて2秒止める。'],
+         ['プランク','20秒×2','ひじとつま先で体を支え、頭から足まで一直線に。']],
+  stamina:[['その場もも上げ','1分×3','腕を大きく振って、ももを高く上げる。間に30秒休む。'],
+           ['踏み台昇降','3分','階段の1段目で、のぼる・おりるをくり返す。手すりがあれば持つ。'],
+           ['スクワット','10回','最後にもう一押し。息を止めない。']],
+  ease:[['肩まわし','前後10回ずつ','指先を肩にのせ、ひじで大きな円をかく。'],
+        ['胸ひらき','20秒×2','後ろで手を組み、胸を張って肩甲骨を寄せる。'],
+        ['ねこのポーズ','10回','四つんばいで、背中を丸める・反らすをゆっくりくり返す。'],
+        ['ひざ抱え','20秒','あお向けで両ひざを胸に抱え、腰をのばす。']]
+ },
+ park:{
+  power:[['ベンチ腕立て','10回×2','ベンチのふちに手をつき、斜めの姿勢で腕立て。'],
+         ['ベンチスクワット','10回×2','ベンチに座る直前まで下げて、立ち上がる。'],
+         ['鉄棒ぶら下がり','10秒×3','握るだけでも腕と背中にきく。無理せず足をつけてよい。'],
+         ['斜めけんすい','5回×2','低い鉄棒をにぎり、かかとを地面につけたまま体を引きよせる。']],
+  stamina:[['早歩き','10分','少し息がはずむくらい。会話はできる速さで。'],
+           ['早歩き⇔ふつう歩き','1分ずつ×5回','早く・ゆっくりを交互に。'],
+           ['坂道か階段のぼり','3本','ゆっくりでよい。下りはひざに気をつけて歩く。']],
+  ease:[['鉄棒で背中のばし','10秒×3','鉄棒をにぎって足は地面につけたまま、お尻を後ろに引いて背中をのばす。'],
+        ['ももの裏のばし','20秒×左右','ベンチにかかとをのせ、背すじをのばしたまま前に倒す。'],
+        ['腕ふりウォーキング','10分','ひじを後ろに大きく引いて歩く。肩まわりがほぐれる。']]
+ },
+ gym:{
+  power:[['レッグプレス','10回×2','「10回がややきつい」重さにする。'],
+         ['チェストプレス','10回×2','胸を張ったまま押す。戻すときもゆっくり。'],
+         ['ラットプルダウン','10回×2','バーを胸の上まで引く。反動を使わない。'],
+         ['腹筋マシン','10回×2','なければマットでクランチ(おへそをのぞきこむ)。']],
+  stamina:[['エアロバイク','15分','会話ができる強さで。慣れたら時間をのばす。'],
+           ['ランニングコースかウォーキングマシン','10分','早歩きでOK。']],
+  ease:[['マットでストレッチ','5分','ねこのポーズ・ひざ抱えなどで背中と腰をほぐす。'],
+        ['ラットプルダウン(軽め)','15回','軽い重さで、肩甲骨を下げる感覚をつかむ。'],
+        ['エアロバイク(軽め)','10分','体があたたまると、こりもほぐれやすい。']]
+ }
+};
+var KEY='stoicYaru';
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'{}');d.days=d.days||[];return d;}catch(e){return {days:[]};}}
+function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
+function ymd(t){var x=t||new Date();return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2);}
+function weekCount(days){
+ var n=new Date(),w=(n.getDay()+6)%7,mon=new Date(n.getFullYear(),n.getMonth(),n.getDate()-w),s=ymd(mon);
+ return days.filter(function(x){return x>=s;}).length;
+}
+var box=document.getElementById('box');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function stat(d){return '<div class="stat"><div>今週<b>'+weekCount(d.days)+'回</b></div><div>これまで<b>'+d.days.length+'回</b></div></div>';}
+
+function step1(){
+ var d=load(),h='<p class="step">1 / 3</p>'+stat(d);
+ if(d.last&&MENU[d.last.p]&&MENU[d.last.p][d.last.g]){
+  h+='<button class="big again" data-p="'+d.last.p+'" data-g="'+d.last.g+'">前回と同じ<small>'+PLACES[d.last.p]+' ・ '+GOALS[d.last.g]+'</small></button>';
+ }
+ h+='<h2 class="q">どこでやる?</h2>';
+ for(var k in PLACES)h+='<button class="big" data-p="'+k+'">'+PLACES[k]+'</button>';
+ box.innerHTML=h;
+ box.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+  if(b.dataset.g)step3(b.dataset.p,b.dataset.g);else step2(b.dataset.p);
+ };});
+}
+function step2(p){
+ var h='<p class="step">2 / 3 ・ '+PLACES[p]+'</p><h2 class="q">きょうの目的は?</h2>';
+ for(var k in GOALS)h+='<button class="big" data-g="'+k+'">'+GOALS[k]+'</button>';
+ h+='<button class="sub" id="re">← えらびなおす</button>';
+ box.innerHTML=h;
+ box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){step3(p,b.dataset.g);};});
+ document.getElementById('re').onclick=step1;
+}
+function step3(p,g){
+ var d=load();d.last={p:p,g:g};save(d);
+ var today=d.days.indexOf(ymd())>=0;
+ var h='<p class="step">3 / 3 ・ '+PLACES[p]+' ・ '+GOALS[g]+'</p>';
+ MENU[p][g].forEach(function(e){
+  h+='<div class="ex"><span class="rp">'+esc(e[1])+'</span><span class="nm">'+esc(e[0])+'</span><p>'+esc(e[2])+'</p></div>';
+ });
+ h+='<p class="note">痛みや息苦しさが出たら、すぐにやめてください。回数は目安です。</p>';
+ h+='<button class="done" id="done"'+(today?' disabled':'')+'>'+(today?'きょうはできた ✓':'できた!')+'</button>';
+ h+='<div id="st">'+stat(d)+'</div>';
+ h+='<button class="sub" id="re">← えらびなおす</button>';
+ box.innerHTML=h;
+ document.getElementById('re').onclick=step1;
+ var btn=document.getElementById('done');
+ btn.onclick=function(){
+  var x=load(),t=ymd();
+  if(x.days.indexOf(t)<0)x.days.push(t);
+  save(x);
+  btn.disabled=true;btn.textContent='きょうはできた ✓';
+  document.getElementById('st').innerHTML=stat(x);
+ };
+}
+step1();
+})();
+</script>
+</body>
+</html>
