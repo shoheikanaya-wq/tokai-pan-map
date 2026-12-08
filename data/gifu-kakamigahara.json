@@ -1,5 +1,93 @@
 {
- "source":"static-free-verified","updatedAt":"2026-09-19",
- "attribution":"各務原商工会議所グルメサイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops":[{"placeId":"static-kakamigahara-hananoki","name":"ベーカリーカフェ 花の木","rating":0,"reviews":0,"address":"岐阜県各務原市下切町1-1","type":"ベーカリーカフェ","types":["bakery","cafe"],"openingHours":["08:00–18:00","定休日 月・木"],"phone":"058-338-5205","website":"https://www.cci-k.or.jp/gurume/shop/139/","googleMaps":"","photo":"","catchphrase":"冷凍生地を使わないベーカリーカフェ","highlights":["生食パン","フランスパン"]}]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-08",
+  "attribution": "各務原商工会議所グルメサイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-kakamigahara-hananoki",
+      "name": "ベーカリーカフェ 花の木",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市下切町1-1",
+      "type": "ベーカリーカフェ",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "定休日 月・木"
+      ],
+      "phone": "058-338-5205",
+      "website": "https://www.cci-k.or.jp/gurume/shop/139/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "冷凍生地を使わないベーカリーカフェ",
+      "highlights": [
+        "生食パン",
+        "フランスパン"
+      ],
+      "pick": true
+    },
+    {
+      "placeId": "static-kakamigahara-esprit-kpb",
+      "name": "ESPRIT KPB（各務原パークブリッジ店）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市那加雲雀町30番1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 10:30–16:30",
+        "土日祝 10:30–17:00",
+        "定休日 水"
+      ],
+      "phone": "058-216-8720",
+      "website": "https://esprit-bakery.com/?mode=f7",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "公園の施設の中で焼きたてパンを楽しめるベーカリー",
+      "highlights": [
+        "2階テラス席",
+        "こどもぱんうりば",
+        "テイクアウト"
+      ],
+      "representativeProduct": "",
+      "area": "那加",
+      "landmark": "各務原パークブリッジ内",
+      "checkedAt": "2026-12-08",
+      "pick": true
+    },
+    {
+      "placeId": "static-kakamigahara-isu",
+      "name": "bakery&cafe isu",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市那加門前町2-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–16:00",
+        "定休日 月・火"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/isu_bakery.cafe/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "古民家を生かした、店主が一人でつくるベーカリーカフェ",
+      "highlights": [
+        "古民家",
+        "イートインあり",
+        "2024年開業"
+      ],
+      "representativeProduct": "クリームコロネ",
+      "area": "那加",
+      "checkedAt": "2026-12-08",
+      "pick": true
+    }
+  ]
 }
