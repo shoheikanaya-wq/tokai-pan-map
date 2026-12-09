@@ -53,6 +53,18 @@
 .hk.sm{flex:none;width:96px;height:96px;margin:0;border-width:4px}.hk.sm img{width:38px;height:38px}.hk.sm span{font-size:10px}.hk.sm i{font-size:10px}
 .today{display:flex;align-items:center;gap:12px;margin:0 0 10px;padding:8px;border-radius:12px;background:#fff7f5}
 .today p{flex:1;margin:0;font-size:16px;font-weight:900;color:#7a2a1f}
+.tools{display:flex;gap:6px;margin:6px 0 0}
+.tools button{flex:1;min-height:54px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#5a3714;font-size:14px;font-weight:900;font-family:inherit;line-height:1.25}
+.tools button b{display:block;font-size:20px}
+.day{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid #eee3cc;padding:10px 0}
+.day .hk.sm{width:78px;height:78px}.day .hk.sm img{width:30px;height:30px}.day .hk.sm span{font-size:9px}.day .hk.sm i{font-size:8px}
+.day .dt{flex:1;font-size:14px;line-height:1.55;color:#3b2511}
+.day .dt b{display:block;font-size:17px;color:#7a4b20}
+.day .dt u{text-decoration:none;font-weight:900;color:#5a3714}
+.rs{display:block;width:100%;min-height:58px;margin:0 0 10px;border-radius:14px;border:2px solid #cdb995;background:#fffaf0;color:#3b2511;font-size:17px;font-weight:900;font-family:inherit;text-align:left;padding:8px 14px}
+.rs small{display:block;font-size:13px;color:#8a7c6b;font-weight:700}
+.rs.warn{background:#c8322a;border-color:#c8322a;color:#fff}.rs.warn small{color:#ffe3de}
+.empty2{font-size:16px;color:#8a7c6b;text-align:center;padding:24px 0}
 .sub{display:block;width:100%;min-height:46px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#5a3714;font-size:16px;font-weight:900;font-family:inherit}
 </style>
 </head>
@@ -64,7 +76,7 @@
  </header>
  <div class="stage"><div class="box" id="box"></div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっとストイック きょうやる</b> Ver.1.2 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっとストイック きょうやる</b> Ver.1.3 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
@@ -130,6 +142,9 @@ function scale(rp,k){
 var RANK=[[100,'たいへんよく<br>できました','★★★★★','shiba-walk-01'],[80,'よく<br>できました','★★★★','shiba-walk-01'],[60,'できました','★★★','shiba-rest-02'],[30,'がんばったね','★★','shiba-rest-02'],[1,'はじめの<br>一歩','★','shiba-rest-02']];
 function rank(pc){for(var i=0;i<RANK.length;i++)if(pc>=RANK[i][0])return RANK[i];return RANK[RANK.length-1];}
 function hanko(pc,cls){var r=rank(pc);return '<div class="hk '+(cls||'')+'"><img src="assets/mini-mascots/'+r[3]+'.webp" alt=""><span>'+r[1]+'</span><i>'+r[2]+'</i></div>';}
+// 1日の記録: {pc:その日のいちばん高い%, s:[{p,g,pc,lv,lt,ex:[やった種目]}]}(古い形は数字だけ)
+function dayPc(x){return typeof x==='number'?x:(x&&x.pc)||0;}
+function sess(x){return (x&&x.s)||[];}
 var box=document.getElementById('box');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function stat(d){
@@ -139,7 +154,7 @@ function stat(d){
 function goalLine(d){return d.set.goal?'<div class="goal">🎯 めざす：'+esc(d.set.goal)+'</div>':'';}
 
 function step1(){
- var d=load(),h='<p class="step">1 / 3</p>'+goalLine(d),tp=d.log[ymd()];
+ var d=load(),h='<p class="step">1 / 3</p>'+goalLine(d),tp=dayPc(d.log[ymd()]);
  if(tp)h+='<div class="today">'+hanko(tp,'sm')+'<p>きょうのハンコ<br>'+tp+'% できました</p></div>';
  h+=stat(d);
  if(d.last&&MENU[d.last.p]&&MENU[d.last.p][d.last.g]){
@@ -147,12 +162,14 @@ function step1(){
  }
  h+='<h2 class="q">どこでやる?</h2>';
  for(var k in PLACES)h+='<button class="big" data-p="'+k+'">'+PLACES[k]+'</button>';
- h+='<button class="sub" id="cfg">⚙ わたしの設定(レベル・週の目標)</button>';
+ h+='<div class="tools"><button id="cfg"><b>⚙</b>わたしの設定</button><button id="book"><b>📒</b>がんばり帳</button><button id="rst"><b>🧹</b>リセット</button></div>';
  box.innerHTML=h;
  box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){
   if(b.dataset.g)step3(b.dataset.p,b.dataset.g);else step2(b.dataset.p);
  };});
  document.getElementById('cfg').onclick=settings;
+ document.getElementById('book').onclick=book;
+ document.getElementById('rst').onclick=reset;
 }
 function settings(){
  var d=load(),st=d.set;
@@ -191,15 +208,16 @@ function upBox(d){
 }
 function step3(p,g,light){
  var d=load();d.last={p:p,g:g};save(d);
- var k=LV[d.set.lv][1]*(light?0.5:1),list=MENU[p][g],tp=d.log[ymd()]||0;
+ var k=LV[d.set.lv][1]*(light?0.5:1),list=MENU[p][g],tp=dayPc(d.log[ymd()]);
+ var mine=sess(d.log[ymd()]).filter(function(x){return x.p===p&&x.g===g;})[0];
  var h='<p class="step">3 / 3 ・ '+PLACES[p]+' ・ '+GOALS[g]+'</p>'+goalLine(d);
  h+='<label class="light"><input type="checkbox" id="lt"'+(light?' checked':'')+'>きょうは軽め(回数を半分に)</label>';
  list.forEach(function(e){
-  h+='<div class="ex" role="button" tabindex="0"><span class="rp">'+esc(scale(e[1],k))+'</span><span class="nm"><span class="ck">✓</span>'+esc(e[0])+'</span><p>'+esc(e[2])+'</p></div>';
+  h+='<div class="ex'+(mine&&mine.ex.indexOf(e[0])>=0?' on':'')+'" data-n="'+esc(e[0])+'" data-r="'+esc(scale(e[1],k))+'" role="button" tabindex="0"><span class="rp">'+esc(scale(e[1],k))+'</span><span class="nm"><span class="ck">✓</span>'+esc(e[0])+'</span><p>'+esc(e[2])+'</p></div>';
  });
  h+='<p class="pc" id="pc"></p>';
  h+='<p class="note">やった種目をタップしてチェック。痛みや息苦しさが出たら、すぐにやめてください。回数は目安です。</p>';
- h+='<div id="hk">'+(tp?hanko(tp):'')+'</div>';
+ h+='<div id="hk">'+(mine?hanko(mine.pc):'')+'</div>';
  h+='<button class="done" id="done"></button>';
  h+='<div id="st">'+stat(d)+upBox(d)+'</div>';
  h+='<button class="sub" id="re">← えらびなおす</button>';
@@ -209,9 +227,10 @@ function step3(p,g,light){
  function bindUp(){var u=document.getElementById('lvup');if(u)u.onclick=function(){var x=load();x.set.lv=u.dataset.v;x.lvCount=0;save(x);step3(p,g,light);};}
  bindUp();
  var btn=document.getElementById('done');
+ function oldPc(){var m=sess(load().log[ymd()]).filter(function(x){return x.p===p&&x.g===g;})[0];return m?m.pc:0;}
  function pct(){return Math.round(box.querySelectorAll('.ex.on').length*100/list.length);}
  function upd(){
-  var c=pct(),old=load().log[ymd()]||0;
+  var c=pct(),old=oldPc();
   document.getElementById('pc').innerHTML='いま <b>'+c+'%</b>';
   btn.disabled=c===0||c<=old;
   btn.textContent=c===0?'やった種目をタップしてね':(c<=old?'きょうのハンコはおしたよ ✓':(old?'ハンコをおしなおす('+c+'%)':'ハンコをおす('+c+'%)'));
@@ -223,16 +242,61 @@ function step3(p,g,light){
  });
  upd();
  btn.onclick=function(){
-  var c=pct(),x=load(),t=ymd(),old=x.log[t]||0;
+  var c=pct(),x=load(),t=ymd(),old=oldPc(),dOld=dayPc(x.log[t]);
   if(c===0||c<=old)return;
   if(x.days.indexOf(t)<0)x.days.push(t);
   // レベルアップの数は、きょう初めて80%以上になったとき(軽め以外)だけ数える
-  if(!light&&c>=80&&old<80)x.lvCount++;
-  x.log[t]=c;save(x);
+  if(!light&&c>=80&&dOld<80)x.lvCount++;
+  var ex=[];box.querySelectorAll('.ex.on').forEach(function(el){ex.push(el.dataset.n+' '+el.dataset.r);});
+  var ss=sess(x.log[t]).filter(function(y){return !(y.p===p&&y.g===g);});
+  ss.push({p:p,g:g,pc:c,lv:x.set.lv,lt:!!light,ex:ex});
+  x.log[t]={pc:Math.max(c,dOld),s:ss};save(x);
   document.getElementById('hk').innerHTML=hanko(c,'pop');
   document.getElementById('st').innerHTML=stat(x)+upBox(x);
   bindUp();upd();
  };
+}
+function jd(t){var a=t.split('-'),w='日月火水木金土'[new Date(+a[0],a[1]-1,+a[2]).getDay()];return Number(a[1])+'月'+Number(a[2])+'日('+w+')';}
+function book(){
+ var d=load(),keys=Object.keys(d.log).sort().reverse();
+ var h='<h2 class="q">📒 がんばり帳</h2><p class="step">これまで '+d.days.length+'日 ・ 記録はこのスマホの中だけ</p>';
+ if(!keys.length)h+='<p class="empty2">まだ記録がありません。<br>ハンコをおすと、ここに残ります。</p>';
+ keys.forEach(function(t){
+  var x=d.log[t],pc=dayPc(x);if(!pc)return;
+  h+='<div class="day">'+hanko(pc,'sm')+'<div class="dt"><b>'+jd(t)+' ・ '+pc+'%</b>';
+  var ss=sess(x);
+  if(!ss.length)h+='(くわしい記録なし)';
+  ss.forEach(function(y){
+   h+='<u>'+(PLACES[y.p]||'')+' ・ '+(GOALS[y.g]||'')+'</u>'+(LV[y.lv]?' ・ '+LV[y.lv][0]:'')+(y.lt?' ・ 軽め':'')+'<br>'+y.ex.map(esc).join(' / ')+'<br>';
+  });
+  h+='</div></div>';
+ });
+ h+='<button class="sub" id="re">← もどる</button>';
+ box.innerHTML=h;box.scrollTop=0;
+ document.getElementById('re').onclick=step1;
+}
+function reset(){
+ var items=[
+  ['today','きょうのハンコだけ消す','きょうの記録をなかったことにする',function(x){var t=ymd();delete x.log[t];x.days=x.days.filter(function(y){return y!==t;});}],
+  ['book','がんばり帳を全部消す','これまでの記録・回数・レベルアップの数をまっさらに',function(x){x.log={};x.days=[];x.lvCount=0;}],
+  ['set','わたしの設定をはじめに戻す','レベル「ふつう」・週3回・めざすことなし',function(x){x.set={lv:'mid',week:3,goal:''};x.lvCount=0;}],
+  ['last','「前回と同じ」を消す','最初の画面の「前回と同じ」ボタンを消す',function(x){delete x.last;}]
+ ];
+ var h='<h2 class="q">🧹 リセット</h2><p class="step">消したいものだけ選べます。消すと元に戻せません。</p>';
+ items.forEach(function(it){h+='<button class="rs" data-k="'+it[0]+'">'+it[1]+'<small>'+it[2]+'</small></button>';});
+ h+='<p class="pc" id="msg"></p><button class="sub" id="re">← もどる</button>';
+ box.innerHTML=h;box.scrollTop=0;
+ box.querySelectorAll('.rs').forEach(function(b){b.onclick=function(){
+  var it=items.filter(function(i){return i[0]===b.dataset.k;})[0];
+  if(!b.classList.contains('warn')){
+   box.querySelectorAll('.rs.warn').forEach(function(o){o.classList.remove('warn');o.querySelector('small').textContent=items.filter(function(i){return i[0]===o.dataset.k;})[0][2];});
+   b.classList.add('warn');b.querySelector('small').textContent='本当に消す? もう一度タップすると消えます';return;
+  }
+  var x=load();it[3](x);save(x);
+  b.classList.remove('warn');b.querySelector('small').textContent=it[2];
+  document.getElementById('msg').textContent='✓ '+it[1].replace(/す$/,'しました');
+ };});
+ document.getElementById('re').onclick=step1;
 }
 step1();
 })();
