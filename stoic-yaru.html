@@ -28,6 +28,16 @@
 .note{margin:10px 0;font-size:13px;color:#8a5a2b;background:#fff4e0;border-radius:10px;padding:8px}
 .done{display:block;width:100%;min-height:60px;border:0;border-radius:14px;background:#b5481f;color:#fff;font-size:22px;font-weight:900;font-family:inherit;margin:10px 0 8px}
 .done[disabled]{background:#4f8a4a}
+.goal{margin:0 0 10px;padding:8px 10px;border-radius:12px;background:#b5481f;color:#fff;font-size:16px;font-weight:900}
+.opt{display:flex;gap:6px;margin:0 0 12px}
+.opt button{flex:1;min-height:50px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#3b2511;font-size:16px;font-weight:900;font-family:inherit}
+.opt button.on{background:#7a4b20;border-color:#7a4b20;color:#fff}
+.lbl{margin:4px 0 6px;font-size:15px;font-weight:900;color:#5a3714}
+.inp{width:100%;box-sizing:border-box;min-height:48px;border-radius:12px;border:2px solid #cdb995;padding:8px 10px;font-size:17px;font-family:inherit;margin:0 0 12px}
+.up{margin:10px 0;padding:10px;border-radius:12px;background:#eaf4e6;border:2px solid #4f8a4a;font-size:15px;font-weight:800;color:#2f5a2b}
+.up button{margin-top:8px}
+.light{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:16px;font-weight:900;color:#5a3714}
+.light input{width:24px;height:24px}
 .sub{display:block;width:100%;min-height:46px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#5a3714;font-size:16px;font-weight:900;font-family:inherit}
 </style>
 </head>
@@ -39,7 +49,7 @@
  </header>
  <div class="stage"><div class="box" id="box"></div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっとストイック きょうやる</b> Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっとストイック きょうやる</b> Ver.1.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
@@ -87,28 +97,63 @@ var MENU={
  }
 };
 var KEY='stoicYaru';
-function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'{}');d.days=d.days||[];return d;}catch(e){return {days:[]};}}
+var LV={low:['はじめて',0.7],mid:['ふつう',1],high:['なれてる',1.5]};
+var UP_AFTER=6; // 同じレベルで6回できたら、レベルアップを提案
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'{}');d.days=d.days||[];d.set=d.set||{lv:'mid',week:3,goal:''};if(!LV[d.set.lv])d.set.lv='mid';d.lvCount=d.lvCount||0;return d;}catch(e){return {days:[],set:{lv:'mid',week:3,goal:''},lvCount:0};}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
 function ymd(t){var x=t||new Date();return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2);}
 function weekCount(days){
  var n=new Date(),w=(n.getDay()+6)%7,mon=new Date(n.getFullYear(),n.getMonth(),n.getDate()-w),s=ymd(mon);
  return days.filter(function(x){return x>=s;}).length;
 }
+// 回数の最初の数字だけを、レベル・軽めに合わせて変える(例: 10回×2 → 7回×2)
+function scale(rp,k){
+ if(k===1)return rp;
+ return String(rp).replace(/\d+/,function(n){return Math.max(1,Math.round(Number(n)*k));});
+}
 var box=document.getElementById('box');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function stat(d){return '<div class="stat"><div>今週<b>'+weekCount(d.days)+'回</b></div><div>これまで<b>'+d.days.length+'回</b></div></div>';}
+function stat(d){
+ var w=weekCount(d.days),g=d.set.week,ok=w>=g;
+ return '<div class="stat"><div>今週<b>'+w+' / '+g+'回</b>'+(ok?'目標たっせい!':'あと'+(g-w)+'回')+'</div><div>これまで<b>'+d.days.length+'回</b>レベル:'+LV[d.set.lv][0]+'</div></div>';
+}
+function goalLine(d){return d.set.goal?'<div class="goal">🎯 めざす：'+esc(d.set.goal)+'</div>':'';}
 
 function step1(){
- var d=load(),h='<p class="step">1 / 3</p>'+stat(d);
+ var d=load(),h='<p class="step">1 / 3</p>'+goalLine(d)+stat(d);
  if(d.last&&MENU[d.last.p]&&MENU[d.last.p][d.last.g]){
   h+='<button class="big again" data-p="'+d.last.p+'" data-g="'+d.last.g+'">前回と同じ<small>'+PLACES[d.last.p]+' ・ '+GOALS[d.last.g]+'</small></button>';
  }
  h+='<h2 class="q">どこでやる?</h2>';
  for(var k in PLACES)h+='<button class="big" data-p="'+k+'">'+PLACES[k]+'</button>';
+ h+='<button class="sub" id="cfg">⚙ わたしの設定(レベル・週の目標)</button>';
  box.innerHTML=h;
- box.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+ box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){
   if(b.dataset.g)step3(b.dataset.p,b.dataset.g);else step2(b.dataset.p);
  };});
+ document.getElementById('cfg').onclick=settings;
+}
+function settings(){
+ var d=load(),st=d.set;
+ var h='<h2 class="q">⚙ わたしの設定</h2>';
+ h+='<p class="lbl">いまのレベル(回数が変わります)</p><div class="opt" id="lv">';
+ for(var k in LV)h+='<button data-v="'+k+'"'+(st.lv===k?' class="on"':'')+'>'+LV[k][0]+'</button>';
+ h+='</div><p class="lbl">1週間に何回やる?</p><div class="opt" id="wk">';
+ [2,3,4,5].forEach(function(n){h+='<button data-v="'+n+'"'+(st.week===n?' class="on"':'')+'>週'+n+'</button>';});
+ h+='</div><p class="lbl">めざすこと(ひとこと・なくてもOK)</p>';
+ h+='<input class="inp" id="gl" maxlength="30" placeholder="例:腕立て30回できるようになる" value="'+esc(st.goal)+'">';
+ h+='<button class="done" id="sv">これで決める</button><button class="sub" id="re">← もどる</button>';
+ box.innerHTML=h;
+ function pick(id){box.querySelectorAll('#'+id+' button').forEach(function(b){b.onclick=function(){
+  box.querySelectorAll('#'+id+' button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};});}
+ pick('lv');pick('wk');
+ document.getElementById('sv').onclick=function(){
+  var x=load(),nl=box.querySelector('#lv .on').dataset.v;
+  if(nl!==x.set.lv)x.lvCount=0;
+  x.set={lv:nl,week:Number(box.querySelector('#wk .on').dataset.v),goal:document.getElementById('gl').value.trim().slice(0,30)};
+  save(x);step1();
+ };
+ document.getElementById('re').onclick=step1;
 }
 function step2(p){
  var h='<p class="step">2 / 3 ・ '+PLACES[p]+'</p><h2 class="q">きょうの目的は?</h2>';
@@ -118,26 +163,36 @@ function step2(p){
  box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){step3(p,b.dataset.g);};});
  document.getElementById('re').onclick=step1;
 }
-function step3(p,g){
+function upBox(d){
+ if(d.set.lv==='high'||d.lvCount<UP_AFTER)return '';
+ var nx=d.set.lv==='low'?'mid':'high';
+ return '<div class="up">💡 「'+LV[d.set.lv][0]+'」で'+d.lvCount+'回できました。そろそろ「'+LV[nx][0]+'」に上げてみませんか?<button class="sub" id="lvup" data-v="'+nx+'">「'+LV[nx][0]+'」に上げる</button></div>';
+}
+function step3(p,g,light){
  var d=load();d.last={p:p,g:g};save(d);
- var today=d.days.indexOf(ymd())>=0;
- var h='<p class="step">3 / 3 ・ '+PLACES[p]+' ・ '+GOALS[g]+'</p>';
+ var today=d.days.indexOf(ymd())>=0,k=LV[d.set.lv][1]*(light?0.5:1);
+ var h='<p class="step">3 / 3 ・ '+PLACES[p]+' ・ '+GOALS[g]+'</p>'+goalLine(d);
+ h+='<label class="light"><input type="checkbox" id="lt"'+(light?' checked':'')+'>きょうは軽め(回数を半分に)</label>';
  MENU[p][g].forEach(function(e){
-  h+='<div class="ex"><span class="rp">'+esc(e[1])+'</span><span class="nm">'+esc(e[0])+'</span><p>'+esc(e[2])+'</p></div>';
+  h+='<div class="ex"><span class="rp">'+esc(scale(e[1],k))+'</span><span class="nm">'+esc(e[0])+'</span><p>'+esc(e[2])+'</p></div>';
  });
  h+='<p class="note">痛みや息苦しさが出たら、すぐにやめてください。回数は目安です。</p>';
  h+='<button class="done" id="done"'+(today?' disabled':'')+'>'+(today?'きょうはできた ✓':'できた!')+'</button>';
- h+='<div id="st">'+stat(d)+'</div>';
+ h+='<div id="st">'+stat(d)+upBox(d)+'</div>';
  h+='<button class="sub" id="re">← えらびなおす</button>';
  box.innerHTML=h;
  document.getElementById('re').onclick=step1;
+ document.getElementById('lt').onchange=function(){step3(p,g,this.checked);};
+ function bindUp(){var u=document.getElementById('lvup');if(u)u.onclick=function(){var x=load();x.set.lv=u.dataset.v;x.lvCount=0;save(x);step3(p,g,light);};}
+ bindUp();
  var btn=document.getElementById('done');
  btn.onclick=function(){
   var x=load(),t=ymd();
-  if(x.days.indexOf(t)<0)x.days.push(t);
+  if(x.days.indexOf(t)<0){x.days.push(t);if(!light)x.lvCount++;}
   save(x);
   btn.disabled=true;btn.textContent='きょうはできた ✓';
-  document.getElementById('st').innerHTML=stat(x);
+  document.getElementById('st').innerHTML=stat(x)+upBox(x);
+  bindUp();
  };
 }
 step1();
