@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと工作 アンドロイド設計シミュレーター</title>
+<link rel="stylesheet" href="assets/puratto-main.css">
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+.box{flex:1;min-height:0;overflow:auto;background:#fff;border-radius:16px;border:2px solid #e2d6bd;padding:12px}
+.step{margin:0 0 8px;font-size:14px;font-weight:900;color:#8a7c6b}
+.q{margin:0 0 10px;font-size:20px;color:#5a3714}
+.big{display:block;width:100%;min-height:60px;margin:0 0 9px;border-radius:14px;border:2px solid #cdb995;background:#fffaf0;color:#3b2511;font-size:19px;font-weight:900;font-family:inherit;text-align:left;padding:9px 14px}
+.big small{display:block;font-size:13px;color:#8a7c6b;font-weight:700}
+.big.on{background:#7a4b20;border-color:#7a4b20;color:#fff}.big.on small{color:#f3e6cf}
+.sub{display:block;width:100%;min-height:46px;margin:8px 0 0;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#5a3714;font-size:16px;font-weight:900;font-family:inherit}
+.go{display:block;width:100%;min-height:58px;margin:10px 0 0;border:0;border-radius:14px;background:#7a4b20;color:#fff;font-size:20px;font-weight:900;font-family:inherit}
+.left{margin:0 0 8px;padding:8px;border-radius:12px;background:#f6efe0;text-align:center;font-size:15px;font-weight:900;color:#7a4b20}
+.left b{font-size:22px;color:#3b2511}
+.pt{display:flex;align-items:center;gap:8px;border-bottom:1px solid #eee3cc;padding:7px 0}
+.pt .nm{flex:1;font-size:17px;font-weight:900;color:#3b2511}
+.pt .nm small{display:block;font-size:12px;color:#8a7c6b;font-weight:700}
+.pt button{width:46px;height:46px;border-radius:12px;border:2px solid #cdb995;background:#fff;font-size:22px;font-weight:900;color:#5a3714;font-family:inherit}
+.pt .v{width:62px;text-align:center;font-size:18px;color:#b5481f;letter-spacing:1px}
+.warn{margin:8px 0 0;padding:8px 10px;border-radius:10px;background:#fff4e0;font-size:14px;line-height:1.55;color:#8a5a2b}
+.row{display:flex;gap:6px;margin:0 0 10px}
+.row button{flex:1;min-height:52px;border-radius:12px;border:2px solid #cdb995;background:#fff;color:#3b2511;font-size:15px;font-weight:900;font-family:inherit}
+.row button.on{background:#7a4b20;border-color:#7a4b20;color:#fff}
+.lbl{margin:2px 0 6px;font-size:15px;font-weight:900;color:#5a3714}
+.doc h2{margin:0 0 4px;font-size:21px;color:#7a4b20}
+.doc h3{margin:16px 0 6px;font-size:17px;color:#fff;background:#7a4b20;border-radius:8px;padding:4px 10px}
+.doc p,.doc li,.doc td,.doc th{font-size:15px;line-height:1.6;color:#3b2511}
+.doc ul,.doc ol{margin:4px 0;padding-left:22px}
+.doc table{width:100%;border-collapse:collapse}
+.doc th,.doc td{border:1px solid #d9caa9;padding:4px 6px;text-align:left;vertical-align:top}
+.doc th{background:#f6eedc;color:#5a3714;white-space:nowrap}
+.doc td.y{white-space:nowrap;font-weight:900}
+.sum{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#7a4b20;color:#fff;font-size:16px;line-height:1.6}
+.sum b{font-size:19px}
+.mini{font-size:13px;color:#6b5a48;line-height:1.55}
+.src a{color:#5a3714;font-weight:800;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="app">
+ <header>
+  <a href="kousaku-kiseki.html" aria-label="アンドロイドのページへ戻る">← もどる</a>
+  <h1>📐 設計シミュレーター</h1>
+ </header>
+ <div class="stage"><div class="box" id="box"></div></div>
+<footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> 設計シミュレーター Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div>&copy; 2026 S.K. All Rights Reserved.</div>
+</footer>
+</div>
+<script>
+(function(){
+// ===== 決まりごと =====
+// 価格は出どころのあるものだけ数字で出す。ないものは「確かめていない」と書く。
+var CHECKED='2026年12月9日';
+var USE={
+ talk:{t:'💬 話し相手',d:'会話を中心に、毎日そばにいる',rec:{talk:3,move:1,power:1,time:3,look:2}},
+ watch:{t:'👀 見守り',d:'家の様子を見て、声をかける',rec:{talk:2,move:1,power:1,time:3,look:1}},
+ chore:{t:'🧺 家事の手伝い',d:'物を持つ・運ぶなど体を使う',rec:{talk:1,move:3,power:3,time:2,look:1}},
+ learn:{t:'🔬 学習・研究用',d:'しくみを学び、動かして試す',rec:{talk:2,move:3,power:2,time:1,look:1}}
+};
+var SIZE={
+ desk:{t:'🧸 卓上(約40cm)',d:'部品から自作できる大きさ'},
+ mid:{t:'🧍 中くらい(約1.2〜1.3m)',d:'個人の自作は難しい。買って心をつなぐ'},
+ full:{t:'🚶 人に近い大きさ',d:'買って心をつなぐ。日本で買えるかは未確認'}
+};
+var PTS=[
+ ['talk','会話','話す・聞く・考える力'],
+ ['move','動き','関節の数。多いほど人らしく動く'],
+ ['power','力','持ち上げる・支える力'],
+ ['time','動く時間','1回の充電で動ける長さ'],
+ ['look','見た目','顔・外装の作りこみ']
+];
+var MAXPT=11;
+var MOOD=['女性的','男性的','どちらでもない'];
+var AGE=['若い大人(20代)','大人(30〜40代)','年配(50代〜)'];
+// 出どころのある値段(税込)
+var PRICE={
+ servoLow:{y:4180,n:'小型サーボ KRS-3301(樹脂ギヤ)',u:'https://www.switch-science.com/products/3478'},
+ servoHigh:{y:8580,n:'小型サーボ KRS-3304R2(金属ギヤ)',u:'https://www.switch-science.com/products/6022'},
+ pi:{y:36300,n:'小さなコンピューター Raspberry Pi 5(8GB)',u:'https://www.switch-science.com/products/9250'},
+ kit:{y:125400,n:'二足歩行ロボットキット KHR-3HV Ver.2(サーボ17個・電池つき)',u:'https://shop.tsukumo.co.jp/goods/4945984031106/'}
+};
+var KEY='kousakuSekkei';
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null')||null;}catch(e){return null;}}
+function save(x){try{localStorage.setItem(KEY,JSON.stringify(x));}catch(e){}}
+var S=load()||{use:null,size:null,p:{talk:2,move:2,power:2,time:2,look:2},mood:2,age:1};
+var box=document.getElementById('box');
+function yen(n){return '約'+n.toLocaleString('ja-JP')+'円';}
+function star(n){return '★★★'.slice(0,n)+'☆☆☆'.slice(0,3-n);}
+function total(){var s=0;for(var k in S.p)s+=S.p[k];return s;}
+function top(){box.scrollTop=0;}
+
+function s1(){
+ var h='<p class="step">1 / 5</p><h2 class="q">何のためのアンドロイド?</h2>';
+ for(var k in USE)h+='<button class="big'+(S.use===k?' on':'')+'" data-k="'+k+'">'+USE[k].t+'<small>'+USE[k].d+'</small></button>';
+ if(load())h+='<button class="sub" id="last">前回の設計書を見る</button>';
+ box.innerHTML=h;top();
+ box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){
+  if(S.use!==b.dataset.k){S.use=b.dataset.k;S.p=JSON.parse(JSON.stringify(USE[S.use].rec));}
+  s2();};});
+ var l=document.getElementById('last');if(l)l.onclick=function(){S=load();if(S.use&&S.size)doc();else s1();};
+}
+function s2(){
+ var h='<p class="step">2 / 5 ・ '+USE[S.use].t+'</p><h2 class="q">大きさは?</h2>';
+ for(var k in SIZE)h+='<button class="big'+(S.size===k?' on':'')+'" data-k="'+k+'">'+SIZE[k].t+'<small>'+SIZE[k].d+'</small></button>';
+ h+='<button class="sub" id="bk">← もどる</button>';
+ box.innerHTML=h;top();
+ box.querySelectorAll('.big').forEach(function(b){b.onclick=function(){S.size=b.dataset.k;s3();};});
+ document.getElementById('bk').onclick=s1;
+}
+function warns(){
+ var w=[],p=S.p;
+ if(p.power===3&&p.time===3)w.push('力と動く時間を両方上げると、モーターも電池も大きくなり、とても重くなります。');
+ if(p.move===3)w.push('関節を増やすと人らしく動けますが、部品代が上がり、動かすプログラムも難しくなります。');
+ if(S.size==='desk'&&S.use==='chore')w.push('卓上の大きさでは、家事の手伝いはほぼできません。動かし方の練習用と考えてください。');
+ if(S.size==='desk'&&p.look===3)w.push('小さい体で顔を細かく作りこむのは難しく、費用も確かめていません。');
+ if(p.talk===3)w.push('会話を強くするには、ネットのAIにつなぐことが多くなります。会話の記録や個人情報の扱いに気をつけてください。');
+ return w;
+}
+function s3(){
+ var left=MAXPT-total();
+ var h='<p class="step">3 / 5 ・ '+SIZE[S.size].t+'</p><h2 class="q">能力の配分</h2>';
+ h+='<div class="left">配れる点 のこり <b>'+left+'</b> 点(全部で'+MAXPT+'点)</div>';
+ PTS.forEach(function(x){
+  h+='<div class="pt"><span class="nm">'+x[1]+'<small>'+x[2]+'</small></span><button data-k="'+x[0]+'" data-d="-1" aria-label="'+x[1]+'を下げる">−</button><span class="v">'+star(S.p[x[0]])+'</span><button data-k="'+x[0]+'" data-d="1" aria-label="'+x[1]+'を上げる">+</button></div>';
+ });
+ var w=warns();if(w.length)h+='<div class="warn">⚖ '+w.join('<br>⚖ ')+'</div>';
+ h+='<button class="sub" id="rec">「'+USE[S.use].t+'」のおすすめ配分にする</button>';
+ h+='<button class="go" id="nx">次へ ▶</button><button class="sub" id="bk">← もどる</button>';
+ box.innerHTML=h;
+ box.querySelectorAll('.pt button').forEach(function(b){b.onclick=function(){
+  var k=b.dataset.k,d=Number(b.dataset.d),v=S.p[k]+d;
+  if(v<1||v>3)return; if(d>0&&total()>=MAXPT)return;
+  S.p[k]=v;var st=box.scrollTop;s3();box.scrollTop=st;};});
+ document.getElementById('rec').onclick=function(){S.p=JSON.parse(JSON.stringify(USE[S.use].rec));s3();};
+ document.getElementById('nx').onclick=s4;
+ document.getElementById('bk').onclick=s2;
+ top();
+}
+function s4(){
+ var h='<p class="step">4 / 5</p><h2 class="q">見た目の雰囲気</h2>';
+ h+='<p class="lbl">雰囲気</p><div class="row" id="md">';
+ MOOD.forEach(function(m,i){h+='<button data-i="'+i+'"'+(S.mood===i?' class="on"':'')+'>'+m+'</button>';});
+ h+='</div><p class="lbl">見た目の年代</p><div class="row" id="ag">';
+ AGE.forEach(function(m,i){h+='<button data-i="'+i+'"'+(S.age===i?' class="on"':'')+'>'+m+'</button>';});
+ h+='</div><p class="mini">※ 見た目は大人だけにしています。子どもの姿や、実在の人に似せた設計はのせていません。見た目は顔・髪・服の作り方だけに関わり、体のしくみは変わりません。</p>';
+ h+='<button class="go" id="nx">設計書をつくる ▶</button><button class="sub" id="bk">← もどる</button>';
+ box.innerHTML=h;top();
+ function pick(id,key){box.querySelectorAll('#'+id+' button').forEach(function(b){b.onclick=function(){S[key]=Number(b.dataset.i);
+  box.querySelectorAll('#'+id+' button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};});}
+ pick('md','mood');pick('ag','age');
+ document.getElementById('nx').onclick=function(){save(S);doc();};
+ document.getElementById('bk').onclick=s3;
+}
+function srcLi(o){return '<li>'+o.n+'：<a href="'+o.u+'" target="_blank" rel="noopener">出どころ</a></li>';}
+function doc(){
+ var p=S.p,h='<div class="doc"><p class="step">5 / 5 ・ 設計書</p><h2>📐 わたしのアンドロイド設計書</h2>';
+ h+='<table><tr><th>用途</th><td>'+USE[S.use].t+'</td></tr><tr><th>大きさ</th><td>'+SIZE[S.size].t+'</td></tr>';
+ PTS.forEach(function(x){h+='<tr><th>'+x[1]+'</th><td>'+star(p[x[0]])+'</td></tr>';});
+ h+='<tr><th>雰囲気</th><td>'+MOOD[S.mood]+'・'+AGE[S.age]+'</td></tr></table>';
+ var w=warns();if(w.length)h+='<div class="warn">⚖ '+w.join('<br>⚖ ')+'</div>';
+ var srcs=[],steps,cost;
+ if(S.size==='desk'){
+  var nServo=[0,12,17,22][p.move],sv=p.power===1?PRICE.servoLow:PRICE.servoHigh,brain=p.talk>=2;
+  var sum=nServo*sv.y+(brain?PRICE.pi.y:0);
+  srcs.push(sv);if(brain)srcs.push(PRICE.pi);srcs.push(PRICE.kit);
+  h+='<h3>🔩 部品の組み合わせ</h3><table>';
+  h+='<tr><td>関節のモーター(サーボ)</td><td class="y">'+nServo+'個 × '+sv.y.toLocaleString('ja-JP')+'円</td></tr>';
+  h+='<tr><td>'+(brain?'頭脳:Raspberry Pi 5(8GB)':'頭脳:今あるスマホをつなぐ')+'</td><td class="y">'+(brain?PRICE.pi.y.toLocaleString('ja-JP')+'円':'0円')+'</td></tr>';
+  h+='<tr><td>骨組み・電池・充電器・制御基板</td><td class="y">確かめていない</td></tr>';
+  h+='<tr><td>カメラ・マイク・スピーカー</td><td class="y">確かめていない</td></tr>';
+  h+='<tr><td>外装・顔('+star(p.look)+')</td><td class="y">確かめていない</td></tr></table>';
+  h+='<div class="sum">出どころのある部品だけで <b>'+yen(sum)+'</b><br>＋ 確かめていない部品(骨組み・電池・外装など)</div>';
+  h+='<p class="mini">別の始め方：サーボ17個と電池がそろった組み立てキット(KHR-3HV Ver.2)は '+PRICE.kit.y.toLocaleString('ja-JP')+'円(在庫なしのことがあります)。部品をひとつずつ選ぶより、最初はキットのほうが失敗が少ないです。</p>';
+  steps=['無料のシミュレーター(MuJoCo)で、人型ロボを動かしてみる(0円)','キットか部品をそろえる','組み立てて、立つ・歩くを試す','頭脳(スマホかRaspberry Pi)をのせる','目と耳と声(カメラ・マイク・スピーカー)をつける','会話のAIとつなぐ','見た目(外装・顔・髪・服)をつくる','安全の確認(熱・電池・はさみこみ)'];
+ }else{
+  h+='<h3>🛒 体の選び方(買う)</h3>';
+  if(S.size==='mid'){
+   h+='<table><tr><td>入門の人型ロボ(R1・大きさは確かめていない)</td><td class="y">約73万円から</td></tr><tr><td>人型ロボ(G1・身長約127cm・約35kg・動く時間 約1〜2時間)</td><td class="y">約250万円から</td></tr></table>';
+   h+='<p class="mini">どちらも報道の値(R1は2026年6月、G1は2024年5月の発売時)。今の値段と日本での買い方は確かめていません。</p>';
+   srcs.push({n:'R1の値段(レスポンス 2026年6月27日)',u:'https://response.jp/article/2026/06/27/413269.html'});
+   srcs.push({n:'G1の値段・大きさ(GIGAZINE 2024年5月21日)',u:'https://gigazine.net/news/20240521-unitree-g1/'});
+   cost='<b>約73万〜250万円から</b>(体の代金)＋ 外装・見た目(確かめていない)';
+  }else{
+   h+='<table><tr><td>家庭向けの人型ロボ(米国で予約受付と報道)</td><td class="y">約2万ドル</td></tr></table>';
+   h+='<p class="mini">日本で買えるか、技適マークがあるかは確かめていません。</p>';
+   srcs.push({n:'家庭向け人型ロボの予約(Notebookcheck・英語)',u:'https://www.notebookcheck.net/1X-opens-pre-orders-for-20-000-NEO-humanoid-home-robot.1149203.0.html'});
+   cost='<b>約2万ドル</b>(体の代金。日本での値段は未確認)＋ 外装・見た目(確かめていない)';
+  }
+  h+='<div class="sum">費用の目安：'+cost+'</div>';
+  h+='<p class="mini">この大きさを個人が部品から作るのは、費用も安全面もとても難しいです。体は買い、会話や記憶(心)を自分でつくってつなぐのが現実的です。</p>';
+  steps=['無料のシミュレーター(MuJoCo)で、人型ロボを動かしてみる(0円)','選ぶ基準を書く(体幹とバランス・家で使える安全さ・開発キット・技適マーク)','体の代金を積み立てる','体を買う','開発キットで、会話のAIとつなぐ','家で動かすときの安全の決まりをつくる','見た目(外装・顔・髪・服)をつくる'];
+ }
+ h+='<h3>🧭 製作の段階</h3><ol>';steps.forEach(function(s){h+='<li>'+s+'</li>';});h+='</ol>';
+ h+='<h3>⚠ 注意</h3><ul><li>値段は目安です。買う前に出どころで確かめてください。</li><li>Wi-FiやBluetoothのある機械は、技適マークがないと日本では原則使えません。</li><li>電池(リチウム系)は、充電中に目をはなさないでください。</li></ul>';
+ h+='<h3>📎 出どころ('+CHECKED+'に見た)</h3><ul class="src">';srcs.forEach(function(o){h+=srcLi(o);});h+='</ul>';
+ h+='<button class="sub" id="ed">⚙ 配分を変える</button><button class="sub" id="nw">はじめから作りなおす</button></div>';
+ box.innerHTML=h;top();
+ document.getElementById('ed').onclick=s3;
+ document.getElementById('nw').onclick=function(){S={use:null,size:null,p:{talk:2,move:2,power:2,time:2,look:2},mood:2,age:1};s1();};
+}
+s1();
+})();
+</script>
+</body>
+</html>
