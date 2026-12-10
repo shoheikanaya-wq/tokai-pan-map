@@ -1,5 +1,118 @@
 {
- "source":"static-free-verified","updatedAt":"2026-09-19",
- "attribution":"岐阜県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops":[{"placeId":"static-toki-kattan","name":"パンの店 カッタン","rating":0,"reviews":0,"address":"岐阜県土岐市曽木町1704-7","type":"パン屋","types":["bakery"],"openingHours":["09:00–17:00","定休日 木・金"],"phone":"0572-52-2636","website":"https://www.pref.gifu.lg.jp/page/16588.html","googleMaps":"","photo":"","catchphrase":"焼きたてパンを店内やテラスでも楽しめるパン屋","highlights":[]}]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-10",
+  "attribution": "岐阜県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-toki-kattan",
+      "name": "パンの店 カッタン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市曽木町1704-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–17:00",
+        "定休日 木・金"
+      ],
+      "phone": "0572-52-2636",
+      "website": "https://www.pref.gifu.lg.jp/page/16588.html",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンを店内やテラスでも楽しめるパン屋",
+      "highlights": [],
+      "area": "曽木",
+      "pick": true
+    },
+    {
+      "placeId": "static-toki-fleursfleurs",
+      "name": "フルール・フルール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市泉北山町6-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "木・金 10:30–17:30",
+        "土・日・祝 10:30–17:00",
+        "定休日 月・火・水"
+      ],
+      "phone": "070-5442-2678",
+      "website": "https://fleursfleurs.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国産小麦と発酵バターを使う、小さなパン屋",
+      "highlights": [
+        "国産小麦",
+        "発酵バター",
+        "木曜から日曜に営業"
+      ],
+      "representativeProduct": "",
+      "area": "泉",
+      "checkedAt": "2026-12-10",
+      "pick": true
+    },
+    {
+      "placeId": "static-toki-tama5150",
+      "name": "ベーカリーたま5150",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市土岐ヶ丘4-5-3 まちゆい内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00",
+        "定休日 木・金(臨時営業あり)"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/bakery_tama5150/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "複合施設の中で、店内でも食べられるパン専門店",
+      "highlights": [
+        "イートインあり",
+        "テラスゲート土岐の中"
+      ],
+      "representativeProduct": "",
+      "area": "土岐ヶ丘",
+      "landmark": "テラスゲート土岐の中",
+      "checkedAt": "2026-12-10",
+      "pick": true
+    },
+    {
+      "placeId": "static-toki-magokoro-komete",
+      "name": "米粉パン専門店 cafeまごころ米て",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市土岐口南町5-45",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00",
+        "定休日 水・木"
+      ],
+      "phone": "0572-51-4467",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "米粉パンを専門にする、カフェのあるお店",
+      "highlights": [
+        "米粉パン専門",
+        "カフェ併設",
+        "モーニングあり"
+      ],
+      "representativeProduct": "",
+      "area": "土岐口",
+      "checkedAt": "2026-12-10",
+      "pick": true
+    }
+  ]
 }

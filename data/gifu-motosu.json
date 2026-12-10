@@ -1,11 +1,89 @@
 {
- "source":"static-free-verified","updatedAt":"2026-09-19",
- "attribution":"店舗公式サイトの公開情報を基に確認。営業日は不定のため来店前に最新情報をご確認ください。",
- "shops":[{
-  "placeId":"static-motosu-ibumaki","name":"ibumaki ベーカリー喫茶","rating":0,"reviews":0,
-  "address":"岐阜県本巣市金原376-1","type":"ベーカリー喫茶","types":["bakery","cafe"],
-  "openingHours":["営業日不定 12:00–16:00（L.O.15:00）"],"phone":"0581-32-5222",
-  "website":"https://www.ibumaki.com/ibumaki","googleMaps":"","photo":"",
-  "catchphrase":"米酵母パンと焼菓子のベーカリー喫茶","highlights":["米酵母パン"]
- }]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-10",
+  "attribution": "店舗公式サイトの公開情報を基に確認。営業日は不定のため来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-motosu-ibumaki",
+      "name": "ibumaki ベーカリー喫茶",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣市金原376-1",
+      "type": "ベーカリー喫茶",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "営業日不定 12:00–16:00（L.O.15:00）"
+      ],
+      "phone": "0581-32-5222",
+      "website": "https://www.ibumaki.com/ibumaki",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "米酵母パンと焼菓子のベーカリー喫茶",
+      "highlights": [
+        "米酵母パン"
+      ],
+      "area": "金原",
+      "pick": true
+    },
+    {
+      "placeId": "static-motosu-ogawabake",
+      "name": "オガワベイク",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣市下福島233-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:30–13:00(売り切れ次第終了)",
+        "営業日は公式Instagramで確認"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/ogawa_bake/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "営業日を決めて、朝から昼すぎまで開くパン屋",
+      "highlights": [
+        "朝8時半から",
+        "駐車場あり"
+      ],
+      "representativeProduct": "",
+      "area": "下福島",
+      "checkedAt": "2026-12-10",
+      "pick": true
+    },
+    {
+      "placeId": "static-motosu-rico",
+      "name": "自家製酵母のパンと焼菓子 RICO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣市文殊1560-41",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "12:00–18:00",
+        "営業日はお店のカレンダーで確認"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "自家製酵母のパンと焼き菓子の、昼から開くお店",
+      "highlights": [
+        "自家製酵母",
+        "焼き菓子",
+        "駐車場あり"
+      ],
+      "representativeProduct": "",
+      "area": "文殊",
+      "checkedAt": "2026-12-10",
+      "pick": true
+    }
+  ]
 }
