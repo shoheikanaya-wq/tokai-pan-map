@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "attribution": "国や県・市町村の公表データを基に作成した一般的な目安です。実際の購入・建築の前には、市町村の窓口や専門家に確認してください。特定の会社・物件のおすすめはしていません。",
   "fieldsGuide": {
     "placeId": "fudosan-<県ローマ字>-<市町村ローマ字>",
@@ -375,6 +375,92 @@
         "https://www.city.kosai.shizuoka.jp/kosai_saiko/hojoseido/6565.html"
       ],
       "checkedAt": "2026-12-08",
+      "verify": true
+    },
+    {
+      "placeId": "fudosan-gifu-mizunami",
+      "name": "瑞浪市",
+      "pref": "岐阜県",
+      "area": "瑞浪市",
+      "address": "岐阜県瑞浪市",
+      "style": "山あい・高原",
+      "landPrice": "岐阜県がまとめた令和8年(2026年)の地価公示で、瑞浪市の住宅地は標準地3地点、平均価格は1㎡あたり33,000円、平均変動率は+0.4%です。3地点は25,400円〜41,900円で、上昇・横ばい・下落が1地点ずつでした。同じ年の県の地価調査(7月時点)では、住宅地は5地点、平均26,400円、変動率-0.1%です。調べる地点がちがうので、2つの平均はそのまま比べられません。地点が少ないため、近い地点の価格を見てください。",
+      "hazard": "市の中心部を土岐川が流れています。市は土砂災害・洪水ハザードマップ(令和2年度作成)を地区ごとに公開していて、最新の区域は県の「ぎふ山と川の危険箇所マップ」で確かめるよう案内しています。土砂災害は特に確認が必要です。市の国土強靱化地域計画の案(令和6年)では、土石流の警戒区域等が494か所、急傾斜地の崩壊の警戒区域等が339か所です。地震は、市の耐震改修促進計画(令和8年5月改定)で、屏風山・恵那山及び猿投山断層帯の地震が最大で震度6強、南海トラフ地震が震度6弱の想定です。液状化の地図(令和元年度版)と、農業用ため池の浸水の地図もあります。地点ごとの浸水の深さは地図で要確認です。色がついていない場所も、安全とは限りません。",
+      "life": "岐阜県の南東部の市です。面積は174.86k㎡で、森林が約7割です(令和元年度)。人口は34,626人、15,726世帯です(令和8年4月1日現在)。JR中央本線の駅は瑞浪と釜戸の2つで、市の資料では鉄道で名古屋駅まで49分です。瑞浪駅からは路線バスがあり、コミュニティバスやデマンド型の交通(予約して使う乗り物)もあります。病院は、東濃厚生病院と土岐市立総合病院が一つになった「公立東濃中部医療センター」が2026年2月1日に開院しました。場所は土岐市肥田町です。市内の診療所や買い物の様子、バスの本数は要確認です。",
+      "climate": "市の資料(気象庁のデータをもとにした1980〜2022年のまとめ)では、年の平均気温は15.0℃で、8月がいちばん高い月です。雨は7月〜9月に多い傾向ですが、8月はやや少なめです。夏の暑い日は年々増える傾向とされています。観測した地点、冬の冷え込み、雪や道の凍結の様子は要確認です。",
+      "support": "「子育て世帯等移住促進奨励金」は30万円です。岐阜県外から移り住み、18歳未満の子がいる世帯か、夫婦のどちらかが40歳未満の世帯が、令和8年4月1日〜令和11年3月31日に家を新築または購入して登記することなどが条件です(令和7年度に転入した人は別の期限があります)。東京圏からの移住支援金(世帯100万円・単身60万円、テレワークは半分、18歳未満の子がいると30万円加算。仕事などの条件あり)とは一緒に使えません。省エネ設備は令和8年度の「エネルギー利用最適化事業補助金」があり、蓄電池が1kWhあたり1万円(上限10万円)、V2Hとエネファームが各10万円、太陽光は蓄電池かV2Hと同時に付けるときだけ1kWあたり1万5千円(上限6万円)です。予算がなくなり次第終わるので、残りは要確認です。",
+      "catchphrase": "森が約7割の、JRの駅が2つある市。平屋の土地は、裏山と沢の土砂の区域を先に地図で",
+      "highlights": [
+        "JR中央本線の瑞浪・釜戸駅。名古屋駅まで鉄道で49分(市の資料)",
+        "住宅地の地価公示は平均33,000円/㎡(令和8年・3地点)",
+        "土石流やがけ崩れの警戒区域が多い。土地ごとに確認を",
+        "断層の地震では最大震度6強の想定",
+        "県外から移る子育て世帯などに、住宅取得で30万円の奨励金(条件あり)"
+      ],
+      "website": "https://www.city.mizunami.lg.jp/",
+      "sources": [
+        "https://www.pref.gifu.lg.jp/uploaded/attachment/490361.pdf",
+        "https://www.pref.gifu.lg.jp/uploaded/attachment/490041.pdf",
+        "https://www.pref.gifu.lg.jp/uploaded/attachment/514531.pdf",
+        "https://www.city.mizunami.lg.jp/bousai_saigai/hazardmap/index.html",
+        "https://www.city.mizunami.lg.jp/bousai_saigai/hazardmap/1006576/index.html",
+        "https://www.city.mizunami.lg.jp/bousai_saigai/hazardmap/1004752.html",
+        "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/009/541/kyoujinkaan.pdf",
+        "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/002/936/sokushinkeikaku_r7.pdf",
+        "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/004/972/r8gaiyou.pdf",
+        "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/008/314/siryo1.pdf",
+        "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/011/513/2025.12.pdf",
+        "https://www.city.mizunami.lg.jp/shisei/kouchou_kouhou/1001316/1011650/1011640.html",
+        "https://www.pref.gifu.lg.jp/uploaded/attachment/462760.pdf",
+        "https://www.city.mizunami.lg.jp/kurashi/1008553/shoureikin/1001522.html",
+        "https://www.city.mizunami.lg.jp/kurashi/1008553/shoureikin/1001516.html",
+        "https://www.city.mizunami.lg.jp/kurashi/kankyouhozen/1001540.html"
+      ],
+      "checkedAt": "2026-12-10",
+      "verify": true
+    },
+    {
+      "placeId": "fudosan-mie-tsu",
+      "name": "津市",
+      "pref": "三重県",
+      "area": "津市",
+      "address": "三重県津市",
+      "style": "海の近く",
+      "landPrice": "令和8年(2026年)の地価公示で、津市の住宅地の標準地は43地点あり、1㎡あたり9,700円〜127,000円です。43地点の価格をぷらっと東海が単純に平均すると約42,100円です(県や市が発表した平均ではありません)。場所による差がとても大きい市です。同じ年の県の地価調査(7月時点)では、津市の住宅地は4年連続の上昇とされています。市全体の変動率の数字は要確認です。",
+      "hazard": "海ぞいは津波の確認が必要です。三重県の南海トラフ地震の被害想定(令和8年3月公表・6月訂正)では、津市は理論上最大の想定(L2)で最大震度7、沿岸の津波は最大5m、浸水面積は3,564haです。津波の到達は30cmで20分、1mで56分とされています。国の2025年の想定をもとにした市の計画では、津波の高さは最大6mです。洪水は、雲出川・安濃川・志登茂川・相川・中ノ川などの地図があります。高潮と内水(下水などがあふれる浸水)の地図もあります。土砂災害の地図は、美杉地域を除くと令和4年より後の指定が反映されていないため、県の情報でも確かめてください。市の計画では、海ぞいの平野は地盤がやわらかいとされています。地点ごとの浸水の深さは地図で要確認です。色がついていない場所も、安全とは限りません。",
+      "life": "三重県の中央にある県庁所在地で、面積は711.18k㎡と県内でいちばん広い市です。海ぞいの平野から西の山あいまであります。人口は264,596人、130,126世帯です(令和8年10月31日現在)。鉄道はJRの紀勢本線・名松線、近鉄の名古屋線・大阪線、伊勢鉄道があります。津なぎさまちから中部国際空港へは高速船(約45分)がありますが、船の故障で2025年10月から1隻での運航とされており、今の本数は要確認です。市内には三重大学医学部附属病院があります。名古屋への所要時間、駅から離れた地域のバス、買い物の様子は要確認です。",
+      "climate": "気象庁の津の平年値(1991〜2020年)は、年の平均気温16.3℃、降水量1,612.9mm、平均風速3.6m/sです。雪は少なく、降雪の深さの年合計は平年で6cmです。観測は市の海に近い側の1か所なので、西の山あいは寒さや雪が違うことがあります。塩害の様子は要確認です。",
+      "support": "省エネ設備は令和8年度の補助が2つあります。(1)「新エネルギー利用設備設置費補助」は太陽光(5kW以上10kW未満)やエネファームなどが各6万円で、蓄電池とV2Hは太陽光と同時のときだけです。市は予算の残りがわずかとして、電話での確認を案内しています。(2)「自家消費型家庭用太陽光発電設備等設置費補助金」は太陽光が1kWあたり7万円以内、蓄電池は価格の3分の1以内(どちらも上限の条件あり)で、先着順、工事と実績報告の期限は2027年1月29日です。2つを一緒に使えるか、新築が対象かは要確認です。市外から移る子育て世帯が空き家を買うときは上限100万円か150万円の補助があります(場所による)。東京圏からの移住支援補助金(世帯100万円・単身60万円、18歳未満の子1人につき30万円加算。仕事などの条件あり)もあります。平屋の新築そのものへの市の補助は、今回見つけられませんでした。",
+      "catchphrase": "海から山まで広い県庁の町。平屋は上の階へ逃げにくいので、海に近い土地は高さと避難先を最初に",
+      "highlights": [
+        "県庁所在地。JR・近鉄・伊勢鉄道が通る",
+        "住宅地の地価公示は9,700〜127,000円/㎡(令和8年・43地点)",
+        "県の想定では最大震度7、沿岸の津波は最大5m(市の計画では6m)",
+        "洪水・高潮・内水・土砂の地図を土地ごとに確認",
+        "太陽光などの補助は令和8年度あり(予算残りに注意)"
+      ],
+      "website": "https://www.info.city.tsu.mie.jp/",
+      "sources": [
+        "https://www.pref.mie.lg.jp/SHIGEN/HP/000223835_00007.htm",
+        "https://www.pref.mie.lg.jp/common/content/001183925.pdf",
+        "https://www.pref.mie.lg.jp/TOPICS/m0003300102.htm",
+        "https://www.info.city.tsu.mie.jp/kurashi/bousai_kyuukyuu_shoubou/1003370/1003406/1003413/1013332.html",
+        "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/003/376/r7tsunami.pdf",
+        "https://www.info.city.tsu.mie.jp/www/sp/contents/1489625812737/index.html",
+        "https://www.info.city.tsu.mie.jp/kurashi/bousai_kyuukyuu_shoubou/1003370/1003406/1003420/1010422.html",
+        "https://www.info.city.tsu.mie.jp/www/contents/1680004993624/index.html",
+        "https://www.info.city.tsu.mie.jp/www/contents/1489626939147/index.html",
+        "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/003/385/r7sinsaihen.pdf",
+        "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/507/1genjyo.pdf",
+        "https://www.info.city.tsu.mie.jp/shisei/toukeijouhou/1009688/index.html",
+        "https://www.pref.mie.lg.jp/TOPICS/m0015500185.htm",
+        "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=53&block_no=47651",
+        "https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001800/1001739.html",
+        "https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001800/1001806.html",
+        "https://www.info.city.tsu.mie.jp/kurashi/seikatsu_sumai/1009879/1001984/1002003.html",
+        "https://www.info.city.tsu.mie.jp/ijuuouen/hataraku/1007942/1007943.html"
+      ],
+      "checkedAt": "2026-12-10",
       "verify": true
     }
   ]
