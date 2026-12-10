@@ -65,7 +65,7 @@ main{max-width:760px;margin:0 auto;padding:10px 12px 28px}
 .scene.pop img{animation:pop .5s ease-out both}
 .scene.mid{justify-content:center}
 @media (prefers-reduced-motion:reduce){.scene img{animation:none!important}}
-.pnav{display:flex;gap:8px;margin:12px 0}.pnav button{flex:1;border:2px solid #b5562a;background:#fff;color:#b5562a;border-radius:12px;padding:12px 8px;font-size:16px;font-weight:800;cursor:pointer}.pnav button:last-child{background:#b5562a;color:#fff}.pnav button:only-child{background:#b5562a;color:#fff}
+.rank{scroll-margin-top:10px}.pnav{display:flex;gap:8px;margin:12px 0}.pnav button{flex:1;border:2px solid #b5562a;background:#fff;color:#b5562a;border-radius:12px;padding:12px 8px;font-size:16px;font-weight:800;cursor:pointer}.pnav button:last-child{background:#b5562a;color:#fff}.pnav button:only-child{background:#b5562a;color:#fff}
 .achips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.achips button{border:1px solid #e3c39a;background:#fffaf1;color:#6b3b12;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer}.achips button.on{background:#b5562a;border-color:#b5562a;color:#fff}.achips small{font-weight:400;opacity:.8;margin-left:2px}.rank h3 .area{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#7a4a1e;background:#f8ead6;border-radius:999px;padding:1px 7px;vertical-align:middle}
 .rank p.checked{font-size:12px;font-weight:700;color:#2f7a3d}.rank p.where{font-weight:700;color:#7a4a1e}
 </style><script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -80,7 +80,7 @@ main{max-width:760px;margin:0 auto;padding:10px 12px 28px}
  <section id="panel" hidden></section>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっとラーメン</div>
- <div>Ver.1.4.1</div>
+ <div>Ver.1.4.2</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
@@ -179,14 +179,16 @@ function show(){
    if(!pick&&i===2&&top.length>3)h+=sceneHtml('c','ここまでがTOP3だニャ',{r:true});
    if(i===9&&top.length>10)h+=sceneHtml('d','まだまだ続くワン!',{flipD:true});
    return h}).join('');
-  var body=shops.length?chips+list+nav+sceneHtml('gcd','お出かけ前に、営業時間をチェックしてね',{girl:gn,r:true})+(d.attribution?'<div class="note">'+esc(d.attribution)+'</div>':''):sceneHtml('dcg','',{girl:gn,mid:true})+'<div class="empty">🍜 準備中です<br>もうすぐ追加されます</div>';
+  var body=shops.length?chips+nav+list+nav+sceneHtml('gcd','お出かけ前に、営業時間をチェックしてね',{girl:gn,r:true})+(d.attribution?'<div class="note">'+esc(d.attribution)+'</div>':''):sceneHtml('dcg','',{girl:gn,mid:true})+'<div class="empty">🍜 準備中です<br>もうすぐ追加されます</div>';
   if(!shops.length){var sc=p.querySelector('.scene');if(sc)sc.remove()}
   var w=p.querySelector('.empty');if(w)w.outerHTML=body;
+  // 2026-12-10: 「つぎの10店」などを押したら、そのリストの1店目へ移動
+  if(jumpTop){jumpTop=false;var r1=p.querySelector('.rank');if(r1)r1.scrollIntoView({behavior:'smooth',block:'start'})}
  });
 }
-var curArea='',curPage=0,areaFor='';
+var curArea='',curPage=0,areaFor='',jumpTop=false;
 $('panel').addEventListener('click',function(e){var b=e.target.closest('.achips button[data-area]');if(!b)return;curArea=b.dataset.area||'';curPage=0;show()});
-$('panel').addEventListener('click',function(e){var b=e.target.closest('.pnav button[data-go]');if(!b)return;curArea='';curPage=Number(b.dataset.go)||0;show();$('panel').scrollIntoView({behavior:'smooth',block:'start'})});
+$('panel').addEventListener('click',function(e){var b=e.target.closest('.pnav button[data-go]');if(!b)return;curArea='';curPage=Number(b.dataset.go)||0;jumpTop=true;show()});
 $('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pref=b.dataset.p;cityId='';drawTabs();show();drawIntro()});
 $('cities').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cityId=b.dataset.c;drawTabs();show();drawIntro();$('panel').scrollIntoView({behavior:'smooth',block:'start'})});
 drawTabs();drawIntro();
