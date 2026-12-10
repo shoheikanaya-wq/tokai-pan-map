@@ -1,7 +1,7 @@
 {
  "source": "static-public-info",
- "updatedAt": "2026-11-28",
- "attribution": "名古屋市は50店をのせています(順位なし)。ぷらっと東海が、公式の案内や地元の公開情報で選んだお店です。営業を確かめたお店には確かめた日をつけています。営業時間は、公式の案内で確かめられたお店だけのせています。「要確認」のお店は、確かめられなかった理由をそえています。閉店や移転がありえるので、お出かけ前に「地図」ボタンや各店の公式情報で確かめてください。",
+ "updatedAt": "2026-12-11",
+ "attribution": "名古屋市は50店をのせています(順位なし)。ぷらっと東海が、公式の案内や地元の公開情報で選んだお店です。営業を確かめたお店には確かめた日をつけています。営業時間は、公式の案内で確かめられたお店だけのせています。「要確認」のお店は、確かめられなかった理由をそえています。閉店や移転がありえるので、お出かけ前に「地図」ボタンや各店の公式情報で確かめてください。 2026-12-11から、お店を場所で地区に分けて「○選」として出しています。地区ごとの店数はそろえていません(地区の分け方は住所から、ぷらっと東海が決めました。順位ではありません)。",
  "shops": [
   {
    "name": "麺屋 牛次郎 名古屋駅店",
@@ -11,42 +11,8 @@
    "verify": false,
    "type": "ラーメン",
    "area": "中村区",
-   "pick": true
-  },
-  {
-   "name": "名古屋辛麺 鯱輪 熱田店",
-   "catchphrase": "麺屋はなびの総大将が監修した名古屋辛麺",
-   "openingHours": [
-    "11:30–15:00 / 17:00–21:00",
-    "月曜定休"
-   ],
-   "address": "愛知県名古屋市熱田区伝馬2丁目28-1",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "熱田区",
-   "pick": true
-  },
-  {
-   "name": "麺屋聖 名古屋栄店",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市中区栄3丁目25-3 1F",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "中区",
-   "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "らーめん天葵",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市南区元鳴尾町76",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "南区",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "麺家 獅子丸",
@@ -60,7 +26,8 @@
    "area": "中村区",
    "landmark": "名古屋駅太閤通口から歩いて4分",
    "checkedAt": "2026-11-28",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "雷杏 名駅店",
@@ -70,74 +37,8 @@
    "verify": false,
    "type": "ラーメン",
    "area": "中村区",
-   "pick": true
-  },
-  {
-   "name": "濃厚中華そば 佐とう",
-   "catchphrase": "濃厚な中華そば",
-   "openingHours": [],
-   "address": "愛知県名古屋市中区丸の内2丁目8-25 丸の内中野ビル1F",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "中区",
-   "pick": true
-  },
-  {
-   "name": "朧月",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市中区平和1丁目15-25 今井ダイアパレス1F",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "中区",
-   "landmark": "東別院駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "名古屋辛麺 鯱輪",
-   "catchphrase": "名古屋辛麺のお店",
-   "openingHours": [
-    "11:30–15:00 / 18:00–翌3:00(金・土は翌5:00まで)",
-    "日曜定休"
-   ],
-   "address": "愛知県名古屋市中区栄3丁目11-15 LRDビル1F",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "中区",
-   "pick": true
-  },
-  {
-   "name": "からみそラーメンふくろう 本店",
-   "catchphrase": "からみそラーメンが看板",
-   "openingHours": [
-    "11:30–15:00 / 18:00–21:00",
-    "水曜定休"
-   ],
-   "address": "愛知県名古屋市北区辻町2丁目32",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "北区",
-   "pick": true
-  },
-  {
-   "name": "酒楽亭 空庵",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市緑区武路町122",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "緑区",
-   "pick": true
-  },
-  {
-   "name": "らあめん工房 雪濃湯",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市東区芳野3丁目9-22",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "東区",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "ラーメン福 黄金店",
@@ -148,51 +49,8 @@
    "type": "ラーメン",
    "area": "中村区",
    "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "ラーメン大 名古屋店",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市中区錦2丁目9-6 名和丸の内ビル1階",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "中区",
-   "pick": true
-  },
-  {
-   "name": "萬来亭",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市緑区作の山町230 メゾン作の山1階",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "緑区",
-   "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "好陽軒",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市昭和区広見町2丁目21-3",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "昭和区",
-   "pick": true
-  },
-  {
-   "name": "ラーメン福 島田橋店",
-   "catchphrase": "",
-   "openingHours": [
-    "2025年7月より新しい営業の情報が見つからないため、営業しているか要確認"
-   ],
-   "address": "愛知県名古屋市天白区元八事2丁目104",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "天白区",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "麺屋はなび 高畑本店",
@@ -203,57 +61,8 @@
    "type": "ラーメン",
    "area": "中川区",
    "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "麺家 半蔵",
-   "catchphrase": "",
-   "openingHours": [],
-   "address": "愛知県名古屋市名東区藤が丘148",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "名東区",
-   "landmark": "藤が丘駅2番出口から歩いて1分",
-   "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "らぁ麺や 汐そば雫",
-   "catchphrase": "あっさりした塩ラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市瑞穂区下坂町4-15 スターリア1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "瑞穂区",
-   "landmark": "堀田駅から歩いて10分ほど",
-   "pick": true
-  },
-  {
-   "name": "えびそば 緋彩",
-   "catchphrase": "えびの旨みを生かしたラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市瑞穂区明前町13-19 堀田グリーンハイツ1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "瑞穂区",
-   "landmark": "地下鉄堀田駅から歩いて8分",
-   "pick": true
-  },
-  {
-   "name": "鶏そば 啜る 丸の内本店",
-   "catchphrase": "鶏のスープのラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市中区丸の内2-15-28 ビックバン丸の内1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "中区",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "つけ麺 丸和 春田本店",
@@ -266,7 +75,8 @@
    "type": "ラーメン",
    "area": "中川区",
    "landmark": "JR春田駅北口から歩いて5分",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "太陽食堂",
@@ -279,98 +89,8 @@
    "type": "ラーメン",
    "area": "中村区",
    "landmark": "豊国神社への参道ぞい",
-   "pick": true
-  },
-  {
-   "name": "横浜家系らーめん 志",
-   "catchphrase": "横浜家系ラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市守山区小幡1-2-4 サンシャイン小幡1F A号室",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "守山区",
-   "landmark": "名鉄瀬戸線 小幡駅から歩いて4分",
-   "pick": true
-  },
-  {
-   "name": "金山家 本店",
-   "catchphrase": "横浜家系ラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市熱田区金山町1-2-16 1stヒカリビル1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "熱田区",
-   "landmark": "金山総合駅すぐ",
-   "pick": true
-  },
-  {
-   "name": "英吉家",
-   "catchphrase": "横浜家系ラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市天白区塩釜口2-801",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "天白区",
-   "landmark": "地下鉄塩釜口駅から歩いて5分ほど",
-   "pick": true
-  },
-  {
-   "name": "らーめん 爛々亭 大曽根店",
-   "catchphrase": "地元で親しまれるラーメン店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市東区矢田1-7-33 ライオン堂ビル1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "東区",
-   "landmark": "大曽根駅から歩いて5分",
-   "pick": true
-  },
-  {
-   "name": "町田商店 栄店",
-   "catchphrase": "横浜家系ラーメンのチェーン店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市中区栄3-3-30",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "中区",
-   "landmark": "栄駅から歩いて6分",
-   "pick": true
-  },
-  {
-   "name": "ラーメン 八龍 千代田店",
-   "catchphrase": "地元で長く続くラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市中区千代田2-2-21 ベルメゾン太田1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "中区",
-   "landmark": "上前津駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "銀のくら 本店",
-   "catchphrase": "地元で続くラーメン店の本店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市東区泉1-6-20 ライフビル1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "東区",
-   "landmark": "高岳駅が最寄り",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "らぁ麺 紫陽花",
@@ -383,33 +103,8 @@
    "type": "ラーメン",
    "area": "中川区",
    "landmark": "六番町駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "麺家 喜多楽",
-   "catchphrase": "街なかのラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市中区橘1-28-6 近藤ビル1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "中区",
-   "landmark": "東別院駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "らーめん 奏",
-   "catchphrase": "こだわりの一杯を出すラーメンの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市昭和区阿由知通1-9",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "昭和区",
-   "landmark": "吹上駅が最寄り",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "萬珍軒",
@@ -422,30 +117,8 @@
    "type": "ラーメン",
    "area": "中村区",
    "landmark": "太閤通駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "徳川町 如水 本店",
-   "catchphrase": "徳川町の老舗ラーメン店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市東区徳川町201",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "東区",
-   "pick": true
-  },
-  {
-   "name": "ラーメン二郎 名古屋大曽根店",
-   "catchphrase": "東海で初めてのラーメン二郎の店",
-   "openingHours": [],
-   "address": "愛知県名古屋市東区矢田4-3-7",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "東区",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "麺屋 優光 名古屋店",
@@ -457,32 +130,8 @@
    "verify": true,
    "type": "ラーメン",
    "area": "中村区",
-   "pick": true
-  },
-  {
-   "name": "味仙 今池本店",
-   "catchphrase": "台湾ラーメンで知られる老舗",
-   "openingHours": [],
-   "address": "愛知県名古屋市千種区今池1-12-10",
-   "verify": false,
-   "type": "ラーメン",
-   "area": "千種区",
-   "landmark": "地下鉄今池駅から歩いて1分",
-   "checkedAt": "2026-11-28",
-   "pick": true
-  },
-  {
-   "name": "中華そば 白壁 あおい",
-   "catchphrase": "白壁の住宅街にある中華そばの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市東区白壁1-36",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "東区",
-   "landmark": "名鉄瀬戸線 東大手駅から歩いて10分",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "中華そば 大河",
@@ -495,58 +144,8 @@
    "type": "ラーメン",
    "area": "中村区",
    "landmark": "国際センター駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "麺家 幸先坂",
-   "catchphrase": "鶴舞公園の近くのラーメン店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市中区千代田5-22-18 グランドメゾン鶴舞公園1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "中区",
-   "landmark": "鶴舞駅前",
-   "pick": true
-  },
-  {
-   "name": "中華そば 白華楼",
-   "catchphrase": "千種駅の近くの中華そばの店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市千種区今池1-1-4",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "千種区",
-   "landmark": "千種駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "麺屋玉ぐすく",
-   "catchphrase": "今池のラーメン店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市千種区今池1-6-8 ブルースタービル1F",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "千種区",
-   "landmark": "今池駅が最寄り",
-   "pick": true
-  },
-  {
-   "name": "好来道場",
-   "catchphrase": "好来系の元祖として知られる店",
-   "openingHours": [
-    "公式の案内を確かめられなかったため要確認"
-   ],
-   "address": "愛知県名古屋市千種区春岡通6-1-16",
-   "verify": true,
-   "type": "ラーメン",
-   "area": "千種区",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
   },
   {
    "name": "鶏そば 那ご乃樹",
@@ -559,7 +158,310 @@
    "type": "ラーメン",
    "area": "西区",
    "landmark": "国際センター駅が最寄り",
-   "pick": true
+   "pick": true,
+   "zone": "名駅・西部"
+  },
+  {
+   "name": "麺屋聖 名古屋栄店",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市中区栄3丁目25-3 1F",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "中区",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "濃厚中華そば 佐とう",
+   "catchphrase": "濃厚な中華そば",
+   "openingHours": [],
+   "address": "愛知県名古屋市中区丸の内2丁目8-25 丸の内中野ビル1F",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "中区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "朧月",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市中区平和1丁目15-25 今井ダイアパレス1F",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "中区",
+   "landmark": "東別院駅が最寄り",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "名古屋辛麺 鯱輪",
+   "catchphrase": "名古屋辛麺のお店",
+   "openingHours": [
+    "11:30–15:00 / 18:00–翌3:00(金・土は翌5:00まで)",
+    "日曜定休"
+   ],
+   "address": "愛知県名古屋市中区栄3丁目11-15 LRDビル1F",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "中区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "らあめん工房 雪濃湯",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市東区芳野3丁目9-22",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "東区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "ラーメン大 名古屋店",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市中区錦2丁目9-6 名和丸の内ビル1階",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "中区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "鶏そば 啜る 丸の内本店",
+   "catchphrase": "鶏のスープのラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市中区丸の内2-15-28 ビックバン丸の内1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "らーめん 爛々亭 大曽根店",
+   "catchphrase": "地元で親しまれるラーメン店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市東区矢田1-7-33 ライオン堂ビル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東区",
+   "landmark": "大曽根駅から歩いて5分",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "町田商店 栄店",
+   "catchphrase": "横浜家系ラーメンのチェーン店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市中区栄3-3-30",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中区",
+   "landmark": "栄駅から歩いて6分",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "ラーメン 八龍 千代田店",
+   "catchphrase": "地元で長く続くラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市中区千代田2-2-21 ベルメゾン太田1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中区",
+   "landmark": "上前津駅が最寄り",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "銀のくら 本店",
+   "catchphrase": "地元で続くラーメン店の本店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市東区泉1-6-20 ライフビル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東区",
+   "landmark": "高岳駅が最寄り",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "麺家 喜多楽",
+   "catchphrase": "街なかのラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市中区橘1-28-6 近藤ビル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中区",
+   "landmark": "東別院駅が最寄り",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "徳川町 如水 本店",
+   "catchphrase": "徳川町の老舗ラーメン店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市東区徳川町201",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東区",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "ラーメン二郎 名古屋大曽根店",
+   "catchphrase": "東海で初めてのラーメン二郎の店",
+   "openingHours": [],
+   "address": "愛知県名古屋市東区矢田4-3-7",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "東区",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "中華そば 白壁 あおい",
+   "catchphrase": "白壁の住宅街にある中華そばの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市東区白壁1-36",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東区",
+   "landmark": "名鉄瀬戸線 東大手駅から歩いて10分",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "麺家 幸先坂",
+   "catchphrase": "鶴舞公園の近くのラーメン店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市中区千代田5-22-18 グランドメゾン鶴舞公園1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中区",
+   "landmark": "鶴舞駅前",
+   "pick": true,
+   "zone": "栄・中心部"
+  },
+  {
+   "name": "からみそラーメンふくろう 本店",
+   "catchphrase": "からみそラーメンが看板",
+   "openingHours": [
+    "11:30–15:00 / 18:00–21:00",
+    "水曜定休"
+   ],
+   "address": "愛知県名古屋市北区辻町2丁目32",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "北区",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "麺家 半蔵",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市名東区藤が丘148",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "名東区",
+   "landmark": "藤が丘駅2番出口から歩いて1分",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "横浜家系らーめん 志",
+   "catchphrase": "横浜家系ラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市守山区小幡1-2-4 サンシャイン小幡1F A号室",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "守山区",
+   "landmark": "名鉄瀬戸線 小幡駅から歩いて4分",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "味仙 今池本店",
+   "catchphrase": "台湾ラーメンで知られる老舗",
+   "openingHours": [],
+   "address": "愛知県名古屋市千種区今池1-12-10",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "千種区",
+   "landmark": "地下鉄今池駅から歩いて1分",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "中華そば 白華楼",
+   "catchphrase": "千種駅の近くの中華そばの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市千種区今池1-1-4",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "千種区",
+   "landmark": "千種駅が最寄り",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "麺屋玉ぐすく",
+   "catchphrase": "今池のラーメン店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市千種区今池1-6-8 ブルースタービル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "千種区",
+   "landmark": "今池駅が最寄り",
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "好来道場",
+   "catchphrase": "好来系の元祖として知られる店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市千種区春岡通6-1-16",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "千種区",
+   "pick": true,
+   "zone": "東部・北部"
   },
   {
    "name": "つけそば 神宮寺",
@@ -572,7 +474,152 @@
    "type": "ラーメン",
    "area": "北区",
    "landmark": "志賀本通駅が最寄り",
-   "pick": true
+   "pick": true,
+   "zone": "東部・北部"
+  },
+  {
+   "name": "名古屋辛麺 鯱輪 熱田店",
+   "catchphrase": "麺屋はなびの総大将が監修した名古屋辛麺",
+   "openingHours": [
+    "11:30–15:00 / 17:00–21:00",
+    "月曜定休"
+   ],
+   "address": "愛知県名古屋市熱田区伝馬2丁目28-1",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "熱田区",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "らーめん天葵",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市南区元鳴尾町76",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "南区",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "酒楽亭 空庵",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市緑区武路町122",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "緑区",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "萬来亭",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市緑区作の山町230 メゾン作の山1階",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "緑区",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "好陽軒",
+   "catchphrase": "",
+   "openingHours": [],
+   "address": "愛知県名古屋市昭和区広見町2丁目21-3",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "昭和区",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "ラーメン福 島田橋店",
+   "catchphrase": "",
+   "openingHours": [
+    "2025年7月より新しい営業の情報が見つからないため、営業しているか要確認"
+   ],
+   "address": "愛知県名古屋市天白区元八事2丁目104",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "天白区",
+   "checkedAt": "2026-11-28",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "らぁ麺や 汐そば雫",
+   "catchphrase": "あっさりした塩ラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市瑞穂区下坂町4-15 スターリア1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "瑞穂区",
+   "landmark": "堀田駅から歩いて10分ほど",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "えびそば 緋彩",
+   "catchphrase": "えびの旨みを生かしたラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市瑞穂区明前町13-19 堀田グリーンハイツ1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "瑞穂区",
+   "landmark": "地下鉄堀田駅から歩いて8分",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "金山家 本店",
+   "catchphrase": "横浜家系ラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市熱田区金山町1-2-16 1stヒカリビル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "熱田区",
+   "landmark": "金山総合駅すぐ",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "英吉家",
+   "catchphrase": "横浜家系ラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市天白区塩釜口2-801",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "天白区",
+   "landmark": "地下鉄塩釜口駅から歩いて5分ほど",
+   "pick": true,
+   "zone": "南部"
+  },
+  {
+   "name": "らーめん 奏",
+   "catchphrase": "こだわりの一杯を出すラーメンの店",
+   "openingHours": [
+    "公式の案内を確かめられなかったため要確認"
+   ],
+   "address": "愛知県名古屋市昭和区阿由知通1-9",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "昭和区",
+   "landmark": "吹上駅が最寄り",
+   "pick": true,
+   "zone": "南部"
   },
   {
    "name": "支那ソバ きたがわ",
@@ -584,7 +631,8 @@
    "verify": true,
    "type": "ラーメン",
    "area": "南区",
-   "pick": true
+   "pick": true,
+   "zone": "南部"
   },
   {
    "name": "一陽軒",
@@ -597,7 +645,8 @@
    "type": "ラーメン",
    "area": "天白区",
    "landmark": "塩釜口駅が最寄り",
-   "pick": true
+   "pick": true,
+   "zone": "南部"
   },
   {
    "name": "麺処 素和",
@@ -609,7 +658,26 @@
    "area": "熱田区",
    "landmark": "金山駅が最寄り",
    "checkedAt": "2026-11-28",
-   "pick": true
+   "pick": true,
+   "zone": "南部"
+  }
+ ],
+ "zones": [
+  {
+   "name": "名駅・西部",
+   "hint": "中村区・西区・中川区"
+  },
+  {
+   "name": "栄・中心部",
+   "hint": "中区・東区"
+  },
+  {
+   "name": "東部・北部",
+   "hint": "千種区・名東区・守山区・北区"
+  },
+  {
+   "name": "南部",
+   "hint": "熱田区・昭和区・瑞穂区・南区・天白区・緑区"
   }
  ]
 }
