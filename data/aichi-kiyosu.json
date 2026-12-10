@@ -23,7 +23,8 @@
         "お米食パン",
         "あんパン",
         "クリームパン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kiyosu-bonpana",
@@ -45,7 +46,8 @@
         "石窯パン",
         "イートイン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kiyosu-paindecouet",
@@ -71,7 +73,8 @@
         "バゲット",
         "クロワッサン",
         "カフェ"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kiyosu-pannohoppe",
@@ -95,7 +98,14 @@
       "highlights": [
         "焼きたてパン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

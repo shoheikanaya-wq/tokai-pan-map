@@ -31,7 +31,14 @@
         "庭・テラス席",
         "駐車場22台"
       ],
-      "representativeProduct": "天然酵母くるみレーズン"
+      "representativeProduct": "天然酵母くるみレーズン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

@@ -26,7 +26,8 @@
         "天然酵母",
         "約100種類",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kitanagoya-manamori",
@@ -47,7 +48,14 @@
       "highlights": [
         "パン専門店",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

@@ -25,7 +25,8 @@
       "highlights": [
         "菓子パン・惣菜パン・食パンまで種類豊富",
         "三河田原駅から徒歩圏"
-      ]
+      ],
+      "zone": "田原"
     },
     {
       "placeId": "static-tahara-okamoto",
@@ -52,7 +53,8 @@
       ],
       "representativeProduct": "メロンパンマフィン",
       "representativeLabel": "2026年メロン企画掲載商品",
-      "specialNotice": "現金のみ。日曜定休に加えて不定休あり。"
+      "specialNotice": "現金のみ。日曜定休に加えて不定休あり。",
+      "zone": "田原"
     },
     {
       "placeId": "static-tahara-choeiken",
@@ -77,64 +79,8 @@
         "パンとスイーツを販売",
         "田原めっくんはうす近くで利用しやすい"
       ],
-      "specialNotice": "営業日は変更の場合があるため来店前に最新情報を確認推奨。"
-    },
-    {
-      "placeId": "static-tahara-haru2",
-      "name": "coffee stand & bakery haru2",
-      "rating": 3.05,
-      "reviews": 4,
-      "address": "愛知県田原市赤羽根町四貫目89-1",
-      "type": "ベーカリーカフェ",
-      "types": [
-        "bakery",
-        "cafe"
-      ],
-      "openingHours": [
-        "月〜水・金〜日 08:00–20:00（L.O.19:30）",
-        "木曜定休"
-      ],
-      "phone": "090-7684-4868",
-      "website": "https://www.instagram.com/coffeeandbakestand/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=coffee%20stand%20%26%20bakery%20haru2%20%E7%94%B0%E5%8E%9F%E5%B8%82%E8%B5%A4%E7%BE%BD%E6%A0%B9%E7%94%BA%E5%9B%9B%E8%B2%AB%E7%9B%AE89-1",
-      "photo": "",
-      "catchphrase": "2026年4月開店、店内焼成ベーグルと本格コーヒーを楽しめる赤羽根の新店",
-      "highlights": [
-        "北海道産小麦と2種類の発酵方法を使うベーグル",
-        "モーニング・イートイン・テイクアウト対応"
-      ],
-      "specialNotice": "2026年4月4日オープン。営業時間は変更の場合があるため最新SNS確認推奨。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-tahara-aruru",
-      "name": "ぱん工房 あるる",
-      "rating": 3.14,
-      "reviews": 14,
-      "address": "愛知県田原市保美町段土117-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "火〜日 08:30–19:00",
-        "月曜定休"
-      ],
-      "phone": "0531-33-1135",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%81%B1%E3%82%93%E5%B7%A5%E6%88%BF%20%E3%81%82%E3%82%8B%E3%82%8B%20%E7%94%B0%E5%8E%9F%E5%B8%82%E4%BF%9D%E7%BE%8E%E7%94%BA%E6%AE%B5%E5%9C%9F117-1",
-      "photo": "",
-      "catchphrase": "保美町で朝8時半から営業する地域密着ベーカリー",
-      "highlights": [
-        "販売専門の小さなパン屋",
-        "駐車場あり"
-      ],
-      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "specialNotice": "営業日は変更の場合があるため来店前に最新情報を確認推奨。",
+      "zone": "田原"
     },
     {
       "placeId": "static-tahara-komopan",
@@ -163,64 +109,8 @@
       "specialNotice": "営業時間は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-tahara-tateiwa",
-      "name": "ベーカリー立岩",
-      "rating": 3.02,
-      "reviews": 2,
-      "address": "愛知県田原市波瀬町波瀬前68",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "営業時間は最新情報を要確認"
-      ],
-      "phone": "0531-22-7282",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%E7%AB%8B%E5%B2%A9%20%E7%94%B0%E5%8E%9F%E5%B8%82%E6%B3%A2%E7%80%AC%E7%94%BA%E6%B3%A2%E7%80%AC%E5%89%8D68",
-      "photo": "",
-      "catchphrase": "波瀬町の地域密着ベーカリー",
-      "highlights": [
-        "2026年田原市SDGsフェスタ・市民緑花まつり出店で現役確認",
-        "手作りパン・菓子を販売"
-      ],
-      "specialNotice": "通常営業時間の一次情報が弱いため、来店前に電話確認推奨。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-tahara-atsumi",
-      "name": "パン工房あつみ",
-      "rating": 3.02,
-      "reviews": 2,
-      "address": "愛知県田原市福江町堂前60 あつみの市レイ内",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月・水〜日 09:00–16:00",
-        "火曜定休"
-      ],
-      "phone": "0531-33-0757",
-      "website": "https://atsumi-lei.com/shop",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E5%B7%A5%E6%88%BF%E3%81%82%E3%81%A4%E3%81%BF%20%E7%94%B0%E5%8E%9F%E5%B8%82%E7%A6%8F%E6%B1%9F%E7%94%BA%E5%A0%82%E5%89%8D60",
-      "photo": "",
-      "catchphrase": "国産小麦を無添加で焼き上げる、あつみの市レイ内のパン工房",
-      "highlights": [
-        "看板の『なごみ食パン』",
-        "揚げたて生ドーナツも展開"
-      ],
-      "representativeProduct": "なごみ食パン",
-      "representativeLabel": "公式施設ページ掲載の定番商品",
-      "specialNotice": "火曜定休。施設営業により変更の場合あり。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "田原"
     },
     {
       "placeId": "static-tahara-ohaco",
@@ -250,7 +140,8 @@
       "specialNotice": "旧野田町店舗とは別の現店舗。月・火定休。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "田原"
     },
     {
       "placeId": "static-tahara-natsume",
@@ -278,7 +169,140 @@
       "specialNotice": "通常営業時間は媒体差があるため来店前に電話確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "田原"
+    },
+    {
+      "placeId": "static-tahara-haru2",
+      "name": "coffee stand & bakery haru2",
+      "rating": 3.05,
+      "reviews": 4,
+      "address": "愛知県田原市赤羽根町四貫目89-1",
+      "type": "ベーカリーカフェ",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "月〜水・金〜日 08:00–20:00（L.O.19:30）",
+        "木曜定休"
+      ],
+      "phone": "090-7684-4868",
+      "website": "https://www.instagram.com/coffeeandbakestand/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=coffee%20stand%20%26%20bakery%20haru2%20%E7%94%B0%E5%8E%9F%E5%B8%82%E8%B5%A4%E7%BE%BD%E6%A0%B9%E7%94%BA%E5%9B%9B%E8%B2%AB%E7%9B%AE89-1",
+      "photo": "",
+      "catchphrase": "2026年4月開店、店内焼成ベーグルと本格コーヒーを楽しめる赤羽根の新店",
+      "highlights": [
+        "北海道産小麦と2種類の発酵方法を使うベーグル",
+        "モーニング・イートイン・テイクアウト対応"
+      ],
+      "specialNotice": "2026年4月4日オープン。営業時間は変更の場合があるため最新SNS確認推奨。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "赤羽根"
+    },
+    {
+      "placeId": "static-tahara-aruru",
+      "name": "ぱん工房 あるる",
+      "rating": 3.14,
+      "reviews": 14,
+      "address": "愛知県田原市保美町段土117-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜日 08:30–19:00",
+        "月曜定休"
+      ],
+      "phone": "0531-33-1135",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%81%B1%E3%82%93%E5%B7%A5%E6%88%BF%20%E3%81%82%E3%82%8B%E3%82%8B%20%E7%94%B0%E5%8E%9F%E5%B8%82%E4%BF%9D%E7%BE%8E%E7%94%BA%E6%AE%B5%E5%9C%9F117-1",
+      "photo": "",
+      "catchphrase": "保美町で朝8時半から営業する地域密着ベーカリー",
+      "highlights": [
+        "販売専門の小さなパン屋",
+        "駐車場あり"
+      ],
+      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "渥美"
+    },
+    {
+      "placeId": "static-tahara-tateiwa",
+      "name": "ベーカリー立岩",
+      "rating": 3.02,
+      "reviews": 2,
+      "address": "愛知県田原市波瀬町波瀬前68",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "営業時間は最新情報を要確認"
+      ],
+      "phone": "0531-22-7282",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%E7%AB%8B%E5%B2%A9%20%E7%94%B0%E5%8E%9F%E5%B8%82%E6%B3%A2%E7%80%AC%E7%94%BA%E6%B3%A2%E7%80%AC%E5%89%8D68",
+      "photo": "",
+      "catchphrase": "波瀬町の地域密着ベーカリー",
+      "highlights": [
+        "2026年田原市SDGsフェスタ・市民緑花まつり出店で現役確認",
+        "手作りパン・菓子を販売"
+      ],
+      "specialNotice": "通常営業時間の一次情報が弱いため、来店前に電話確認推奨。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "渥美"
+    },
+    {
+      "placeId": "static-tahara-atsumi",
+      "name": "パン工房あつみ",
+      "rating": 3.02,
+      "reviews": 2,
+      "address": "愛知県田原市福江町堂前60 あつみの市レイ内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月・水〜日 09:00–16:00",
+        "火曜定休"
+      ],
+      "phone": "0531-33-0757",
+      "website": "https://atsumi-lei.com/shop",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E5%B7%A5%E6%88%BF%E3%81%82%E3%81%A4%E3%81%BF%20%E7%94%B0%E5%8E%9F%E5%B8%82%E7%A6%8F%E6%B1%9F%E7%94%BA%E5%A0%82%E5%89%8D60",
+      "photo": "",
+      "catchphrase": "国産小麦を無添加で焼き上げる、あつみの市レイ内のパン工房",
+      "highlights": [
+        "看板の『なごみ食パン』",
+        "揚げたて生ドーナツも展開"
+      ],
+      "representativeProduct": "なごみ食パン",
+      "representativeLabel": "公式施設ページ掲載の定番商品",
+      "specialNotice": "火曜定休。施設営業により変更の場合あり。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "渥美"
+    }
+  ],
+  "zones": [
+    {
+      "name": "田原",
+      "hint": "田原の中心・赤石・神戸あたり"
+    },
+    {
+      "name": "赤羽根",
+      "hint": "赤羽根あたり"
+    },
+    {
+      "name": "渥美",
+      "hint": "保美・福江・波瀬あたり"
     }
   ]
 }

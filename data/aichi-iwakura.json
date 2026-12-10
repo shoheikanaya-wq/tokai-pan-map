@@ -24,7 +24,8 @@
       "catchphrase": "岩倉市商工会掲載の食パン専門店",
       "highlights": [
         "食パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-iwakura-oyone",
@@ -50,7 +51,14 @@
         "焼きたて食パン",
         "サンドイッチ",
         "モーニング"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

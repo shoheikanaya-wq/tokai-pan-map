@@ -24,7 +24,8 @@
       "highlights": [
         "クロワッサン",
         "食パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-fuso-pourvous",
@@ -51,7 +52,8 @@
         "食パン",
         "フランスパン",
         "サンドイッチ"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-fuso-tanaka",
@@ -71,7 +73,8 @@
       "catchphrase": "扶桑町内のベーカリー",
       "highlights": [
         "パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-fuso-tanpopo",
@@ -91,7 +94,14 @@
       "catchphrase": "扶桑町内のベーカリー",
       "highlights": [
         "パン"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

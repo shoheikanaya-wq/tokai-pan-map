@@ -27,7 +27,8 @@
         "食パン・コッペパンは地域の保育園給食にも採用"
       ],
       "representativeProduct": "トヨッキーあんぱん",
-      "representativeLabel": "店舗限定商品"
+      "representativeLabel": "店舗限定商品",
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi-peche",
@@ -51,7 +52,8 @@
       "highlights": [
         "クロワッサンやデニッシュ系が人気",
         "テイクアウト・駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi--",
@@ -78,7 +80,8 @@
         "イートイン・無料コーヒー・大型駐車場あり"
       ],
       "representativeProduct": "匠のカレーパン",
-      "representativeLabel": "定番人気商品"
+      "representativeLabel": "定番人気商品",
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi--",
@@ -102,7 +105,8 @@
       "highlights": [
         "30年以上の経験を生かした手作りパン",
         "豊橋駅東口から徒歩圏"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi--",
@@ -126,7 +130,8 @@
       "highlights": [
         "食パン・バゲット・ベーグルなど食事系が充実",
         "惣菜系・甘いパンまで幅広く展開"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi--",
@@ -153,7 +158,8 @@
       ],
       "representativeProduct": "クローネ",
       "representativeLabel": "創業当時からの名物",
-      "specialNotice": "パン完売次第閉店。"
+      "specialNotice": "パン完売次第閉店。",
+      "zone": "市内"
     },
     {
       "placeId": "static-toyohashi-toyoichi",
@@ -184,7 +190,8 @@
       "specialNotice": "月曜が祝日の場合は営業。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJ85LJHW_OBGARoEv77HtLhrA",
@@ -216,7 +223,8 @@
       "specialNotice": "年末年始休業あり。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJe4UDEfvRBGARl6rxDWh7RNs",
@@ -245,7 +253,8 @@
       "specialNotice": "営業時間・休業日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJOyiL7AvSBGAR0cWYRtyb0F8",
@@ -275,7 +284,14 @@
       "specialNotice": "時間帯により売り切れる商品あり。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

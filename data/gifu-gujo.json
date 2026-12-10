@@ -27,7 +27,8 @@
         "バゲット"
       ],
       "area": "白鳥",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-gujo-yamato-bakery",
@@ -54,7 +55,14 @@
       "area": "大和",
       "landmark": "大和リバーサイドタウンPio内",
       "checkedAt": "2026-12-08",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

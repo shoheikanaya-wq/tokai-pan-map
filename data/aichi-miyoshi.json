@@ -25,79 +25,8 @@
         "水曜・土曜のみ営業",
         "テイクアウト中心"
       ],
-      "specialNotice": "営業日は変更の場合があるため来店前に最新情報を要確認。"
-    },
-    {
-      "placeId": "ChIJv4LxCM1hA2ARu2jvUGJmfok",
-      "name": "たまご村 みよし店",
-      "rating": 4.1,
-      "reviews": 30,
-      "address": "愛知県みよし市打越町諸輪坂15-315",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "09:00–18:00"
-      ],
-      "phone": "0561-34-7419",
-      "website": "",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "卵直売・ベーカリー・カフェを一度に楽しめる打越町の店",
-      "highlights": [
-        "卵の直売に加えてパン・カフェを併設",
-        "無料駐車場あり"
-      ]
-    },
-    {
-      "placeId": "ChIJy1XxCM1hA2ARPTvk6dq5OJc",
-      "name": "はらぺこパン",
-      "rating": 3.25,
-      "reviews": 37,
-      "address": "愛知県みよし市打越町諸輪坂15-315",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月・金・土・日 09:00–17:00",
-        "火・水・木 定休"
-      ],
-      "phone": "0561-33-1626",
-      "website": "http://ameblo.jp/harapekopan/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "薪石窯で焼く、たまご村隣接の小さなベーカリー",
-      "highlights": [
-        "パン・ベーグルを販売",
-        "売り切れやすいため早めの来店向き"
-      ],
-      "specialNotice": "商品がなくなり次第終了する場合あり。"
-    },
-    {
-      "placeId": "ChIJRYm6qIthA2ARNvYHEC3YpgU",
-      "name": "小麦館",
-      "rating": 3.21,
-      "reviews": 24,
-      "address": "愛知県みよし市三好町半野木1-38",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "火〜日 09:00–18:30",
-        "月曜定休"
-      ],
-      "phone": "0561-32-3273",
-      "website": "",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "三好町で長く親しまれる地域密着ベーカリー",
-      "highlights": [
-        "みよし市公式協力店舗一覧にも掲載",
-        "菓子パン・惣菜パンを幅広く展開"
-      ]
+      "specialNotice": "営業日は変更の場合があるため来店前に最新情報を要確認。",
+      "zone": "北部"
     },
     {
       "placeId": "ChIJAxLZHV9gA2ARth0ZJorX3MA",
@@ -120,78 +49,8 @@
       "highlights": [
         "メグリア三好店内で買い物と一緒に利用しやすい",
         "フジパンストアー公式店舗一覧に掲載"
-      ]
-    },
-    {
-      "placeId": "ChIJuUsHdMZhA2ARhhSgWxdE4iY",
-      "name": "ベーカリー クグロフ",
-      "rating": 3.11,
-      "reviews": 10,
-      "address": "愛知県みよし市三好町東山90-2",
-      "type": "パン屋",
-      "types": [
-        "bakery"
       ],
-      "openingHours": [
-        "火〜土 10:00–17:00",
-        "月・日 定休"
-      ],
-      "phone": "0561-34-4365",
-      "website": "",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "住宅街にある三好町東山の小さなベーカリー",
-      "highlights": [
-        "2026年5月の訪問記録で現役確認",
-        "レーズンパン・クロックムッシュなどを展開"
-      ]
-    },
-    {
-      "placeId": "ChIJcaCUd75hA2ARqIqBi_N2GiI",
-      "name": "パン工場 イオン三好店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県みよし市三好町青木91",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "店頭 09:00–19:00",
-        "19:00以降はスーパーのレジで精算"
-      ],
-      "phone": "0561-33-3031",
-      "website": "https://www.fujipanstore.com/store/store020664/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "イオン三好店内のフジパン系ベーカリー",
-      "highlights": [
-        "店頭営業時間は9:00〜19:00",
-        "喫茶スペースあり"
-      ]
-    },
-    {
-      "placeId": "ChIJ5WsCh1phA2ARKzY_1qMJaSY",
-      "name": "ナビィのパン イオン三好店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県みよし市三好町青木91",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–21:00"
-      ],
-      "phone": "0561-33-3567",
-      "website": "https://www.aeon.jp/sc/miyoshi/shop/store/food-221.html",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "毎日の食卓向けパンを焼くイオン三好1階のベーカリー",
-      "highlights": [
-        "イオン三好ショッピングセンター公式掲載店",
-        "りんごパン・ベーグルなどを展開"
-      ]
+      "zone": "北部"
     },
     {
       "placeId": "static-miyoshi-pur",
@@ -217,7 +76,171 @@
         "フリュイエノアやキューブパンを展開",
         "惣菜パン・日替わり惣菜・スイーツも販売"
       ],
-      "specialNotice": "第2火曜と続く水曜など臨時休業あり。LINEの営業カレンダー確認推奨。"
+      "specialNotice": "第2火曜と続く水曜など臨時休業あり。LINEの営業カレンダー確認推奨。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJRYm6qIthA2ARNvYHEC3YpgU",
+      "name": "小麦館",
+      "rating": 3.21,
+      "reviews": 24,
+      "address": "愛知県みよし市三好町半野木1-38",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜日 09:00–18:30",
+        "月曜定休"
+      ],
+      "phone": "0561-32-3273",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三好町で長く親しまれる地域密着ベーカリー",
+      "highlights": [
+        "みよし市公式協力店舗一覧にも掲載",
+        "菓子パン・惣菜パンを幅広く展開"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJuUsHdMZhA2ARhhSgWxdE4iY",
+      "name": "ベーカリー クグロフ",
+      "rating": 3.11,
+      "reviews": 10,
+      "address": "愛知県みよし市三好町東山90-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜土 10:00–17:00",
+        "月・日 定休"
+      ],
+      "phone": "0561-34-4365",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "住宅街にある三好町東山の小さなベーカリー",
+      "highlights": [
+        "2026年5月の訪問記録で現役確認",
+        "レーズンパン・クロックムッシュなどを展開"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJcaCUd75hA2ARqIqBi_N2GiI",
+      "name": "パン工場 イオン三好店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県みよし市三好町青木91",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "店頭 09:00–19:00",
+        "19:00以降はスーパーのレジで精算"
+      ],
+      "phone": "0561-33-3031",
+      "website": "https://www.fujipanstore.com/store/store020664/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオン三好店内のフジパン系ベーカリー",
+      "highlights": [
+        "店頭営業時間は9:00〜19:00",
+        "喫茶スペースあり"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJ5WsCh1phA2ARKzY_1qMJaSY",
+      "name": "ナビィのパン イオン三好店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県みよし市三好町青木91",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "0561-33-3567",
+      "website": "https://www.aeon.jp/sc/miyoshi/shop/store/food-221.html",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日の食卓向けパンを焼くイオン三好1階のベーカリー",
+      "highlights": [
+        "イオン三好ショッピングセンター公式掲載店",
+        "りんごパン・ベーグルなどを展開"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJv4LxCM1hA2ARu2jvUGJmfok",
+      "name": "たまご村 みよし店",
+      "rating": 4.1,
+      "reviews": 30,
+      "address": "愛知県みよし市打越町諸輪坂15-315",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00"
+      ],
+      "phone": "0561-34-7419",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "卵直売・ベーカリー・カフェを一度に楽しめる打越町の店",
+      "highlights": [
+        "卵の直売に加えてパン・カフェを併設",
+        "無料駐車場あり"
+      ],
+      "zone": "南部"
+    },
+    {
+      "placeId": "ChIJy1XxCM1hA2ARPTvk6dq5OJc",
+      "name": "はらぺこパン",
+      "rating": 3.25,
+      "reviews": 37,
+      "address": "愛知県みよし市打越町諸輪坂15-315",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月・金・土・日 09:00–17:00",
+        "火・水・木 定休"
+      ],
+      "phone": "0561-33-1626",
+      "website": "http://ameblo.jp/harapekopan/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "薪石窯で焼く、たまご村隣接の小さなベーカリー",
+      "highlights": [
+        "パン・ベーグルを販売",
+        "売り切れやすいため早めの来店向き"
+      ],
+      "specialNotice": "商品がなくなり次第終了する場合あり。",
+      "zone": "南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "北部",
+      "hint": "三好丘・ひばりヶ丘あたり"
+    },
+    {
+      "name": "中心部",
+      "hint": "三好町あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "打越あたり"
     }
   ]
 }

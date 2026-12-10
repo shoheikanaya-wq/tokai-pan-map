@@ -24,7 +24,8 @@
       "catchphrase": "江南市のベーカリー",
       "highlights": [
         "焼きたてパン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-konan-kawai",
@@ -49,7 +50,8 @@
       "highlights": [
         "駐車場あり",
         "焼きたてパン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-konan-cocokara",
@@ -75,7 +77,8 @@
         "モーニング",
         "ランチ",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-konan-honma",
@@ -99,7 +102,14 @@
       "highlights": [
         "直売店",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

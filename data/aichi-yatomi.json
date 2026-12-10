@@ -29,7 +29,8 @@
       ],
       "representativeProduct": "米粉ベーグル",
       "area": "鯏浦",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-yatomi-akirapan",
@@ -56,7 +57,14 @@
       ],
       "area": "鯏浦",
       "checkedAt": "2026-12-03",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

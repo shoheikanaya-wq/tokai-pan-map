@@ -26,7 +26,8 @@
         "碧南駅から徒歩圏",
         "国産小麦を中心に多彩なパンを展開"
       ],
-      "specialNotice": "営業時間・休業日は変更の場合があるため、来店前に最新情報確認推奨。"
+      "specialNotice": "営業時間・休業日は変更の場合があるため、来店前に最新情報確認推奨。",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJQ77GeACbBGAR8Cpritx43uw",
@@ -51,7 +52,8 @@
         "京都・舞鶴で7年間パン店を営んだ店主が碧南で開業",
         "クロワッサン・ハード系・惣菜パンまで幅広く展開"
       ],
-      "specialNotice": "木曜休は第1・3・5週。来店前に最新営業情報を確認推奨。"
+      "specialNotice": "木曜休は第1・3・5週。来店前に最新営業情報を確認推奨。",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJVVXZpmWQBGARAJZX8Wurh-s",
@@ -79,7 +81,8 @@
       ],
       "representativeProduct": "窯出しコシヒカリ",
       "representativeLabel": "公式サイト掲載の人気No.1商品",
-      "specialNotice": "商品完売時はその時点で閉店。"
+      "specialNotice": "商品完売時はその時点で閉店。",
+      "zone": "市内"
     },
     {
       "placeId": "ChIJsy-zRR2QBGARbsoYWPwEGUw",
@@ -104,7 +107,8 @@
         "碧南市の現行店舗一覧に掲載",
         "テイクアウト中心"
       ],
-      "specialNotice": "営業内容は変更の場合があるため来店前に最新情報を要確認。"
+      "specialNotice": "営業内容は変更の場合があるため来店前に最新情報を要確認。",
+      "zone": "市内"
     },
     {
       "placeId": "hekinan-monte",
@@ -123,7 +127,8 @@
       "photo": "",
       "catchphrase": "栄町のベーカリー",
       "highlights": [],
-      "specialNotice": "現行の電話帳・地図情報では掲載継続。営業日時は来店前に要確認。"
+      "specialNotice": "現行の電話帳・地図情報では掲載継続。営業日時は来店前に要確認。",
+      "zone": "市内"
     },
     {
       "placeId": "static-hekinan-green-onion",
@@ -149,7 +154,8 @@
         "南蛮サンド",
         "だし巻きサンド",
         "クリームサンド"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-hekinan-komikaru",
@@ -175,7 +181,8 @@
         "玉子サンド",
         "フレンチトースト",
         "フルーツサンド"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-hekinan-homebakery-goody",
@@ -203,7 +210,8 @@
       "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
     },
     {
       "placeId": "static-hekinan-monster",
@@ -232,7 +240,8 @@
       "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
     },
     {
       "placeId": "static-hekinan-altopolion-yamaki",
@@ -260,7 +269,14 @@
       "specialNotice": "営業時間・休業日は施設都合で変更の場合あり。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

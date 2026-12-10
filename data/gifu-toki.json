@@ -24,7 +24,8 @@
       "catchphrase": "焼きたてパンを店内やテラスでも楽しめるパン屋",
       "highlights": [],
       "area": "曽木",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-toki-fleursfleurs",
@@ -54,7 +55,8 @@
       "representativeProduct": "",
       "area": "泉",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-toki-tama5150",
@@ -83,7 +85,8 @@
       "area": "土岐ヶ丘",
       "landmark": "テラスゲート土岐の中",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-toki-magokoro-komete",
@@ -112,7 +115,14 @@
       "representativeProduct": "",
       "area": "土岐口",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

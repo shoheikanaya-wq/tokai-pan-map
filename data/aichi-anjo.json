@@ -5,29 +5,6 @@
   "shops": [
     {
       "placeId": "",
-      "name": "ボンルーン",
-      "rating": 4.2,
-      "reviews": 628,
-      "address": "愛知県安城市篠目町池下183-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "09:00–19:00"
-      ],
-      "phone": "0566-95-3899",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9C%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%B3%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E7%AF%A0%E7%9B%AE%E7%94%BA%E6%B1%A0%E4%B8%8B183-1",
-      "photo": "",
-      "catchphrase": "豊富な品揃えで支持を集める篠目町のベーカリー",
-      "highlights": [
-        "口コミ数が多い安城市の人気ベーカリー",
-        "テイクアウト中心、無料駐車場あり"
-      ]
-    },
-    {
-      "placeId": "",
       "name": "ル・パン・ド・ペコ",
       "rating": 3.41,
       "reviews": 72,
@@ -49,7 +26,8 @@
         "パンが焼き上がり次第10:30〜11:00頃に開店",
         "売り切れ次第閉店"
       ],
-      "specialNotice": "売り切れ次第閉店。来店前の営業確認推奨。"
+      "specialNotice": "売り切れ次第閉店。来店前の営業確認推奨。",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJ9wNNCZiZBGARL2yz2QOL1BU",
@@ -73,7 +51,8 @@
       "highlights": [
         "小麦粉は主に北海道産を使用",
         "野菜や果物は地元産中心、添加物・防腐剤も極力控える"
-      ]
+      ],
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJmSGjapWZBGARexeBgPNW2vA",
@@ -98,56 +77,8 @@
         "早朝7時から焼き立てパンを提供"
       ],
       "representativeProduct": "パンのトラ食パン",
-      "representativeLabel": "公式案内の看板食パン"
-    },
-    {
-      "placeId": "ChIJheqKtdCZBGARN7bl4jiQHUo",
-      "name": "foyer boulanger",
-      "rating": 3.31,
-      "reviews": 47,
-      "address": "愛知県安城市古井町小仏9-2",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "火〜土 08:00–18:00",
-        "月・日 定休"
-      ],
-      "phone": "0566-77-5515",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=foyer%20boulanger%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E5%8F%A4%E4%BA%95%E7%94%BA%E5%B0%8F%E4%BB%8F9-2",
-      "photo": "",
-      "catchphrase": "サンドイッチや惣菜パンも充実する古井町のベーカリー",
-      "highlights": [
-        "平日は全商品の予約に対応",
-        "店舗外にイートイン席あり"
-      ]
-    },
-    {
-      "placeId": "",
-      "name": "デキタッテ工房",
-      "rating": 3.25,
-      "reviews": 35,
-      "address": "愛知県安城市赤松町梶1 デンパーク内",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月・水〜日 09:30–17:00",
-        "火曜定休（祝日の場合は翌日）"
-      ],
-      "phone": "0566-92-5512",
-      "website": "https://denpark.jp/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%AD%E3%82%BF%E3%83%83%E3%83%86%E5%B7%A5%E6%88%BF%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E8%B5%A4%E6%9D%BE%E7%94%BA%E6%A2%B61%20%E3%83%87%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E5%86%85",
-      "photo": "",
-      "catchphrase": "デンパーク内で焼き立てパンを楽しめる工房",
-      "highlights": [
-        "デンパーク内のベーカリー",
-        "パンのほかジェラート類も提供"
-      ],
-      "specialNotice": "デンパークは2026年6月から工事に伴う一部施設閉鎖あり。来園前に公式サイトで店舗営業状況を要確認。"
+      "representativeLabel": "公式案内の看板食パン",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJK2F3BKWZBGARbnSMxUbDJyU",
@@ -174,7 +105,8 @@
         "人気メニューはミックス・みそかつ・かぼちゃコロッケ"
       ],
       "representativeProduct": "ミックス",
-      "representativeLabel": "公式サイト掲載の人気No.1"
+      "representativeLabel": "公式サイト掲載の人気No.1",
+      "zone": "中心部"
     },
     {
       "placeId": "",
@@ -201,7 +133,57 @@
       ],
       "representativeProduct": "ひこぼし（生食パン）",
       "representativeLabel": "公式サイト掲載の定番商品",
-      "specialNotice": "パンが売り切れ次第閉店。不定休あり。"
+      "specialNotice": "パンが売り切れ次第閉店。不定休あり。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "",
+      "name": "ボンルーン",
+      "rating": 4.2,
+      "reviews": 628,
+      "address": "愛知県安城市篠目町池下183-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–19:00"
+      ],
+      "phone": "0566-95-3899",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9C%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%B3%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E7%AF%A0%E7%9B%AE%E7%94%BA%E6%B1%A0%E4%B8%8B183-1",
+      "photo": "",
+      "catchphrase": "豊富な品揃えで支持を集める篠目町のベーカリー",
+      "highlights": [
+        "口コミ数が多い安城市の人気ベーカリー",
+        "テイクアウト中心、無料駐車場あり"
+      ],
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJheqKtdCZBGARN7bl4jiQHUo",
+      "name": "foyer boulanger",
+      "rating": 3.31,
+      "reviews": 47,
+      "address": "愛知県安城市古井町小仏9-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜土 08:00–18:00",
+        "月・日 定休"
+      ],
+      "phone": "0566-77-5515",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=foyer%20boulanger%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E5%8F%A4%E4%BA%95%E7%94%BA%E5%B0%8F%E4%BB%8F9-2",
+      "photo": "",
+      "catchphrase": "サンドイッチや惣菜パンも充実する古井町のベーカリー",
+      "highlights": [
+        "平日は全商品の予約に対応",
+        "店舗外にイートイン席あり"
+      ],
+      "zone": "北部"
     },
     {
       "placeId": "ChIJo8BrdGOZBGARMhRM2QWLi6c",
@@ -225,7 +207,34 @@
       "highlights": [
         "フジパン系の店内ベーカリー",
         "三河安城駅から徒歩圏"
-      ]
+      ],
+      "zone": "北部"
+    },
+    {
+      "placeId": "",
+      "name": "デキタッテ工房",
+      "rating": 3.25,
+      "reviews": 35,
+      "address": "愛知県安城市赤松町梶1 デンパーク内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月・水〜日 09:30–17:00",
+        "火曜定休（祝日の場合は翌日）"
+      ],
+      "phone": "0566-92-5512",
+      "website": "https://denpark.jp/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%AD%E3%82%BF%E3%83%83%E3%83%86%E5%B7%A5%E6%88%BF%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E8%B5%A4%E6%9D%BE%E7%94%BA%E6%A2%B61%20%E3%83%87%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E5%86%85",
+      "photo": "",
+      "catchphrase": "デンパーク内で焼き立てパンを楽しめる工房",
+      "highlights": [
+        "デンパーク内のベーカリー",
+        "パンのほかジェラート類も提供"
+      ],
+      "specialNotice": "デンパークは2026年6月から工事に伴う一部施設閉鎖あり。来園前に公式サイトで店舗営業状況を要確認。",
+      "zone": "南部"
     },
     {
       "placeId": "ChIJC27nqnqXBGARfbiNFKzGODg",
@@ -249,7 +258,22 @@
       "highlights": [
         "パン・サンドイッチを幅広く展開",
         "桜井駅から徒歩圏、買い物と一緒に利用しやすい"
-      ]
+      ],
+      "zone": "南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "安城駅・御幸本町・末広あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "三河安城・篠目・古井あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "デンパーク・桜井あたり"
     }
   ]
 }

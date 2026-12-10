@@ -28,7 +28,8 @@
         "バゲット",
         "駐車場あり"
       ],
-      "representativeProduct": "バゲット"
+      "representativeProduct": "バゲット",
+      "zone": "市内"
     },
     {
       "placeId": "static-agui-ayumado",
@@ -53,7 +54,14 @@
         "予約販売主体",
         "駐車場あり"
       ],
-      "representativeProduct": "季節の野菜パン"
+      "representativeProduct": "季節の野菜パン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

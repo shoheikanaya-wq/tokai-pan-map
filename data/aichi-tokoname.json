@@ -25,7 +25,8 @@
       "highlights": [
         "ハード系",
         "食パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-tokoname-niwanopan",
@@ -46,7 +47,14 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "たまご農家のベーカリー",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

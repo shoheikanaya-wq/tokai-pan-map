@@ -26,7 +26,8 @@
         "国産小麦を中心に使用",
         "自家製酵母のパンや季節商品を展開"
       ],
-      "specialNotice": "売り切れ次第終了の場合あり。"
+      "specialNotice": "売り切れ次第終了の場合あり。",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJc43x_c-cBGAROm0-1DwUHZU",
@@ -50,31 +51,8 @@
       "highlights": [
         "刈谷市駅から徒歩圏",
         "店内12席・駐車場あり"
-      ]
-    },
-    {
-      "placeId": "ChIJnQumSQCdBGARykrY120Xbrc",
-      "name": "R Baker 刈谷ミササガパーク店",
-      "rating": 3.7,
-      "reviews": 92,
-      "address": "愛知県刈谷市半城土西町2-4 ミササガパーク",
-      "type": "パン屋",
-      "types": [
-        "bakery"
       ],
-      "openingHours": [
-        "08:00–18:00",
-        "年末年始 12/31〜1/2 休"
-      ],
-      "phone": "0566-56-2847",
-      "website": "https://r-baker.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=R%20Baker%20%E5%88%88%E8%B0%B7%E3%83%9F%E3%82%B5%E3%82%B5%E3%82%AC%E3%83%91%E3%83%BC%E3%82%AF%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E5%8D%8A%E5%9F%8E%E5%9C%9F%E7%94%BA%E6%8E%9B%E8%B2%9D%20%E3%83%9F%E3%82%B5%E3%82%B5%E3%82%AC%E3%83%91%E3%83%BC%E3%82%AF",
-      "photo": "",
-      "catchphrase": "自家製酵母と米粉でもちもち食感を楽しめる公園内ベーカリーカフェ",
-      "highlights": [
-        "毎日約50種類のパンを提供",
-        "モーニング・ランチ・テラス利用に対応"
-      ]
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJZ-UfNSKdBGARi9qVax8aEuU",
@@ -98,55 +76,8 @@
         "石窯で焼き上げる自家製パン",
         "イートイン・キッズスペースあり"
       ],
-      "specialNotice": "パンが売り切れ次第閉店。"
-    },
-    {
-      "placeId": "ChIJjfgBGIqbBGAR9_n2jpf6N70",
-      "name": "ベルナール 東刈谷店",
-      "rating": 3.6,
-      "reviews": 5,
-      "address": "愛知県刈谷市松栄町2-14-17 ピアゴ東刈谷店内",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "09:00–21:00",
-        "定休日なし（施設営業に準ずる）"
-      ],
-      "phone": "0566-23-4560",
-      "website": "https://www.takarashokuhin.co.jp/bakery.html",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=BERNARD%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E6%9D%BE%E6%A0%84%E7%94%BA2%E4%B8%81%E7%9B%AE",
-      "photo": "",
-      "catchphrase": "ピアゴ東刈谷店内のインストアベーカリー",
-      "highlights": [
-        "タカラ食品運営の現役店舗",
-        "買い物と一緒に立ち寄りやすい"
-      ]
-    },
-    {
-      "placeId": "ChIJj-NfIoWdBGARCbKNc8G5vog",
-      "name": "阪急ベーカリー＆カフェ イオンタウン刈谷店",
-      "rating": 3.2,
-      "reviews": 51,
-      "address": "愛知県刈谷市東境町京和1 イオンタウン刈谷1F",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–21:00",
-        "不定休（施設営業に準ずる）"
-      ],
-      "phone": "0566-35-4700",
-      "website": "https://www.hankyu-bakery.co.jp/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hankyu%20Bakery%20%26%20Cafe%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E6%9D%B1%E5%A2%83%E7%94%BA%E4%BA%AC%E5%92%8C1",
-      "photo": "",
-      "catchphrase": "イオンタウン刈谷内で気軽に利用できるベーカリー＆カフェ",
-      "highlights": [
-        "テイクアウトとカフェ利用に対応",
-        "施設駐車場を利用可能"
-      ]
+      "specialNotice": "パンが売り切れ次第閉店。",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJ1bBbSu-cBGARyoTHQuDdDQM",
@@ -169,7 +100,8 @@
       "highlights": [
         "刈谷駅から徒歩圏",
         "パンとカフェ利用に対応"
-      ]
+      ],
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJ31Rzd-ycBGARihGYHQoRV98",
@@ -193,7 +125,8 @@
       "highlights": [
         "ランチは11:00〜15:00",
         "刈谷市観光協会掲載店"
-      ]
+      ],
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJ1Ui73BydBGARe-X4q_TBokA",
@@ -219,7 +152,8 @@
         "食パンだけでも21種類を展開"
       ],
       "representativeProduct": "パリーズサンド",
-      "representativeLabel": "公式サイト掲載の人気No.1商品"
+      "representativeLabel": "公式サイト掲載の人気No.1商品",
+      "zone": "中心部"
     },
     {
       "placeId": "static-kariya-pain-de-paris",
@@ -243,7 +177,97 @@
       "highlights": [
         "朝8時から営業",
         "食事パン・菓子パン・惣菜パンを幅広く展開"
-      ]
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJnQumSQCdBGARykrY120Xbrc",
+      "name": "R Baker 刈谷ミササガパーク店",
+      "rating": 3.7,
+      "reviews": 92,
+      "address": "愛知県刈谷市半城土西町2-4 ミササガパーク",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "年末年始 12/31〜1/2 休"
+      ],
+      "phone": "0566-56-2847",
+      "website": "https://r-baker.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=R%20Baker%20%E5%88%88%E8%B0%B7%E3%83%9F%E3%82%B5%E3%82%B5%E3%82%AC%E3%83%91%E3%83%BC%E3%82%AF%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E5%8D%8A%E5%9F%8E%E5%9C%9F%E7%94%BA%E6%8E%9B%E8%B2%9D%20%E3%83%9F%E3%82%B5%E3%82%B5%E3%82%AC%E3%83%91%E3%83%BC%E3%82%AF",
+      "photo": "",
+      "catchphrase": "自家製酵母と米粉でもちもち食感を楽しめる公園内ベーカリーカフェ",
+      "highlights": [
+        "毎日約50種類のパンを提供",
+        "モーニング・ランチ・テラス利用に対応"
+      ],
+      "zone": "東部"
+    },
+    {
+      "placeId": "ChIJjfgBGIqbBGAR9_n2jpf6N70",
+      "name": "ベルナール 東刈谷店",
+      "rating": 3.6,
+      "reviews": 5,
+      "address": "愛知県刈谷市松栄町2-14-17 ピアゴ東刈谷店内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–21:00",
+        "定休日なし（施設営業に準ずる）"
+      ],
+      "phone": "0566-23-4560",
+      "website": "https://www.takarashokuhin.co.jp/bakery.html",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=BERNARD%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E6%9D%BE%E6%A0%84%E7%94%BA2%E4%B8%81%E7%9B%AE",
+      "photo": "",
+      "catchphrase": "ピアゴ東刈谷店内のインストアベーカリー",
+      "highlights": [
+        "タカラ食品運営の現役店舗",
+        "買い物と一緒に立ち寄りやすい"
+      ],
+      "zone": "東部"
+    },
+    {
+      "placeId": "ChIJj-NfIoWdBGARCbKNc8G5vog",
+      "name": "阪急ベーカリー＆カフェ イオンタウン刈谷店",
+      "rating": 3.2,
+      "reviews": 51,
+      "address": "愛知県刈谷市東境町京和1 イオンタウン刈谷1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00",
+        "不定休（施設営業に準ずる）"
+      ],
+      "phone": "0566-35-4700",
+      "website": "https://www.hankyu-bakery.co.jp/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hankyu%20Bakery%20%26%20Cafe%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%88%88%E8%B0%B7%E5%B8%82%E6%9D%B1%E5%A2%83%E7%94%BA%E4%BA%AC%E5%92%8C1",
+      "photo": "",
+      "catchphrase": "イオンタウン刈谷内で気軽に利用できるベーカリー＆カフェ",
+      "highlights": [
+        "テイクアウトとカフェ利用に対応",
+        "施設駐車場を利用可能"
+      ],
+      "zone": "北部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "刈谷駅・板倉・広小路あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "東刈谷・半城土あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "東境あたり"
     }
   ]
 }

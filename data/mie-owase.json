@@ -19,7 +19,8 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "尾鷲市公式の2026年度参加店一覧に掲載されるパン店",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
     },
     {
       "placeId": "static-owase-peterpan",
@@ -37,7 +38,14 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "尾鷲市公式の2026年度参加店一覧に掲載されるパン店",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

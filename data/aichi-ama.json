@@ -28,7 +28,8 @@
       ],
       "area": "甚目寺",
       "checkedAt": "2026-11-28",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-ama-amanokuchidoke",
@@ -59,7 +60,14 @@
       "area": "七宝",
       "landmark": "あまの蔵(佐藤醸造)の隣",
       "checkedAt": "2026-11-28",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

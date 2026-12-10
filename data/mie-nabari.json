@@ -22,7 +22,8 @@
       "highlights": [
         "ハニーフロマージュ",
         "ミルクロール"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nabari-penguin",
@@ -44,7 +45,14 @@
       "catchphrase": "北海道産小麦を使う焼きたてベーカリー",
       "highlights": [
         "とべない食パン"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

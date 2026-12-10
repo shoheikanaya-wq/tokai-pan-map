@@ -28,7 +28,8 @@
         "レーズンパン"
       ],
       "area": "加茂野",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-minokamo-ami",
@@ -58,7 +59,8 @@
       "representativeProduct": "",
       "area": "太田",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-minokamo-fujimura",
@@ -87,7 +89,14 @@
       "representativeProduct": "",
       "area": "蜂屋",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

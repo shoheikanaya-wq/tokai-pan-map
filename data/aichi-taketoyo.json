@@ -28,7 +28,14 @@
         "食パン",
         "菓子パン"
       ],
-      "representativeProduct": "無添加食パン"
+      "representativeProduct": "無添加食パン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

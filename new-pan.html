@@ -355,6 +355,7 @@ button,.back,.detail-action,.review-trigger{
 .load-error button{margin-top:8px;min-height:40px}
 
 /* ===== 写真タップ型ランキングカード（外観写真対応） ===== */
+.zone-hint{flex-basis:100%;font-size:14px;font-weight:700;color:#5d3a1a;margin-top:2px}.zone-next{display:block;width:100%;margin:12px 0;border:2px solid #b5562a;background:#b5562a;color:#fff;border-radius:12px;padding:12px 8px;font-size:16px;font-weight:800;cursor:pointer}.area-chips{scroll-margin-top:10px}
 .area-chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.area-chips[hidden]{display:none}.area-chips button{border:1px solid #d9c3a0;background:#fffaf1;color:#5d3a1a;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;line-height:1.2;width:auto;min-height:0;margin:0;box-shadow:none}.area-chips button.on{background:#8a5a2b!important;border-color:#8a5a2b!important;color:#fff!important}.area-chips small{font-weight:400;opacity:.8;margin-left:2px}#list .shop-checked{display:block;font-size:11px;font-weight:700;color:#2f7a3d;margin:1px 0 0}#list .shop-where{display:block;font-size:12px;font-weight:700;color:#6b4a22;margin:2px 0 0;line-height:1.35}#list .shop-area{flex:0 0 auto;white-space:nowrap;font-size:11px;font-weight:700;color:#7a5a2e;background:#f6ecdb;border-radius:999px;padding:1px 7px}
 #list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #list .rank-card{position:relative;display:grid;grid-template-columns:1fr;gap:0;align-content:start;overflow:hidden;padding:0!important;margin:0!important;min-height:0;border-radius:16px;background:#fff;text-align:left}
@@ -888,13 +889,13 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <div class="muted">管理用。利用状況のサーバー保存は管理API認証・永続保存の準備完了後に有効化します。</div>
   </div><footer id="appFooter" class="app-footer">
 <div>ぷらっとパン</div>
-<div>Ver.1.90</div>
+<div>Ver.1.91</div>
   <div>Personal Bakery Discovery Project</div>
   <div>Created & Managed by S.K.</div>
   <div>© 2026 S.K. All Rights Reserved.</div>
 
   <details class="version-history">
-    <summary>更新履歴を見る</summary>\n    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>\n    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>\n    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>\n    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>\n    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>\n    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>\n    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>\n    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>\n    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>\n    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>\n    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>\n    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>\n    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>\n    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>\n    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>\n    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>\n    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>\n    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>\n    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>\n    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
+    <summary>更新履歴を見る</summary>\n    <div>Ver.1.91　市町村ページを地区別の「○選」に(地区ボタンで切りかえ、店数は地区ごとにそのまま)</div>\n    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>\n    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>\n    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>\n    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>\n    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>\n    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>\n    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>\n    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>\n    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>\n    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>\n    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>\n    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>\n    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>\n    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>\n    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>\n    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>\n    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>\n    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>\n    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>\n    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
     <div>Ver.1.4　店舗詳細・営業状況・地域表示・画面移動を改善</div>
     <div>Ver.1.2 β　店舗詳細機能を追加</div>
     <div>Ver.1.1 β　市町村・地域ランキングを改善</div>
@@ -911,6 +912,8 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
 let shops = [];
 let currentArea = '';   // 2026-11-27: 地区ボタンで選んだ地区(空=10選)
 let areaForCity = '';
+let currentZone = '', zoneForCity = '';   // 2026-12-11: 地区別○選
+const panZoneHints = {};   // 市町村ごとの地区の目印(データの zones から)
 let currentCity = '';
 let currentVisualKey = '';
 let currentPrefecture = '愛知県';
@@ -1226,6 +1229,7 @@ async function loadBakeries(prefecture,city) {
     if(!r.ok) throw new Error('静的データを読み込めません');
     const data=await r.json();
     if(!Array.isArray(data.shops) || !data.shops.length) throw new Error('静的データが空です');
+    if(Array.isArray(data.zones)){const h={}; data.zones.forEach(z=>{if(z&&z.name) h[z.name]=z.hint||'';}); panZoneHints[city]=h;}
 
     const staticShops=data.shops.map(s=>({
       ...s,
@@ -1494,14 +1498,37 @@ function showRanking() {
   shops.forEach(s=>{const a=String(s.area||'').trim(); if(a && !areaList.includes(a)) areaList.push(a);});
   if(currentArea && !areaList.includes(currentArea)) currentArea='';
   let viewIdx;
-  if(currentArea){
+  // 2026-12-11: 地区別の「○選」。各店に zone があれば地区ボタンで切りかえ(店数は地区ごとにそのまま)
+  const zoneList=[];
+  shops.forEach(s=>{const z=String(s.zone||'').trim(); if(z && !zoneList.includes(z)) zoneList.push(z);});
+  let zoneNext='';
+  if(zoneList.length){
+    if(zoneForCity!==currentCity){currentZone='';zoneForCity=currentCity;}
+    if(!zoneList.includes(currentZone)) currentZone=zoneList[0];
+    viewIdx=shops.map((s,i)=>i).filter(i=>String(shops[i].zone||'').trim()===currentZone);
+    const chipsZ=byId('areaChips');
+    const multi=zoneList.length>1;
+    const hint=(panZoneHints[currentCity]||{})[currentZone]||'';
+    if(chipsZ){
+      if(multi){
+        chipsZ.hidden=false;
+        chipsZ.innerHTML=zoneList.map(z=>{const n=shops.filter(s=>String(s.zone||'').trim()===z).length;
+          return '<button type="button" data-zone="'+escapeHtml(z)+'"'+(z===currentZone?' class="on"':'')+'>📍 '+escapeHtml(z)+' <small>'+n+'選</small></button>';}).join('')+
+          '<div class="zone-hint">'+escapeHtml(currentZone)+'の'+viewIdx.length+'選'+(hint?'('+escapeHtml(hint)+')':'')+'</div>';
+        chipsZ.onclick=e=>{const btn=e.target.closest('button[data-zone]'); if(!btn) return; currentZone=btn.dataset.zone||''; showRanking();};
+        const nz=zoneList[(zoneList.indexOf(currentZone)+1)%zoneList.length];
+        zoneNext=nz;
+      }else{chipsZ.hidden=true; chipsZ.innerHTML='';}
+    }
+    rankingTitle.textContent=`${currentCity} パン屋 ${shops.length}選`;
+  }else if(currentArea){
     viewIdx=shops.map((s,i)=>i).filter(i=>String(shops[i].area||'').trim()===currentArea);
   }else{
     viewIdx=shops.map((s,i)=>i).filter(i=>shops[i].pick===true);
     if(!viewIdx.length) viewIdx=shops.slice(0,10).map((s,i)=>i);
   }
   const chips=byId('areaChips');
-  if(chips){
+  if(chips && !zoneList.length){
     if(areaList.length){
       chips.hidden=false;
       chips.innerHTML='<button type="button" data-area=""'+(currentArea?'':' class="on"')+'>⭐ 10選</button>'+
@@ -1551,6 +1578,13 @@ function showRanking() {
     b.onclick=()=>showDetail(i);
     list.appendChild(b);
   });
+  if(zoneNext){
+    const nb=document.createElement('button');
+    nb.type='button'; nb.className='zone-next';
+    nb.textContent='つぎの地区:'+zoneNext+' ▶';
+    nb.onclick=()=>{currentZone=zoneNext; showRanking(); const c=byId('areaChips'); if(c) c.scrollIntoView({behavior:'smooth',block:'start'});};
+    list.appendChild(nb);
+  }
 }
 // 2026-11-27: 住所から町名を取り出す(例: 愛知県豊田市浄水町伊保原… → 浄水町)
 function townFromAddress(address,city){

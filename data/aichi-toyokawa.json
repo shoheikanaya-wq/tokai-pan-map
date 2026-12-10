@@ -26,33 +26,8 @@
         "オリジナル食パンのサンドイッチとパン配達にも対応"
       ],
       "representativeProduct": "北海道産メロンのパン",
-      "representativeLabel": "公式サイト掲載商品"
-    },
-    {
-      "placeId": "static-toyokawa-yamato",
-      "name": "ヤマトパン",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県豊川市古宿町市道43",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–18:30",
-        "金・土・日・祝 定休"
-      ],
-      "phone": "0533-86-2147",
-      "website": "https://yamatopan.co.jp/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "地元で長く愛される『たけの子パン』を作る豊川の老舗製パン店",
-      "highlights": [
-        "全商品を手づくり",
-        "自家製酵母パンや地域向け行商も継続"
-      ],
-      "representativeProduct": "たけの子パン",
-      "representativeLabel": "公式サイト掲載のイチ押し商品"
+      "representativeLabel": "公式サイト掲載商品",
+      "zone": "中心部"
     },
     {
       "placeId": "static-toyokawa-garbo",
@@ -78,59 +53,8 @@
         "パンの種類が豊富",
         "駐車場あり・予約対応"
       ],
-      "representativeProduct": "手づくりパン各種"
-    },
-    {
-      "placeId": "static-toyokawa-porco",
-      "name": "PORCO",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県豊川市御津町西方源農1-5",
-      "type": "パン屋",
-      "types": [
-        "bakery",
-        "cafe"
-      ],
-      "openingHours": [
-        "月・木〜日 11:00–18:00（L.O.17:30）",
-        "火・水 定休"
-      ],
-      "phone": "",
-      "website": "https://porco-toyokawa.com/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "三河の果物や野菜を取り入れたフレッシュベイクとコーヒーの店",
-      "highlights": [
-        "豊川市公式で現役店として紹介",
-        "地元食材を生かした焼き菓子・パン・コーヒーを提供"
-      ],
-      "representativeProduct": "焼きたてパン各種",
-      "specialNotice": "売り切れ次第終了。"
-    },
-    {
-      "placeId": "static-toyokawa-bonvoyage",
-      "name": "ボン・ボヤージュ",
-      "rating": 4.14,
-      "reviews": 24,
-      "address": "愛知県豊川市御油町美世賜123-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "08:00–18:00",
-        "定休日 火"
-      ],
-      "phone": "0533-87-8118",
-      "website": "https://www.bonvoyage-goyu.com/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "自家製天然酵母と長時間熟成にこだわる御油町の手作りパン店",
-      "highlights": [
-        "自家製天然酵母を使用",
-        "金〜日は惣菜店と連携したサンドイッチも販売"
-      ],
-      "representativeProduct": "フランスパン"
+      "representativeProduct": "手づくりパン各種",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJxfJmO-vNBGARtAl2WXrRMoE",
@@ -160,7 +84,8 @@
       "specialNotice": "商品完売次第終了。臨時休業時はSNSで案内。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "中心部"
     },
     {
       "placeId": "static-toyokawa-yoshioka",
@@ -188,35 +113,8 @@
       "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-toyokawa-yanagi",
-      "name": "スイートショップ やなぎ",
-      "rating": 4,
-      "reviews": 20,
-      "address": "愛知県豊川市伊奈町南山新田301",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月〜土 06:00–21:30",
-        "日曜定休"
-      ],
-      "phone": "",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E3%82%84%E3%81%AA%E3%81%8E%20%E8%B1%8A%E5%B7%9D%E5%B8%82%E4%BC%8A%E5%A5%88%E7%94%BA%E5%8D%97%E5%B1%B1%E6%96%B0%E7%94%B0301",
-      "photo": "",
-      "catchphrase": "伊奈駅すぐ、朝6時から夜まで利用できる街のパン屋",
-      "highlights": [
-        "伊奈駅から徒歩すぐ",
-        "早朝から営業し日常使いしやすい"
-      ],
-      "specialNotice": "月曜が祝日の場合は休みとなる場合あり。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "中心部"
     },
     {
       "placeId": "static-toyokawa-pannapan",
@@ -245,7 +143,8 @@
       "specialNotice": "16時以降は予約営業の場合あり。定休日は祝日等で変動あり。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "中心部"
     },
     {
       "placeId": "static-toyokawa-pocafe",
@@ -276,7 +175,128 @@
       "specialNotice": "売り切れ次第終了。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyokawa-yamato",
+      "name": "ヤマトパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市古宿町市道43",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–18:30",
+        "金・土・日・祝 定休"
+      ],
+      "phone": "0533-86-2147",
+      "website": "https://yamatopan.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "地元で長く愛される『たけの子パン』を作る豊川の老舗製パン店",
+      "highlights": [
+        "全商品を手づくり",
+        "自家製酵母パンや地域向け行商も継続"
+      ],
+      "representativeProduct": "たけの子パン",
+      "representativeLabel": "公式サイト掲載のイチ押し商品",
+      "zone": "西部・南部"
+    },
+    {
+      "placeId": "static-toyokawa-porco",
+      "name": "PORCO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市御津町西方源農1-5",
+      "type": "パン屋",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "月・木〜日 11:00–18:00（L.O.17:30）",
+        "火・水 定休"
+      ],
+      "phone": "",
+      "website": "https://porco-toyokawa.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三河の果物や野菜を取り入れたフレッシュベイクとコーヒーの店",
+      "highlights": [
+        "豊川市公式で現役店として紹介",
+        "地元食材を生かした焼き菓子・パン・コーヒーを提供"
+      ],
+      "representativeProduct": "焼きたてパン各種",
+      "specialNotice": "売り切れ次第終了。",
+      "zone": "西部・南部"
+    },
+    {
+      "placeId": "static-toyokawa-bonvoyage",
+      "name": "ボン・ボヤージュ",
+      "rating": 4.14,
+      "reviews": 24,
+      "address": "愛知県豊川市御油町美世賜123-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "定休日 火"
+      ],
+      "phone": "0533-87-8118",
+      "website": "https://www.bonvoyage-goyu.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "自家製天然酵母と長時間熟成にこだわる御油町の手作りパン店",
+      "highlights": [
+        "自家製天然酵母を使用",
+        "金〜日は惣菜店と連携したサンドイッチも販売"
+      ],
+      "representativeProduct": "フランスパン",
+      "zone": "西部・南部"
+    },
+    {
+      "placeId": "static-toyokawa-yanagi",
+      "name": "スイートショップ やなぎ",
+      "rating": 4,
+      "reviews": 20,
+      "address": "愛知県豊川市伊奈町南山新田301",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月〜土 06:00–21:30",
+        "日曜定休"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E3%82%84%E3%81%AA%E3%81%8E%20%E8%B1%8A%E5%B7%9D%E5%B8%82%E4%BC%8A%E5%A5%88%E7%94%BA%E5%8D%97%E5%B1%B1%E6%96%B0%E7%94%B0301",
+      "photo": "",
+      "catchphrase": "伊奈駅すぐ、朝6時から夜まで利用できる街のパン屋",
+      "highlights": [
+        "伊奈駅から徒歩すぐ",
+        "早朝から営業し日常使いしやすい"
+      ],
+      "specialNotice": "月曜が祝日の場合は休みとなる場合あり。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "西部・南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "豊川駅・諏訪・中条あたり"
+    },
+    {
+      "name": "西部・南部",
+      "hint": "御津・御油・古宿・伊奈あたり"
     }
   ]
 }

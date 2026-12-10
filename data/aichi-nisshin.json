@@ -19,7 +19,8 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "高級食パン専門店",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
     },
     {
       "placeId": "static-nisshin-iwasakidai",
@@ -45,7 +46,8 @@
         "惣菜パン",
         "テイクアウト"
       ],
-      "representativeProduct": "クロワッサン"
+      "representativeProduct": "クロワッサン",
+      "zone": "市内"
     },
     {
       "placeId": "static-nisshin-risobagel",
@@ -71,7 +73,8 @@
         "自家製天然酵母",
         "地域食材"
       ],
-      "representativeProduct": "ベーグル"
+      "representativeProduct": "ベーグル",
+      "zone": "市内"
     },
     {
       "placeId": "static-nisshin-365stand",
@@ -99,7 +102,8 @@
         "スイーツ系",
         "カフェ"
       ],
-      "representativeProduct": "焼き立てパン各種"
+      "representativeProduct": "焼き立てパン各種",
+      "zone": "市内"
     },
     {
       "placeId": "static-nisshin-ayumi",
@@ -127,7 +131,14 @@
         "焼き菓子",
         "イートイン"
       ],
-      "representativeProduct": "焼きたて食パン"
+      "representativeProduct": "焼きたて食パン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

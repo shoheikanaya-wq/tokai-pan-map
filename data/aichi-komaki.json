@@ -25,7 +25,8 @@
         "食パン",
         "焼きたてパン",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-komaki-penguin",
@@ -48,7 +49,8 @@
       "highlights": [
         "北海道産小麦",
         "焼きたてパン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-komaki-painbell",
@@ -74,7 +76,8 @@
         "天然酵母",
         "国産小麦",
         "モーニング"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-komaki-prema",
@@ -92,7 +95,14 @@
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E5%B1%8B%20%E3%83%97%E3%83%AC%E3%83%9E%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%B0%8F%E7%89%A7%E5%B8%82%E5%B0%8F%E7%89%A74%E4%B8%81%E7%9B%AE175",
       "photo": "",
       "catchphrase": "小牧中心部のベーカリー",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

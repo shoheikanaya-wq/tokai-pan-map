@@ -23,7 +23,8 @@
       "catchphrase": "イオン内のベーカリー",
       "highlights": [
         "喫茶スペースあり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-higashiura-antique",
@@ -48,7 +49,14 @@
         "マジカルチョコリング",
         "チーズフランス",
         "あん食パン"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

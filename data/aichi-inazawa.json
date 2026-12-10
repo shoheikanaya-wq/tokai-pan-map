@@ -25,7 +25,8 @@
       "highlights": [
         "低温熟成",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-inazawa-mimosa",
@@ -50,7 +51,14 @@
       "highlights": [
         "クロワッサン",
         "100種類以上"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

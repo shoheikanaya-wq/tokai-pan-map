@@ -25,7 +25,8 @@
       "highlights": [],
       "area": "和合",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-mizunami-camadopan",
@@ -55,7 +56,14 @@
       "area": "釜戸",
       "landmark": "カマドブリュワリー敷地内",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

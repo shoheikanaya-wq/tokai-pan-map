@@ -25,7 +25,8 @@
       "highlights": [
         "食パン",
         "ハード系パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-tsu-513kencho",
@@ -49,7 +50,8 @@
       "highlights": [
         "石窯パン",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-tsu-513takachaya",
@@ -73,7 +75,14 @@
       "highlights": [
         "石窯パン",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

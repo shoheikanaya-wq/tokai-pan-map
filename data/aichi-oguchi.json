@@ -27,7 +27,14 @@
         "国産小麦",
         "2018年開業"
       ],
-      "representativeProduct": "食パン・ハード系パン"
+      "representativeProduct": "食パン・ハード系パン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

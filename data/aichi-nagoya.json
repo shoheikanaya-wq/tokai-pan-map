@@ -4,33 +4,6 @@
   "attribution": "各店舗・ブランドの公式公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23名古屋市監査：焼きたてJaパン、SURIPU、テーラ・テール、baguette rabbit社口本店、パンのトラ八事店、Le Supreme.栄生本店、つばめパン尼ヶ坂本店・神の倉店、Boulangerieぱんのいえを現行公式・2026年現行情報で再照合し、住所・営業時間・電話・定休日・特色を更新。",
   "shops": [
     {
-      "placeId": "static-nagoya-yakitatejapan",
-      "name": "焼きたてJaパン",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県名古屋市昭和区桜山町1-4 RSビル1a",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–17:00（売り切れ次第終了）",
-        "月・木 定休"
-      ],
-      "phone": "050-5385-3712",
-      "website": "https://yakitatejapan-nagoya.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8D%E3%81%9F%E3%81%A6Ja%E3%83%91%E3%83%B3%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E6%98%AD%E5%92%8C%E5%8C%BA%E6%A1%9C%E5%B1%B1%E7%94%BA1-4%20RS%E3%83%93%E3%83%AB1a",
-      "photo": "",
-      "catchphrase": "安全な食材を大切に、食パンや季節限定パンを焼く桜山のベーカリー",
-      "highlights": [
-        "食パン",
-        "季節限定パン",
-        "焼きたて"
-      ],
-      "representativeProduct": "食パン",
-      "specialNotice": "パンがなくなり次第営業終了。"
-    },
-    {
       "placeId": "static-nagoya-suripu",
       "name": "SURIPU（スーリープー）",
       "rating": 0,
@@ -56,7 +29,8 @@
         "菓子パン"
       ],
       "representativeProduct": "ハード系パン",
-      "specialNotice": "売り切れ次第閉店。"
+      "specialNotice": "売り切れ次第閉店。",
+      "zone": "中心部"
     },
     {
       "placeId": "static-nagoya-terreaterre",
@@ -83,58 +57,8 @@
         "サリューなど個性的なパン"
       ],
       "representativeProduct": "サリュー",
-      "specialNotice": "カフェ利用は16:00まで。"
-    },
-    {
-      "placeId": "static-nagoya-baguette-rabbit",
-      "name": "baguette rabbit 社口本店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県名古屋市名東区社口1-916",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "08:30–19:00"
-      ],
-      "phone": "052-779-0006",
-      "website": "https://baguette-rabbit.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=baguette%20rabbit%20%E7%A4%BE%E5%8F%A3%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%90%8D%E6%9D%B1%E5%8C%BA%E7%A4%BE%E5%8F%A31-916",
-      "photo": "",
-      "catchphrase": "自家製粉も取り入れ、小麦の風味を引き出す社口のベーカリー",
-      "highlights": [
-        "自家製粉",
-        "国産小麦",
-        "看板商品ブール"
-      ],
-      "representativeProduct": "ブール",
-      "representativeLabel": "公式サイト掲載の看板商品"
-    },
-    {
-      "placeId": "static-nagoya-pannotora-yagoto",
-      "name": "パンのトラ 八事店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県名古屋市昭和区広路町梅園8-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "07:00–19:00"
-      ],
-      "phone": "052-746-0220",
-      "website": "https://pannotora.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%AE%E3%83%88%E3%83%A9%20%E5%85%AB%E4%BA%8B%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E6%98%AD%E5%92%8C%E5%8C%BA%E5%BA%83%E8%B7%AF%E7%94%BA%E6%A2%85%E5%9C%928-1",
-      "photo": "",
-      "catchphrase": "約120種類を焼き上げる、朝7時開店の八事大型ベーカリー",
-      "highlights": [
-        "約120種類を展開",
-        "焼きたてパンを連続提供"
-      ],
-      "representativeProduct": "パンのトラ食パン",
-      "representativeLabel": "公式案内の看板食パン"
+      "specialNotice": "カフェ利用は16:00まで。",
+      "zone": "中心部"
     },
     {
       "placeId": "static-nagoya-le-supreme-sako",
@@ -161,7 +85,8 @@
         "惣菜パン"
       ],
       "representativeProduct": "クロワッサン",
-      "specialNotice": "祝日等で営業変更の場合があるため来店前に最新情報確認推奨。"
+      "specialNotice": "祝日等で営業変更の場合があるため来店前に最新情報確認推奨。",
+      "zone": "中心部"
     },
     {
       "placeId": "static-nagoya-kako-bucyo",
@@ -186,59 +111,89 @@
         "自家焙煎コーヒー",
         "モーニング"
       ],
-      "representativeProduct": "小倉トースト"
+      "representativeProduct": "小倉トースト",
+      "zone": "中心部"
     },
     {
-      "placeId": "static-nagoya-tsubame-amagasaka",
-      "name": "つばめパン＆Milk 尼ケ坂本店",
+      "placeId": "static-nagoya-yakitatejapan",
+      "name": "焼きたてJaパン",
       "rating": 0,
       "reviews": 0,
-      "address": "愛知県名古屋市北区大杉1-18-21",
+      "address": "愛知県名古屋市昭和区桜山町1-4 RSビル1a",
       "type": "パン屋",
       "types": [
         "bakery"
       ],
       "openingHours": [
-        "08:00–19:00（L.O.18:30）",
-        "年末年始 12/31〜1/3 休"
+        "10:00–17:00（売り切れ次第終了）",
+        "月・木 定休"
       ],
-      "phone": "052-938-6116",
-      "website": "https://tsubamepan.jp/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%B0%E3%82%81%E3%83%91%E3%83%B3%EF%BC%86Milk%20%E5%B0%BC%E3%82%B1%E5%9D%82%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%9D%891-18-21",
+      "phone": "050-5385-3712",
+      "website": "https://yakitatejapan-nagoya.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E3%81%8D%E3%81%9F%E3%81%A6Ja%E3%83%91%E3%83%B3%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E6%98%AD%E5%92%8C%E5%8C%BA%E6%A1%9C%E5%B1%B1%E7%94%BA1-4%20RS%E3%83%93%E3%83%AB1a",
       "photo": "",
-      "catchphrase": "北海道美瑛産小麦100％の天然酵母食パンとカフェを楽しめる尼ヶ坂本店",
+      "catchphrase": "安全な食材を大切に、食パンや季節限定パンを焼く桜山のベーカリー",
       "highlights": [
-        "天然酵母食パン",
-        "モーニング8:00〜11:00",
-        "オムレツサンドは11時から"
+        "食パン",
+        "季節限定パン",
+        "焼きたて"
       ],
-      "representativeProduct": "天然酵母の食パン"
+      "representativeProduct": "食パン",
+      "specialNotice": "パンがなくなり次第営業終了。",
+      "zone": "東部"
     },
     {
-      "placeId": "static-nagoya-tsubame-kaminokura",
-      "name": "天然酵母の食パン専門店 つばめパン＆Milk 神の倉店",
+      "placeId": "static-nagoya-baguette-rabbit",
+      "name": "baguette rabbit 社口本店",
       "rating": 0,
       "reviews": 0,
-      "address": "愛知県名古屋市緑区神の倉4-183",
+      "address": "愛知県名古屋市名東区社口1-916",
       "type": "パン屋",
       "types": [
         "bakery"
       ],
       "openingHours": [
-        "08:00–19:00（L.O.18:30）",
-        "年末年始 12/31〜1/3 休"
+        "08:30–19:00"
       ],
-      "phone": "052-875-8788",
-      "website": "https://tsubamepan.jp/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%84%B6%E9%85%B5%E6%AF%8D%E3%81%AE%E9%A3%9F%E3%83%91%E3%83%B3%E5%B0%82%E9%96%80%E5%BA%97%20%E3%81%A4%E3%81%B0%E3%82%81%E3%83%91%E3%83%B3%EF%BC%86Milk%20%E7%A5%9E%E3%81%AE%E5%80%89%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%B7%91%E5%8C%BA%E7%A5%9E%E3%81%AE%E5%80%894-183",
+      "phone": "052-779-0006",
+      "website": "https://baguette-rabbit.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=baguette%20rabbit%20%E7%A4%BE%E5%8F%A3%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%90%8D%E6%9D%B1%E5%8C%BA%E7%A4%BE%E5%8F%A31-916",
       "photo": "",
-      "catchphrase": "天然酵母食パンとモーニングを楽しめる神の倉のベーカリーカフェ",
+      "catchphrase": "自家製粉も取り入れ、小麦の風味を引き出す社口のベーカリー",
       "highlights": [
-        "天然酵母食パン",
-        "モーニング8:00〜11:00",
-        "テラス席あり"
+        "自家製粉",
+        "国産小麦",
+        "看板商品ブール"
       ],
-      "representativeProduct": "天然酵母の食パン"
+      "representativeProduct": "ブール",
+      "representativeLabel": "公式サイト掲載の看板商品",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-pannotora-yagoto",
+      "name": "パンのトラ 八事店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市昭和区広路町梅園8-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:00–19:00"
+      ],
+      "phone": "052-746-0220",
+      "website": "https://pannotora.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%AE%E3%83%88%E3%83%A9%20%E5%85%AB%E4%BA%8B%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E6%98%AD%E5%92%8C%E5%8C%BA%E5%BA%83%E8%B7%AF%E7%94%BA%E6%A2%85%E5%9C%928-1",
+      "photo": "",
+      "catchphrase": "約120種類を焼き上げる、朝7時開店の八事大型ベーカリー",
+      "highlights": [
+        "約120種類を展開",
+        "焼きたてパンを連続提供"
+      ],
+      "representativeProduct": "パンのトラ食パン",
+      "representativeLabel": "公式案内の看板食パン",
+      "zone": "東部"
     },
     {
       "placeId": "static-nagoya-pannoie",
@@ -264,7 +219,76 @@
         "惣菜パン・菓子パンを幅広く展開"
       ],
       "representativeProduct": "ちくわパン",
-      "representativeLabel": "店舗紹介で取り上げられる人気商品"
+      "representativeLabel": "店舗紹介で取り上げられる人気商品",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-tsubame-amagasaka",
+      "name": "つばめパン＆Milk 尼ケ坂本店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市北区大杉1-18-21",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–19:00（L.O.18:30）",
+        "年末年始 12/31〜1/3 休"
+      ],
+      "phone": "052-938-6116",
+      "website": "https://tsubamepan.jp/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%B0%E3%82%81%E3%83%91%E3%83%B3%EF%BC%86Milk%20%E5%B0%BC%E3%82%B1%E5%9D%82%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%9D%891-18-21",
+      "photo": "",
+      "catchphrase": "北海道美瑛産小麦100％の天然酵母食パンとカフェを楽しめる尼ヶ坂本店",
+      "highlights": [
+        "天然酵母食パン",
+        "モーニング8:00〜11:00",
+        "オムレツサンドは11時から"
+      ],
+      "representativeProduct": "天然酵母の食パン",
+      "zone": "北部・南部"
+    },
+    {
+      "placeId": "static-nagoya-tsubame-kaminokura",
+      "name": "天然酵母の食パン専門店 つばめパン＆Milk 神の倉店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区神の倉4-183",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–19:00（L.O.18:30）",
+        "年末年始 12/31〜1/3 休"
+      ],
+      "phone": "052-875-8788",
+      "website": "https://tsubamepan.jp/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%84%B6%E9%85%B5%E6%AF%8D%E3%81%AE%E9%A3%9F%E3%83%91%E3%83%B3%E5%B0%82%E9%96%80%E5%BA%97%20%E3%81%A4%E3%81%B0%E3%82%81%E3%83%91%E3%83%B3%EF%BC%86Milk%20%E7%A5%9E%E3%81%AE%E5%80%89%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%B7%91%E5%8C%BA%E7%A5%9E%E3%81%AE%E5%80%894-183",
+      "photo": "",
+      "catchphrase": "天然酵母食パンとモーニングを楽しめる神の倉のベーカリーカフェ",
+      "highlights": [
+        "天然酵母食パン",
+        "モーニング8:00〜11:00",
+        "テラス席あり"
+      ],
+      "representativeProduct": "天然酵母の食パン",
+      "zone": "北部・南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "中区・東区・中村区"
+    },
+    {
+      "name": "東部",
+      "hint": "千種区・名東区・昭和区"
+    },
+    {
+      "name": "北部・南部",
+      "hint": "北区・緑区"
     }
   ]
 }

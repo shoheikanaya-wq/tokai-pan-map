@@ -28,7 +28,8 @@
       ],
       "representativeProduct": "ブルーベリーミルクフランス",
       "representativeLabel": "東栄町観光サイト掲載のおすすめメニュー",
-      "specialNotice": "2026年7月18日から火・水・木曜定休。売り切れ次第終了。"
+      "specialNotice": "2026年7月18日から火・水・木曜定休。売り切れ次第終了。",
+      "zone": "市内"
     },
     {
       "placeId": "static-toei-piccolo",
@@ -54,7 +55,8 @@
         "2018年開業",
         "日によってメニューが変わる手作りパン"
       ],
-      "specialNotice": "金曜・土曜のみ営業。売り切れの場合があるため早めの来店推奨。"
+      "specialNotice": "金曜・土曜のみ営業。売り切れの場合があるため早めの来店推奨。",
+      "zone": "市内"
     },
     {
       "placeId": "static-toei-polepole",
@@ -79,7 +81,14 @@
         "季節の果物パンから惣菜パンまで種類豊富",
         "ソフト系からハード系まで幅広く展開"
       ],
-      "specialNotice": "パンがなくなり次第終了。午前中の来店推奨。"
+      "specialNotice": "パンがなくなり次第終了。午前中の来店推奨。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }
