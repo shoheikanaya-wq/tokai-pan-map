@@ -154,12 +154,18 @@ function show(){
   var pick=true; // 2026-11-27: 順位はつけず「○選」で表示
   // 2026-11-27: 最初は○選。地区ボタンを押すと、その地区の営業中のお店をすべて出す
   var areas=[];shops.forEach(function(s){var a=String(s.area||'').trim();if(a&&areas.indexOf(a)<0)areas.push(a)});
-  if(areaFor!==pf+'-'+id){curArea='';areaFor=pf+'-'+id}
+  if(areaFor!==pf+'-'+id){curArea='';curPage=0;areaFor=pf+'-'+id}
   if(curArea&&areas.indexOf(curArea)<0)curArea='';
   var picks=shops.filter(function(s){return s.pick===true});
-  var top=curArea?shops.filter(function(s){return String(s.area||'').trim()===curArea}):(picks.length?picks:shops.slice(0,20));
-  var tn=p.querySelector('#topn');if(tn&&top.length)tn.textContent=curArea?(curArea+'あたり '+top.length+'店'):(top.length+'選');
-  var chips=areas.length?'<div class="achips">'+'<button type="button" data-area=""'+(curArea?'':' class="on"')+'>⭐ '+(picks.length||Math.min(shops.length,20))+'選</button>'+areas.map(function(a){var n=shops.filter(function(s){return String(s.area||'').trim()===a}).length;return '<button type="button" data-area="'+esc(a)+'"'+(a===curArea?' class="on"':'')+'>📍 '+esc(a)+'<small>'+n+'</small></button>'}).join('')+'</div>':'';
+  // 2026-12-10: 10選に入っていないお店は、10店ずつ「ページ2」「ページ3」…に分けて出す(順位ではありません)
+  var others=picks.length?shops.filter(function(s){return s.pick!==true}):[];
+  var pages=Math.ceil(others.length/10);
+  if(curPage>pages)curPage=0;
+  if(curArea)curPage=0;
+  var top=curArea?shops.filter(function(s){return String(s.area||'').trim()===curArea}):(curPage>0?others.slice((curPage-1)*10,curPage*10):(picks.length?picks:shops.slice(0,20)));
+  var tn=p.querySelector('#topn');if(tn&&top.length)tn.textContent=curArea?(curArea+'あたり '+top.length+'店'):(curPage>0?('ページ'+(curPage+1)+' '+top.length+'店'):(top.length+'選'));
+  var chips=areas.length?'<div class="achips">'+'<button type="button" data-area=""'+(curArea||curPage>0?'':' class="on"')+'>⭐ '+(picks.length||Math.min(shops.length,20))+'選</button>'+areas.map(function(a){var n=shops.filter(function(s){return String(s.area||'').trim()===a}).length;return '<button type="button" data-area="'+esc(a)+'"'+(a===curArea?' class="on"':'')+'>📍 '+esc(a)+'<small>'+n+'</small></button>'}).join('')+'</div>':'';
+  if(pages>0){var pc='';for(var k=1;k<=pages;k++){pc+='<button type="button" data-page="'+k+'"'+(!curArea&&curPage===k?' class="on"':'')+'>📄 ページ'+(k+1)+'<small>'+Math.min(10,others.length-(k-1)*10)+'</small></button>'}chips+='<div class="achips">'+pc+'</div>'}
   var list=top.map(function(s,i){
    var h=shopHtml(s,i,pick);
    if(!pick&&i===2&&top.length>3)h+=sceneHtml('c','ここまでがTOP3だニャ',{r:true});
@@ -170,8 +176,9 @@ function show(){
   var w=p.querySelector('.empty');if(w)w.outerHTML=body;
  });
 }
-var curArea='',areaFor='';
-$('panel').addEventListener('click',function(e){var b=e.target.closest('.achips button[data-area]');if(!b)return;curArea=b.dataset.area||'';show()});
+var curArea='',curPage=0,areaFor='';
+$('panel').addEventListener('click',function(e){var b=e.target.closest('.achips button[data-area]');if(!b)return;curArea=b.dataset.area||'';curPage=0;show()});
+$('panel').addEventListener('click',function(e){var b=e.target.closest('.achips button[data-page]');if(!b)return;curArea='';curPage=Number(b.dataset.page)||0;show()});
 $('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pref=b.dataset.p;cityId='';drawTabs();show();drawIntro()});
 $('cities').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cityId=b.dataset.c;drawTabs();show();drawIntro();$('panel').scrollIntoView({behavior:'smooth',block:'start'})});
 drawTabs();drawIntro();
