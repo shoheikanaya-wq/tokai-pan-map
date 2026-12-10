@@ -81,7 +81,7 @@ main{max-width:760px;margin:0 auto;padding:10px 12px 28px}
  <section id="panel" hidden></section>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっとラーメン</div>
- <div>Ver.1.5.0</div>
+ <div>Ver.1.5.1</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
@@ -154,15 +154,15 @@ function show(){
   if(id!==cityId||pf!==pref)return;
   var shops=d&&d.shops||[];
   var pick=true; // 2026-11-27: 順位はつけず「○選」で表示
-  // 2026-12-11: 地区別の「30選」。データに zones があれば、地区ボタンで10店ずつ見せる
+  // 2026-12-11: 地区別の「30選」。データに zones があれば地区ボタンで切りかえ。店数は地区ごとにそのまま(23選・7選など)
   var zones=(d&&d.zones||[]).filter(function(z){return z&&shops.some(function(s){return s.zone===z.name})});
   if(zones.length){
    if(areaFor!==pf+'-'+id){curZone='';areaFor=pf+'-'+id}
    var zi=0;zones.forEach(function(z,i){if(z.name===curZone)zi=i});
    var z=zones[zi],zs=shops.filter(function(s){return s.zone===z.name});
    var tn0=p.querySelector('#topn');if(tn0)tn0.textContent=shops.length+'選';
-   var zchips='<div class="achips zchips">'+zones.map(function(x,i){var n=shops.filter(function(s){return s.zone===x.name}).length;return '<button type="button" data-zone="'+esc(x.name)+'"'+(i===zi?' class="on"':'')+'>📍 '+esc(x.name)+'<small>'+n+'</small></button>'}).join('')+'</div>';
-   var zhead='<p class="zhint">'+esc(z.name)+'の'+zs.length+'店'+(z.hint?'('+esc(z.hint)+')':'')+'</p>';
+   var zchips='<div class="achips zchips">'+zones.map(function(x,i){var n=shops.filter(function(s){return s.zone===x.name}).length;return '<button type="button" data-zone="'+esc(x.name)+'"'+(i===zi?' class="on"':'')+'>📍 '+esc(x.name)+' <small>'+n+'選</small></button>'}).join('')+'</div>';
+   var zhead='<p class="zhint">'+esc(z.name)+'の'+zs.length+'選'+(z.hint?'('+esc(z.hint)+')':'')+'</p>';
    var nz=zones[(zi+1)%zones.length];
    var znext='<div class="pnav"><button type="button" data-zone="'+esc(nz.name)+'">つぎの地区:'+esc(nz.name)+' ▶</button></div>';
    var zlist=zs.map(function(s,i){var h=shopHtml(s,i,pick);if(i===4&&zs.length>7)h+=sceneHtml('d','まだまだ続くワン!',{flipD:true});return h}).join('');
