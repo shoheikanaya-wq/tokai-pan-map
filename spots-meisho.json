@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -498,6 +498,8 @@
     {"placeId": "meisho-anorisaki-lighthouse", "name": "安乗埼灯台", "area": "志摩市", "type": "絶景・名所", "address": "三重県志摩市阿児町安乗794-1", "openingHours": ["9:00〜12:00、13:00〜16:00(3〜10月の土日祝は16:30まで)。入場は終了15分前まで", "年中無休(荒天などで中止や時間変更あり)", "参観寄付金 中学生以上300円、小学生以下無料"], "website": "https://www.kankomie.or.jp/spot/2241", "catchphrase": "太平洋に突き出た岬に立つ、四角い白い灯台", "highlights": ["全国でもめずらしい四角形の灯台に登れる", "まわりは芝生の広い岬の園地", "入館無料の灯台資料館がある"], "verify": false, "checkedAt": "2026-12-08"},
     {"placeId": "meisho-higashiyama-sky-tower", "name": "東山スカイタワー", "area": "名古屋市", "type": "絶景・名所", "address": "愛知県名古屋市千種区田代町瓶杁1-8", "openingHours": ["9:00〜21:30(入館は21:00まで)", "休み:月曜(祝日の場合は翌日)と年末年始", "入館料はトップページで確かめられなかったため要確認"], "website": "https://higashiyamaskytower.jp/", "catchphrase": "名古屋の街を高いところから見渡すタワー", "highlights": ["東山動植物園のとなりにある", "360度のパノラマ展望室がある", "上の階にスカイラウンジがある"], "verify": true, "checkedAt": "2026-12-08"},
     {"placeId":"meisho-mino-udatsu-machinami","name":"うだつの上がる町並み","area":"美濃市","type":"絶景・名所","address":"岐阜県美濃市加治屋町1959-1(岐阜県観光公式サイトの所在地)","openingHours":["町並みの散策に入場料や決まった時間はない(店や施設ごとに異なり、確かめられなかったため要確認)","美濃市観光協会は2026年12月4日にもお知らせを更新している","駐車場:普通車は最初の30分無料、その後2時間100円(県観光サイト)"],"website":"https://www.kankou-gifu.jp/spot/detail_1189.html","catchphrase":"うだつが並ぶ江戸時代の商人の町並みを歩く","highlights":["屋根の両はしを高くした防火壁「うだつ」が多く残る","国の伝統的建造物群保存地区になっている","古民家のカフェや酒蔵、美濃和紙の店が並ぶ"],"verify":true,"checkedAt":"2026-12-09"},
-    {"placeId":"meisho-kunozan-toshogu","name":"久能山東照宮","area":"静岡市","type":"絶景・名所","address":"静岡県静岡市駿河区根古屋390","openingHours":["日本平ロープウェイで行ける(片道 大人700円・小人350円、静岡市の案内)","2026年9月19日〜11月29日は夜の特別拝観(光彩−IRODORI−)が行われた","ふだんの拝観時間・拝観料は公式サイトを開けず確かめられなかったため要確認"],"website":"https://www.city.shizuoka.lg.jp/s5984/s005530.html","catchphrase":"駿河湾を見下ろす山の上に建つ、徳川家康ゆかりの神社","highlights":["国宝の社殿が山の上にある","日本平ロープウェイで登れる","2026年秋には夜間ライトアップの特別拝観が行われた"],"verify":true,"checkedAt":"2026-12-09"}
+    {"placeId":"meisho-kunozan-toshogu","name":"久能山東照宮","area":"静岡市","type":"絶景・名所","address":"静岡県静岡市駿河区根古屋390","openingHours":["日本平ロープウェイで行ける(片道 大人700円・小人350円、静岡市の案内)","2026年9月19日〜11月29日は夜の特別拝観(光彩−IRODORI−)が行われた","ふだんの拝観時間・拝観料は公式サイトを開けず確かめられなかったため要確認"],"website":"https://www.city.shizuoka.lg.jp/s5984/s005530.html","catchphrase":"駿河湾を見下ろす山の上に建つ、徳川家康ゆかりの神社","highlights":["国宝の社殿が山の上にある","日本平ロープウェイで登れる","2026年秋には夜間ライトアップの特別拝観が行われた"],"verify":true,"checkedAt":"2026-12-09"},
+    {"placeId":"meisho-magomejuku","name":"馬籠宿","area":"中津川市","type":"絶景・名所","address":"岐阜県中津川市馬籠","openingHours":["町並みの散策は自由(店や施設の時間はそれぞれちがうため要確認)","宿場の中は10:00〜16:00に車が通れない。駐車場は上下の入口の近くにある","藤村記念館は12〜2月の水曜が休館"],"website":"https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/5/2/756.html","catchphrase":"石畳の坂道を歩いて、中山道の宿場町と山の景色を楽しむ","highlights":["中山道の43番目の宿場町","坂に沿って食事処や土産物店が並ぶ","作家・島崎藤村の生まれた場所に藤村記念館がある"],"verify":true,"checkedAt":"2026-12-10"},
+    {"placeId":"meisho-arimatsu-machinami","name":"有松の町並み","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市緑区有松(有松・鳴海絞会館は有松3008)","openingHours":["町並みの散策は自由","有松・鳴海絞会館は9:30〜17:00(実演は16:30まで)","会館の年末年始の休みは2026年12月28日〜2027年1月4日。ほかに臨時休館がある","会館の資料室は大人300円、小中高生100円"],"website":"https://www.city.nagoya.jp/kankou/rekishi/1017254/1017261.html","catchphrase":"絞り染めで栄えた商家が並ぶ、東海道の町並み","highlights":["国の重要伝統的建造物群保存地区に選ばれている","絞り問屋の大きな建物が旧東海道沿いに残る","名鉄の有松駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-10"}
   ]
 }
