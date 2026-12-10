@@ -67,8 +67,7 @@
    "verify": true,
    "type": "ラーメン",
    "area": "浄水",
-   "landmark": "浄水駅が最寄り",
-   "pick": true
+   "landmark": "浄水駅が最寄り"
   },
   {
    "name": "麺創 なな家",
@@ -122,8 +121,7 @@
    "address": "愛知県豊田市小坂町6丁目67-2",
    "verify": false,
    "type": "ラーメン",
-   "area": "朝日丘",
-   "pick": true
+   "area": "朝日丘"
   },
   {
    "name": "麺屋GOO",
@@ -149,8 +147,7 @@
    "verify": false,
    "type": "ラーメン",
    "area": "朝日丘",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "checkedAt": "2026-11-28"
   },
   {
    "name": "豚旨うま屋ラーメン 豊田浄水店",
@@ -163,8 +160,7 @@
    "verify": false,
    "type": "ラーメン",
    "area": "保見",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "checkedAt": "2026-11-28"
   },
   {
    "name": "かど家",
@@ -175,8 +171,7 @@
    "address": "愛知県豊田市伊保町下川原92-1",
    "verify": true,
    "type": "ラーメン",
-   "area": "保見",
-   "pick": true
+   "area": "保見"
   },
   {
    "name": "じゅんちゃんラーメン",
@@ -202,8 +197,7 @@
    "verify": false,
    "type": "ラーメン",
    "area": "崇化館",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "checkedAt": "2026-11-28"
   },
   {
    "name": "有頂天 豊田店",
@@ -215,8 +209,7 @@
    "verify": true,
    "type": "ラーメン",
    "area": "末野原",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "checkedAt": "2026-11-28"
   },
   {
    "name": "ネギいちラーメン 元町店",
@@ -241,8 +234,7 @@
    "type": "ラーメン",
    "area": "竜神",
    "landmark": "土橋駅から歩いて15分",
-   "checkedAt": "2026-11-28",
-   "pick": true
+   "checkedAt": "2026-11-28"
   },
   {
    "name": "大豊商店",
@@ -253,8 +245,7 @@
    "address": "愛知県豊田市山之手7丁目55",
    "verify": true,
    "type": "ラーメン",
-   "area": "豊南",
-   "pick": true
+   "area": "豊南"
   },
   {
    "name": "虎玄 神田町店",
