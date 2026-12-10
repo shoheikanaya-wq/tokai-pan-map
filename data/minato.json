@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -828,6 +828,68 @@
         "https://kentico.portoflosangeles.org/getmedia/16a9576f-7966-44f0-82c3-a5ebfaa8a7a4/port-101-digital-brochure"
       ],
       "checkedAt": "2026-12-08",
+      "verify": true
+    },
+    {
+      "placeId": "minato-longbeach",
+      "name": "ロングビーチ港",
+      "pref": "世界",
+      "area": "アメリカ・カリフォルニア州ロングビーチ市",
+      "address": "Port of Long Beach, Long Beach, CA, USA",
+      "kind": "ロングビーチ市の独立した部門である港湾局(Harbor Department)が管理する港です。市長が任命し、市議会が認める5人の港湾委員会が方針を決めます(カリフォルニア州土地委員会の公式ページ)。国の港の種類の分け方は要確認です。",
+      "catchphrase": "ロサンゼルス港のとなりにある、ロングビーチ市の大きなコンテナ港",
+      "highlights": [
+        "2025年度(2025年9月までの1年)のコンテナは約1,012万TEUで、前の年度より約11%ふえました。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "2025年度に船が港に立ち寄った回数は2,560回でした。",
+        "コンテナターミナルは6つあり、そのうち5つは構内で鉄道に積みかえられます(アメリカ運輸省の統計局・2025年10月時点)。",
+        "港の仕事は、南カリフォルニアの69万1,000人をこえる雇用につながっているとされています(ロングビーチ市の2025年度の年次財務報告)。"
+      ],
+      "stops": [],
+      "exports": "港ごとの主な輸出品と相手国は、読めた公的資料になく要確認です。",
+      "imports": "港ごとの主な輸入品と相手国は、読めた公的資料になく要確認です。",
+      "routes": "定期航路の方面・数と、主な相手の国の順位や割合は、読めた公的資料になく要確認です。",
+      "how": "コンテナターミナルは6つで、5つに構内の鉄道施設があります(2025年10月時点)。港の運営費は、ターミナルなどを借りている会社の貸付料と、船会社が払う岸壁使用料などでまかなわれています(カリフォルニア州交通委員会の2026年3月の資料)。水深やバースの数は要確認です。",
+      "when": "年度(10月〜翌年9月)の数字です。コンテナは2023年度約761万、2024年度約911万、2025年度約1,012万TEU。2025年度の貨物は約2億500万レベニュートン(重さか体積をもとにした料金計算の単位)でした。2025年1〜12月の合計は要確認です。2026年1〜3月は約239万TEUでした(ジェトロの2026年4月17日の記事)。貨物の金額は年約2,000億ドルとされます(2026年3月の州の資料。何年の数字かは書かれておらず要確認)。出典はロングビーチ市、アメリカ運輸省、カリフォルニア州、ジェトロの公表資料で、ぷらっと東海が要約・加工して作成しました(これらの機関が作ったものではありません)。",
+      "website": "https://www.slc.ca.gov/granted-public-trust-lands/grantees/city-of-long-beach/",
+      "sources": [
+        "https://www.slc.ca.gov/granted-public-trust-lands/grantees/city-of-long-beach/",
+        "https://longbeach.gov/globalassets/finance/media-library/documents/city-budget-and-finances/accounting/comprehensive-annual-financial-report/fiscal-year-2025-annual-report",
+        "https://www.bts.gov/sites/bts.dot.gov/files/2026-01/BTS_Port-Performance-2026_Annual-Report_Final%2011326.pdf",
+        "https://catc.ca.gov/-/media/ctc-media/documents/programs/shopp/baseline-agreements/2026-03/harbor-scenic-drive-enhancements-project-baseline.pdf",
+        "https://www.jetro.go.jp/"
+      ],
+      "checkedAt": "2026-12-10",
+      "verify": true
+    },
+    {
+      "placeId": "minato-jebelali",
+      "name": "ジュベル・アリ港",
+      "pref": "世界",
+      "area": "アラブ首長国連邦・ドバイ",
+      "address": "Jebel Ali Port, Dubai, United Arab Emirates",
+      "kind": "ドバイにある海の港で、DPワールドという会社が運営しています。港の行政上の管理者と、港の種類の分け方は要確認です。",
+      "catchphrase": "ペルシャ湾の内側にある中東最大の港。2026年はホルムズ海峡の混乱で大きな影響",
+      "highlights": [
+        "2024年のコンテナは1,550万TEUで、前の年より100万TEUふえました(DPワールドの2025年2月の発表)。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "コンテナターミナルは4つ、年間の処理能力は1,940万TEU、バースは100以上、岸壁は25kmです(同じ発表)。",
+        "2025年にコンテナに入れずに運ぶ大型の貨物は567万トンで、前の年より6%ふえました(DPワールド)。",
+        "2026年2月末からの中東の紛争で船の出入りがへりました。最新の状況は公式の情報で確かめてください。"
+      ],
+      "stops": [],
+      "exports": "港ごとの主な輸出品と相手国は、読んだ資料になく要確認です。",
+      "imports": "港ごとの主な輸入品と相手国は、読んだ資料になく要確認です。コンテナに入れずに運ぶ大型の貨物は、2024年は8割が輸入でした(DPワールド)。",
+      "routes": "DPワールドの公式ページでは、週80便をこえる定期サービスで150をこえる港と結ばれると紹介されています(2026年12月に確認。いつ時点の数かは書かれていません)。2026年の紛争の後の便の数は要確認です。",
+      "how": "港のとなりには、会社が集まるフリーゾーン(関税などの優遇がある区域)があります。ジェトロの2026年7月21日の記事によると、2026年2月28日からの紛争でホルムズ海峡が実質的に封鎖され、外の海からの大型コンテナ船が直接入れなくなりました。そのため、海峡の外にあるコールファッカン港などでおろしたコンテナを、トラックや鉄道でジュベル・アリまで運ぶ方法がとられました。被害について、ジェトロは飛来物による被害があったと伝え、DPワールドは2026年8月に物理的な損傷はなく全面的に稼働していると発表しています。",
+      "when": "2024年はコンテナ1,550万TEU。2025年の港だけのコンテナ数は要確認です(DPワールドは、積み替えではない、ここが出発地か目的地の荷物が約9%ふえたと発表)。2026年に入ってからの港だけのコンテナ数は要確認です。出典はDPワールドとジェトロの公表資料で、ぷらっと東海が要約・加工して作成しました(DPワールドやジェトロが作ったものではありません)。",
+      "website": "https://www.dpworld.com/en/ports-terminals/uae/jebel-ali-port",
+      "sources": [
+        "https://www.dpworld.com/en/news/dp-world-records-highest-cargo-volumes-at-jebel-ali-port-since-2015",
+        "https://www.dpworld.com/en/news/releases/uae/dp-world-reports-record-244-bn-revenue-and-64bn-ebitda-for-2025",
+        "https://www.dpworld.com/en/news/dp-world-revenue-rises-131-to-127-billion-as-global-portfolio-navigates-trade-disruption",
+        "https://www.dpworld.com/en/ports-terminals/uae/jebel-ali-port",
+        "https://www.jetro.go.jp/"
+      ],
+      "checkedAt": "2026-12-10",
       "verify": true
     }
   ]
