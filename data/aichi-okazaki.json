@@ -1,6 +1,6 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-10",
   "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にグランクレール日名・六ツ美、パンリゴレ、Papa D' Nukuを現行公開情報で再照合し住所・営業時間・電話・特色を補完。 2026-09-23にラ・ヴィ・デュ・パン、プース、パンのトラNEOPASA岡崎、バプールを公式情報で再照合し営業時間・公式導線・特色を補完。 F to BREAD・ききょうやは2026-09-23に現行公開情報を再照合し営業時間・公式導線・特色を補完。岡崎TOP10全店の基本情報監査を完了。",
   "shops": [
     {
@@ -25,7 +25,10 @@
       "highlights": [
         "フランスの食卓を日本の生活に合わせて提案",
         "岡崎で本場フランス仕込みのパン文化を発信"
-      ]
+      ],
+      "area": "中央",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "ChIJaRPFCnu9BGARtQkl7zuTe8U",
@@ -50,7 +53,10 @@
         "砂糖・卵・バターを使わない食事パンを展開",
         "酒種やルヴァン種を使い大型石窯で焼成"
       ],
-      "specialNotice": "営業時間は掲載媒体で差異があるため、来店前に公式SNSの最新情報を要確認。"
+      "specialNotice": "営業時間は掲載媒体で差異があるため、来店前に公式SNSの最新情報を要確認。",
+      "area": "六ツ美",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "",
@@ -75,7 +81,10 @@
         "早朝6時から営業"
       ],
       "representativeProduct": "パンのトラ",
-      "representativeLabel": "看板食パン"
+      "representativeLabel": "看板食パン",
+      "area": "岩津",
+      "landmark": "新東名NEOPASA岡崎の中",
+      "pick": true
     },
     {
       "placeId": "ChIJZYFh8iW9BGARmCGbhqdvaZ0",
@@ -99,7 +108,10 @@
       "highlights": [
         "店名はフランス語で「湯気」",
         "ふらっと立ち寄れる地域のコミュニケーション空間をコンセプトにする"
-      ]
+      ],
+      "area": "中央",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "9666045",
@@ -123,7 +135,9 @@
       "highlights": [
         "朝7時からパンを購入できる",
         "火曜・水曜定休、不定休はSNSで案内"
-      ]
+      ],
+      "area": "中央",
+      "pick": true
     },
     {
       "placeId": "ChIJG293BgC9BGARsC0iNK3Zv4Y",
@@ -149,7 +163,10 @@
         "2階にイートインスペースあり"
       ],
       "representativeProduct": "サワードゥ",
-      "representativeLabel": "店舗紹介掲載の代表的な食事パン"
+      "representativeLabel": "店舗紹介掲載の代表的な食事パン",
+      "area": "中央",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "",
@@ -175,7 +192,10 @@
         "岡崎おうはんと八丁味噌を使う「おかざきカレーパン」"
       ],
       "representativeProduct": "ふわとろクリームパン",
-      "representativeLabel": "公式サイト掲載の人気No.1商品"
+      "representativeLabel": "公式サイト掲載の人気No.1商品",
+      "area": "中央",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "",
@@ -202,7 +222,10 @@
         "ふわとろクリームパンも看板商品"
       ],
       "representativeProduct": "おかざきカレーパン",
-      "representativeLabel": "岡崎のご当地パン"
+      "representativeLabel": "岡崎のご当地パン",
+      "area": "六ツ美",
+      "checkedAt": "2026-12-10",
+      "pick": true
     },
     {
       "placeId": "ChIJM8S3YqK9BGARHDVf3aAi2hI",
@@ -227,7 +250,9 @@
         "北海道産小麦100％を使用",
         "自家製天然酵母と石窯焼成にこだわる"
       ],
-      "specialNotice": "売り切れ次第終了。年末年始・お盆・GWは休業日あり。"
+      "specialNotice": "売り切れ次第終了。年末年始・お盆・GWは休業日あり。",
+      "area": "岡崎",
+      "pick": true
     },
     {
       "placeId": "",
@@ -251,7 +276,9 @@
       "highlights": [
         "水曜・木曜定休",
         "店舗前に駐車場あり"
-      ]
+      ],
+      "area": "大平",
+      "pick": true
     }
   ]
 }
