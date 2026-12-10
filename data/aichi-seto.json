@@ -4,32 +4,6 @@
   "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23瀬戸市監査：モンタナベーカリー、anopan、カルムを現行情報へ更新し、ペンギンベーカリー瀬戸苗場店、ベルナール瀬戸店、北欧倶楽部バロー品野店を現役確認のうえ追加。 2026-09-23瀬戸市TOP10補完：天使のぱん屋、エムルパン、パリクロアッサン瀬戸菱野店、コンディトライ アキクマザワ瀬戸本店を2026年の現役情報・公式情報で確認し追加。",
   "shops": [
     {
-      "placeId": "static-seto-montana",
-      "name": "モンタナベーカリー",
-      "rating": 3.47,
-      "reviews": 133,
-      "address": "愛知県瀬戸市今林町205",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "火〜土 09:00–19:30",
-        "月・日 定休"
-      ],
-      "phone": "0561-83-4494",
-      "website": "https://montanabakery.jp/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "焼き立てパンとランチを楽しめる今林町の人気ベーカリー",
-      "highlights": [
-        "パン・ヨーロッパ料理・カフェを楽しめる",
-        "店舗前と裏に駐車場あり"
-      ],
-      "representativeProduct": "パン各種",
-      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。"
-    },
-    {
       "placeId": "static-seto-anopan",
       "name": "anopan",
       "rating": 3.13,
@@ -53,7 +27,123 @@
         "前日20時頃までLINE予約に対応"
       ],
       "representativeProduct": "あんバタ",
-      "specialNotice": "完売次第閉店。営業日は公式カレンダー確認推奨。"
+      "specialNotice": "完売次第閉店。営業日は公式カレンダー確認推奨。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-seto-bernard",
+      "name": "ベルナール 瀬戸店",
+      "rating": 3.01,
+      "reviews": 4,
+      "address": "愛知県瀬戸市幸町33 アピタ瀬戸店内",
+      "type": "パン屋",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "09:00–21:00",
+        "施設営業に準ずる"
+      ],
+      "phone": "0561-21-0221",
+      "website": "https://www.fujipanstore.com/store/store023132/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%AB%20%E7%80%AC%E6%88%B8%E5%BA%97",
+      "photo": "",
+      "catchphrase": "アピタ瀬戸店内のフジパン系インストアベーカリー",
+      "highlights": [
+        "喫茶スペースあり",
+        "買い物と一緒に利用しやすい"
+      ],
+      "specialNotice": "営業時間・休業日はアピタ瀬戸店に準ずる。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJUQHwkLdoA2ARhcl1g58fKfU",
+      "name": "天使のぱん屋",
+      "rating": 3.71,
+      "reviews": 12,
+      "address": "愛知県瀬戸市松原町1-59-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火・水・金・土 10:00–18:00",
+        "月・木・日 定休"
+      ],
+      "phone": "0561-83-7109",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%81%B1%E3%82%93%E5%B1%8B%20%E7%80%AC%E6%88%B8%E5%B8%82%E6%9D%BE%E5%8E%9F%E7%94%BA1-59-2",
+      "photo": "",
+      "catchphrase": "白神こだま酵母も扱う、水野駅近くのもちもち食感ベーカリー",
+      "highlights": [
+        "メロンパンや惣菜パンなどを販売",
+        "2026年7月の利用記録で現役確認"
+      ],
+      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-seto-aime-le-pain",
+      "name": "エムルパン",
+      "rating": 4.18,
+      "reviews": 47,
+      "address": "愛知県瀬戸市南仲之切町60-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "水〜土 10:00–18:30",
+        "月・火・日 定休"
+      ],
+      "phone": "0561-69-2636",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%A0%E3%83%AB%E3%83%91%E3%83%B3%20%E7%80%AC%E6%88%B8%E5%B8%82%E5%8D%97%E4%BB%B2%E4%B9%8B%E5%88%87%E7%94%BA60-8",
+      "photo": "",
+      "catchphrase": "食パンやデニッシュ、ハード系まで揃える尾張瀬戸の人気ベーカリー",
+      "highlights": [
+        "キタノカオリ食パンなど小麦の風味を生かしたパン",
+        "2026年7月の利用記録で現役確認"
+      ],
+      "specialNotice": "売り切れ次第終了。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-seto-montana",
+      "name": "モンタナベーカリー",
+      "rating": 3.47,
+      "reviews": 133,
+      "address": "愛知県瀬戸市今林町205",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜土 09:00–19:30",
+        "月・日 定休"
+      ],
+      "phone": "0561-83-4494",
+      "website": "https://montanabakery.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼き立てパンとランチを楽しめる今林町の人気ベーカリー",
+      "highlights": [
+        "パン・ヨーロッパ料理・カフェを楽しめる",
+        "店舗前と裏に駐車場あり"
+      ],
+      "representativeProduct": "パン各種",
+      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
+      "zone": "南部・西部"
     },
     {
       "placeId": "static-seto-calme",
@@ -79,7 +169,8 @@
         "天然酵母パンと手作りジャムが特徴"
       ],
       "representativeProduct": "レーズンパン",
-      "specialNotice": "売り切れ次第終了。臨時休業あり。"
+      "specialNotice": "売り切れ次第終了。臨時休業あり。",
+      "zone": "南部・西部"
     },
     {
       "placeId": "static-seto-penguin-naeba",
@@ -109,120 +200,8 @@
       "specialNotice": "売り切れ次第営業終了。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-seto-bernard",
-      "name": "ベルナール 瀬戸店",
-      "rating": 3.01,
-      "reviews": 4,
-      "address": "愛知県瀬戸市幸町33 アピタ瀬戸店内",
-      "type": "パン屋",
-      "types": [
-        "bakery",
-        "cafe"
-      ],
-      "openingHours": [
-        "09:00–21:00",
-        "施設営業に準ずる"
-      ],
-      "phone": "0561-21-0221",
-      "website": "https://www.fujipanstore.com/store/store023132/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%AB%20%E7%80%AC%E6%88%B8%E5%BA%97",
-      "photo": "",
-      "catchphrase": "アピタ瀬戸店内のフジパン系インストアベーカリー",
-      "highlights": [
-        "喫茶スペースあり",
-        "買い物と一緒に利用しやすい"
-      ],
-      "specialNotice": "営業時間・休業日はアピタ瀬戸店に準ずる。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-seto-hokuoclub-shinano",
-      "name": "北欧倶楽部 バロー品野店",
-      "rating": 3,
-      "reviews": 3,
-      "address": "愛知県瀬戸市品野町4-66-2 バロー品野店内",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月〜土 10:00–20:00",
-        "日 09:30–20:00"
-      ],
-      "phone": "0561-86-7770",
-      "website": "https://stores.valor.jp/detail/127/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%AC%A7%E5%80%B6%E6%A5%BD%E9%83%A8%20%E3%83%90%E3%83%AD%E3%83%BC%E5%93%81%E9%87%8E%E5%BA%97",
-      "photo": "",
-      "catchphrase": "バロー品野店内の焼き立てベーカリーコーナー",
-      "highlights": [
-        "バロー公式ページでベーカリー専門コーナーとして掲載",
-        "買い物と一緒に利用しやすい"
-      ],
-      "specialNotice": "営業時間・休業日はバロー品野店に準ずる。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "ChIJUQHwkLdoA2ARhcl1g58fKfU",
-      "name": "天使のぱん屋",
-      "rating": 3.71,
-      "reviews": 12,
-      "address": "愛知県瀬戸市松原町1-59-2",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "火・水・金・土 10:00–18:00",
-        "月・木・日 定休"
-      ],
-      "phone": "0561-83-7109",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%81%B1%E3%82%93%E5%B1%8B%20%E7%80%AC%E6%88%B8%E5%B8%82%E6%9D%BE%E5%8E%9F%E7%94%BA1-59-2",
-      "photo": "",
-      "catchphrase": "白神こだま酵母も扱う、水野駅近くのもちもち食感ベーカリー",
-      "highlights": [
-        "メロンパンや惣菜パンなどを販売",
-        "2026年7月の利用記録で現役確認"
-      ],
-      "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-seto-aime-le-pain",
-      "name": "エムルパン",
-      "rating": 4.18,
-      "reviews": 47,
-      "address": "愛知県瀬戸市南仲之切町60-8",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "水〜土 10:00–18:30",
-        "月・火・日 定休"
-      ],
-      "phone": "0561-69-2636",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%A0%E3%83%AB%E3%83%91%E3%83%B3%20%E7%80%AC%E6%88%B8%E5%B8%82%E5%8D%97%E4%BB%B2%E4%B9%8B%E5%88%87%E7%94%BA60-8",
-      "photo": "",
-      "catchphrase": "食パンやデニッシュ、ハード系まで揃える尾張瀬戸の人気ベーカリー",
-      "highlights": [
-        "キタノカオリ食パンなど小麦の風味を生かしたパン",
-        "2026年7月の利用記録で現役確認"
-      ],
-      "specialNotice": "売り切れ次第終了。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "南部・西部"
     },
     {
       "placeId": "static-seto-paris-croissant",
@@ -250,7 +229,8 @@
       "specialNotice": "営業時間・休業日はドミー瀬戸菱野店に準ずる。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "南部・西部"
     },
     {
       "placeId": "static-seto-aki-kumazawa",
@@ -279,7 +259,51 @@
       "specialNotice": "月ごとの追加休業日は公式サイトで告知。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-seto-hokuoclub-shinano",
+      "name": "北欧倶楽部 バロー品野店",
+      "rating": 3,
+      "reviews": 3,
+      "address": "愛知県瀬戸市品野町4-66-2 バロー品野店内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月〜土 10:00–20:00",
+        "日 09:30–20:00"
+      ],
+      "phone": "0561-86-7770",
+      "website": "https://stores.valor.jp/detail/127/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%AC%A7%E5%80%B6%E6%A5%BD%E9%83%A8%20%E3%83%90%E3%83%AD%E3%83%BC%E5%93%81%E9%87%8E%E5%BA%97",
+      "photo": "",
+      "catchphrase": "バロー品野店内の焼き立てベーカリーコーナー",
+      "highlights": [
+        "バロー公式ページでベーカリー専門コーナーとして掲載",
+        "買い物と一緒に利用しやすい"
+      ],
+      "specialNotice": "営業時間・休業日はバロー品野店に準ずる。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "東部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "尾張瀬戸駅・幸町・松原あたり"
+    },
+    {
+      "name": "南部・西部",
+      "hint": "今林・苗場・菱野・美濃池あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "品野あたり"
     }
   ]
 }

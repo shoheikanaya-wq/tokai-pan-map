@@ -26,7 +26,8 @@
         "米酵母パン"
       ],
       "area": "金原",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-motosu-ogawabake",
@@ -54,7 +55,8 @@
       "representativeProduct": "",
       "area": "下福島",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-motosu-rico",
@@ -83,7 +85,14 @@
       "representativeProduct": "",
       "area": "文殊",
       "checkedAt": "2026-12-10",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

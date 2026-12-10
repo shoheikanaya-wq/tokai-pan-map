@@ -22,7 +22,8 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "紀伊長島駅近くのパン工房",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
     },
     {
       "placeId": "static-kihoku-tamagonosato",
@@ -42,7 +43,14 @@
       "catchphrase": "たまご屋さんが営むパン屋",
       "highlights": [
         "約90〜100種類"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

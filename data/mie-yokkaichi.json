@@ -25,7 +25,8 @@
       "highlights": [
         "石窯パン",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-yokkaichi-eiche",
@@ -49,7 +50,14 @@
       "highlights": [
         "国産小麦",
         "低温長時間発酵"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

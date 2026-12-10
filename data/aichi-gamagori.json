@@ -28,7 +28,8 @@
       ],
       "representativeProduct": "プレーンメロンパン",
       "representativeLabel": "公式サイト掲載の人気No.1商品",
-      "specialNotice": "売り切れ次第終了。"
+      "specialNotice": "売り切れ次第終了。",
+      "zone": "中心部"
     },
     {
       "placeId": "static-gamagori-gamacafe",
@@ -54,33 +55,8 @@
         "地元産食材を使ったパンとカフェメニュー",
         "蒲郡駅から徒歩約5分"
       ],
-      "specialNotice": "2026年8月12日〜10月1日はアジア競技大会対応のため営業休止。再開予定は10月2日以降。"
-    },
-    {
-      "placeId": "static-gamagori-chopin",
-      "name": "ベーカリーショパン 蒲郡店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県蒲郡市三谷北通1-71",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "平日 08:00–19:00",
-        "土日祝 07:00–19:00"
-      ],
-      "phone": "0533-95-8818",
-      "website": "https://b-chopin.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%91%E3%83%B3%20%E8%92%B2%E9%83%A1%E5%BA%97",
-      "photo": "",
-      "catchphrase": "三河三谷駅近く、焼き立てを何度も提供する大型ベーカリー",
-      "highlights": [
-        "平日8時・土日祝7時から営業",
-        "ショパンの定番人気パンを幅広く展開"
-      ],
-      "representativeProduct": "匠のカレーパン",
-      "representativeLabel": "定番人気商品"
+      "specialNotice": "2026年8月12日〜10月1日はアジア競技大会対応のため営業休止。再開予定は10月2日以降。",
+      "zone": "中心部"
     },
     {
       "placeId": "static-gamagori-trefle",
@@ -106,7 +82,8 @@
         "専用駐車場あり"
       ],
       "representativeProduct": "蒲郡産章姫のリボンクロワッサン",
-      "representativeLabel": "蒲郡『勝負めし』参加商品"
+      "representativeLabel": "蒲郡『勝負めし』参加商品",
+      "zone": "中心部"
     },
     {
       "placeId": "static-gamagori-anemone",
@@ -134,7 +111,64 @@
       "specialNotice": "完売次第終了。営業日は月ごとに変動するため公式Instagram確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJxezyPTrHBGARx8dUccV61Oc",
+      "name": "ベルナール 蒲郡店",
+      "rating": 3.01,
+      "reviews": 7,
+      "address": "愛知県蒲郡市港町17-10 アピタ蒲郡店1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00",
+        "施設営業に準ずる"
+      ],
+      "phone": "0533-69-0931",
+      "website": "https://www.fujipanstore.com/store/pref/23/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%AB%20%E8%92%B2%E9%83%A1%E5%BA%97",
+      "photo": "",
+      "catchphrase": "アピタ蒲郡店1階のフジパン系インストアベーカリー",
+      "highlights": [
+        "フジパンストアー公式店舗一覧に掲載",
+        "蒲郡駅から徒歩圏"
+      ],
+      "specialNotice": "営業時間・休業日はアピタ蒲郡店の営業に準ずる。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gamagori-chopin",
+      "name": "ベーカリーショパン 蒲郡店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県蒲郡市三谷北通1-71",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 08:00–19:00",
+        "土日祝 07:00–19:00"
+      ],
+      "phone": "0533-95-8818",
+      "website": "https://b-chopin.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%91%E3%83%B3%20%E8%92%B2%E9%83%A1%E5%BA%97",
+      "photo": "",
+      "catchphrase": "三河三谷駅近く、焼き立てを何度も提供する大型ベーカリー",
+      "highlights": [
+        "平日8時・土日祝7時から営業",
+        "ショパンの定番人気パンを幅広く展開"
+      ],
+      "representativeProduct": "匠のカレーパン",
+      "representativeLabel": "定番人気商品",
+      "zone": "東部"
     },
     {
       "placeId": "static-gamagori-grancafe-miya",
@@ -163,7 +197,8 @@
       "specialNotice": "休業日は公式NEWSで随時案内。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "東部"
     },
     {
       "placeId": "ChIJ3b9wC7LABGARrvDb5loXbTA",
@@ -191,35 +226,8 @@
       "specialNotice": "店舗営業時間後はスーパー側レジで精算。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "ChIJxezyPTrHBGARx8dUccV61Oc",
-      "name": "ベルナール 蒲郡店",
-      "rating": 3.01,
-      "reviews": 7,
-      "address": "愛知県蒲郡市港町17-10 アピタ蒲郡店1F",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–21:00",
-        "施設営業に準ずる"
-      ],
-      "phone": "0533-69-0931",
-      "website": "https://www.fujipanstore.com/store/pref/23/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%AB%20%E8%92%B2%E9%83%A1%E5%BA%97",
-      "photo": "",
-      "catchphrase": "アピタ蒲郡店1階のフジパン系インストアベーカリー",
-      "highlights": [
-        "フジパンストアー公式店舗一覧に掲載",
-        "蒲郡駅から徒歩圏"
-      ],
-      "specialNotice": "営業時間・休業日はアピタ蒲郡店の営業に準ずる。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "西部"
     },
     {
       "placeId": "ChIJUTcGHrzABGARt_XJfMszWoc",
@@ -247,7 +255,8 @@
       "specialNotice": "営業時間・定休日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "西部"
     },
     {
       "placeId": "static-gamagori-aladdin",
@@ -275,7 +284,22 @@
       "specialNotice": "パンがなくなり次第終了。不定休のため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "西部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "蒲郡駅・港町・鹿島あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "三谷あたり"
+    },
+    {
+      "name": "西部",
+      "hint": "竹谷・拾石・清田あたり"
     }
   ]
 }

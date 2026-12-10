@@ -24,7 +24,8 @@
         "米粉ロール",
         "米粉カレーパン",
         "米粉あんパン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-nicori",
@@ -44,7 +45,8 @@
       "catchphrase": "長久手グリーンセンター内のパン工房",
       "highlights": [
         "米粉パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-tsukinoniji",
@@ -64,7 +66,8 @@
       "catchphrase": "米粉ベーグルなどを扱う長久手のベーカリー",
       "highlights": [
         "米粉ベーグル"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-pandafuru",
@@ -85,7 +88,8 @@
       "highlights": [
         "米粉パン",
         "アレルギー配慮"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-borapan",
@@ -110,7 +114,8 @@
         "ドイツパン",
         "ライ麦パン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-hinata",
@@ -135,7 +140,8 @@
       "highlights": [
         "惣菜パン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-nagakute-avance",
@@ -160,7 +166,14 @@
         "石窯パン",
         "イートイン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

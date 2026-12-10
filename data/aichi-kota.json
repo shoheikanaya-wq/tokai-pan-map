@@ -27,7 +27,8 @@
         "グルテンフリー米粉パンも展開",
         "イートイン4席・無料Wi-Fi・近隣配達に対応"
       ],
-      "specialNotice": "売り切れ次第終了。土曜は14時閉店。"
+      "specialNotice": "売り切れ次第終了。土曜は14時閉店。",
+      "zone": "北部"
     },
     {
       "placeId": "ChIJ1yfT9Wi-BGARuE1Bs_TD_H0",
@@ -53,7 +54,8 @@
         "薪窯焼きのパンやベーグルを幅広く展開"
       ],
       "representativeProduct": "ダーシェンカ",
-      "representativeLabel": "店舗名を冠した看板パン"
+      "representativeLabel": "店舗名を冠した看板パン",
+      "zone": "北部"
     },
     {
       "placeId": "ChIJWxSOKvC-BGARoBStPGxb8f8",
@@ -78,7 +80,8 @@
         "菓子店と連携してパンを販売",
         "売り切れ次第終了"
       ],
-      "specialNotice": "2026年3月時点で、パンを向かいの森のケーキ屋クリム側で販売する日あり。来店前に最新営業情報を確認推奨。"
+      "specialNotice": "2026年3月時点で、パンを向かいの森のケーキ屋クリム側で販売する日あり。来店前に最新営業情報を確認推奨。",
+      "zone": "北部"
     },
     {
       "placeId": "ChIJqzq-VF--BGARIZ51lXDV5QY",
@@ -101,7 +104,8 @@
       "highlights": [
         "フジパンストアー公式店舗一覧に掲載",
         "愛知県の営業許可も2028年4月まで確認可能"
-      ]
+      ],
+      "zone": "北部"
     },
     {
       "placeId": "ChIJPyyROfC_BGARV-nkd4GwQ7A",
@@ -128,7 +132,8 @@
       ],
       "representativeProduct": "unパン",
       "representativeLabel": "公式紹介の看板商品",
-      "specialNotice": "売り切れ次第閉店。"
+      "specialNotice": "売り切れ次第閉店。",
+      "zone": "南部"
     },
     {
       "placeId": "ChIJHeufME6-BGARj-id0EabU8w",
@@ -153,7 +158,8 @@
         "レーズン・小麦・ライ麦の自家製酵母を使用",
         "幸田町ふるさと納税返礼品にも採用"
       ],
-      "specialNotice": "営業カレンダーでは水曜休の場合もあるため、来店前に最新情報確認推奨。"
+      "specialNotice": "営業カレンダーでは水曜休の場合もあるため、来店前に最新情報確認推奨。",
+      "zone": "南部"
     },
     {
       "placeId": "static-kota-okuwa-bakery",
@@ -177,7 +183,8 @@
         "オークワ公式でベーカリー取扱いを確認",
         "買い物と一緒に利用しやすい"
       ],
-      "specialNotice": "一部専門店は営業時間が異なる場合あり。"
+      "specialNotice": "一部専門店は営業時間が異なる場合あり。",
+      "zone": "南部"
     },
     {
       "placeId": "static-kota-mamezou",
@@ -203,7 +210,18 @@
         "幸田駅東口前で利用しやすい"
       ],
       "representativeProduct": "おからパン",
-      "representativeLabel": "店舗取扱商品の一例"
+      "representativeLabel": "店舗取扱商品の一例",
+      "zone": "南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "北部",
+      "hint": "大草・坂崎・菱池あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "幸田駅・深溝・六栗あたり"
     }
   ]
 }

@@ -29,7 +29,8 @@
       ],
       "area": "西宮町",
       "landmark": "中津川駅から歩いて約10分",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-nakatsugawa-papan",
@@ -58,7 +59,14 @@
       ],
       "area": "手賀野",
       "checkedAt": "2026-12-05",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

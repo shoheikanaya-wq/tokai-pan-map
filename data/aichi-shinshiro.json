@@ -28,58 +28,8 @@
       ],
       "representativeProduct": "ちゃっと",
       "representativeLabel": "公式サイト掲載の店主いちおし",
-      "specialNotice": "季節によりパン販売休止・ピザのみ営業の期間あり。営業カレンダー確認推奨。"
-    },
-    {
-      "placeId": "static-shinshiro-raisin",
-      "name": "自然酵母パン Raisin（レザン）",
-      "rating": 4.4,
-      "reviews": 94,
-      "address": "愛知県新城市作手高里字大平25-5",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "木〜日 11:00–17:00",
-        "月・火・水 定休"
-      ],
-      "phone": "0536-29-0870",
-      "website": "https://raisin-tukude.com/",
-      "googleMaps": "",
-      "photo": "",
-      "catchphrase": "作手高原の自然酵母と国産小麦を薪石窯で焼くベーカリーカフェ",
-      "highlights": [
-        "3種類の自然酵母を使用",
-        "店内で自家焙煎コーヒーも楽しめる"
-      ],
-      "specialNotice": "営業日は公式カレンダーで要確認。"
-    },
-    {
-      "placeId": "static-shinshiro-panyamogi",
-      "name": "パンヤモギ",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県新城市作手保永エマツ7-3",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "水〜金 07:00–15:00",
-        "土・日 06:00–17:00",
-        "月・火 定休"
-      ],
-      "phone": "",
-      "website": "https://www.instagram.com/panyamogi/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%83%A4%E3%83%A2%E3%82%AE%20%E6%96%B0%E5%9F%8E%E5%B8%82%E4%BD%9C%E6%89%8B%E4%BF%9D%E6%B0%B8%E3%82%A8%E3%83%9E%E3%83%847-3",
-      "photo": "",
-      "catchphrase": "作手の朝に焼き立てパンを届ける早朝営業ベーカリー",
-      "highlights": [
-        "週末は朝6時から営業",
-        "新城市観光協会の2026年『朝活Cafe！』参加店"
-      ],
-      "specialNotice": "朝活Cafe開催日は6:10〜9:00の特別営業あり。"
+      "specialNotice": "季節によりパン販売休止・ピザのみ営業の期間あり。営業カレンダー確認推奨。",
+      "zone": "新城・鳳来"
     },
     {
       "placeId": "static-shinshiro-mokkuru",
@@ -104,7 +54,8 @@
         "食パン・クリームパン・コロネ・サンド・バーガーなどを展開",
         "2026年は旧『東京ベーカリー』の人気メニュー復活にも取り組む"
       ],
-      "specialNotice": "営業時間は道の駅もっくる新城の営業に準ずる。"
+      "specialNotice": "営業時間は道の駅もっくる新城の営業に準ずる。",
+      "zone": "新城・鳳来"
     },
     {
       "placeId": "static-shinshiro-panyasan",
@@ -132,35 +83,8 @@
       "specialNotice": "営業時間・休業日は変更の場合があるため来店前に確認推奨。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
-    },
-    {
-      "placeId": "static-shinshiro-muginoie",
-      "name": "高原のパン屋 麦の家",
-      "rating": 3.85,
-      "reviews": 10,
-      "address": "愛知県新城市作手清岳字荒井1-2",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月・火・金〜日 09:30–18:00",
-        "水・木 定休（祝日は営業の場合あり）"
-      ],
-      "phone": "0536-38-1680",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%8E%9F%E3%81%AE%E3%83%91%E3%83%B3%E5%B1%8B%20%E9%BA%A6%E3%81%AE%E5%AE%B6%20%E6%96%B0%E5%9F%8E%E5%B8%82%E4%BD%9C%E6%89%8B%E6%B8%85%E5%B2%B3%E5%AD%97%E8%8D%92%E4%BA%951-2",
-      "photo": "",
-      "catchphrase": "作手高原で手作りパンを焼く小さなベーカリー",
-      "highlights": [
-        "2026年4月の訪問記録で現役確認",
-        "道の駅つくで手作り村からも立ち寄りやすい"
-      ],
-      "specialNotice": "年末年始休業あり。祝日は定休日でも営業する場合あり。",
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "新城・鳳来"
     },
     {
       "placeId": "static-shinshiro-hokuoclub-valor",
@@ -188,7 +112,100 @@
       "specialNotice": "営業時間・休業日はバロー新城店の営業に準ずる。",
       "photoAttribution": "",
       "photoSource": "",
-      "photoLicense": ""
+      "photoLicense": "",
+      "zone": "新城・鳳来"
+    },
+    {
+      "placeId": "static-shinshiro-raisin",
+      "name": "自然酵母パン Raisin（レザン）",
+      "rating": 4.4,
+      "reviews": 94,
+      "address": "愛知県新城市作手高里字大平25-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "木〜日 11:00–17:00",
+        "月・火・水 定休"
+      ],
+      "phone": "0536-29-0870",
+      "website": "https://raisin-tukude.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "作手高原の自然酵母と国産小麦を薪石窯で焼くベーカリーカフェ",
+      "highlights": [
+        "3種類の自然酵母を使用",
+        "店内で自家焙煎コーヒーも楽しめる"
+      ],
+      "specialNotice": "営業日は公式カレンダーで要確認。",
+      "zone": "作手"
+    },
+    {
+      "placeId": "static-shinshiro-panyamogi",
+      "name": "パンヤモギ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県新城市作手保永エマツ7-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "水〜金 07:00–15:00",
+        "土・日 06:00–17:00",
+        "月・火 定休"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/panyamogi/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%83%A4%E3%83%A2%E3%82%AE%20%E6%96%B0%E5%9F%8E%E5%B8%82%E4%BD%9C%E6%89%8B%E4%BF%9D%E6%B0%B8%E3%82%A8%E3%83%9E%E3%83%847-3",
+      "photo": "",
+      "catchphrase": "作手の朝に焼き立てパンを届ける早朝営業ベーカリー",
+      "highlights": [
+        "週末は朝6時から営業",
+        "新城市観光協会の2026年『朝活Cafe！』参加店"
+      ],
+      "specialNotice": "朝活Cafe開催日は6:10〜9:00の特別営業あり。",
+      "zone": "作手"
+    },
+    {
+      "placeId": "static-shinshiro-muginoie",
+      "name": "高原のパン屋 麦の家",
+      "rating": 3.85,
+      "reviews": 10,
+      "address": "愛知県新城市作手清岳字荒井1-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月・火・金〜日 09:30–18:00",
+        "水・木 定休（祝日は営業の場合あり）"
+      ],
+      "phone": "0536-38-1680",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%8E%9F%E3%81%AE%E3%83%91%E3%83%B3%E5%B1%8B%20%E9%BA%A6%E3%81%AE%E5%AE%B6%20%E6%96%B0%E5%9F%8E%E5%B8%82%E4%BD%9C%E6%89%8B%E6%B8%85%E5%B2%B3%E5%AD%97%E8%8D%92%E4%BA%951-2",
+      "photo": "",
+      "catchphrase": "作手高原で手作りパンを焼く小さなベーカリー",
+      "highlights": [
+        "2026年4月の訪問記録で現役確認",
+        "道の駅つくで手作り村からも立ち寄りやすい"
+      ],
+      "specialNotice": "年末年始休業あり。祝日は定休日でも営業する場合あり。",
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "zone": "作手"
+    }
+  ],
+  "zones": [
+    {
+      "name": "新城・鳳来",
+      "hint": "新城の中心・八束穂・中宇利あたり"
+    },
+    {
+      "name": "作手",
+      "hint": "作手高原あたり"
     }
   ]
 }

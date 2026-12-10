@@ -33,96 +33,8 @@
       "representativeLabel": "公式サイト掲載の人気No.1商品",
       "area": "崇化館",
       "checkedAt": "2026-12-01",
-      "pick": true
-    },
-    {
-      "placeId": "ChIJxXddO4xfA2ARO4Qc__g87lE",
-      "name": "ペンギンベーカリー 豊田浄水店",
-      "rating": 3.8,
-      "reviews": 396,
-      "address": "愛知県豊田市浄水町伊保原317-2",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "08:30–19:00"
-      ],
-      "phone": "0565-45-6087",
-      "website": "https://www.penguinbakery.com/shop/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%20%E8%B1%8A%E7%94%B0%E6%B5%84%E6%B0%B4%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%B5%84%E6%B0%B4%E7%94%BA%E4%BC%8A%E4%BF%9D%E5%8E%9F317-2",
-      "photo": "",
-      "catchphrase": "北海道産小麦を使った豊富なラインナップが魅力の浄水町ベーカリー",
-      "highlights": [
-        "かねふくの明太フランスや「もちべえ」など人気商品を展開",
-        "パン屋ならではのもちもち生地のピザも販売"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "representativeProduct": "かねふくの明太フランス",
-      "representativeLabel": "公式店舗情報掲載の人気商品",
-      "area": "浄水",
-      "pick": true
-    },
-    {
-      "placeId": "ChIJ61TViH5gA2ARIP25jDVoimQ",
-      "name": "サンクス洋菓子店",
-      "rating": 3.9,
-      "reviews": 98,
-      "address": "愛知県豊田市浄水町伊保原178-4",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "07:00–18:45",
-        "水曜定休"
-      ],
-      "phone": "0565-43-3353",
-      "website": "",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%B3%E3%82%AF%E3%82%B9%E6%B4%8B%E8%8F%93%E5%AD%90%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%B5%84%E6%B0%B4%E7%94%BA%E4%BC%8A%E4%BF%9D%E5%8E%9F178-4",
-      "photo": "",
-      "catchphrase": "パン・カフェ・洋菓子を楽しめる浄水町の老舗店",
-      "highlights": [
-        "モーニングからランチまで利用可能",
-        "自家製天然酵母を使った食パンも展開"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "area": "浄水",
-      "pick": true
-    },
-    {
-      "placeId": "ChIJg7lDtPqgBGARZgyxOYO8nk0",
-      "name": "ホルン 高橋店",
-      "rating": 3.7,
-      "reviews": 6,
-      "address": "愛知県豊田市東山町1-5-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–20:00",
-        "無休"
-      ],
-      "phone": "0565-88-8002",
-      "website": "https://www.fujipanstore.com/store/store001392/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=HORN%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%9D%B1%E5%B1%B1%E7%94%BA1-5-1",
-      "photo": "",
-      "catchphrase": "グリーンシティ1階の焼き立てパン店",
-      "highlights": [
-        "フジパンストアー運営の店内焼成ベーカリー",
-        "食事パンから菓子パンまで幅広く展開"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "area": "美里",
-      "landmark": "グリーンシティの中",
-      "pick": true
+      "pick": true,
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJhxjKG5KfBGAR1ufOi71UYoA",
@@ -152,7 +64,8 @@
       "photoLicense": "",
       "area": "逢妻",
       "checkedAt": "2026-12-01",
-      "pick": true
+      "pick": true,
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJIz1uBUagBGAR0pFggt_g700",
@@ -181,36 +94,8 @@
       "photoLicense": "",
       "area": "崇化館",
       "landmark": "イオンスタイル豊田1階",
-      "pick": true
-    },
-    {
-      "placeId": "ChIJZ5kLG_FfA2ARr0hYaoeMQQY",
-      "name": "ピコ メグリア井上店",
-      "rating": 4.8,
-      "reviews": 4,
-      "address": "愛知県豊田市井上町4-154",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "月〜金 10:00–20:00",
-        "土・日 09:00–20:00"
-      ],
-      "phone": "0565-45-1221",
-      "website": "https://www.meglia-net.jp/store/inoue/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pico%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E4%BA%95%E4%B8%8A%E7%94%BA4-154",
-      "photo": "",
-      "catchphrase": "メグリア井上店内のインストアベーカリー",
-      "highlights": [
-        "猿投駅から徒歩圏",
-        "手頃なパンを幅広く展開"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "area": "井郷",
-      "pick": true
+      "pick": true,
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJfdZhtN46rKERKChPRq5x0oU",
@@ -240,36 +125,8 @@
       "photoLicense": "",
       "specialNotice": "GW・夏季・年末年始は休業日あり。来店前に最新情報を要確認。",
       "area": "崇化館",
-      "pick": true
-    },
-    {
-      "placeId": "ChIJB7nKugpfA2ARNr7BOZoe0Y4",
-      "name": "ミッチのパン工房 豊田店",
-      "rating": 0,
-      "reviews": 0,
-      "address": "愛知県豊田市四郷町天道1-33",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "毎月2回 火曜日 14:00–18:30"
-      ],
-      "phone": "080-5291-9112",
-      "website": "https://micchi-pan.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%83%E3%83%81%E3%81%AE%E3%83%91%E3%83%B3%E5%B7%A5%E6%88%BF%20%E8%B1%8A%E7%94%B0%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E5%9B%9B%E9%83%B7%E7%94%BA%E5%A4%A9%E9%81%931-33",
-      "photo": "",
-      "catchphrase": "自然酵母パンを月2回販売する四郷町のパン工房",
-      "highlights": [
-        "豊田店は毎月2回火曜日に販売",
-        "販売日は公式営業日カレンダーで確認"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "specialNotice": "営業日は公式営業日カレンダーで要確認。",
-      "area": "井郷",
-      "pick": true
+      "pick": true,
+      "zone": "中心部"
     },
     {
       "placeId": "static-toyota-shiawasenopan",
@@ -301,7 +158,174 @@
       "photoSource": "",
       "photoLicense": "",
       "area": "朝日丘",
-      "pick": true
+      "pick": true,
+      "zone": "中心部"
+    },
+    {
+      "placeId": "ChIJxXddO4xfA2ARO4Qc__g87lE",
+      "name": "ペンギンベーカリー 豊田浄水店",
+      "rating": 3.8,
+      "reviews": 396,
+      "address": "愛知県豊田市浄水町伊保原317-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:30–19:00"
+      ],
+      "phone": "0565-45-6087",
+      "website": "https://www.penguinbakery.com/shop/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%20%E8%B1%8A%E7%94%B0%E6%B5%84%E6%B0%B4%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%B5%84%E6%B0%B4%E7%94%BA%E4%BC%8A%E4%BF%9D%E5%8E%9F317-2",
+      "photo": "",
+      "catchphrase": "北海道産小麦を使った豊富なラインナップが魅力の浄水町ベーカリー",
+      "highlights": [
+        "かねふくの明太フランスや「もちべえ」など人気商品を展開",
+        "パン屋ならではのもちもち生地のピザも販売"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "representativeProduct": "かねふくの明太フランス",
+      "representativeLabel": "公式店舗情報掲載の人気商品",
+      "area": "浄水",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJ61TViH5gA2ARIP25jDVoimQ",
+      "name": "サンクス洋菓子店",
+      "rating": 3.9,
+      "reviews": 98,
+      "address": "愛知県豊田市浄水町伊保原178-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:00–18:45",
+        "水曜定休"
+      ],
+      "phone": "0565-43-3353",
+      "website": "",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%B3%E3%82%AF%E3%82%B9%E6%B4%8B%E8%8F%93%E5%AD%90%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%B5%84%E6%B0%B4%E7%94%BA%E4%BC%8A%E4%BF%9D%E5%8E%9F178-4",
+      "photo": "",
+      "catchphrase": "パン・カフェ・洋菓子を楽しめる浄水町の老舗店",
+      "highlights": [
+        "モーニングからランチまで利用可能",
+        "自家製天然酵母を使った食パンも展開"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "area": "浄水",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJg7lDtPqgBGARZgyxOYO8nk0",
+      "name": "ホルン 高橋店",
+      "rating": 3.7,
+      "reviews": 6,
+      "address": "愛知県豊田市東山町1-5-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–20:00",
+        "無休"
+      ],
+      "phone": "0565-88-8002",
+      "website": "https://www.fujipanstore.com/store/store001392/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=HORN%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%9D%B1%E5%B1%B1%E7%94%BA1-5-1",
+      "photo": "",
+      "catchphrase": "グリーンシティ1階の焼き立てパン店",
+      "highlights": [
+        "フジパンストアー運営の店内焼成ベーカリー",
+        "食事パンから菓子パンまで幅広く展開"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "area": "美里",
+      "landmark": "グリーンシティの中",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJZ5kLG_FfA2ARr0hYaoeMQQY",
+      "name": "ピコ メグリア井上店",
+      "rating": 4.8,
+      "reviews": 4,
+      "address": "愛知県豊田市井上町4-154",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月〜金 10:00–20:00",
+        "土・日 09:00–20:00"
+      ],
+      "phone": "0565-45-1221",
+      "website": "https://www.meglia-net.jp/store/inoue/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pico%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E4%BA%95%E4%B8%8A%E7%94%BA4-154",
+      "photo": "",
+      "catchphrase": "メグリア井上店内のインストアベーカリー",
+      "highlights": [
+        "猿投駅から徒歩圏",
+        "手頃なパンを幅広く展開"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "area": "井郷",
+      "pick": true,
+      "zone": "南部"
+    },
+    {
+      "placeId": "ChIJB7nKugpfA2ARNr7BOZoe0Y4",
+      "name": "ミッチのパン工房 豊田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市四郷町天道1-33",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "毎月2回 火曜日 14:00–18:30"
+      ],
+      "phone": "080-5291-9112",
+      "website": "https://micchi-pan.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%83%E3%83%81%E3%81%AE%E3%83%91%E3%83%B3%E5%B7%A5%E6%88%BF%20%E8%B1%8A%E7%94%B0%E5%BA%97%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E5%9B%9B%E9%83%B7%E7%94%BA%E5%A4%A9%E9%81%931-33",
+      "photo": "",
+      "catchphrase": "自然酵母パンを月2回販売する四郷町のパン工房",
+      "highlights": [
+        "豊田店は毎月2回火曜日に販売",
+        "販売日は公式営業日カレンダーで確認"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "specialNotice": "営業日は公式営業日カレンダーで要確認。",
+      "area": "井郷",
+      "pick": true,
+      "zone": "南部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "豊田市駅・広路・深田・広久手あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "浄水・高橋あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "井上・四郷あたり"
     }
   ]
 }

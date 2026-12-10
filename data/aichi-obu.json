@@ -28,7 +28,8 @@
         "予約対応",
         "大府駅徒歩圏"
       ],
-      "representativeProduct": "小麦子食パン"
+      "representativeProduct": "小麦子食パン",
+      "zone": "市内"
     },
     {
       "placeId": "static-obu-pantoka",
@@ -54,7 +55,8 @@
         "ソフトクリーム",
         "駐車場あり"
       ],
-      "representativeProduct": "パン各種"
+      "representativeProduct": "パン各種",
+      "zone": "市内"
     },
     {
       "placeId": "static-obu-rizcloture",
@@ -80,7 +82,14 @@
         "テイクアウト",
         "駐車場あり"
       ],
-      "representativeProduct": "ハード系パン"
+      "representativeProduct": "ハード系パン",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

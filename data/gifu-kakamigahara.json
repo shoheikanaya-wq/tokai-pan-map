@@ -27,7 +27,8 @@
         "生食パン",
         "フランスパン"
       ],
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-kakamigahara-esprit-kpb",
@@ -58,7 +59,8 @@
       "area": "那加",
       "landmark": "各務原パークブリッジ内",
       "checkedAt": "2026-12-08",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-kakamigahara-isu",
@@ -87,7 +89,14 @@
       "representativeProduct": "クリームコロネ",
       "area": "那加",
       "checkedAt": "2026-12-08",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

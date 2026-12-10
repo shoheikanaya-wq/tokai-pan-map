@@ -30,7 +30,14 @@
       "area": "天王",
       "landmark": "「三すじ」の隣",
       "checkedAt": "2026-12-01",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

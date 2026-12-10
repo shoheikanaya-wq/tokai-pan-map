@@ -26,7 +26,8 @@
         "国産小麦",
         "イートイン",
         "モーニング"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kasugai-pannotora",
@@ -50,7 +51,8 @@
         "食パン",
         "約120種類",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kasugai-champdor",
@@ -74,7 +76,8 @@
       "highlights": [
         "手作りパン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kasugai-flave",
@@ -98,7 +101,14 @@
         "ベーグル",
         "食パン",
         "イートイン"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

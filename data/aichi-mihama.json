@@ -28,7 +28,8 @@
       ],
       "representativeProduct": "焼きたてパン各種",
       "area": "布土",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-mihama-mam",
@@ -57,7 +58,8 @@
       ],
       "area": "北方",
       "checkedAt": "2026-12-02",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
     },
     {
       "placeId": "static-mihama-beebread",
@@ -88,7 +90,14 @@
       "representativeProduct": "クロワッサンサンド",
       "area": "上野間",
       "checkedAt": "2026-12-02",
-      "pick": true
+      "pick": true,
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

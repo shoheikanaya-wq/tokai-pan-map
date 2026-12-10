@@ -25,7 +25,8 @@
       "catchphrase": "コーヒーと自家製パンのカフェ",
       "highlights": [
         "Home made Bread"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-aisai-aratama",
@@ -53,7 +54,14 @@
         "ベーグル",
         "調理パン",
         "サンドイッチ"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

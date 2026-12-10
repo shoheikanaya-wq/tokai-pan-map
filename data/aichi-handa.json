@@ -26,7 +26,8 @@
       "highlights": [
         "高級食パン",
         "ホテルブレッド"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-handa-pannotora",
@@ -49,7 +50,8 @@
       "highlights": [
         "食パン",
         "約120種類"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-handa-tsukushido",
@@ -70,7 +72,8 @@
       "highlights": [
         "自家製",
         "菓子パン"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-handa-studioble",
@@ -94,7 +97,14 @@
       "highlights": [
         "自然派パン",
         "駐車場あり"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

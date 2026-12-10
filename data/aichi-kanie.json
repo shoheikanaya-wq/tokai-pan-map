@@ -24,7 +24,8 @@
       "catchphrase": "素材にこだわる食パン店",
       "highlights": [
         "卵・マーガリン不使用"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-kanie-kawaitei",
@@ -45,7 +46,14 @@
       "googleMaps": "",
       "photo": "",
       "catchphrase": "国産小麦の焼きたてパン",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }

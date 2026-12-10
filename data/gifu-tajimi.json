@@ -24,7 +24,8 @@
       "highlights": [
         "石窯パン",
         "カフェ"
-      ]
+      ],
+      "zone": "市内"
     },
     {
       "placeId": "static-tajimi-hachipan",
@@ -45,7 +46,8 @@
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%81%E3%83%91%E3%83%B3%20%E5%B2%90%E9%98%9C%E7%9C%8C%E5%A4%9A%E6%B2%BB%E8%A6%8B%E5%B8%82%E5%A4%AA%E5%B9%B3%E7%94%BA1-14-1",
       "photo": "",
       "catchphrase": "子どもから大人まで楽しめるパン屋",
-      "highlights": []
+      "highlights": [],
+      "zone": "市内"
     },
     {
       "placeId": "static-tajimi-piedsnus",
@@ -69,7 +71,14 @@
       "highlights": [
         "バゲット",
         "パンドミ"
-      ]
+      ],
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
     }
   ]
 }
