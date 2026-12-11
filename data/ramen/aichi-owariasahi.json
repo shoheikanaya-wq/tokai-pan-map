@@ -1,0 +1,244 @@
+{
+ "source": "static-public-info",
+ "updatedAt": "2026-12-11",
+ "attribution": "ぷらっと東海が、公式の案内や地元の公開情報で営業を確かめられたお店です。お店は場所で地区に分けて「○選」として出しています(地区の分け方はぷらっと東海が住所から決めました。順位ではありません)。営業時間は、公式の案内で確かめられたお店だけのせています。「要確認」のお店は、確かめられなかった理由をそえています。閉店や移転がありえるので、お出かけ前に「地図」ボタンや各店の公式情報で確かめてください。",
+ "zones": [
+  {
+   "name": "西部",
+   "hint": "印場駅の周り(印場・渋川・大塚・東山あたり)"
+  },
+  {
+   "name": "中部・南部",
+   "hint": "尾張旭駅の周りと本地ヶ原あたり"
+  },
+  {
+   "name": "東部",
+   "hint": "三郷駅の周りと晴丘あたり"
+  }
+ ],
+ "shops": [
+  {
+   "name": "中華そば 龍月 杉浦家",
+   "catchphrase": "大塚町の中華そばの店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市大塚町1丁目11-1",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "西部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "西部"
+  },
+  {
+   "name": "ラーメンまたたび",
+   "catchphrase": "渋川町にあるラーメン店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市渋川町2丁目6-3 ラフォーレ森1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "西部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "西部"
+  },
+  {
+   "name": "ニューラーメンショップ主水 尾張旭店",
+   "catchphrase": "ネギラーメンが食べられる店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市東山町1丁目1-10",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "西部",
+   "checkedAt": "2026-12-11",
+   "zone": "西部"
+  },
+  {
+   "name": "藤一番 印場店",
+   "catchphrase": "夜中まで開いている藤一番の印場店",
+   "openingHours": [
+    "11:00〜翌3:00"
+   ],
+   "address": "愛知県尾張旭市印場元町3丁目1-1",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "西部",
+   "checkedAt": "2026-12-11",
+   "zone": "西部"
+  },
+  {
+   "name": "一刻魁堂 尾張旭店",
+   "catchphrase": "醤油ラーメンの一刻魁堂",
+   "openingHours": [
+    "月〜木・日祝 10:30〜23:30（LO23:00）",
+    "金土・祝前日 10:30〜24:00（LO23:30）"
+   ],
+   "address": "愛知県尾張旭市東印場町1丁目3-7",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "西部",
+   "checkedAt": "2026-12-11",
+   "zone": "西部"
+  },
+  {
+   "name": "ようら 本店",
+   "catchphrase": "とんこつラーメンの本店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市向町2丁目1-1 大道マンション1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "中部・南部"
+  },
+  {
+   "name": "麺 しげ家",
+   "catchphrase": "東本地ヶ原町のラーメン店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市東本地ヶ原町2丁目7",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "南部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "中部・南部"
+  },
+  {
+   "name": "担担麺専門店 zhi-ma",
+   "catchphrase": "2026年に藤が丘から移ってきた担担麺の専門店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市南本地ヶ原町2丁目126",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "南部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "中部・南部"
+  },
+  {
+   "name": "スガキヤ アスカ尾張旭店",
+   "catchphrase": "買い物のついでに寄れる、名古屋の定番ラーメン",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市東大道町原田2525-4 1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中部",
+   "landmark": "ショッピングタウンアスカ1階",
+   "checkedAt": "2026-12-11",
+   "zone": "中部・南部"
+  },
+  {
+   "name": "スガキヤ CiiNA尾張旭店",
+   "catchphrase": "CiiNAの中で気軽に食べられるラーメン",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市南原山町石原116-4 2F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "中部",
+   "landmark": "CiiNA尾張旭の2階",
+   "checkedAt": "2026-12-11",
+   "zone": "中部・南部"
+  },
+  {
+   "name": "はなさき家",
+   "catchphrase": "三郷駅の近くの、担々麺などの店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市三郷町栄1丁目 LEVEL FOUR 1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "東部"
+  },
+  {
+   "name": "麺喰",
+   "catchphrase": "つけ麺やまぜそばの店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市瀬戸川町2丁目83",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "東部"
+  },
+  {
+   "name": "博多ラーメン 一笑",
+   "catchphrase": "博多ラーメンの店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市東大久手町2丁目1-6",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "東部"
+  },
+  {
+   "name": "MENYA KIYO 尾張旭店",
+   "catchphrase": "上の山町にあるラーメン店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県尾張旭市上の山町山畑3121-1",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "東部"
+  },
+  {
+   "name": "ラーメン福 尾張旭店",
+   "catchphrase": "1978年創業のラーメン福の尾張旭店",
+   "openingHours": [
+    "11:00〜23:00",
+    "火曜定休"
+   ],
+   "address": "愛知県尾張旭市晴丘町東33-7",
+   "verify": false,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "pick": true,
+   "zone": "東部"
+  },
+  {
+   "name": "油そば専門店 歌志軒 尾張旭店",
+   "catchphrase": "スープのない油そばの専門店",
+   "openingHours": [
+    "11:00〜14:30、17:30〜23:00",
+    "公式に「12月お休み」のお知らせがあるため、休みは店に要確認"
+   ],
+   "address": "愛知県尾張旭市上の山町間口3061-13 慶ビル1F",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "東部",
+   "checkedAt": "2026-12-11",
+   "zone": "東部"
+  }
+ ]
+}

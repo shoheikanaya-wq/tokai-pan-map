@@ -169,6 +169,19 @@
    "checkedAt": "2026-12-10",
    "pick": true,
    "zone": "北部・南部"
+  },
+  {
+   "name": "八かい",
+   "catchphrase": "ごまラーメンを出す、明知町のラーメン店",
+   "openingHours": [
+    "公式の案内で営業時間を確かめられないため要確認"
+   ],
+   "address": "愛知県みよし市明知町八和田山3-226",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "南中学校区",
+   "checkedAt": "2026-12-11",
+   "zone": "北部・南部"
   }
  ],
  "zones": [
