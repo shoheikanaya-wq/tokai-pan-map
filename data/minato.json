@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -890,6 +890,72 @@
         "https://www.jetro.go.jp/"
       ],
       "checkedAt": "2026-12-10",
+      "verify": true
+    },
+    {
+      "placeId": "minato-antwerpbruges",
+      "name": "アントワープ・ブルージュ港",
+      "pref": "世界",
+      "area": "ベルギー・アントワープとブルージュ",
+      "address": "Zaha Hadidplein 1, 2030 Antwerpen, Belgium",
+      "kind": "アントワープ・ブルージュ港湾公社が管理する港です。公法にもとづく株式会社で、株主はアントワープ市(80.2%)とブルージュ市(19.8%)だけです。港の種類の分け方は要確認です。",
+      "catchphrase": "川ぞいのアントワープと海ぞいのゼーブルージュ、2つで1つのベルギーの大きな港",
+      "highlights": [
+        "2025年の貨物は約2億6,650万トンで、前の年より4.1%へりました。",
+        "2025年のコンテナは約1,360万TEUで、0.7%ふえました。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "2025年にあつかった新車は約318万6,000台でした。",
+        "2022年にアントワープ港とゼーブルージュ港がいっしょになりました。"
+      ],
+      "stops": [],
+      "exports": "港全体の主な輸出品の順位と、相手国ごとの割合は要確認です。2025年のアメリカ向けは約1,170万トンでした。鉄や鋼の輸出は2025年に13.9%へりました(港湾公社)。",
+      "imports": "港全体の主な輸入品の順位と、相手国ごとの割合は要確認です。2025年のアメリカからは約1,970万トンで、LNG(液化天然ガス)などが来ています。鉄や鋼の輸入先には、インド(約68万トン)、トルコ(約51万トン)、ベトナム(約49万トン)などがあります(2025年)。",
+      "routes": "港の公式ページでは、300をこえる定期航路で800をこえる行き先と結ばれると紹介されています(2026年12月に確認。いつ時点の数かは書かれていません)。2025年に量が一番多かった相手の国はアメリカで、輸出入を合わせて約3,130万トンでした。2番目より下の順位は要確認です。",
+      "how": "港は、スヘルデ川の両岸に広がるアントワープと、北海に面したゼーブルージュの2か所です。コンテナ船のほか、車ごと船に乗せる輸送(RoRo)、液体、ばら積み、そのほかの一般の貨物をあつかいます。化学工業の大きな集まりもあります。ゼーブルージュにはクルーズ船も来ます。",
+      "when": "2025年(1〜12月): 貨物約2億6,650万トン、コンテナ約1,360万TEU、海を行く船の寄港20,236回。2026年1〜9月: 貨物約2億90万トン(前の年の同じ時期より0.8%減)、コンテナはTEUで1.2%増、新車は約256万台(9.3%増)でした。貿易の金額は要確認です。出典はアントワープ・ブルージュ港湾公社の公表資料で、ぷらっと東海が要約・加工して作成しました(港湾公社が作ったものではありません)。",
+      "website": "https://www.portofantwerpbruges.com/en",
+      "sources": [
+        "https://www.portofantwerpbruges.com/en/faq/what-legal-entity-new-company",
+        "https://www.portofantwerpbruges.com/en/our-port",
+        "https://www.portofantwerpbruges.com/en/our-port/world-port",
+        "https://newsroom.portofantwerpbruges.com/en/press-releases/merger-of-the-ports-of-antwerp-and-zeebrugge-creates-europes-largest-export-port",
+        "https://newsroom.portofantwerpbruges.com/en/press-releases/port-of-antwerp-bruges-ends-2025-with-resilience-in-a-turbulent-trading-climate",
+        "https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf",
+        "https://newsroom.portofantwerpbruges.com/en/press-releases/port-of-antwerp-bruges-sees-strong-recovery-in-container-throughput-in-volatile-trading-environment",
+        "https://newsroom.portofantwerpbruges.com/hubfs/Kwartaalcijfers_Q3_2026_Factsheet_ENG.pdf"
+      ],
+      "checkedAt": "2026-12-11",
+      "verify": true
+    },
+    {
+      "placeId": "minato-hongkong",
+      "name": "香港港",
+      "pref": "世界",
+      "area": "中国・香港",
+      "address": "Kwai Tsing Container Terminals, Hong Kong",
+      "kind": "香港政府の海事処(Marine Department)の長が、港を管理しています。葵青(クワイチン)のコンテナターミナルは、民間の5つの会社が運営しています。港の種類の分け方は要確認です。",
+      "catchphrase": "積みかえの荷物が多い、天然の良港をもつアジアの中継ぎの港",
+      "highlights": [
+        "2025年のコンテナは約1,299万TEUで、前の年より5.1%へりました。TEUは長さ20フィートのコンテナ1個分の数え方です。",
+        "2025年の港の貨物は約1億6,960万トンで、4.0%へりました。",
+        "2025年は、中身の入ったコンテナの73.0%が、香港で船を乗りかえる積みかえの荷物でした。",
+        "葵青には9つのコンテナターミナルと24のバース(船をつける場所)があります。"
+      ],
+      "stops": [],
+      "exports": "2025年に香港の港から船で出た貨物は約6,960万トンです(積みかえをふくむ)。行き先は中国本土が約63%で、台湾が約5%、ベトナムが約4%です。品物は、石・砂・砂利、金属の鉱石や金属くず、プラスチックの原料などが多いです。",
+      "imports": "2025年に船で香港の港に入った貨物は約1億10万トンです(積みかえをふくむ)。積み出した所は中国本土が約52%で、シンガポール約7%、マレーシア約5%です。品物は、石油製品、石・砂・砂利、金属の鉱石や金属くずなどが多いです。",
+      "routes": "香港政府の紹介資料(2022年3月)では、国際コンテナ船が週に約270便出て、600近い行き先と結ばれるとされています。今の便の数は要確認です。2025年の中身入りコンテナは、47.8%が中国本土との行き来でした。",
+      "how": "葵青コンテナターミナルは、岸壁が約7,794m、広さが約279ヘクタール、水深は17mです。2025年のコンテナのうち約970万TEUを葵青で、残りは沖で小さな船に積みかえる方法やほかの岸壁などであつかいました。中国の珠江デルタなどとは、川を行き来する船でも結ばれています。",
+      "when": "2025年(1〜12月): コンテナ約1,299万TEU、貨物約1億6,960万トン、遠くの海を行く船の入港19,069回、川の航路の船の入港79,597回。2026年1〜6月: コンテナ約638万TEU(前の年の同じ時期より3.0%減)、貨物約8,440万トン(1.0%増)。港を通る貿易の金額は要確認です。出典は香港政府の海事処・統計処などの公表資料で、ぷらっと東海が要約・加工して作成しました(香港政府が作ったものではありません)。割合の一部は公表の数字から計算しました。",
+      "website": "https://www.hkmpdb.gov.hk/en/port.html",
+      "sources": [
+        "https://www.info.gov.hk/gia/general/202603/05/P2026030500330.htm",
+        "https://www.censtatd.gov.hk/wbr/B1020008/B10200082025QQ04/att/en/B10200082025QQ04.pdf",
+        "https://www.censtatd.gov.hk/en/data/stat_report/product/FA100027/att/B72605FA2026XXXXB0100.pdf",
+        "https://www.info.gov.hk/gia/general/202609/03/P2026090300308.htm",
+        "https://www.hkmpdb.gov.hk/en/port.html",
+        "https://www.hkmpdb.gov.hk/publications/hkMaritime_EN_280H198W_APR27_op.pdf"
+      ],
+      "checkedAt": "2026-12-11",
       "verify": true
     }
   ]
