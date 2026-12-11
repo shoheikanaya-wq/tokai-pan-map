@@ -47,7 +47,7 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
 <body>
 <div class="app">
  <header>
-  <a href="kousaku-kiseki.html" id="back" aria-label="アンドロイド稼働までの軌跡へ戻る">← もどる</a>
+  <a href="kousaku-kiseki.html" id="back" aria-label="アンドロイド 設計・製作の道すじへ戻る">← もどる</a>
   <h1 id="title">🧪 仮説をためす</h1>
  </header>
  <div class="stage"><div class="panel" id="panel">
@@ -72,10 +72,11 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
    <label class="fld" for="body">体の代金</label>
    <div class="inp"><input id="body" type="number" inputmode="numeric" min="0" step="10000" value="730000"><span class="unit">円</span></div>
    <div class="pre">
+    <button type="button" data-body="230000">小型の人型 約23万円</button>
     <button type="button" data-body="730000">小型の人型 約73万円</button>
     <button type="button" data-body="3000000">家庭向け 約300万円</button>
    </div>
-   <p class="hint">約300万円は、約2万ドルを1ドル150円で計算した目安です（為替は確かめていない）。</p>
+   <p class="hint">約23万円は中国国内の値段（日本での発売は確かめていない）、約73万円は2026年6月の国内の報道の値、約300万円は2万ドルを1ドル150円で計算した目安です（為替は確かめていない）。</p>
 
    <label class="chk"><input id="practice" type="checkbox" checked>先に練習用の小型ロボを買う（5万円で計算。数万円の例で、確かめていない）</label>
 
@@ -96,7 +97,7 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
    <button type="button" class="go" id="make">質問文を作ってコピー</button>
    <p class="done" id="done" aria-live="polite"></p>
    <textarea id="prompt" readonly aria-label="Claudeに聞く質問文"></textarea>
-   <p class="hint">コピーした文を、Claudeのアプリにはりつけて聞きます（今の月額の中で使えます）。よい答えが出たら、Claudeに「軌跡のページに載せて」と頼むと、ページに足せます。</p>
+   <p class="hint">コピーした文を、Claudeのアプリにはりつけて聞きます（今の月額の中で使えます）。よい答えが出たら、Claudeに「道すじのページに載せて」と頼むと、ページに足せます。</p>
   </section>
 
   <div class="lic">
@@ -105,7 +106,7 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
 
  </div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> 仮説をためす Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> 仮説をためす Ver.1.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K.（このページは CC BY 4.0 で転載OK）</div>
 </footer>
 </div>
@@ -135,16 +136,16 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
       h+='<div class="big">体の代金がたまる目安<b>'+r.when+'</b>あと '+r.months+'か月（約'+(r.months/12).toFixed(1)+'年）</div>';
     }
     h+='<ul class="tl">';
-    h+='<li><span>段1〜3</span>今すぐ。今あるパソコンとスマホで（0円）</li>';
+    h+='<li><span>段1〜4</span>今すぐ。今あるパソコンで（目・耳・口の機器は数千円〜。確かめていない）</li>';
     if(pr){
       var pm=monthly>0?Math.max(0,Math.ceil((PRACTICE-saved)/monthly)):null;
-      h+='<li><span>段4</span>無料のシミュレーターは今すぐ。小型ロボ（約5万円）は'+(pm===null?'積み立てしだい':addMonths(start,pm)+'ごろ')+'</li>';
+      h+='<li><span>段5</span>小型ロボ（約5万円）は'+(pm===null?'積み立てしだい':addMonths(start,pm)+'ごろ')+'</li>';
     }else{
-      h+='<li><span>段4</span>無料のシミュレーターだけで練習（0円）</li>';
+      h+='<li><span>段5</span>小型ロボは買わず、シミュレーターだけで練習（0円）</li>';
     }
-    h+='<li><span>段5</span>お金をためながら、体を選ぶ基準を書き、値段の動きを見る</li>';
-    h+='<li><span>段6</span>'+(r.when?r.when+'ごろ、':'')+'買える体があれば買って、心をつなぐ（'+yen(body)+'）</li>';
-    h+='<li><span>段7</span>見た目（費用は確かめていない）</li>';
+    h+='<li><span>段6</span>お金をためながら、体を選ぶ基準を書き、値段の動きを見る</li>';
+    h+='<li><span>段7</span>'+(r.when?r.when+'ごろ、':'')+'買える体があれば買って、頭脳をつなぐ（'+yen(body)+'）</li>';
+    h+='<li><span>段8</span>見た目（費用は確かめていない）</li>';
     h+='</ul><p class="hint">必要な合計：'+yen(need)+'（送料・関税・修理代は入っていない）</p>';
     $('res').innerHTML=h;
     last=r;
@@ -152,8 +153,8 @@ textarea{width:100%;min-height:96px;font-size:17px;font-family:inherit;line-heig
   function makePrompt(){
     var r=last||{};var idea=$('idea').value.trim()||'（仮説は空）';
     var t='アンドロイドを、一人で、資金を集めずに稼働させるまでの道すじについて、仮説を考えてほしいです。\n\n'+
-    '【今の道すじ】\n段0 芯を決める（すんだ）／段1 毎日話せるアプリと記録（いまここ）／段2 先に気づいて声をかける／段3 スマホとイヤホンで見る・聞く・話す／段4 無料シミュレーターと小型ロボで「心と体のつなぎ目」を練習／段5 体を選ぶ（体幹とバランス・安全・開発キット・ネットなしで動くか・技適）／段6 買った体に心をつなぐ／段7 見た目\n'+
-    '考え方：心は今つくり、体は手の届く値段で買えるようになったら買ってつなぐ。\n\n'+
+    '【今の道すじ】\n段1 目的と仕様を決める／段2 頭脳（会話AIを手元のパソコンで動かす）／段3 目・耳・口（マイク・スピーカー・カメラ）／段4 無料シミュレーターで「頭脳と体のつなぎ目」を作る／段5 小型ロボや3Dプリントの腕で練習／段6 体を選ぶ（体幹とバランス・安全・開発用モデル・ネットなしで動くか・技適）／段7 買った体に頭脳をつなぐ／段8 見た目\n'+
+    '考え方：体は一から作らず、安くなった既製品の人型ロボを土台にし、中身（頭脳・つなぎ目）を自分で作る。\n\n'+
     '【計算の条件】\n毎月の積み立て：'+yen(r.monthly||0)+'／今たまっている額：'+yen(r.saved||0)+'／体の代金：'+yen(r.body||0)+'／練習用ロボ：'+(r.practice?'買う（約5万円）':'買わない')+'\n'+
     '計算の結果：'+(r.when?'体の代金がたまるのは '+r.when+' ごろ':'計算できない')+'\n\n'+
     '【仮説】\n'+idea+'\n\n'+
