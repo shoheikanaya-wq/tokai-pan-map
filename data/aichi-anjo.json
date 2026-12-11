@@ -1,6 +1,6 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-11",
   "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にパンのトラ安城本店・しあわせをはこぶパン・ボンルーンを現行公開情報で再照合し営業時間・特色・評価情報を更新。 2026-09-23にパニーノ安城店・おりひめandひこぼし・コアステージ三河安城店を現行公開情報で再照合し、住所・営業時間・公式導線・特色を補完。 グラーノグラーノ安城南店は2026-09-23に安城市公式対象店舗一覧を優先して現行住所・営業時間を更新。 2026-09-23安城市TOP10最終監査を実施。",
   "shops": [
     {
@@ -27,7 +27,9 @@
         "売り切れ次第閉店"
       ],
       "specialNotice": "売り切れ次第閉店。来店前の営業確認推奨。",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "安祥",
+      "pick": true
     },
     {
       "placeId": "ChIJ9wNNCZiZBGARL2yz2QOL1BU",
@@ -52,7 +54,9 @@
         "小麦粉は主に北海道産を使用",
         "野菜や果物は地元産中心、添加物・防腐剤も極力控える"
       ],
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "安城南",
+      "pick": true
     },
     {
       "placeId": "ChIJmSGjapWZBGARexeBgPNW2vA",
@@ -78,7 +82,9 @@
       ],
       "representativeProduct": "パンのトラ食パン",
       "representativeLabel": "公式案内の看板食パン",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "安祥",
+      "pick": true
     },
     {
       "placeId": "ChIJK2F3BKWZBGARbnSMxUbDJyU",
@@ -106,7 +112,9 @@
       ],
       "representativeProduct": "ミックス",
       "representativeLabel": "公式サイト掲載の人気No.1",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "安城南",
+      "pick": true
     },
     {
       "placeId": "",
@@ -134,7 +142,9 @@
       "representativeProduct": "ひこぼし（生食パン）",
       "representativeLabel": "公式サイト掲載の定番商品",
       "specialNotice": "パンが売り切れ次第閉店。不定休あり。",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "安城南",
+      "pick": true
     },
     {
       "placeId": "",
@@ -158,7 +168,9 @@
         "口コミ数が多い安城市の人気ベーカリー",
         "テイクアウト中心、無料駐車場あり"
       ],
-      "zone": "北部"
+      "zone": "北部",
+      "area": "篠目",
+      "pick": true
     },
     {
       "placeId": "ChIJheqKtdCZBGARN7bl4jiQHUo",
@@ -183,7 +195,9 @@
         "平日は全商品の予約に対応",
         "店舗外にイートイン席あり"
       ],
-      "zone": "北部"
+      "zone": "北部",
+      "area": "安祥",
+      "pick": true
     },
     {
       "placeId": "ChIJo8BrdGOZBGARMhRM2QWLi6c",
@@ -208,7 +222,10 @@
         "フジパン系の店内ベーカリー",
         "三河安城駅から徒歩圏"
       ],
-      "zone": "北部"
+      "zone": "北部",
+      "area": "安城西",
+      "pick": true,
+      "landmark": "ラフーズコア1階"
     },
     {
       "placeId": "",
@@ -234,7 +251,10 @@
         "パンのほかジェラート類も提供"
       ],
       "specialNotice": "デンパークは2026年6月から工事に伴う一部施設閉鎖あり。来園前に公式サイトで店舗営業状況を要確認。",
-      "zone": "南部"
+      "zone": "南部",
+      "area": "安城南",
+      "pick": true,
+      "landmark": "デンパーク内"
     },
     {
       "placeId": "ChIJC27nqnqXBGARfbiNFKzGODg",
@@ -259,7 +279,10 @@
         "パン・サンドイッチを幅広く展開",
         "桜井駅から徒歩圏、買い物と一緒に利用しやすい"
       ],
-      "zone": "南部"
+      "zone": "南部",
+      "area": "桜井",
+      "pick": true,
+      "landmark": "アピタ安城南店内"
     }
   ],
   "zones": [

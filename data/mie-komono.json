@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-11",
   "attribution": "513BAKERY公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -25,7 +25,70 @@
       "highlights": [
         "石窯パン"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-komono-kirikabu",
+      "name": "古民家パン きりかぶ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町菰野7013",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "金・土 10:30–17:00",
+        "日〜火曜定休（水・木はオンラインのみ）"
+      ],
+      "phone": "059-358-1629",
+      "website": "https://bakery-kirikabu.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "サワードウのパンを焼く古民家のベーカリー",
+      "highlights": [
+        "サンフランシスコサワードウ",
+        "カンパーニュ",
+        "ベーグル"
+      ],
+      "representativeProduct": "サンフランシスコサワードウ",
+      "area": "菰野",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "市内",
+      "landmark": "大羽根園駅から徒歩約10分"
+    },
+    {
+      "placeId": "static-komono-mariage",
+      "name": "マリアージュ ドゥ ファリーヌ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町菰野4800-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–17:00",
+        "無休"
+      ],
+      "phone": "059-394-7729",
+      "website": "https://aquaignis.jp/mariage.php",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国産小麦と石窯で焼く、アクアイグニスのベーカリー",
+      "highlights": [
+        "国産小麦",
+        "石窯",
+        "イートイン"
+      ],
+      "representativeProduct": "石窯焼きパン",
+      "area": "菰野",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "市内",
+      "landmark": "アクアイグニス内"
     }
   ],
   "zones": [
