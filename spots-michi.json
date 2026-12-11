@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -499,6 +499,8 @@
     {"placeId": "michi-tsukawage", "name": "道の駅 津かわげ", "area": "津市", "type": "道の駅", "address": "三重県津市河芸町三行255番地4", "openingHours": ["7:00〜19:00、年中無休(臨時休業あり)", "2026年12月9日は床清掃のため18:00閉店(公式サイトの案内)", "レストランの時間は案内が食い違い、2027年1月からの変更予定もあるため要確認"], "website": "https://sinsan.co.jp/tsukawage/", "catchphrase": "海の幸も山の幸もそろう、津の北の玄関口の道の駅", "highlights": ["直売所と土産・地酒のコーナーがある", "朝7時からモーニングがある", "駐車場とトイレは24時間使える(津市観光協会の案内)"], "verify": true, "checkedAt": "2026-12-08"},
     {"placeId":"michi-kiho-umigame","name":"道の駅 紀宝町ウミガメ公園","area":"紀宝町","type":"道の駅","address":"三重県南牟婁郡紀宝町井田568-7","openingHours":["物産館 8:30〜18:00(2026年9月から年中この時間)","ウミガメ水族館 9:00〜18:00、きほう食堂 8:30〜15:00","年中無休。入館料は確かめられなかったため要確認"],"website":"https://umigame.info/","catchphrase":"ウミガメを間近に見られる、熊野の入口の道の駅","highlights":["ウミガメ水族館の大きなプールでウミガメを観察できる","物産館で地元の野菜や果物を買える","公式ブログは2026年11月も更新されている"],"verify":true,"checkedAt":"2026-12-09"},
     {"placeId":"michi-izunoheso","name":"道の駅 伊豆のへそ","area":"伊豆の国市","type":"道の駅","address":"静岡県伊豆の国市田京195-2","openingHours":["いちごBonBonBERRYの土産コーナー 9:00〜17:00、カフェ 10:00〜17:00(ラストオーダー16:00)","伊豆・村の駅 9:00〜17:00、観光案内所 10:00〜16:00","定休日なし(2026年11月の発表)"],"website":"https://www.izunoheso.com/about/index.html","catchphrase":"いちごのお菓子がずらり、伊豆の真ん中あたりの道の駅","highlights":["いちご専門の店「いちごBonBonBERRY」がある","「伊豆・村の駅」でも買い物ができる","泊まれる「HESO Hotel」もある"],"verify":false,"checkedAt":"2026-12-10"},
-    {"placeId":"michi-komono","name":"道の駅 菰野","area":"菰野町","type":"道の駅","address":"三重県三重郡菰野町菰野2256","openingHours":["9:00〜17:00(菰野町観光協会の案内)","休みは年末年始。何日から何日までかは協会の案内に書かれていないため要確認"],"website":"https://www.kanko-komono.com/spots/3371/","catchphrase":"湯の山へ向かう道すがら、菰野の特産品に出会える","highlights":["地元の特産品や土産が並ぶ","2階に菰野町観光協会があり、町の観光情報を聞ける","近鉄湯の山線の中菰野駅から歩いて約3分"],"verify":true,"checkedAt":"2026-12-10"}
+    {"placeId":"michi-komono","name":"道の駅 菰野","area":"菰野町","type":"道の駅","address":"三重県三重郡菰野町菰野2256","openingHours":["9:00〜17:00(菰野町観光協会の案内)","休みは年末年始。何日から何日までかは協会の案内に書かれていないため要確認"],"website":"https://www.kanko-komono.com/spots/3371/","catchphrase":"湯の山へ向かう道すがら、菰野の特産品に出会える","highlights":["地元の特産品や土産が並ぶ","2階に菰野町観光協会があり、町の観光情報を聞ける","近鉄湯の山線の中菰野駅から歩いて約3分"],"verify":true,"checkedAt":"2026-12-10"},
+    {"placeId":"michi-ayama","name":"道の駅 あやま","area":"伊賀市","type":"道の駅","address":"三重県伊賀市川合3370-29","openingHours":["2026年11月1日〜2027年3月30日は9:00〜17:00","定休日は水曜(祝日の場合は営業)","年末年始の休みは12月30日〜1月2日","テナントの店は時間がちがうことがあるため要確認"],"website":"https://www.michinoeki-ayama.jp/","catchphrase":"伊賀の特産品と素朴なおやつに出会える道の駅","highlights":["伊賀の特産品が並ぶ","ヒシの実の粉を生地に使った大判焼き「ひしみちゃん」がある","お食事処「ささゆり」がある"],"verify":true,"checkedAt":"2026-12-11"},
+    {"placeId":"michi-kanitte","name":"道の駅 可児ッテ","area":"可児市","type":"道の駅","address":"岐阜県可児市柿田416番地1","openingHours":["9:00〜18:00(冬は短くなることがあるため要確認)","12月31日は15:00まで、1月1日・2日は休み(岐阜県の観光サイトの案内。今季の日程は公式サイトを読み取れなかったため要確認)"],"website":"https://www.kankou-gifu.jp/spot/detail_6014.html","catchphrase":"地元の野菜とジェラートが楽しめる、可児の道の駅","highlights":["近くの農家の野菜が並ぶ直売コーナーがある","里芋など地元の食材を使ったジェラートがある","東海環状道の可児御嵩ICの近く"],"verify":true,"checkedAt":"2026-12-11"}
   ]
 }
