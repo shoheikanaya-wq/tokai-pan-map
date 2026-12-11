@@ -14,15 +14,15 @@
 html{background:#1f6fb8}
 html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
 /* 背景:同じ絵をぼかして全面に敷く(肌色の余白を出さない) */
-body::before{content:"";position:fixed;inset:-30px;background:url(home-main.webp) center/cover;filter:blur(18px) brightness(.8);z-index:-1}
+body::before{content:"";position:fixed;inset:-30px;background:url(home-main.webp?v=2) center/cover;filter:blur(18px) brightness(.8);z-index:-1}
 .app{height:100dvh;max-width:600px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden}
-.pic{background-image:url(home-main.webp);background-repeat:no-repeat}
+.pic{background-image:url(home-main.webp?v=2);background-repeat:no-repeat}
 /* 上:タイトル絵(縦長の画面では少し大きく表示) */
 .top{flex:none;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
 .top .pic{flex:none;width:100%}
 /* 下:8つのボタン */
 .grid{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
-.tile{display:block;position:relative;border-radius:14px;background-image:url(home-main.webp);background-repeat:no-repeat;
+.tile{display:block;position:relative;border-radius:14px;background-image:url(home-main.webp?v=2);background-repeat:no-repeat;
   box-shadow:0 3px 6px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .08s,filter .08s}
 a.tile:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
 .tile.wide{grid-column:1/-1;background-size:100% 100%;aspect-ratio:2568/559;border-radius:12px}
@@ -49,7 +49,7 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
   <a class="tile wide" href="kousaku.html" style="background-image:url(tile-kousaku.webp?v=6)" aria-label="ぷらっと工作へ"></a>
  </nav>
  <footer>
-  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.0</span><br>
+  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.0.1</span><br>
   Copyright &copy; 2026 SK. All Rights Reserved.<br>
   No part of this application may be reproduced without prior permission.
  </footer>
@@ -69,7 +69,7 @@ addEventListener('resize',fitTop);fitTop();
 addEventListener('pageshow',e=>{ if(e.persisted) location.reload(); });
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js?rev=20261117-home10').catch(err => console.warn('SW registration failed', err));
+    navigator.serviceWorker.register('./sw.js?rev=20261211-home11').catch(err => console.warn('SW registration failed', err));
   });
 }
 </script>
