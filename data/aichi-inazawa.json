@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-12",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -26,7 +26,8 @@
         "低温熟成",
         "駐車場あり"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "pick": true
     },
     {
       "placeId": "static-inazawa-mimosa",
@@ -52,6 +53,64 @@
         "クロワッサン",
         "100種類以上"
       ],
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-inazawa-manaleia",
+      "name": "マナレイア×GooZoo稲沢店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県稲沢市天池五反田町1 アピタ稲沢店内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00",
+        "年中無休"
+      ],
+      "phone": "0587-23-2339",
+      "website": "https://www.instagram.com/manarhea_goozoo_inazawa/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "2026年11月に改装して再開した、アピタ稲沢店内のベーカリー",
+      "highlights": [
+        "塩パン",
+        "明太フランス",
+        "カレーパン"
+      ],
+      "representativeProduct": "超本気塩パン",
+      "area": "稲沢",
+      "landmark": "アピタ稲沢店内",
+      "checkedAt": "2026-12-12",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-inazawa-berg",
+      "name": "パン工房ベルク",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県稲沢市稲沢町前田192-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "稲沢のご当地パンも手がける、稲沢町のパン工房",
+      "highlights": [
+        "稲チキこっぺ",
+        "惣菜パン"
+      ],
+      "representativeProduct": "稲チキこっぺ",
+      "area": "稲沢",
+      "checkedAt": "2026-12-12",
+      "pick": true,
       "zone": "市内"
     }
   ],

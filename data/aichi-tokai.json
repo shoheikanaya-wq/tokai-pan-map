@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-12",
   "attribution": "店舗公式アカウント・東海市/愛知県等の公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -23,7 +23,8 @@
       "photo": "",
       "catchphrase": "東海市加木屋のベーカリー",
       "highlights": [],
-      "zone": "市内"
+      "zone": "市内",
+      "pick": true
     },
     {
       "placeId": "static-tokai-harupan",
@@ -50,6 +51,69 @@
         "カレーパン",
         "駐車場あり"
       ],
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-tokai-loca",
+      "name": "LOCA BAKERY（ロカ ベーカリー）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県東海市高横須賀町公家23-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–18:00",
+        "定休日 月・火"
+      ],
+      "phone": "0562-57-5507",
+      "website": "https://www.instagram.com/__locabakery/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北海道産小麦を使い、添加物を使わない生地で焼くパン屋",
+      "highlights": [
+        "北海道産小麦",
+        "無添加の生地",
+        "毎日焼きたて"
+      ],
+      "representativeProduct": "",
+      "area": "高横須賀",
+      "checkedAt": "2026-12-12",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokai-ijinno",
+      "name": "Bakery & Cafe IJINNO HIRAMEKI",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県東海市養父町北反田43 フラリモ1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "ベーカリー 10:00–17:00（売り切れ次第終了）",
+        "カフェ 10:00–16:30",
+        "定休日 月・火"
+      ],
+      "phone": "0562-38-6506",
+      "website": "https://www.instagram.com/ijinno_hirameki/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "食パンやレーズンシュガーパンが人気の、尾張横須賀駅近くのベーカリーカフェ",
+      "highlights": [
+        "食パン",
+        "レーズンシュガーパン",
+        "カフェ併設"
+      ],
+      "representativeProduct": "食パン",
+      "area": "養父",
+      "landmark": "フラリモ1階",
+      "checkedAt": "2026-12-12",
+      "pick": true,
       "zone": "市内"
     }
   ],

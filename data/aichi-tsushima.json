@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-12",
   "attribution": "津島商工会議所の公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -30,6 +30,36 @@
       "area": "天王",
       "landmark": "「三すじ」の隣",
       "checkedAt": "2026-12-01",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tsushima-bakerycafesan",
+      "name": "ベーカリーカフェ燦",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県津島市上新田町2丁目200",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:30–16:00",
+        "定休日 水・年末年始"
+      ],
+      "phone": "0567-24-9052",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "津島の上新田町にある、食事もできるベーカリーカフェ",
+      "highlights": [
+        "ベーカリー",
+        "カフェ",
+        "レストラン"
+      ],
+      "representativeProduct": "",
+      "area": "上新田",
+      "checkedAt": "2026-12-12",
       "pick": true,
       "zone": "市内"
     }

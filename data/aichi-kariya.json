@@ -1,6 +1,6 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-12",
   "attribution": "公開店舗情報を基にした無料復旧用スナップショット。評価・口コミ数は取得できた公開情報を使用し、未取得項目は0または空欄。来店前に公式情報をご確認ください。 PAIN DE PARISは刈谷市観光協会公式で現行情報を確認。 2026-09-23にBOULANGERIE Pan me・PAIN DE PARISを刈谷市観光協会等の現行公開情報で再照合し営業時間・特色を補完。 2026-09-23にパンのかおり刈谷店・パリーズベーカリー・パン食菜館トレトゥールを公式・刈谷市観光協会情報で再照合。 ハースブラウン アピタ刈谷店は2026-09-23に現行営業情報・2026年訪問記録を確認し、名称・評価・営業時間・公式導線を補完。 2026-09-23刈谷TOP10最終監査：Rond Point、R Baker刈谷ミササガパーク店、ベルナール東刈谷店、阪急ベーカリー＆カフェ イオンタウン刈谷店を現行公開情報で再照合し、住所・営業時間・公式導線・特色を補完。",
   "shops": [
     {
@@ -27,7 +27,9 @@
         "自家製酵母のパンや季節商品を展開"
       ],
       "specialNotice": "売り切れ次第終了の場合あり。",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "朝日",
+      "pick": true
     },
     {
       "placeId": "ChIJc43x_c-cBGAROm0-1DwUHZU",
@@ -52,7 +54,9 @@
         "刈谷市駅から徒歩圏",
         "店内12席・駐車場あり"
       ],
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "刈谷南",
+      "pick": true
     },
     {
       "placeId": "ChIJZ-UfNSKdBGARi9qVax8aEuU",
@@ -77,7 +81,9 @@
         "イートイン・キッズスペースあり"
       ],
       "specialNotice": "パンが売り切れ次第閉店。",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "刈谷東",
+      "pick": true
     },
     {
       "placeId": "ChIJ1bBbSu-cBGARyoTHQuDdDQM",
@@ -101,7 +107,10 @@
         "刈谷駅から徒歩圏",
         "パンとカフェ利用に対応"
       ],
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "刈谷南",
+      "landmark": "アピタ刈谷店1階",
+      "pick": true
     },
     {
       "placeId": "ChIJ31Rzd-ycBGARihGYHQoRV98",
@@ -126,7 +135,9 @@
         "ランチは11:00〜15:00",
         "刈谷市観光協会掲載店"
       ],
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "刈谷南",
+      "pick": true
     },
     {
       "placeId": "ChIJ1Ui73BydBGARe-X4q_TBokA",
@@ -153,7 +164,10 @@
       ],
       "representativeProduct": "パリーズサンド",
       "representativeLabel": "公式サイト掲載の人気No.1商品",
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "刈谷東",
+      "checkedAt": "2026-12-12",
+      "pick": true
     },
     {
       "placeId": "static-kariya-pain-de-paris",
@@ -178,7 +192,10 @@
         "朝8時から営業",
         "食事パン・菓子パン・惣菜パンを幅広く展開"
       ],
-      "zone": "中心部"
+      "zone": "中心部",
+      "area": "朝日",
+      "landmark": "エンゼルハイム1階",
+      "pick": true
     },
     {
       "placeId": "ChIJnQumSQCdBGARykrY120Xbrc",
@@ -203,7 +220,10 @@
         "毎日約50種類のパンを提供",
         "モーニング・ランチ・テラス利用に対応"
       ],
-      "zone": "東部"
+      "zone": "東部",
+      "area": "依佐美",
+      "landmark": "ミササガパーク内",
+      "pick": true
     },
     {
       "placeId": "ChIJjfgBGIqbBGAR9_n2jpf6N70",
@@ -228,7 +248,10 @@
         "タカラ食品運営の現役店舗",
         "買い物と一緒に立ち寄りやすい"
       ],
-      "zone": "東部"
+      "zone": "東部",
+      "area": "朝日",
+      "landmark": "ピアゴ東刈谷店1階",
+      "pick": true
     },
     {
       "placeId": "ChIJj-NfIoWdBGARCbKNc8G5vog",
@@ -253,7 +276,10 @@
         "テイクアウトとカフェ利用に対応",
         "施設駐車場を利用可能"
       ],
-      "zone": "北部"
+      "zone": "北部",
+      "area": "富士松",
+      "landmark": "イオンタウン刈谷1階",
+      "pick": true
     }
   ],
   "zones": [
