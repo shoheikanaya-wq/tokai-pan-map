@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -501,6 +501,8 @@
     {"placeId":"meisho-kunozan-toshogu","name":"久能山東照宮","area":"静岡市","type":"絶景・名所","address":"静岡県静岡市駿河区根古屋390","openingHours":["日本平ロープウェイで行ける(片道 大人700円・小人350円、静岡市の案内)","2026年9月19日〜11月29日は夜の特別拝観(光彩−IRODORI−)が行われた","ふだんの拝観時間・拝観料は公式サイトを開けず確かめられなかったため要確認"],"website":"https://www.city.shizuoka.lg.jp/s5984/s005530.html","catchphrase":"駿河湾を見下ろす山の上に建つ、徳川家康ゆかりの神社","highlights":["国宝の社殿が山の上にある","日本平ロープウェイで登れる","2026年秋には夜間ライトアップの特別拝観が行われた"],"verify":true,"checkedAt":"2026-12-09"},
     {"placeId":"meisho-magomejuku","name":"馬籠宿","area":"中津川市","type":"絶景・名所","address":"岐阜県中津川市馬籠","openingHours":["町並みの散策は自由(店や施設の時間はそれぞれちがうため要確認)","宿場の中は10:00〜16:00に車が通れない。駐車場は上下の入口の近くにある","藤村記念館は12〜2月の水曜が休館"],"website":"https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/5/2/756.html","catchphrase":"石畳の坂道を歩いて、中山道の宿場町と山の景色を楽しむ","highlights":["中山道の43番目の宿場町","坂に沿って食事処や土産物店が並ぶ","作家・島崎藤村の生まれた場所に藤村記念館がある"],"verify":true,"checkedAt":"2026-12-10"},
     {"placeId":"meisho-arimatsu-machinami","name":"有松の町並み","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市緑区有松(有松・鳴海絞会館は有松3008)","openingHours":["町並みの散策は自由","有松・鳴海絞会館は9:30〜17:00(実演は16:30まで)","会館の年末年始の休みは2026年12月28日〜2027年1月4日。ほかに臨時休館がある","会館の資料室は大人300円、小中高生100円"],"website":"https://www.city.nagoya.jp/kankou/rekishi/1017254/1017261.html","catchphrase":"絞り染めで栄えた商家が並ぶ、東海道の町並み","highlights":["国の重要伝統的建造物群保存地区に選ばれている","絞り問屋の大きな建物が旧東海道沿いに残る","名鉄の有松駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-10"},
-    {"placeId":"meisho-nagoyajo","name":"名古屋城","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市中区本丸1-1","openingHours":["9:00〜16:30(本丸御殿の入場は16:00まで)","休みは12月29日〜1月1日","観覧料:大人1,000円、中学生以下は無料","天守閣の中は閉館中で入れない"],"website":"https://aichinow.pref.aichi.jp/spots/detail/17/","catchphrase":"金のしゃちほこの天守を見上げ、きらびやかな本丸御殿を歩く","highlights":["復元された本丸御殿を見学できる","2027年1月2日〜11日は「名古屋城冬まつり」がある","地下鉄の名古屋城駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-11"}
+    {"placeId":"meisho-nagoyajo","name":"名古屋城","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市中区本丸1-1","openingHours":["9:00〜16:30(本丸御殿の入場は16:00まで)","休みは12月29日〜1月1日","観覧料:大人1,000円、中学生以下は無料","天守閣の中は閉館中で入れない"],"website":"https://aichinow.pref.aichi.jp/spots/detail/17/","catchphrase":"金のしゃちほこの天守を見上げ、きらびやかな本丸御殿を歩く","highlights":["復元された本丸御殿を見学できる","2027年1月2日〜11日は「名古屋城冬まつり」がある","地下鉄の名古屋城駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-11"},
+    {"placeId":"meisho-ise-naiku","name":"伊勢神宮 内宮(皇大神宮)","area":"伊勢市","type":"絶景・名所","address":"三重県伊勢市宇治館町1","openingHours":["10月〜12月の参拝は5:00〜17:00(1月〜4月は18:00まで)","年末年始は12月31日5:00から夜通し、1月1日〜3日は終日。1月4日は20:00まで、5日・6日は5:00〜20:00","年末年始は交通規制がある"],"website":"https://www.isejingu.or.jp/visit/","catchphrase":"宇治橋を渡って、静かな森の中のお宮へ","highlights":["入口の宇治橋では、冬至のころに鳥居の向こうから日が昇る","伊勢市駅・宇治山田駅からバスで約20分(内宮前)"],"verify":false,"checkedAt":"2026-12-12"},
+    {"placeId":"meisho-nirayama-hansharo","name":"韮山反射炉","area":"伊豆の国市","type":"絶景・名所","address":"静岡県伊豆の国市中260-1","openingHours":["10月〜2月は9:00〜16:30(3月〜9月は17:00まで)","休みは第3水曜(祝日の場合は翌日)と12月31日・1月1日。臨時の休みもある","観覧料:大人(高校生以上)500円・小中学生などは50円"],"website":"https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/hansyaro/index.html","catchphrase":"幕末に大砲をつくるために築かれた、世界遺産の炉","highlights":["世界遺産「明治日本の産業革命遺産」のひとつ","ガイダンスセンターで歴史を学べる","江川邸との共通入場券がある"],"verify":false,"checkedAt":"2026-12-12"}
   ]
 }
