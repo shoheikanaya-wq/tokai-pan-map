@@ -38,6 +38,28 @@
 .news a{color:#5a3714;font-weight:800;word-break:break-all}
 .lic{margin:16px 0 0;padding:10px 12px;border-radius:12px;border:2px dashed #7a4b20;font-size:14px;line-height:1.6;color:#3b2511}
 .lic a{color:#5a3714;font-weight:800}
+.st{border-left-width:8px}
+.st.past{border-left-color:#4f8a4a}
+.st.now{border-left-color:#d9701f;background:#fff6ea}
+.st.fut{border-left-color:#2f6b8f}
+.st .tag{flex:none;margin-left:auto;font-size:12px;font-weight:900;border-radius:8px;padding:2px 8px;color:#fff;white-space:nowrap}
+.st .tag.past{background:#4f8a4a}
+.st .tag.now{background:#d9701f}
+.st .tag.fut{background:#2f6b8f}
+.st h3{flex-wrap:wrap}
+.mv{margin:8px 0 0;padding:6px 8px;border-radius:10px;background:#fff;border:1px dashed #cdb995}
+.mv>b{font-size:14px;color:#5a3714}
+.mv .news{margin:2px 0 0;padding-left:18px}
+.mv .news li{margin:6px 0;font-size:15px;line-height:1.55}
+.tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 0}
+.tl3 .c{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 4px;border-radius:12px;color:#fff;text-decoration:none;text-align:center}
+.tl3 .c b{font-size:20px;line-height:1.2}
+.tl3 .c span{font-size:13px;font-weight:800}
+.tl3 .c small{font-size:12px;opacity:.92}
+.tl3 .past{background:#4f8a4a}
+.tl3 .now{background:#d9701f;box-shadow:0 0 0 3px #f3c79b}
+.tl3 .fut{background:#2f6b8f}
+.hint3{font-size:14px;line-height:1.55;color:#6b5a48;margin:6px 0 0}
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -79,78 +101,87 @@
   </section>
 
   <section class="sec">
-   <h2>設計・製作の道すじ</h2>
+   <h2>設計・製作の道すじと、世の中の今</h2>
+   <p>道すじの段ごとに、世の中がいまどこまで来ているかを付けています（2026年12月12日時点）。</p>
+   <div class="tl3" role="list">
+    <a class="c past" href="#s1" role="listitem"><b>過去</b><span>もうできる</span><small>段1〜5</small></a>
+    <a class="c now" href="#s6" role="listitem"><b>現在</b><span>いま動いている</span><small>段6・7</small></a>
+    <a class="c fut" href="#s8" role="listitem"><b>未来</b><span>これから</span><small>段8・家事</small></a>
+   </div>
+   <p class="hint3">過去＝道具や部品がそろっていて、だれでも始められる段。現在＝2026年に売り出しや出荷が始まり、動いている段。未来＝まだ買えない、または予定だけの段。</p>
 
-   <div class="st">
-    <h3><span class="no">1</span>目的と仕様を決める</h3>
+   <div class="st past" id="s1">
+    <h3><span class="no">1</span>目的と仕様を決める<span class="tag past">過去・もうできる</span></h3>
     <dl><dt>やること</dt><dd>何をさせたいか（話し相手・見守り・家事など）、大きさ、できることを決める。下の「設計シミュレーター」で試せる</dd>
     <dt>必要</dt><dd>文書だけ</dd>
     <dt>費用</dt><dd>0円</dd></dl>
    </div>
 
-   <div class="st">
-    <h3><span class="no">2</span>頭脳：話して考える</h3>
+   <div class="st past" id="s2">
+    <h3><span class="no">2</span>頭脳：話して考える<span class="tag past">過去・もうできる</span></h3>
     <dl><dt>やること</dt><dd>会話AIを、手元のパソコンで動かす。記録が残る形にする</dd>
     <dt>必要</dt><dd>今あるパソコン、無料で使える小型のAIモデル（日本語の得意なもの）</dd>
     <dt>費用</dt><dd>0円〜</dd></dl>
    </div>
 
-   <div class="st">
-    <h3><span class="no">3</span>目・耳・口をつける</h3>
+   <div class="st past" id="s3">
+    <h3><span class="no">3</span>目・耳・口をつける<span class="tag past">過去・もうできる</span></h3>
     <dl><dt>やること</dt><dd>声を聞いて文字にする、声で答える、カメラで見る</dd>
     <dt>必要</dt><dd>マイク・スピーカー・USBカメラ</dd>
     <dt>費用</dt><dd>数千円〜1万円ほど（確かめていない）</dd></dl>
    </div>
 
-   <div class="st">
-    <h3><span class="no">4</span>パソコンの中で体を動かす</h3>
+   <div class="st past" id="s4">
+    <h3><span class="no">4</span>パソコンの中で体を動かす<span class="tag past">過去・もうできる</span></h3>
     <dl><dt>やること</dt><dd>実物を買う前に、頭脳が体を動かす「つなぎ目」を作って試す</dd>
     <dt>必要</dt><dd>無料のロボット用シミュレーター（MuJoCo。人型ロボの公式の練習用データもある）</dd>
     <dt>費用</dt><dd>0円</dd></dl>
    </div>
 
-   <div class="st">
-    <h3><span class="no">5</span>小さな体で練習する</h3>
+   <div class="st past" id="s5">
+    <h3><span class="no">5</span>小さな体で練習する<span class="tag past">過去・もうできる</span></h3>
     <dl><dt>やること</dt><dd>机の上で動く小型ロボや、3Dプリントの腕・手で、本物のモーターを動かす</dd>
     <dt>必要</dt><dd>小型ロボのキット、または3Dプリントの部品（プリンターがなければ、ネットの3Dプリント代行）</dd>
     <dt>費用</dt><dd>数万円（確かめていない）</dd></dl>
    </div>
 
-   <div class="st">
-    <h3><span class="no">6</span>体を選ぶ</h3>
+   <div class="st now" id="s6">
+    <h3><span class="no">6</span>体を選ぶ<span class="tag now">現在・いま動いている</span></h3>
     <dl><dt>やること</dt><dd>土台にする人型ロボを決める</dd>
     <dt>基準</dt><dd>体幹とバランス／家で使える安全さ／自作のAIをつなげる開発用モデルがあるか／ネットにつながなくても動くか／日本で使えるか（技適マーク）／修理と部品</dd>
     <dt>費用</dt><dd>0円（基準を書いて、値段の動きを見る）</dd></dl>
+    <div class="mv"><b>世の中の動き</b><ul class="news">
+     <li><span class="d">2026年4月</span>小型の人型ロボ「R1」（Unitree）の出荷が始まりました。公式ストアの値段は4,500ドル（送料・関税は別）。</li>
+     <li><span class="d">2026年</span>二足歩行の小型の人型ロボが、中国では約23万円から出ています（中国国内の値段）。</li>
+     <li><span class="d">2026年1〜6月</span>人型ロボの世界の出荷は約1万9100台（前の年の約4倍）。そのうち中国の会社が97%をこえたと報じられています。</li>
+    </ul></div>
    </div>
 
-   <div class="st">
-    <h3><span class="no">7</span>体に頭脳をつなぐ</h3>
+   <div class="st now" id="s7">
+    <h3><span class="no">7</span>体に頭脳をつなぐ<span class="tag now">現在・いま動いている</span></h3>
     <dl><dt>やること</dt><dd>買った体を、自分の頭脳とつなぎ目で動かす</dd>
     <dt>必要</dt><dd>体の開発用キット、つなぎ目、安全の決まり</dd>
     <dt>費用</dt><dd>二足歩行の小型の人型：<b>約23万円から</b>（中国国内の値段。日本での発売は確かめていない）<br>
     小型の人型（Unitree R1）：<b>4,500ドル</b>（公式ストアの値。送料300〜1,200ドルと関税は別）／日本国内では<b>約73万円から</b>（2026年6月の国内の報道の値）<br>
     家庭向けの人型（1X NEO）：<b>2万ドル</b>（米国。日本などほかの国は2027年からの予定）</dd></dl>
+    <div class="mv"><b>世の中の動き</b><ul class="news">
+     <li><span class="d">2026年12月</span>家庭向けの人型ロボ「NEO」（1X）が、米国で開発者と一部の利用者への出荷を12月に始めると、会社の代表が話しました。日本などほかの国は2027年からの予定です。</li>
+     <li><span class="d">2026年</span>安い人型ロボは、会話やダンスはできても、洗濯物をたたむなどの家事はまだむずかしいと報じられています。<b>家事まで任せるのは、まだ未来の段</b>です。</li>
+     <li><span class="d">2027年（予定）</span>中国のシャオペンが、人型ロボ「IRON」を2027年4〜6月に一般向けに出す予定と発表しました（2026年11月）。</li>
+    </ul></div>
    </div>
 
-   <div class="st">
-    <h3><span class="no">8</span>見た目</h3>
+   <div class="st fut" id="s8">
+    <h3><span class="no">8</span>見た目<span class="tag fut">未来・これから</span></h3>
     <dl><dt>やること</dt><dd>顔・髪・服を決めて、体にのせる</dd>
     <dt>必要</dt><dd>3Dの設計データ。髪と服は別パーツ</dd>
     <dt>費用</dt><dd>確かめていない</dd></dl>
+    <div class="mv"><b>世の中の動き</b><ul class="news">
+     <li><span class="d">2026年12月</span>人の見た目に近い家庭向けのアンドロイドで、日本ですぐ買えるものは見つかりませんでした（調べたかぎり）。</li>
+    </ul></div>
    </div>
 
    <div class="sum">合計の目安：<b>0〜数万円</b>（1〜6）＋ <b>体の代金 約23万〜300万円ほど</b>（7。上の値からの目安。どの体にするか、どこで買うかで大きく変わる。送料・関税・修理代は入っていない）</div>
-  </section>
-
-  <section class="sec" id="news">
-   <h2>アンドロイド・ロボットの今</h2>
-   <p>道すじに関わる大事な動きを、短くのせます。くわしくは、それぞれの出どころで確かめてください。</p>
-   <ul class="news">
-    <li><span class="d">2026年12月</span>家庭向けの人型ロボ「NEO」（1X）が、米国で開発者と一部の利用者への出荷を12月に始めると、会社の代表が話しました。</li>
-    <li><span class="d">2026年11月</span>中国のシャオペンが、人型ロボ「IRON」を2027年4〜6月に一般向けに出す予定と発表しました。</li>
-    <li><span class="d">2026年</span>2026年1〜6月の人型ロボの世界の出荷は約1万9100台（前の年の約4倍）。そのうち中国の会社が97%をこえたと報じられています。</li>
-    <li><span class="d">2026年4月</span>小型の人型ロボ「R1」（Unitree）の出荷が始まりました。</li>
-   </ul>
   </section>
 
   <section class="sec">
@@ -196,11 +227,11 @@
   <div class="lic">
    <b>転載OK</b>：このページの文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a> です。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・引用・書きかえて使うことができます。書きかえたときは、そのことも書いてください。リンク先の記事は、それぞれの持ち主のものです。
   </div>
-  <p class="src">最終更新：2026年12月11日</p>
+  <p class="src">最終更新：2026年12月12日</p>
 
  </div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> アンドロイド 設計・製作の道すじ Ver.2.0 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> アンドロイド 設計・製作の道すじ Ver.2.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K.（このページは CC BY 4.0 で転載OK）</div>
 </footer>
 </div>
