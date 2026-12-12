@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -956,6 +956,81 @@
         "https://www.hkmpdb.gov.hk/publications/hkMaritime_EN_280H198W_APR27_op.pdf"
       ],
       "checkedAt": "2026-12-11",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-kanzei",
+      "name": "関税",
+      "pref": "しくみ",
+      "area": "輸出入のしくみ",
+      "address": "",
+      "catchphrase": "外国から品物を入れるときにかかる税金",
+      "highlights": [
+        "国の収入になる",
+        "国内の産業を守る",
+        "品目と原産国で税率が変わる",
+        "EPA(経済連携協定)"
+      ],
+      "stops": [
+        "品物がどの分類か(品目分類。世界共通の「HS」という番号がもと)を決める",
+        "どこの国で作られたか(原産国)を確かめ、当てはまる税率を決める",
+        "税金をかけるもとになる値段(課税価格)を出す。品物の代金に、日本の港に着くまでの運賃や保険料などを足して考えるのが基本",
+        "税額を計算する。値段に税率をかける形が多く、重さや数にかける品物もある",
+        "一般の貨物は、輸入する人(か通関業者)が税額を自分で計算して申告し、納める(旅行の手荷物などは税関が計算する)",
+        "納めたことが確かめられると、原則として輸入が許可される(担保を出して納める期限を延ばすしくみもある)"
+      ],
+      "how": "税率には、法律で決めるもの(基本税率、期限を決めた暫定税率、開発途上国向けの特恵税率など)と、条約で決めるもの(WTOの協定税率、EPA税率)があります。安いEPA税率などを使うには、原産地などの条件を満たすことが必要です。例: ローストコーヒー(カフェインを除いていないもの)は、基本税率20%、協定税率12%、特恵税率10%で、EPAでは無税になる場合があります(2025年4月1日時点の税関の説明)。",
+      "when": "国の関税の収入の見込みは、2026年度(令和8年度)の予算で9,030億円です。税率や制度は年度ごとに見直されることがあるので、使うときは税関で最新の内容を確かめてください。",
+      "website": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1105_jr.htm",
+      "sources": [
+        "https://www.mof.go.jp/policy/customs_tariff/summary/index.html",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1105_jr.htm",
+        "https://www.customs.go.jp/tariff/mikata/mikata2.htm",
+        "https://www.customs.go.jp/shiryo/kanzei_shikumi.htm",
+        "https://www.customs.go.jp/tokyo/content/202006_hyouka_file9.pdf",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1301_jr.htm",
+        "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/explanation/PDF/p0990-1005.pdf"
+      ],
+      "checkedAt": "2026-12-12",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-keneki",
+      "name": "検疫",
+      "pref": "しくみ",
+      "area": "輸出入のしくみ",
+      "address": "",
+      "catchphrase": "食べ物・植物・動物を、国に入れる前に確かめる",
+      "highlights": [
+        "食べ物は検疫所(厚生労働省)",
+        "植物は植物防疫所(農林水産省)",
+        "動物・肉などは動物検疫所(農林水産省)",
+        "旅行のおみやげも対象"
+      ],
+      "stops": [
+        "食べ物(売る・仕事で使うもの): 輸入する人が検疫所に「食品等輸入届出書」を出す(到着予定日の7日前から出せる)",
+        "食べ物: 検疫所が書類を審査し、必要なら検査する。問題がなければ届出済証が出る。法律に違反していれば、廃棄や積み戻しなどになる",
+        "植物: 輸出する国の政府が出した検査証明書をそえて(原則)、植物防疫官の検査を受ける。持ち込み禁止の品でないか、病気や害虫がついていないかを調べる",
+        "植物: 合格すれば輸入できる。対象の病気や害虫が見つかれば、消毒・廃棄・返送のどれかになる。禁止の品は輸入できない",
+        "肉などの畜産物(指定されたもの): 輸出する国の政府の検査証明書などをそえて、動物検疫所に検査を申請する",
+        "畜産物: 家畜防疫官が書類と現物を調べ、必要なら精密検査をする。結果により消毒や焼却などになる",
+        "生きた動物(牛・豚などや馬、鶏など): 前もって届け出る。到着後に検査し、決まった施設にとめて(係留)病気がないか確かめてから、検疫証明書が出る",
+        "必要な検疫などを済ませたことを税関に示して、輸入の許可を受ける"
+      ],
+      "how": "もとになる法律は、食品衛生法(食品・食器・乳幼児用のおもちゃなど)、植物防疫法、家畜伝染病予防法などです。旅行者の手荷物も対象で、ほとんどの果物・野菜や肉製品は日本へ持ち込めません。違反して持ち込むと、3年以下の拘禁刑または300万円以下(法人は5,000万円以下)の罰金などの対象になります(2026年12月に確認)。",
+      "when": "2025年度(令和7年度)の食品などの輸入届出は約253万件・約3,228万トンで、検査は214,030件、法律違反は791件でした(厚生労働省)。検査にかかる日数は品物や検査の内容で変わるため、要確認です。",
+      "website": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1801_jr.htm",
+      "sources": [
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000144562.html",
+        "https://www.mhlw.go.jp/stf/newpage_75846.html",
+        "https://www.maff.go.jp/pps/j/introduction/import/ikensa/index.html",
+        "https://www.maff.go.jp/pps/j/pqaqinfo_j.html",
+        "https://www.maff.go.jp/aqs/tetuzuki/product/46.html",
+        "https://www.maff.go.jp/aqs/tetuzuki/animal/45.html",
+        "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1801_jr.htm"
+      ],
+      "checkedAt": "2026-12-12",
       "verify": true
     }
   ]
