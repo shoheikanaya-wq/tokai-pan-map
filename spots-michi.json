@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -501,6 +501,8 @@
     {"placeId":"michi-izunoheso","name":"道の駅 伊豆のへそ","area":"伊豆の国市","type":"道の駅","address":"静岡県伊豆の国市田京195-2","openingHours":["いちごBonBonBERRYの土産コーナー 9:00〜17:00、カフェ 10:00〜17:00(ラストオーダー16:00)","伊豆・村の駅 9:00〜17:00、観光案内所 10:00〜16:00","定休日なし(2026年11月の発表)"],"website":"https://www.izunoheso.com/about/index.html","catchphrase":"いちごのお菓子がずらり、伊豆の真ん中あたりの道の駅","highlights":["いちご専門の店「いちごBonBonBERRY」がある","「伊豆・村の駅」でも買い物ができる","泊まれる「HESO Hotel」もある"],"verify":false,"checkedAt":"2026-12-10"},
     {"placeId":"michi-komono","name":"道の駅 菰野","area":"菰野町","type":"道の駅","address":"三重県三重郡菰野町菰野2256","openingHours":["9:00〜17:00(菰野町観光協会の案内)","休みは年末年始。何日から何日までかは協会の案内に書かれていないため要確認"],"website":"https://www.kanko-komono.com/spots/3371/","catchphrase":"湯の山へ向かう道すがら、菰野の特産品に出会える","highlights":["地元の特産品や土産が並ぶ","2階に菰野町観光協会があり、町の観光情報を聞ける","近鉄湯の山線の中菰野駅から歩いて約3分"],"verify":true,"checkedAt":"2026-12-10"},
     {"placeId":"michi-ayama","name":"道の駅 あやま","area":"伊賀市","type":"道の駅","address":"三重県伊賀市川合3370-29","openingHours":["2026年11月1日〜2027年3月30日は9:00〜17:00","定休日は水曜(祝日の場合は営業)","年末年始の休みは12月30日〜1月2日","テナントの店は時間がちがうことがあるため要確認"],"website":"https://www.michinoeki-ayama.jp/","catchphrase":"伊賀の特産品と素朴なおやつに出会える道の駅","highlights":["伊賀の特産品が並ぶ","ヒシの実の粉を生地に使った大判焼き「ひしみちゃん」がある","お食事処「ささゆり」がある"],"verify":true,"checkedAt":"2026-12-11"},
-    {"placeId":"michi-kanitte","name":"道の駅 可児ッテ","area":"可児市","type":"道の駅","address":"岐阜県可児市柿田416番地1","openingHours":["9:00〜18:00(冬は短くなることがあるため要確認)","12月31日は15:00まで、1月1日・2日は休み(岐阜県の観光サイトの案内。今季の日程は公式サイトを読み取れなかったため要確認)"],"website":"https://www.kankou-gifu.jp/spot/detail_6014.html","catchphrase":"地元の野菜とジェラートが楽しめる、可児の道の駅","highlights":["近くの農家の野菜が並ぶ直売コーナーがある","里芋など地元の食材を使ったジェラートがある","東海環状道の可児御嵩ICの近く"],"verify":true,"checkedAt":"2026-12-11"}
+    {"placeId":"michi-kanitte","name":"道の駅 可児ッテ","area":"可児市","type":"道の駅","address":"岐阜県可児市柿田416番地1","openingHours":["9:00〜18:00(冬は短くなることがあるため要確認)","12月31日は15:00まで、1月1日・2日は休み(岐阜県の観光サイトの案内。今季の日程は公式サイトを読み取れなかったため要確認)"],"website":"https://www.kankou-gifu.jp/spot/detail_6014.html","catchphrase":"地元の野菜とジェラートが楽しめる、可児の道の駅","highlights":["近くの農家の野菜が並ぶ直売コーナーがある","里芋など地元の食材を使ったジェラートがある","東海環状道の可児御嵩ICの近く"],"verify":true,"checkedAt":"2026-12-11"},
+    {"placeId":"michi-toyohashi","name":"道の駅 とよはし","area":"豊橋市","type":"道の駅","address":"愛知県豊橋市東七根町字一の沢113番地2","openingHours":["Tomateと、あぐりパーク食彩村は9:00〜18:00(飲食店は店により時間がちがう)","Tomateの休みは1月1日。あぐりパーク食彩村は毎月第1水曜が休み","トイレは24時間使える","県の観光サイトではTomateが19:00までとあり食いちがうこと、食彩村の年末年始の日程を確かめられなかったことから要確認"],"website":"https://www.michinoeki-toyohashi.jp/","catchphrase":"地元の野菜と食事が楽しめる、豊橋の道の駅","highlights":["「あぐりパーク食彩村」で地元の農産物が買える","「Tomate」に飲食店と土産の店がある","ヤマサちくわの店やジェラートの店がある"],"verify":true,"checkedAt":"2026-12-12"},
+    {"placeId":"michi-obaachanichi-yamaoka","name":"道の駅 おばあちゃん市・山岡","area":"恵那市","type":"道の駅","address":"岐阜県恵那市山岡町田代1565-169","openingHours":["12月〜2月は9:30〜16:30(3月〜11月は9:00〜17:00)","決まった定休日はない。12月29日〜1月1日は休み","2月は臨時に休むことがある"],"website":"https://www.kankou-ena.jp/308.php","catchphrase":"大きな木の水車が目印の、山岡の道の駅","highlights":["大きな木製の水車がある","地元の野菜や手づくりの加工品が並ぶ","山岡名物の寒天を使った料理がある"],"verify":false,"checkedAt":"2026-12-12"}
   ]
 }
