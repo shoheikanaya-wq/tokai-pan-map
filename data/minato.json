@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -1031,6 +1031,78 @@
         "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1801_jr.htm"
       ],
       "checkedAt": "2026-12-12",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-container",
+      "name": "コンテナの1日",
+      "pref": "しくみ",
+      "area": "輸出入のしくみ",
+      "address": "",
+      "catchphrase": "大きな鉄の箱が、港を通って船に乗り、また降りてくるまで",
+      "highlights": [
+        "コンテナヤード(CY)",
+        "CFS(荷物をまとめて詰める所)",
+        "ガントリークレーン",
+        "TEU(コンテナの数え方)"
+      ],
+      "stops": [
+        "詰める: 荷主の工場などで、コンテナに荷物を詰める。1社だけでは箱がいっぱいにならない荷物は、CFSという建物でほかの荷物と一緒に詰める",
+        "港に入る: トレーラーがコンテナヤードのゲートを通る。ここで書類をもとに、コンテナの番号や傷などを確かめる(輸出の手続きもして、許可を受ける)",
+        "置き場で待つ: ヤード専用のクレーンや運搬車が、コンテナを決められた場所に運んで置く",
+        "船に積む: 船が着いたら、岸壁のガントリークレーンで船に積みこむ",
+        "船から降ろす(輸入): ガントリークレーンで降ろして、ヤードに置く",
+        "手続き(輸入): 税関に輸入申告をして、許可を受ける",
+        "港を出る: トレーラーがゲートで受け付けをして、コンテナを積み、番号と傷を確かめてから届け先へ向かう"
+      ],
+      "how": "コンテナヤードは、コンテナの受け渡しと保管をする広い場所です。ガントリークレーンは、橋のような形をした大きなクレーンです。コンテナの数は、長さ20フィートの箱を1、40フィートの箱を2と数える「TEU」という単位で表します。",
+      "when": "「1日」は流れを分かりやすくした題で、実際に1日で全部が終わるとは限りません。日本の港が2025年に扱った外国との貿易のコンテナは約1,780万TEU、そのうち名古屋港は約264万TEUです(国土交通省の速報値)。港に運びこむ締め切りの時刻は、船会社や港で違うため要確認です。",
+      "website": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1102_jr.htm",
+      "sources": [
+        "https://www.pa.cbr.mlit.go.jp/file/CTG_tebiki_1.pdf",
+        "https://www.pa.cgr.mlit.go.jp/kokusai/pdf/pamphlet/pamphlet-container-terminal.pdf",
+        "https://www.pa.thr.mlit.go.jp/onahama/study/new_glossary.html",
+        "https://www.jetro.go.jp/ext_images/jetro/japan/oita/magazine/143/trade_y.pdf",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1102_jr.htm",
+        "https://www.mlit.go.jp/report/press/content/002017136.pdf"
+      ],
+      "checkedAt": "2026-12-13",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-jidosha",
+      "name": "自動車の輸出",
+      "pref": "しくみ",
+      "area": "日本の貿易",
+      "address": "",
+      "catchphrase": "車は自分で走って、専用の船に乗りこむ",
+      "highlights": [
+        "2025年の輸出は約590万台・約17.6兆円",
+        "自動車専用船",
+        "モータープール(車の置き場)",
+        "名古屋港は約148万台(2025年)"
+      ],
+      "stops": [
+        "港へ運ぶ: 完成した車を港に運び、モータープールという広い置き場に並べる",
+        "手続き: 税関に輸出申告をして、許可を受ける。日本でナンバー登録していた車などは、先に運輸支局などで手続きをして、その証明書を税関に出す",
+        "船に積む: 車は自分で走って、自動車専用船に乗りこむ",
+        "海を渡る: 船の中は何層にも分かれていて、駐車場のビルのようなつくり",
+        "着いた国で降ろす: 降ろすときも、車が自分で走って出る"
+      ],
+      "exports": "2025年の自動車の輸出は5,895,937台、約17.6兆円で、輸出額全体の16.0%。アメリカ向けは約136万台・約5.3兆円、アジア向けは約94万台・約2.8兆円、中東向けは約82万台・約2.4兆円、EU向けは約51万台・約1.9兆円(財務省貿易統計・2025年確定値)",
+      "how": "自動車専用船は、車だけを運ぶ船です。「PCC」とも呼ばれます。",
+      "when": "2025年の名古屋港の自動車輸出は約148万台で、47年続けて日本一です(名古屋港管理組合)。三河港は2024年に約77万台で全国2位でした(国土交通省三河港湾事務所・速報値)。",
+      "website": "https://www.customs.go.jp/toukei/shinbun/trade-st/2025/2025_117.pdf",
+      "sources": [
+        "https://www.customs.go.jp/toukei/shinbun/trade-st/2025/2025_117.pdf",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/extsukan/5502_jr.htm",
+        "https://wwwtb.mlit.go.jp/chubu/sennin/syurui1.htm",
+        "https://www.pa.thr.mlit.go.jp/onahama/study/new_glossary.html",
+        "https://www.pref.aichi.jp/uploaded/attachment/359123.pdf",
+        "https://www.mikawa.pa.cbr.mlit.go.jp/file/d8d38ec0.pdf",
+        "https://www.port-of-nagoya.jp/"
+      ],
+      "checkedAt": "2026-12-13",
       "verify": true
     }
   ]
