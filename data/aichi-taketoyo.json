@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-13",
   "attribution": "店舗公式サイト・武豊町観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -29,6 +29,71 @@
         "菓子パン"
       ],
       "representativeProduct": "無添加食パン",
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-taketoyo-renard",
+      "name": "Renard（ルナール）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡武豊町梨子ノ木3-80 グレース石川1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–17:00",
+        "定休日 日・月",
+        "売り切れ次第終了"
+      ],
+      "phone": "",
+      "website": "https://r.goope.jp/renard",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ネコの形のパンやクロワッサンが並び、店内でも食べられるベーカリーカフェ。",
+      "highlights": [
+        "ネコ形のパン",
+        "クロワッサン",
+        "イートイン",
+        "駐車場あり"
+      ],
+      "representativeProduct": "ネコパン",
+      "area": "緑丘小",
+      "landmark": "グレース石川1階",
+      "checkedAt": "2026-12-13",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-taketoyo-kotinoya",
+      "name": "Bagel & Cafe コチノヤ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡武豊町道崎4-17",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:30–17:00",
+        "定休日 日・月"
+      ],
+      "phone": "0569-72-7557",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎朝焼くベーグルを、ランチでも持ち帰りでも楽しめる店。",
+      "highlights": [
+        "毎朝焼くベーグル",
+        "ベーグルサンドのランチ",
+        "持ち帰り可",
+        "駐車場あり"
+      ],
+      "representativeProduct": "ベーグル",
+      "area": "衣浦小",
+      "checkedAt": "2026-12-13",
+      "pick": true,
       "zone": "市内"
     }
   ],
