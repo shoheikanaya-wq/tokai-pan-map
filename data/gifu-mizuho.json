@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-13",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -29,6 +29,93 @@
         "ブレッツェル",
         "食パン"
       ],
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-mizuho-gram",
+      "name": "パン工房 瓦（ぐらむ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県瑞穂市別府1185-1 エスポワール瑞穂105",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 9:30–15:30",
+        "定休日 土・日",
+        "月曜は食パンのみ（11:30から）"
+      ],
+      "phone": "058-322-7771",
+      "website": "https://gram.hotaru.shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "就労支援の場として、国産小麦のパンをみんなで手作りする工房。",
+      "highlights": [
+        "就労支援事業所が運営",
+        "国産小麦100％",
+        "メロンパンが看板"
+      ],
+      "representativeProduct": "メロンパン",
+      "area": "穂積中",
+      "landmark": "エスポワール瑞穂内",
+      "checkedAt": "2026-12-13",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mizuho-hand3",
+      "name": "HAND3（ハンドスリー）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県瑞穂市十八条390-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "食パンやキューブパンを、モーニングと一緒に楽しめるベーカリーカフェ。",
+      "highlights": [
+        "整体サロンを併設",
+        "厚切りの食パン",
+        "小さなキューブパン"
+      ],
+      "representativeProduct": "食パン",
+      "area": "巣南中",
+      "checkedAt": "2026-12-13",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mizuho-vaguely",
+      "name": "Vaguely（ベギュエリー）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県瑞穂市別府1536-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "コンテナの建物で、焼きたてのパンを楽しめるベーカリー。",
+      "highlights": [
+        "コンテナの店舗",
+        "店内とテラス席",
+        "モーニング"
+      ],
+      "representativeProduct": "食パン",
+      "area": "穂積中",
+      "checkedAt": "2026-12-13",
+      "pick": true,
       "zone": "市内"
     }
   ],
