@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -1103,6 +1103,85 @@
         "https://www.port-of-nagoya.jp/"
       ],
       "checkedAt": "2026-12-13",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-energy",
+      "name": "エネルギーの輸入",
+      "pref": "しくみ",
+      "area": "日本の貿易",
+      "address": "",
+      "catchphrase": "原油・ガス・石炭は、大きな専用の船で海を渡ってくる",
+      "highlights": [
+        "2025年の鉱物性燃料の輸入は約22.2兆円",
+        "原油の約94%は中東から(2025年・量)",
+        "LNGはオーストラリアが約40%(2025年・量)",
+        "エネルギー自給率は16.4%(2024年度)"
+      ],
+      "stops": [
+        "原油: タンカーで日本に運び、原油タンクに入れる",
+        "原油: 製油所で、ガソリン・灯油・軽油・重油などに分けてつくる",
+        "原油からできた製品: 船やタンクローリーで、油槽所(油の中継基地)やガソリンスタンドなどへ運ぶ",
+        "ガス: 産地で約−162℃に冷やして液体(LNG)にする。体積が約600分の1になり、たくさん運べる",
+        "ガス: LNG船で運び、日本の受入基地でおろしてタンクにためる",
+        "ガス: 使う分を気体に戻す。都市ガスは熱量を整え、においをつけてから管で送る。発電の燃料にもなる",
+        "石炭: 船で輸入し、主に発電所や製鉄で使う"
+      ],
+      "imports": "2025年の輸入(確定値)は、原油が約1億3,718万キロリットル・約9.6兆円、LNG(液化天然ガス)が約6,498万トン・約5.7兆円、石炭が約1億6,172万トン・約3.4兆円。原油は量の約94%が中東からで、アラブ首長国連邦が最も多く、次がサウジアラビア。LNGはオーストラリア39.7%、マレーシア14.8%、ロシア8.9%の順(量の割合)。一般炭(主に燃料に使う石炭)はオーストラリアが71%(2023年度)。",
+      "how": "日本は産地とガスのパイプラインでつながっていないため、ガスは液体にして船で運びます。急に輸入が止まる場合にそなえて石油の備蓄があり、国が持つ分、石油会社などが持つ分、産油国と共同でためる分の3種類です。",
+      "when": "2025年の鉱物性燃料の輸入は22兆1,507億円で、輸入額全体の19.5%(前の年より13.2%減。財務省貿易統計・確定値)。石油の備蓄は2026年1月末で約248日分でした。2026年3月には国の備蓄を放出することが決まりました(資源エネルギー庁)。2026年は輸入先にも変化があり、8月(速報)のアメリカからの原油は、金額で前の年の同じ月の11倍を超えました(JETRO)。",
+      "website": "https://www.enecho.meti.go.jp/about/pamphlet/energy2025/02.html",
+      "sources": [
+        "https://www.customs.go.jp/toukei/shinbun/trade-st/2025/2025_117.pdf",
+        "https://www.jetro.go.jp/biznews/2026/02/1963e21719ed7c58.html",
+        "https://www.jetro.go.jp/biznews/2026/03/7dc85f3bc19692d8.html",
+        "https://www.jetro.go.jp/biznews/2026/09/fd40c240c262541e.html",
+        "https://www.enecho.meti.go.jp/about/pamphlet/energy2025/02.html",
+        "https://www.enecho.meti.go.jp/about/energytrends/202506/html/s-1-3.html",
+        "https://www.enecho.meti.go.jp/about/special/johoteikyo/lng.html",
+        "https://www.enecho.meti.go.jp/about/special/johoteikyo/government_stockpiled_oil.html",
+        "https://www.meti.go.jp/shingikai/enecho/shigen_nenryo/sekiyu_gas/pdf/001_03_00.pdf",
+        "https://www.meti.go.jp/shingikai/enecho/kihon_seisaku/gas_system/pdf/01_05_00.pdf"
+      ],
+      "checkedAt": "2026-12-14",
+      "verify": true
+    },
+    {
+      "placeId": "minato-shikumi-tabemono",
+      "name": "食べ物の輸入",
+      "pref": "しくみ",
+      "area": "日本の貿易",
+      "address": "",
+      "catchphrase": "穀物はそのまま船に、肉や魚は冷やして。食卓につながる海の道",
+      "highlights": [
+        "2025年の食料品の輸入は約10.2兆円",
+        "穀物は約2,417万トン",
+        "食料自給率は37%(2025年度・カロリー)",
+        "国に入れる前に検疫などの確認がある"
+      ],
+      "stops": [
+        "穀物: アメリカなどでは、畑からトラック・貨車・はしけで集荷施設(エレベーター)に集める",
+        "穀物: 袋に入れず、ばら積み船にそのまま積んで日本へ運ぶ",
+        "穀物: 日本の港に着く。飼料用のとうもろこしは、港の周りに飼料工場が集まっている",
+        "冷やして運ぶ品: 温度を−30℃〜+30℃で設定できる冷凍機つきのコンテナ(リーファーコンテナ)が使える",
+        "確認: 食品は食品衛生法、植物は植物防疫法、肉などは家畜伝染病予防法の手続きが必要なものがある",
+        "税関に輸入申告をして、審査・必要な検査を受け、関税や消費税を納めると、輸入が許可される"
+      ],
+      "imports": "2025年の食料品の輸入は10兆2,277億円(輸入額全体の9.0%)。うちアメリカから約2.0兆円(約19%)、ASEAN(東南アジア諸国連合)から約1.6兆円(約16%)、中国から約1.3兆円(約13%)。穀物は約2,417万トンで、そのうちアメリカから約1,783万トン(約74%)。肉類は約291万トン、魚介類は約185万トン(財務省貿易統計・確定値。割合は金額や量から計算)。",
+      "how": "穀物は、鉱石などと同じ「ばら積み船」で運びます。北米や南米からの航路では、パナマ運河などの狭い通り道がよく使われます。検疫のくわしい流れは、しくみの「検疫」を見てください。",
+      "when": "2025年の食料品の輸入額は、前の年より3.8%増えました(財務省貿易統計・確定値)。2025年度の食料自給率は、カロリーで見て37%、生産額で見て66%です(農林水産省)。",
+      "website": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html",
+      "sources": [
+        "https://www.customs.go.jp/toukei/shinbun/trade-st/2025/2025_117.pdf",
+        "https://www.maff.go.jp/j/press/kanbo/anpo/260807.html",
+        "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html",
+        "https://www.maff.go.jp/j/zyukyu/jki/j_rep/monthly/attach/pdf/r3index-22.pdf",
+        "https://www.mlit.go.jp/common/000220291.pdf",
+        "https://www.maff.go.jp/j/shokusan/export/torikumi_zirei/attach/pdf/index-11.pdf",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1801_jr.htm",
+        "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1101_jr.htm"
+      ],
+      "checkedAt": "2026-12-14",
       "verify": true
     }
   ]
