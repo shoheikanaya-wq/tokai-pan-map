@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -505,6 +505,8 @@
     {"placeId":"meisho-nagoyajo","name":"名古屋城","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市中区本丸1-1","openingHours":["9:00〜16:30(本丸御殿の入場は16:00まで)","休みは12月29日〜1月1日","観覧料:大人1,000円、中学生以下は無料","天守閣の中は閉館中で入れない"],"website":"https://aichinow.pref.aichi.jp/spots/detail/17/","catchphrase":"金のしゃちほこの天守を見上げ、きらびやかな本丸御殿を歩く","highlights":["復元された本丸御殿を見学できる","2027年1月2日〜11日は「名古屋城冬まつり」がある","地下鉄の名古屋城駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-11"},
     {"placeId":"meisho-ise-naiku","name":"伊勢神宮 内宮(皇大神宮)","area":"伊勢市","type":"絶景・名所","address":"三重県伊勢市宇治館町1","openingHours":["10月〜12月の参拝は5:00〜17:00(1月〜4月は18:00まで)","年末年始は12月31日5:00から夜通し、1月1日〜3日は終日。1月4日は20:00まで、5日・6日は5:00〜20:00","年末年始は交通規制がある"],"website":"https://www.isejingu.or.jp/visit/","catchphrase":"宇治橋を渡って、静かな森の中のお宮へ","highlights":["入口の宇治橋では、冬至のころに鳥居の向こうから日が昇る","伊勢市駅・宇治山田駅からバスで約20分(内宮前)"],"verify":false,"checkedAt":"2026-12-12"},
     {"placeId":"meisho-nirayama-hansharo","name":"韮山反射炉","area":"伊豆の国市","type":"絶景・名所","address":"静岡県伊豆の国市中260-1","openingHours":["10月〜2月は9:00〜16:30(3月〜9月は17:00まで)","休みは第3水曜(祝日の場合は翌日)と12月31日・1月1日。臨時の休みもある","観覧料:大人(高校生以上)500円・小中学生などは50円"],"website":"https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/hansyaro/index.html","catchphrase":"幕末に大砲をつくるために築かれた、世界遺産の炉","highlights":["世界遺産「明治日本の産業革命遺産」のひとつ","ガイダンスセンターで歴史を学べる","江川邸との共通入場券がある"],"verify":false,"checkedAt":"2026-12-12"},
-    {"placeId":"meisho-kakegawa-castle","name":"掛川城","area":"掛川市","type":"絶景・名所","address":"静岡県掛川市掛川1138-24","openingHours":["11月〜12月は9:00〜16:30(受付は16:00まで)。ふだんは17:00まで(受付は16:30まで)","年中無休","天守閣・御殿:大人410円・小中学生150円"],"website":"https://kakegawajo.com/user-guide/","catchphrase":"木造で建て直した天守閣と、江戸時代の御殿が見られる城","highlights":["天守閣と御殿をまとめて見学できる","近くに美術館などもある"],"verify":false,"checkedAt":"2026-12-13"}
+    {"placeId":"meisho-kakegawa-castle","name":"掛川城","area":"掛川市","type":"絶景・名所","address":"静岡県掛川市掛川1138-24","openingHours":["11月〜12月は9:00〜16:30(受付は16:00まで)。ふだんは17:00まで(受付は16:30まで)","年中無休","天守閣・御殿:大人410円・小中学生150円"],"website":"https://kakegawajo.com/user-guide/","catchphrase":"木造で建て直した天守閣と、江戸時代の御殿が見られる城","highlights":["天守閣と御殿をまとめて見学できる","近くに美術館などもある"],"verify":false,"checkedAt":"2026-12-13"},
+    {"placeId":"meisho-ise-jingu-geku","name":"伊勢神宮 外宮(豊受大神宮)","area":"伊勢市","type":"絶景・名所","address":"三重県伊勢市豊川町279","openingHours":["10月〜12月は5:00〜17:00","1月〜4月と9月は5:00〜18:00、5月〜8月は5:00〜19:00","年末年始は時間が変わるため、公式の最新情報を確認"],"website":"https://www.isejingu.or.jp/visit/","catchphrase":"伊勢市駅から歩いて行ける、森に囲まれたお宮","highlights":["伊勢市駅から歩いて約5分","別宮の多賀宮・土宮・風宮もある","内宮とあわせてめぐれる"],"verify":false,"checkedAt":"2026-12-14"},
+    {"placeId":"meisho-mishima-taisha","name":"三嶋大社","area":"三島市","type":"絶景・名所","address":"静岡県三島市大宮町2-1-5","openingHours":["宝物館は9:00〜16:00(大人500円)","駐車場は1時間200円(2025年11月の案内)。年末年始は使い方が変わる","境内に入れる時間は、公式の案内で確かめられなかったため要確認"],"website":"https://www.mishimataisha.or.jp/treasure","catchphrase":"三島の町なかにある、歴史ある大きな神社","highlights":["本殿・幣殿・拝殿は国の重要文化財","宝物館がある","初詣の時期は混み合う"],"verify":true,"checkedAt":"2026-12-14"}
   ]
 }

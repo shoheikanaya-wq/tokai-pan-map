@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -505,6 +505,8 @@
     {"placeId":"michi-toyohashi","name":"道の駅 とよはし","area":"豊橋市","type":"道の駅","address":"愛知県豊橋市東七根町字一の沢113番地2","openingHours":["Tomateと、あぐりパーク食彩村は9:00〜18:00(飲食店は店により時間がちがう)","Tomateの休みは1月1日。あぐりパーク食彩村は毎月第1水曜と年始が休み","トイレは24時間使える","食彩村の年始の休みの日にちは公式の案内に書かれていないため要確認"],"website":"https://www.michinoeki-toyohashi.jp/","catchphrase":"地元の野菜と食事が楽しめる、豊橋の道の駅","highlights":["「あぐりパーク食彩村」で地元の農産物が買える","「Tomate」に飲食店と土産の店がある","ヤマサちくわの店やジェラートの店がある"],"verify":true,"checkedAt":"2026-12-13"},
     {"placeId":"michi-obaachanichi-yamaoka","name":"道の駅 おばあちゃん市・山岡","area":"恵那市","type":"道の駅","address":"岐阜県恵那市山岡町田代1565-169","openingHours":["12月〜2月は9:30〜16:30(3月〜11月は9:00〜17:00)","決まった定休日はない。12月29日〜1月1日は休み","2月は臨時に休むことがある"],"website":"https://www.kankou-ena.jp/308.php","catchphrase":"大きな木の水車が目印の、山岡の道の駅","highlights":["大きな木製の水車がある","地元の野菜や手づくりの加工品が並ぶ","山岡名物の寒天を使った料理がある"],"verify":false,"checkedAt":"2026-12-12"},
     {"placeId":"michi-hasupark-aisai","name":"道の駅 ふれあいの里HASUパーク","area":"愛西市","type":"道の駅","address":"愛知県愛西市森川町井桁西27","openingHours":["9:00〜17:00","休みは木曜と12月31日〜1月4日","全面オープン後の時間を公式サイトで確かめられなかったため要確認"],"website":"https://aichinow.pref.aichi.jp/spots/detail/954/","catchphrase":"ハスの里にある、リニューアルした愛西市の道の駅","highlights":["もとの「道の駅 立田ふれあいの里」が新しくなった","地元の野菜や特産品が買える","トイレは24時間使える"],"verify":true,"checkedAt":"2026-12-13"},
-    {"placeId":"michi-heisei","name":"道の駅 平成","area":"関市","type":"道の駅","address":"岐阜県関市下之保2503-2","openingHours":["9:00〜17:00","休みは12月30日〜1月1日(ほかに定期清掃で休む日がある)"],"website":"https://www.kankou-gifu.jp/spot/detail_3568.html","catchphrase":"元号と同じ名前の、しいたけが名物の道の駅","highlights":["しいたけを使った料理やおみやげがある","足湯がある","原木しいたけの収穫体験は予約が必要"],"verify":false,"checkedAt":"2026-12-13"}
+    {"placeId":"michi-heisei","name":"道の駅 平成","area":"関市","type":"道の駅","address":"岐阜県関市下之保2503-2","openingHours":["9:00〜17:00","休みは12月30日〜1月1日(ほかに定期清掃で休む日がある)"],"website":"https://www.kankou-gifu.jp/spot/detail_3568.html","catchphrase":"元号と同じ名前の、しいたけが名物の道の駅","highlights":["しいたけを使った料理やおみやげがある","足湯がある","原木しいたけの収穫体験は予約が必要"],"verify":false,"checkedAt":"2026-12-13"},
+    {"placeId":"michi-kakegawa","name":"道の駅 掛川","area":"掛川市","type":"道の駅","address":"静岡県掛川市八坂882-1","openingHours":["直売所・おみやげは9:00〜17:00","食事処は平日10:00〜18:00、土日祝8:00〜18:00","休みは第2月曜(変わる月もある)。コンビニは24時間営業"],"website":"https://www.city.kakegawa.shizuoka.jp/gyosei/docs/10033.html","catchphrase":"地元の野菜やお茶がそろう、掛川市八坂の道の駅","highlights":["特産物の直売所がある","食事処と喫茶コーナー","駐車場とトイレは24時間使える"],"verify":false,"checkedAt":"2026-12-14"},
+    {"placeId":"michi-okuise-odai","name":"道の駅 奥伊勢おおだい","area":"大台町","type":"道の駅","address":"三重県多気郡大台町佐原663-1","openingHours":["物産の販売は8:00〜18:00(休みは1月1日・2日)","食堂は8:00〜15:30で金曜休み","屋台は平日11:00〜16:00、土日祝10:00〜16:00で水曜休み"],"website":"https://web-odai.info/buy/buy-4810.html","catchphrase":"国道42号ぞいで、宮川流域の特産品が並ぶ道の駅","highlights":["大台茶やしいたけなどの特産品","名物の「ないしょ餅」","駐車場とトイレは24時間使える"],"verify":false,"checkedAt":"2026-12-14"}
   ]
 }
