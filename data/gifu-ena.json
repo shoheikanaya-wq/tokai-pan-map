@@ -1,6 +1,6 @@
 {
  "source": "static-free-verified",
- "updatedAt": "2026-09-19",
+ "updatedAt": "2026-12-14",
  "attribution": "岐阜県公式サイト・店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
  "shops": [
   {
@@ -27,6 +27,34 @@
     "食パン",
     "惣菜パン"
    ],
+   "zone": "市内"
+  },
+  {
+   "placeId": "static-ena-enakyosa-kudari",
+   "name": "恵那峡SA（下り）ベーカリー",
+   "rating": 0,
+   "reviews": 0,
+   "address": "岐阜県恵那市 中央自動車道 恵那峡サービスエリア（下り）",
+   "type": "パン屋",
+   "types": [
+    "bakery"
+   ],
+   "openingHours": [
+    "08:00–19:00"
+   ],
+   "phone": "0573-26-3151",
+   "website": "https://sapa.c-nexco.co.jp/sapa/shop/detail?sapashopid=953",
+   "googleMaps": "",
+   "photo": "",
+   "catchphrase": "サービスエリアの店内で焼き上げるパン",
+   "highlights": [
+    "店内焼き上げ",
+    "栗のデニッシュ食パン"
+   ],
+   "representativeProduct": "栗のデニッシュ食パン",
+   "landmark": "中央道下りの恵那峡SA内",
+   "checkedAt": "2026-12-14",
+   "pick": true,
    "zone": "市内"
   }
  ],

@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-14",
   "attribution": "スーパーマーケットバロー公式店舗情報を基に確認。",
   "shops": [
     {
@@ -27,6 +27,37 @@
         "北欧倶楽部",
         "店内ベーカリー"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-godo-kanoa",
+      "name": "Kanoa（カノア）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県安八郡神戸町神戸518-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火・土 10:00–17:00",
+        "木 10:00–16:00",
+        "営業は火・木・土"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/kanoa.gifu.godo/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "週3日ひらく、国産小麦を使う町のパン屋",
+      "highlights": [
+        "国産小麦",
+        "火・木・土に営業",
+        "2026年11月にリニューアル"
+      ],
+      "representativeProduct": "国産小麦のパン",
+      "area": "神戸",
+      "checkedAt": "2026-12-14",
+      "pick": true,
       "zone": "市内"
     }
   ],
