@@ -1,9 +1,10 @@
-const CACHE_NAME = 'puratto-tokai-v226';
+const CACHE_NAME = 'puratto-tokai-v227';
 
 const FILES = [
   './',
   './index.html',
   './new-pan.html',
+  './gluten-free.html',
   './ramen.html',
   './panrush.html',
   './autumn-rush.html',

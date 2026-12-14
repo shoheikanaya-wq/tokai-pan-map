@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4f7d3a">
+<title>グルテンフリーのパン屋｜ぷらっとパン</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;color:#352820;background:#f6f9f1}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(#f6f9f1,#eaf1df);padding-bottom:16px}
+header{position:sticky;top:0;z-index:5;background:#f6f9f1ee;backdrop-filter:blur(8px);border-bottom:4px solid #4f7d3a}
+.bar{max-width:760px;margin:auto;padding:7px 10px;display:flex;align-items:center;gap:8px}
+.bar h1{margin:0;font-size:18px;color:#4f7d3a;flex:1;line-height:1.15}
+.bar h1 small{display:block;font-size:10px;color:#a5602c;font-weight:900}
+.ver{font-size:10px;font-weight:900;color:#4f7d3a;white-space:nowrap}
+.back{display:inline-block;padding:7px 11px;border-radius:999px;background:#fff;color:#6b431f;text-decoration:none;font-weight:800;font-size:12px;border:1px solid #d8c2a8;white-space:nowrap}
+main{max-width:760px;margin:auto;padding:7px 9px}
+.note{background:#fff;border:1px solid #cfe0bd;border-radius:11px;padding:7px 9px;font-size:11px;line-height:1.5}
+.note b{color:#4f7d3a}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.tabs button{min-height:38px;border:2px solid #4f7d3a;border-radius:10px;background:#fff;color:#4f7d3a;font:inherit;font-weight:900;font-size:14px;cursor:pointer}
+.tabs button.on{background:#4f7d3a;color:#fff}
+.shop{background:#fff;border:1px solid #dbc5a8;border-radius:12px;padding:6px 9px;margin:5px 0;box-shadow:0 2px 0 #eadbc5}
+.top{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.name{font-weight:900;font-size:15px}
+.city{font-size:11px;font-weight:900;color:#a5602c;white-space:nowrap}
+.line{font-size:11.5px;line-height:1.45;margin-top:2px}
+.open{font-size:11px;color:#4f5f45;margin-top:2px}
+.tags{margin-top:4px;display:flex;flex-wrap:wrap;gap:4px}
+.tag{border-radius:999px;padding:2px 7px;font-size:10px;font-weight:900;background:#edf4e4;color:#4f7d3a}
+.acts{display:flex;gap:6px;margin-top:5px;align-items:center}
+.acts a{flex:1;display:flex;align-items:center;justify-content:center;min-height:32px;border:2px solid #a5602c;border-radius:9px;background:#fff;color:#a5602c;font-weight:900;font-size:12px;text-decoration:none}
+.acts a.map{background:#4f7d3a;border-color:#3c6229;color:#fff}
+.checked{font-size:9px;color:#7a6a5b;white-space:nowrap}
+footer{max-width:760px;margin:12px auto 0;text-align:center;font-size:10px;color:#7a6a5b;line-height:1.6}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header><div class="bar">
+  <h1>🌾 グルテンフリー<small>小麦を使わないお店|東海3県</small></h1>
+  <span class="ver">Ver.1.0</span>
+  <a class="back" href="new-pan.html">← ぷらっとパン</a>
+</div></header>
+<main>
+  <div class="note"><b>全商品に小麦を使わない</b>とされている営業中のお店。アレルギーのある方・営業日は、行く前にお店へ確認を。</div>
+  <div class="tabs" role="tablist">
+    <button id="t-aichi" class="on" data-pref="aichi">愛知 <span></span></button>
+    <button id="t-gifu" data-pref="gifu">岐阜 <span></span></button>
+    <button id="t-mie" data-pref="mie">三重 <span></span></button>
+  </div>
+  <div id="list"></div>
+</main>
+<footer>
+  <div>ぷらっとパン グルテンフリー Ver.1.0</div>
+  <div>© 2026 S.K. All Rights Reserved.</div>
+</footer>
+<script>
+const SHOPS=[
+ {pref:"aichi",name:"はるのはな",city:"名古屋市千種区",address:"愛知県名古屋市千種区萱場2-13-22",about:"米粉ベーグルが主役。小麦・卵・乳を使わない米粉100%のパン",open:"11:00〜なくなり次第終了(駐車場なし)",tags:["ベーグル","カフェ併設","小麦・卵・乳なし"],url:"https://haruno-hana.com/shop/",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"やさしいスイーツカフェ COrPO",city:"名古屋市中川区",address:"愛知県名古屋市中川区荒子1-116",about:"あおなみ線 荒子駅から歩いて約4分。米粉100%のパン、買うだけでもOK",open:"11:00〜18:00/水曜休み(臨時休あり)",tags:["カフェ","米粉100%","駐車場あり"],url:"https://cafe-corpo.owst.jp/",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"菓子屋 藤ノ宮",city:"名古屋市中村区",address:"愛知県名古屋市中村区千原町4-50",about:"名鉄 栄生駅の近く。小麦を入れない工場の直売所で、米粉100%の食パンと栗せん",open:"月・金・土・日 11:00〜19:00",tags:["工場直売","米粉食パン","和洋のお菓子"],url:"https://kashiyafujinomiya.jp/",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"こめこの店 Palette",city:"名古屋市北区",address:"愛知県名古屋市北区東大杉町4-39-2",about:"米粉100%のパンとベーグル。製造所に小麦を持ちこまない",open:"不定期営業(行く前に電話で確認を)",tags:["ベーグル","モーニング・ランチ","通販あり"],url:"https://komeko-palette.com/collections/glutenfree_nagoya",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"Bakeshop SolSol",city:"碧南市",address:"愛知県碧南市三宅町1-82 サンレモン103",about:"ぜんぶ米粉パン。食パンからハード系・菓子パンまで",open:"11:00〜17:00(土日祝は18:00まで)/月・火休み",tags:["米粉100%","種類が多い","ふるさと納税にも"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"米粉パンの店 香米豆",city:"豊橋市",address:"愛知県豊橋市杉山町字屋敷18",about:"豊鉄渥美線 やぐま台駅から歩いて約7分。小麦・卵・乳を使わない米粉パン",open:"毎月第2・第4の金・土・日 7:30〜13:30(売り切れまで)",tags:["月6日だけ","イートイン","駐車場4台"],url:"https://bakerykagome.net/",checkedAt:"2026-12-14"},
+ {pref:"gifu",name:"こめこ工房 楓",city:"関市",address:"岐阜県関市小屋名123-1",about:"ノングルテン認証の米粉を使う。焼きたて米粉食パンは予約制(前日まで)",open:"営業日・時間は情報元によってちがうため要確認",tags:["米粉食パン","お弁当","予約制"],url:"https://sekicci.or.jp/about/gourmet/bread/komekokobokaede/",checkedAt:"2026-12-14"},
+ {pref:"gifu",name:"グルテンフリー工房 ままみぃ",city:"高山市(上宝町)",address:"岐阜県高山市上宝町在家1805-1",about:"飛騨のこしひかりで作る米粉パン。小麦など8大アレルゲンを工房に持ちこまない",open:"土・日・年末年始休み/工房のため買い方は電話で確認を",tags:["工房","アレルゲン持ちこみなし","冷凍パン"],url:"https://www.maff.go.jp/tokai/seisan/shinko/komeko/map/gifu.html",checkedAt:"2026-12-14"},
+ {pref:"mie",name:"bread & coffee te-te",city:"津市",address:"三重県津市栗真中山町16-5",about:"グルテンフリーでヴィーガンのベーグルと焼き菓子。カフェあり",open:"11:00〜15:00/土・日・月・祝休み",tags:["ベーグル","ヴィーガン","カフェ"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"},
+ {pref:"mie",name:"米粉cafe Y×3(ワイワイワイ)",city:"津市",address:"三重県津市寿町13-44",about:"全商品に小麦を使わない米粉のお店。パンは3日前までに予約",open:"水・木・金 11:00〜17:00",tags:["予約制のパン","米粉ケーキ","カフェ"],url:"https://www.maff.go.jp/tokai/seisan/shinko/komeko/map/mie.html",checkedAt:"2026-12-14"},
+ {pref:"mie",name:"グルテンフリー REZAN",city:"鈴鹿市",address:"三重県鈴鹿市西条7-88 ライブタウンパレス1B",about:"小麦粉を使わないスイーツとパンのカフェ。米粉のまるぱんなど",open:"営業時間・休みは情報元によってちがうため要確認",tags:["カフェ","焼き菓子","ランチ"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"},
+ {pref:"mie",name:"BEIKA(ベイカ)",city:"志摩市",address:"三重県志摩市阿児町甲賀651-1",about:"2026年4月オープン。全商品が小麦を使わない、お米のパンとお菓子",open:"水〜土 11:30〜17:30/日・月・火休み(臨時休あり)",tags:["新しいお店","食パン・カンパーニュ","駐車場あり"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const list=document.getElementById('list');
+function show(pref){
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.pref===pref));
+  list.innerHTML=SHOPS.filter(s=>s.pref===pref).map(s=>{
+    const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.name+' '+s.address);
+    const ym=s.checkedAt.slice(0,7).replace('-','年')+'月';
+    return `<div class="shop"><div class="top"><span class="name">${esc(s.name)}</span><span class="city">${esc(s.city)}</span></div>`+
+      `<div class="line">${esc(s.about)}</div><div class="open">🕘 ${esc(s.open)}</div>`+
+      `<div class="tags">${s.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`+
+      `<div class="acts"><a class="map" href="${map}" target="_blank" rel="noopener">地図で見る</a><a href="${esc(s.url)}" target="_blank" rel="noopener">くわしい情報</a><span class="checked">確認 ${ym}</span></div></div>`;
+  }).join('');
+  try{localStorage.setItem('gfPref',pref)}catch(e){}
+}
+document.querySelectorAll('.tabs button').forEach(b=>{
+  b.querySelector('span').textContent=SHOPS.filter(s=>s.pref===b.dataset.pref).length+'店';
+  b.addEventListener('click',()=>show(b.dataset.pref));
+});
+let first='aichi';try{first=localStorage.getItem('gfPref')||'aichi'}catch(e){}
+show(['aichi','gifu','mie'].includes(first)?first:'aichi');
+</script>
+</body>
+</html>
