@@ -20,7 +20,7 @@ header{position:sticky;top:0;z-index:5;background:#f6f9f1ee;backdrop-filter:blur
 main{max-width:760px;margin:auto;padding:7px 9px}
 .note{background:#fff;border:1px solid #cfe0bd;border-radius:11px;padding:7px 9px;font-size:11px;line-height:1.5}
 .note b{color:#4f7d3a}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0}
 .tabs button{min-height:38px;border:2px solid #4f7d3a;border-radius:10px;background:#fff;color:#4f7d3a;font:inherit;font-weight:900;font-size:14px;cursor:pointer}
 .tabs button.on{background:#4f7d3a;color:#fff}
 .shop{background:#fff;border:1px solid #dbc5a8;border-radius:12px;padding:6px 9px;margin:5px 0;box-shadow:0 2px 0 #eadbc5}
@@ -35,6 +35,19 @@ main{max-width:760px;margin:auto;padding:7px 9px}
 .acts a{flex:1;display:flex;align-items:center;justify-content:center;min-height:32px;border:2px solid #a5602c;border-radius:9px;background:#fff;color:#a5602c;font-weight:900;font-size:12px;text-decoration:none}
 .acts a.map{background:#4f7d3a;border-color:#3c6229;color:#fff}
 .checked{font-size:9px;color:#7a6a5b;white-space:nowrap}
+.rt{background:#fff;border:1px solid #cfe0bd;border-radius:12px;padding:7px 9px;margin:5px 0}
+.rt .day{font-size:12.5px;font-weight:900;color:#4f7d3a}
+.rt .sub{font-size:10.5px;color:#6b5a4b;line-height:1.45;margin-top:2px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.modes button{min-height:36px;border:2px solid #a5602c;border-radius:10px;background:#fff;color:#a5602c;font:inherit;font-weight:900;font-size:13px;cursor:pointer}
+.modes button.on{background:#a5602c;color:#fff}
+.stop{display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px dashed #e2d3bf}
+.stop:last-child{border-bottom:0}
+.tm{min-width:44px;font-weight:900;font-size:14px;color:#4f7d3a}
+.sn{font-weight:900;font-size:13.5px}
+.sd{font-size:10.5px;color:#6b5a4b;line-height:1.4}
+.sd a{color:#a5602c;font-weight:900}
+.go{display:flex;align-items:center;justify-content:center;min-height:38px;margin-top:6px;border-radius:10px;background:#4f7d3a;color:#fff;font-weight:900;font-size:13px;text-decoration:none}
 footer{max-width:760px;margin:12px auto 0;text-align:center;font-size:10px;color:#7a6a5b;line-height:1.6}
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -42,7 +55,7 @@ footer{max-width:760px;margin:12px auto 0;text-align:center;font-size:10px;color
 <body>
 <header><div class="bar">
   <h1>🌾 グルテンフリー<small>小麦を使わないお店|東海3県</small></h1>
-  <span class="ver">Ver.1.0</span>
+  <span class="ver">Ver.1.1</span>
   <a class="back" href="new-pan.html">← ぷらっとパン</a>
 </div></header>
 <main>
@@ -51,16 +64,17 @@ footer{max-width:760px;margin:12px auto 0;text-align:center;font-size:10px;color
     <button id="t-aichi" class="on" data-pref="aichi">愛知 <span></span></button>
     <button id="t-gifu" data-pref="gifu">岐阜 <span></span></button>
     <button id="t-mie" data-pref="mie">三重 <span></span></button>
+    <button id="t-route" data-pref="route">愛知めぐり</button>
   </div>
   <div id="list"></div>
 </main>
 <footer>
-  <div>ぷらっとパン グルテンフリー Ver.1.0</div>
+  <div>ぷらっとパン グルテンフリー Ver.1.1</div>
   <div>© 2026 S.K. All Rights Reserved.</div>
 </footer>
 <script>
 const SHOPS=[
- {pref:"aichi",name:"はるのはな",city:"名古屋市千種区",address:"愛知県名古屋市千種区萱場2-13-22",about:"米粉ベーグルが主役。小麦・卵・乳を使わない米粉100%のパン",open:"11:00〜なくなり次第終了(駐車場なし)",tags:["ベーグル","カフェ併設","小麦・卵・乳なし"],url:"https://haruno-hana.com/shop/",checkedAt:"2026-12-14"},
+ {pref:"aichi",name:"はるのはな",city:"名古屋市千種区",address:"愛知県名古屋市千種区萱場2-13-22",about:"米粉ベーグルが主役。小麦・卵・乳を使わない米粉100%のパン",open:"11:00〜15:30(なくなり次第終了)/営業日はお店のカレンダー・Instagramで確認を(駐車場なし)",tags:["ベーグル","カフェ併設","小麦・卵・乳なし"],url:"https://haruno-hana.com/shop/",checkedAt:"2026-12-15"},
  {pref:"aichi",name:"やさしいスイーツカフェ COrPO",city:"名古屋市中川区",address:"愛知県名古屋市中川区荒子1-116",about:"あおなみ線 荒子駅から歩いて約4分。米粉100%のパン、買うだけでもOK",open:"11:00〜18:00/水曜休み(臨時休あり)",tags:["カフェ","米粉100%","駐車場あり"],url:"https://cafe-corpo.owst.jp/",checkedAt:"2026-12-14"},
  {pref:"aichi",name:"菓子屋 藤ノ宮",city:"名古屋市中村区",address:"愛知県名古屋市中村区千原町4-50",about:"名鉄 栄生駅の近く。小麦を入れない工場の直売所で、米粉100%の食パンと栗せん",open:"月・金・土・日 11:00〜19:00",tags:["工場直売","米粉食パン","和洋のお菓子"],url:"https://kashiyafujinomiya.jp/",checkedAt:"2026-12-14"},
  {pref:"aichi",name:"こめこの店 Palette",city:"名古屋市北区",address:"愛知県名古屋市北区東大杉町4-39-2",about:"米粉100%のパンとベーグル。製造所に小麦を持ちこまない",open:"不定期営業(行く前に電話で確認を)",tags:["ベーグル","モーニング・ランチ","通販あり"],url:"https://komeko-palette.com/collections/glutenfree_nagoya",checkedAt:"2026-12-14"},
@@ -73,10 +87,54 @@ const SHOPS=[
  {pref:"mie",name:"グルテンフリー REZAN",city:"鈴鹿市",address:"三重県鈴鹿市西条7-88 ライブタウンパレス1B",about:"小麦粉を使わないスイーツとパンのカフェ。米粉のまるぱんなど",open:"営業時間・休みは情報元によってちがうため要確認",tags:["カフェ","焼き菓子","ランチ"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"},
  {pref:"mie",name:"BEIKA(ベイカ)",city:"志摩市",address:"三重県志摩市阿児町甲賀651-1",about:"2026年4月オープン。全商品が小麦を使わない、お米のパンとお菓子",open:"水〜土 11:30〜17:30/日・月・火休み(臨時休あり)",tags:["新しいお店","食パン・カンパーニュ","駐車場あり"],url:"https://jp.japan-glutenfree.com/bakery-gf/",checkedAt:"2026-12-14"}
 ];
+/* 愛知の全店めぐり(豊田市駅スタート)。時間は地図上の距離からの目安 */
+const START={name:"豊田市駅",address:"愛知県豊田市喜多町1丁目 豊田市駅"};
+const ROUTE=["米粉パンの店 香米豆","Bakeshop SolSol","やさしいスイーツカフェ COrPO","菓子屋 藤ノ宮","こめこの店 Palette","はるのはな"];
+const NOTE={"米粉パンの店 香米豆":"13:30まで。いちばん早く閉まるので最初に","Bakeshop SolSol":"11:00開店。早く着いたら開店待ち","こめこの店 Palette":"不定期営業。前日までに電話で確認し、休みなら飛ばす","はるのはな":"15:30まで・売り切れ次第終了。心配なら名古屋で最初に回す"};
+const PLAN={
+ car:{label:"🚗 車",start:"8:00",t:["9:15","10:50","12:05","12:35","13:05","13:35"],back:"14:45ごろ",how:"東名(豊田IC〜豊川IC)と国道23号バイパスを使う想定。1店15分ずつ寄る計算",mode:"driving"},
+ bike:{label:"🏍 バイク",start:"7:30",t:["9:00","10:40","12:20","12:55","13:30","14:05"],back:"15:30ごろ",how:"125cc以下の想定(高速・自動車専用道路は通れないので一般道)。1店15分ずつ寄る計算",mode:"driving"},
+ train:{label:"🚃 電車",start:"7:00",t:["8:50","10:55","12:45","13:20","14:00","14:40"],back:"16:00ごろ",how:"名鉄(三河線・名古屋本線)・豊鉄渥美線・あおなみ線・地下鉄など。駅から歩く時間ふくむ。乗りつぎで大きく変わります",mode:"transit"}
+};
+function nextDays(n){
+  const out=[];const d=new Date();d.setHours(0,0,0,0);
+  for(let i=0;i<120&&out.length<n;i++){
+    const x=new Date(d.getTime()+i*864e5),w=x.getDay();
+    if(w===5||w===6||w===0){const k=Math.ceil(x.getDate()/7);if(k===2||k===4)out.push(x)}
+  }
+  return out.map(x=>(x.getMonth()+1)+'/'+x.getDate()+'('+'日月火水木金土'[x.getDay()]+')').join('・');
+}
+let curMode='car';try{curMode=localStorage.getItem('gfMode')||'car'}catch(e){}
+function showRoute(){
+  if(!PLAN[curMode])curMode='car';
+  const P=PLAN[curMode],shops=ROUTE.map(n=>SHOPS.find(s=>s.name===n));
+  const q=a=>encodeURIComponent(a);
+  const leg=(a,b)=>'https://www.google.com/maps/dir/?api=1&origin='+q(a)+'&destination='+q(b)+'&travelmode='+P.mode;
+  let h=`<div class="rt"><div class="day">行ける日: 毎月 第2・第4の金・土・日</div><div class="sub">香米豆がこの日だけ営業。ほかの店もこの曜日は営業日です。<br>次の候補: ${esc(nextDays(4))}<br>年末年始・臨時休みは各店に確認を。</div></div>`;
+  h+='<div class="modes">'+Object.keys(PLAN).map(k=>`<button data-m="${k}" class="${k===curMode?'on':''}">${PLAN[k].label}</button>`).join('')+'</div>';
+  h+=`<div class="rt"><div class="stop"><span class="tm">${P.start}</span><div><div class="sn">🚩 ${esc(START.name)} 出発</div></div></div>`;
+  let prev=START.address;
+  shops.forEach((s,i)=>{
+    const link=curMode==='train'?` <a href="${leg(prev,s.name+' '+s.address)}" target="_blank" rel="noopener">乗りかえを見る</a>`:'';
+    h+=`<div class="stop"><span class="tm">${P.t[i]}</span><div><div class="sn">${i+1}. ${esc(s.name)}</div><div class="sd">${esc(s.city)}${NOTE[s.name]?'|'+esc(NOTE[s.name]):''}${link}</div></div></div>`;
+    prev=s.name+' '+s.address;
+  });
+  h+=`<div class="stop"><span class="tm">${P.back}</span><div><div class="sn">🏁 豊田市駅にもどる</div></div></div></div>`;
+  if(curMode!=='train'){
+    const wp=shops.map(s=>s.name+' '+s.address).join('|');
+    const url='https://www.google.com/maps/dir/?api=1&origin='+q(START.address)+'&destination='+q(START.address)+'&waypoints='+q(wp)+'&travelmode=driving';
+    h+=`<a class="go" href="${url}" target="_blank" rel="noopener">Googleマップでこの順に開く</a>`;
+  }
+  h+=`<div class="note" style="margin-top:6px">時刻は<b>目安(推測)</b>です。${esc(P.how)}。この順は、閉まる時間・開く時間を守りながら、移動がいちばん短くなる並び(豊橋→碧南→名古屋の西から東→豊田)です。</div>`;
+  list.innerHTML=h;
+  list.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{curMode=b.dataset.m;try{localStorage.setItem('gfMode',curMode)}catch(e){}showRoute()}));
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const list=document.getElementById('list');
 function show(pref){
   document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.pref===pref));
+  try{localStorage.setItem('gfPref',pref)}catch(e){}
+  if(pref==='route'){showRoute();return}
   list.innerHTML=SHOPS.filter(s=>s.pref===pref).map(s=>{
     const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.name+' '+s.address);
     const ym=s.checkedAt.slice(0,7).replace('-','年')+'月';
@@ -88,11 +146,11 @@ function show(pref){
   try{localStorage.setItem('gfPref',pref)}catch(e){}
 }
 document.querySelectorAll('.tabs button').forEach(b=>{
-  b.querySelector('span').textContent=SHOPS.filter(s=>s.pref===b.dataset.pref).length+'店';
+  const sp=b.querySelector('span');if(sp)sp.textContent=SHOPS.filter(s=>s.pref===b.dataset.pref).length+'店';
   b.addEventListener('click',()=>show(b.dataset.pref));
 });
 let first='aichi';try{first=localStorage.getItem('gfPref')||'aichi'}catch(e){}
-show(['aichi','gifu','mie'].includes(first)?first:'aichi');
+show(['aichi','gifu','mie','route'].includes(first)?first:'aichi');
 </script>
 </body>
 </html>
