@@ -1,6 +1,6 @@
 {
  "source": "static-free-verified",
- "updatedAt": "2026-09-19",
+ "updatedAt": "2026-12-14",
  "attribution": "美濃市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。",
  "shops": [
   {
@@ -27,6 +27,36 @@
     "デニッシュ食パン",
     "フランスパン"
    ],
+   "zone": "市内"
+  },
+  {
+   "placeId": "static-mino-mams",
+   "name": "美濃町家 Mam's",
+   "rating": 0,
+   "reviews": 0,
+   "address": "岐阜県美濃市加治屋町1992-1",
+   "type": "パン屋",
+   "types": [
+    "bakery"
+   ],
+   "openingHours": [
+    "10:30–17:00",
+    "定休日 日・月"
+   ],
+   "phone": "0575-35-0073",
+   "website": "",
+   "googleMaps": "",
+   "photo": "",
+   "catchphrase": "うだつの上がる町並みのそばで楽しむ町家のパン屋カフェ",
+   "highlights": [
+    "町家の建物",
+    "イートインあり",
+    "スコーンもある"
+   ],
+   "representativeProduct": "パン・スコーン",
+   "area": "中心部",
+   "checkedAt": "2026-12-14",
+   "pick": true,
    "zone": "市内"
   }
  ],

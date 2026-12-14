@@ -1,6 +1,6 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-14",
   "attribution": "公開店舗情報を基にした無料復旧用スナップショット。未取得項目は空欄または0。来店前に地図・公式情報をご確認ください。 グリーンオニオン・珈味香流は碧南市観光協会公式の店舗情報および「碧南と#パンまみれ」でパン商品の現行掲載を確認。 2026-09-23碧南市監査：ベーカリードゥークー、mon coeur、Bakeshop SolSol、わっぱ堂を現行公開情報で再照合し営業時間・定休日・特色・公式導線を補完。 2026-09-23碧南市監査：鶴見町2-135の旧パン工房むぎの家相当の曖昧なBakery登録を、パン屋閉店情報のため除外。現役確認できるホームベーカリーグッディを追加。Bakery Dookuは碧南市公式観光サイトの営業時間・定休日を優先して修正。 2026-09-23碧南市監査：運営確認不能のファリーヌ、現住所が2022年からカネスエ碧南幸町店となっている旧ブーランジェ碧南店を除外。現役確認できるモンスター碧南、アルトポリオンヤマキピアゴ碧南東店へ入替。モンテ碧南店は現行電話帳掲載があるため再確認対象として維持。",
   "shops": [
     {
@@ -27,7 +27,9 @@
         "国産小麦を中心に多彩なパンを展開"
       ],
       "specialNotice": "営業時間・休業日は変更の場合があるため、来店前に最新情報確認推奨。",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "南中",
+      "pick": true
     },
     {
       "placeId": "ChIJQ77GeACbBGAR8Cpritx43uw",
@@ -53,7 +55,9 @@
         "クロワッサン・ハード系・惣菜パンまで幅広く展開"
       ],
       "specialNotice": "木曜休は第1・3・5週。来店前に最新営業情報を確認推奨。",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "東中",
+      "pick": true
     },
     {
       "placeId": "ChIJVVXZpmWQBGARAJZX8Wurh-s",
@@ -82,7 +86,9 @@
       "representativeProduct": "窯出しコシヒカリ",
       "representativeLabel": "公式サイト掲載の人気No.1商品",
       "specialNotice": "商品完売時はその時点で閉店。",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "東中",
+      "pick": true
     },
     {
       "placeId": "ChIJsy-zRR2QBGARbsoYWPwEGUw",
@@ -108,7 +114,9 @@
         "テイクアウト中心"
       ],
       "specialNotice": "営業内容は変更の場合があるため来店前に最新情報を要確認。",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "南中",
+      "pick": true
     },
     {
       "placeId": "hekinan-monte",
@@ -128,7 +136,9 @@
       "catchphrase": "栄町のベーカリー",
       "highlights": [],
       "specialNotice": "現行の電話帳・地図情報では掲載継続。営業日時は来店前に要確認。",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "中央中",
+      "pick": true
     },
     {
       "placeId": "static-hekinan-green-onion",
@@ -155,7 +165,9 @@
         "だし巻きサンド",
         "クリームサンド"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "area": "南中",
+      "pick": true
     },
     {
       "placeId": "static-hekinan-komikaru",
@@ -182,7 +194,9 @@
         "フレンチトースト",
         "フルーツサンド"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "area": "中央中",
+      "pick": true
     },
     {
       "placeId": "static-hekinan-homebakery-goody",
@@ -211,7 +225,9 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "中央中",
+      "pick": true
     },
     {
       "placeId": "static-hekinan-monster",
@@ -241,7 +257,9 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "中央中",
+      "pick": true
     },
     {
       "placeId": "static-hekinan-altopolion-yamaki",
@@ -270,7 +288,9 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "市内"
+      "zone": "市内",
+      "area": "東中",
+      "pick": true
     }
   ],
   "zones": [
