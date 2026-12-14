@@ -80,9 +80,9 @@ var ITEMS=[
  {t:'東岡崎駅 北口の新しい駅ビル',p:'岡崎市(名鉄東岡崎駅)',when:'2029年度内 完成予定',date:'2030-03-31',e:'🏢',a:'t',
   d:'北口に地上9階の複合施設。お店・事務所・公共施設が入ります。',
   s:'https://www.watch.impress.co.jp/docs/news/1577309.html'},
- {t:'知立駅の高架化(名鉄名古屋本線・三河線)',p:'知立市(名鉄知立駅)',when:'2031年度 事業完了予定(月日は未発表)',date:'2032-03-31',e:'🚃',a:'t',k:1,
-  d:'知立駅まわり約5kmを高架にして、踏切10か所をなくす工事。豊橋方面は2023年3月に高架になりました。名古屋方面は2026年度、三河線は2027年度に高架へ切り替える予定です。',
-  s:'https://www.city.chiryu.aichi.jp/soshiki/toshiseibi/toshikaihatsu/gyomu/1445314325554.html'},
+ {t:'知立駅の高架化(名鉄名古屋本線・三河線)',p:'知立市(名鉄知立駅)',when:'2027年3月13日 名古屋方面も高架に(全体の完了は2031年度の予定)',date:'2032-03-31',e:'🚃',a:'t',k:1,
+  d:'知立駅まわり約5kmを高架にして、踏切10か所をなくす工事。豊橋方面は2023年3月に高架になり、名古屋方面も2027年3月13日の始発から高架に切り替わる予定です。三河線は2027年度に切り替える予定です。',
+  s:'https://www.pref.aichi.jp/press-release/2026chiryukoukakirikae.html'},
  {t:'ザ・ランドマーク名古屋栄',p:'名古屋市中区(栄)',when:'2026年6月11日 開業',date:'2026-06-11',done:true,e:'🏙',
   d:'栄でいちばん高い約211mのビル。商業施設「HAERA」とTOHOシネマズ名古屋栄が開業。ホテル「コンラッド名古屋」も入ります。',
   s:'https://travel.watch.impress.co.jp/docs/news/2094000.html'},
@@ -158,7 +158,10 @@ var ITEMS=[
    s:'https://www.pref.aichi.jp/uploaded/attachment/493568.pdf'},
   {t:'知多市役所 新庁舎(朝倉駅前へ移転)',p:'知多市緑町(名鉄朝倉駅前)',when:'2027年5月 開庁予定',date:'2027-05-31',e:'🏛',r:'owari',
    d:'名鉄朝倉駅前に5階建ての新しい市役所ができます。市民が交流できる場所や屋外の広場も計画されています。',
-   s:'https://www.city.chita.lg.jp/'}
+   s:'https://www.city.chita.lg.jp/'},
+  {t:'市道豊田西部2号線の新しい区間 開通',p:'豊田市(大池町汐取〜市道福谷一色線)',when:'2026年10月31日 開通',date:'2026-10-31',done:true,e:'🛣',a:'t',r:'mikawa',k:1,
+   d:'豊田市の西部で、約700mの新しい道路が開通しました。国道155号豊田南バイパスへ出入りしやすくする道として、市が整備しました。',
+   s:'https://www.city.toyota.aichi.jp/pressrelease/1079670/1079846.html'}
 ];
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})}
