@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -507,6 +507,7 @@
     {"placeId":"michi-hasupark-aisai","name":"道の駅 ふれあいの里HASUパーク","area":"愛西市","type":"道の駅","address":"愛知県愛西市森川町井桁西27","openingHours":["9:00〜17:00","休みは木曜と12月31日〜1月4日","全面オープン後の時間を公式サイトで確かめられなかったため要確認"],"website":"https://aichinow.pref.aichi.jp/spots/detail/954/","catchphrase":"ハスの里にある、リニューアルした愛西市の道の駅","highlights":["もとの「道の駅 立田ふれあいの里」が新しくなった","地元の野菜や特産品が買える","トイレは24時間使える"],"verify":true,"checkedAt":"2026-12-13"},
     {"placeId":"michi-heisei","name":"道の駅 平成","area":"関市","type":"道の駅","address":"岐阜県関市下之保2503-2","openingHours":["9:00〜17:00","休みは12月30日〜1月1日(ほかに定期清掃で休む日がある)"],"website":"https://www.kankou-gifu.jp/spot/detail_3568.html","catchphrase":"元号と同じ名前の、しいたけが名物の道の駅","highlights":["しいたけを使った料理やおみやげがある","足湯がある","原木しいたけの収穫体験は予約が必要"],"verify":false,"checkedAt":"2026-12-13"},
     {"placeId":"michi-kakegawa","name":"道の駅 掛川","area":"掛川市","type":"道の駅","address":"静岡県掛川市八坂882-1","openingHours":["直売所・おみやげは9:00〜17:00","食事処は平日10:00〜18:00、土日祝8:00〜18:00","休みは第2月曜(変わる月もある)。コンビニは24時間営業"],"website":"https://www.city.kakegawa.shizuoka.jp/gyosei/docs/10033.html","catchphrase":"地元の野菜やお茶がそろう、掛川市八坂の道の駅","highlights":["特産物の直売所がある","食事処と喫茶コーナー","駐車場とトイレは24時間使える"],"verify":false,"checkedAt":"2026-12-14"},
-    {"placeId":"michi-okuise-odai","name":"道の駅 奥伊勢おおだい","area":"大台町","type":"道の駅","address":"三重県多気郡大台町佐原663-1","openingHours":["物産の販売は8:00〜18:00(休みは1月1日・2日)","食堂は8:00〜15:30で金曜休み","屋台は平日11:00〜16:00、土日祝10:00〜16:00で水曜休み"],"website":"https://web-odai.info/buy/buy-4810.html","catchphrase":"国道42号ぞいで、宮川流域の特産品が並ぶ道の駅","highlights":["大台茶やしいたけなどの特産品","名物の「ないしょ餅」","駐車場とトイレは24時間使える"],"verify":false,"checkedAt":"2026-12-14"}
+    {"placeId":"michi-okuise-odai","name":"道の駅 奥伊勢おおだい","area":"大台町","type":"道の駅","address":"三重県多気郡大台町佐原663-1","openingHours":["物産の販売は8:00〜18:00(休みは1月1日・2日)","食堂は8:00〜15:30で金曜休み","屋台は平日11:00〜16:00、土日祝10:00〜16:00で水曜休み"],"website":"https://web-odai.info/buy/buy-4810.html","catchphrase":"国道42号ぞいで、宮川流域の特産品が並ぶ道の駅","highlights":["大台茶やしいたけなどの特産品","名物の「ないしょ餅」","駐車場とトイレは24時間使える"],"verify":false,"checkedAt":"2026-12-14"},
+    {"placeId":"michi-amagigoe","name":"道の駅 天城越え","area":"伊豆市","type":"道の駅","address":"静岡県伊豆市湯ヶ島892-6","openingHours":["営業時間は8:30〜16:30(施設ごとに異なる)","休みの日は公式の案内で確かめられなかったため要確認","隣の伊豆近代文学博物館は、2026年12月と2027年1月に工事で臨時休館する日がある"],"website":"https://www.michi-no-eki.jp/stations/views/19344","catchphrase":"天城の山ぎわで、わさびの料理やおみやげが楽しめる道の駅","highlights":["わさび生産者の直営店がある","駐車場は普通車188台で、EV充電もある"],"verify":true,"checkedAt":"2026-12-15"}
   ]
 }

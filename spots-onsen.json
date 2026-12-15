@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "attribution": "公開情報(下呂市・アクアイグニス・愛知県観光サイト・各公式サイト)を基に作成。営業時間や料金は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {"placeId":"onsen-gero-quagarden","name":"下呂温泉 クアガーデン露天風呂","area":"下呂市","type":"日帰り温泉","address":"岐阜県下呂市湯之島894-2","openingHours":["8:00〜20:45(受付は20:00まで)","定休日:毎週木曜(祝日の場合は翌日休業)","大人700円・小学生400円・幼児200円"],"website":"https://www.city.gero.lg.jp/site/kanko/1226.html","catchphrase":"日本三名泉・下呂温泉の露天風呂に気軽に入れる施設","highlights":["日本三名泉の下呂温泉","露天風呂","朝8時から入れる"],"verify":true},
@@ -50,6 +50,7 @@
     {"placeId":"onsen-tsu-ichishi-yasuragi","name":"一志温泉 やすらぎの湯(とことめの里一志)","area":"津市","type":"日帰り温泉","address":"三重県津市一志町井関1792","openingHours":["10:00〜21:00(最終受付20:30)","1月2日・3日は10:00〜17:30(最終受付17:00)","定休日は火曜(祝日の場合は翌日)。12月29日〜1月1日は休み","料金の目安は大人550円・子ども200円・65歳以上350円。市の料金表を開いて確かめられなかったため要確認"],"website":"https://www.info.city.tsu.mie.jp/shisetsu/onsenshisetsu/1010054.html","catchphrase":"アルカリ単純泉につかれる、津市の温泉施設","highlights":["泉質はアルカリ単純泉","露天風呂とサウナがある","レストランがある"],"verify":true,"checkedAt":"2026-12-12"},
     {"placeId":"onsen-yutopia-kannami","name":"湯〜トピアかんなみ","area":"函南町","type":"日帰り温泉","address":"静岡県田方郡函南町柏谷259","openingHours":["10:00〜21:00","休みは火曜(祝日の場合は次の平日)と1月1日","大人700円・小学生300円(3時間まで)","公式サイトを開けず、最新のお知らせを確かめられなかったため要確認"],"website":"https://www.at-s.com/spot/article/137976","catchphrase":"函南町にある、3時間単位で楽しめる日帰り温泉","highlights":["タオルは持参か有料で借りる","貸切風呂もある(別料金)"],"verify":true,"checkedAt":"2026-12-13"},
     {"placeId":"onsen-toyone-paru","name":"兎鹿嶋温泉 湯〜らんどパルとよね","area":"豊根村","type":"日帰り温泉","address":"愛知県北設楽郡豊根村上黒川字長野田20","openingHours":["10月〜5月は11:00〜19:00(受付は18:30まで)。6月〜9月は11:00〜20:00(受付は19:00まで)","休みは木曜・金曜と年末年始(点検で休む日もある)","大人600円・小人300円"],"website":"https://www.vill.toyone.aichi.jp/soshiki/sangyo/kanko/65.html","catchphrase":"豊根村の山あいで、2つの源泉を楽しめる村の温泉","highlights":["露天風呂とサウナがある","泉質のちがう2つの源泉","冬は山道の凍結に注意"],"verify":false,"checkedAt":"2026-12-14"},
-    {"placeId":"onsen-nanno-suisho","name":"南濃温泉 水晶の湯","area":"海津市","type":"日帰り温泉","address":"岐阜県海津市南濃町羽沢1623-3","openingHours":["10:00〜21:00(最終受付20:30)","休みは第1木曜(祝日の場合は次の週の木曜)","大人は平日650円・休日750円、子ども(3〜11歳)は平日350円・休日400円"],"website":"https://suisho-no-yu.com/","catchphrase":"養老山地の中腹から、濃尾平野をながめてつかる温泉","highlights":["露天風呂から濃尾平野を望める","岩風呂や檜風呂がある","ドライサウナとミストサウナ"],"verify":false,"checkedAt":"2026-12-14"}
+    {"placeId":"onsen-nanno-suisho","name":"南濃温泉 水晶の湯","area":"海津市","type":"日帰り温泉","address":"岐阜県海津市南濃町羽沢1623-3","openingHours":["10:00〜21:00(最終受付20:30)","休みは第1木曜(祝日の場合は次の週の木曜)","大人は平日650円・休日750円、子ども(3〜11歳)は平日350円・休日400円"],"website":"https://suisho-no-yu.com/","catchphrase":"養老山地の中腹から、濃尾平野をながめてつかる温泉","highlights":["露天風呂から濃尾平野を望める","岩風呂や檜風呂がある","ドライサウナとミストサウナ"],"verify":false,"checkedAt":"2026-12-14"},
+    {"placeId":"onsen-yunoyama-green","name":"湯の山温泉 グリーンホテル","area":"菰野町","type":"日帰り温泉","address":"三重県三重郡菰野町千草西江野7054-173","openingHours":["日帰り入浴は10:00〜18:30","休みは金曜(入浴・食事処とも)","平日は大人800円・小人(4歳〜小学生)400円、土日祝は大人1,000円・小人500円。タオルは200円","公式ページに更新日がないため、お出かけ前に要確認"],"website":"https://www.yunoyama-onsen.com/oyado/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB/","catchphrase":"地下1,300mからの源泉をかけ流す、湯の山温泉の大露天風呂","highlights":["源泉かけ流しの大露天風呂","大浴場は泡風呂と大風呂を合わせた造り","貸切風呂はない"],"verify":true,"checkedAt":"2026-12-15"}
   ]
 }
