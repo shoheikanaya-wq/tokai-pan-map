@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-16",
   "attribution": "店舗公式サイト・尾張旭市公開資料を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -45,6 +45,32 @@
         "手作りパン",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-owariasahi-yasashiikaori",
+      "name": "優しいかおりのパン家さん 尾張旭桜ヶ丘店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県尾張旭市桜ケ丘町1丁目37",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–19:00"
+      ],
+      "phone": "0561-65-3450",
+      "website": "https://www.instagram.com/yasashiikaori/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "尾張旭市桜ケ丘町にある地域のパン屋さん",
+      "highlights": [
+        "朝8時から営業",
+        "尾張旭の桜ケ丘町にある店"
+      ],
+      "checkedAt": "2026-12-16",
+      "pick": true,
       "zone": "市内"
     }
   ],
