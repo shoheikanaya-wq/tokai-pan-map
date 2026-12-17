@@ -1,6 +1,6 @@
 {
  "source": "static-free-verified",
- "updatedAt": "2026-09-19",
+ "updatedAt": "2026-12-17",
  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
  "shops": [
   {
@@ -27,6 +27,32 @@
    "highlights": [
     "冷やしクリームあんパン"
    ],
+   "zone": "市内"
+  },
+  {
+   "placeId": "static-kaizu-fuwakoppe",
+   "name": "ふわこっぺ 海津店",
+   "rating": 0,
+   "reviews": 0,
+   "address": "岐阜県海津市海津町馬目362",
+   "type": "パン屋",
+   "types": [
+    "bakery"
+   ],
+   "openingHours": [
+    "営業時間・定休日は要確認"
+   ],
+   "phone": "",
+   "website": "",
+   "googleMaps": "",
+   "photo": "",
+   "catchphrase": "海津町馬目にあるコッペパンの専門店",
+   "highlights": [
+    "コッペパン専門店",
+    "ふわふわの食感"
+   ],
+   "representativeProduct": "コッペパン",
+   "checkedAt": "2026-12-17",
    "zone": "市内"
   }
  ],
