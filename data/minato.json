@@ -1,6 +1,6 @@
 {
   "source": "static-public-info",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "attribution": "出典: 財務省貿易統計・税関・国土交通省・気象庁など国のウェブサイト(公共データ利用規約 第1.0版)と、港の管理者(名古屋港管理組合・四日市港管理組合など)の公表資料。これらをもとに、ぷらっと東海が要約・加工して作成しました(国や港の管理者が作ったものではありません)。くわしい数字は、各件の「出どころ」のページで確かめてください。",
   "fieldsGuide": {
     "placeId": "minato-<しくみ/港のローマ字>",
@@ -1241,6 +1241,73 @@
         "https://www.pref.niigata.lg.jp/"
       ],
       "checkedAt": "2026-12-16",
+      "verify": true
+    },
+    {
+      "placeId": "minato-sendaishiogama",
+      "name": "仙台塩釜港",
+      "pref": "日本",
+      "area": "宮城県仙台市・塩竈市・石巻市・松島町など",
+      "address": "宮城県仙台市",
+      "kind": "国際拠点港湾です。管理しているのは宮城県です。",
+      "catchphrase": "コンテナもフェリーも車も行き交う、4つの港区をもつ東北の港",
+      "highlights": [
+        "2012年10月に、仙台塩釜港・石巻港・松島港が一つになりました。",
+        "仙台・塩釜・石巻・松島の4つの港区で、役割が分かれています。",
+        "2025年のコンテナは247,595TEUで、全国12位でした(国土交通省の速報)。"
+      ],
+      "stops": [],
+      "exports": "2025年の輸出は約4,159億円です(確々報値)。金額で、電池が25.3%、ゴム製品が18.1%、石油製品が13.1%でした。相手の国は、アメリカ25.7%、韓国12.9%、中国12.8%の順です。税関の区分の「仙台塩釜港」の数字です。",
+      "imports": "2025年の輸入は約1兆413億円です(確々報値)。金額で、原油が37.8%、魚介類とその加工品が8.1%、LNG(液化天然ガス)が7.4%でした。相手の国は、サウジアラビア26.2%、アメリカ12.6%、中国11.5%の順です。税関の区分の「仙台塩釜港」の数字です。",
+      "routes": "宮城県の資料では、仙台港区の外国とのコンテナ定期航路は、2026年3月18日にフィリピン航路(週1便)が加わって5航路・週8便です。中国・韓国・極東ロシアなどと結びます。京浜港(東京・横浜)と結ぶ国内の中継コンテナ航路もあります。仙台港区からは苫小牧や名古屋などと結ぶフェリーやRORO船(車ごと積める船)も出ています。その後の便数の変化は要確認です。",
+      "how": "仙台港区はコンテナ・フェリー・完成自動車の拠点で、高砂コンテナターミナルがあります。塩釜港区は石油製品や水産関係、石巻港区は木材チップ・石炭などの原材料の輸入、松島港区は観光が中心です。",
+      "when": "2025年の貿易額は、輸出と輸入を合わせて約1兆4,572億円です(確々報値)。コンテナは2025年に247,595TEU(外貿139,655、内貿107,940。国土交通省の速報)です。港全体の取扱貨物量は2024年に約4,064万フレート・トンでした(国土交通省)。出典は国と港の管理者の公表資料で、ぷらっと東海が要約・加工して作成しました。",
+      "website": "https://www.pref.miyagi.jp/site/ritchi-guide/port2017.html",
+      "sources": [
+        "https://www.customs.go.jp/yokohama/toukei/shoshotoukei/2025miyagikennbouekigaikyo.pdf",
+        "https://www.customs.go.jp/kobe/boueki/zenkokujuni/banzukehyo2025.pdf",
+        "https://www.mlit.go.jp/report/press/content/002017136.pdf",
+        "https://www.mlit.go.jp/k-toukei/content/001974168.pdf",
+        "https://www.pref.miyagi.jp/site/ritchi-guide/port2017.html",
+        "https://www.pref.miyagi.jp/documents/59674/08sinnkikourokaiasetu.pdf",
+        "https://www.pref.miyagi.jp/documents/38747/portsofmiyagi2025_1.pdf",
+        "https://www.pref.miyagi.jp/documents/6158/p43.pdf",
+        "https://www.pref.miyagi.jp/documents/16138/212117.pdf"
+      ],
+      "checkedAt": "2026-12-17",
+      "verify": true
+    },
+    {
+      "placeId": "minato-mizushima",
+      "name": "水島港",
+      "pref": "日本",
+      "area": "岡山県倉敷市",
+      "address": "岡山県倉敷市",
+      "kind": "国際拠点港湾です。管理しているのは岡山県です。",
+      "catchphrase": "鉄・石油・化学・自動車の工場地帯を支える、瀬戸内の工業港",
+      "highlights": [
+        "高梁川の河口にあり、水島臨海工業地帯を支える港です。",
+        "2024年の取扱貨物量は約7,877万フレート・トンで、全国9位でした(国土交通省)。",
+        "2011年に、穀物と鉄鉱石の国際バルク戦略港湾(大きな船でまとめて運ぶ拠点)に選ばれました。"
+      ],
+      "stops": [],
+      "exports": "2025年の輸出は1兆529億円で、全国の港で18位でした(確々報値)。2024年の輸出の量は約750万フレート・トンです。港ごとの主な品目と相手の国は、公式の資料で読めなかったため要確認です。",
+      "imports": "2025年の輸入は1兆7,093億円で、全国の港で13位でした(確々報値)。2024年の輸入の量は約3,875万フレート・トンです。港ごとの主な品目と相手の国は、公式の資料で読めなかったため要確認です。",
+      "routes": "国土交通省 中国地方整備局の資料(2025年7月時点)では、外国との定期航路は韓国が週7便、中国が週6便、台湾・香港が週1便です。国内では神戸と結ぶ中継の船もあります。今の便数は要確認です。",
+      "how": "東側の水島地区は鉄鋼・石油精製・石油化学・自動車などの工場が並ぶ地区、西側の玉島地区はコンテナなどを扱う物流の拠点です。",
+      "when": "2025年の貿易額は、輸出と輸入を合わせて2兆7,622億円で、全国の港で17位でした(確々報値)。コンテナは2025年に149,597TEU(外貿109,372、内貿40,225。国土交通省の速報)で、全国15位です。海から出入りした貨物は、国内の分も含めて2024年に約7,877万フレート・トンでした。出典は国と港の管理者の公表資料で、ぷらっと東海が要約・加工して作成しました。",
+      "website": "https://www.pref.okayama.lg.jp/soshiki/97/",
+      "sources": [
+        "https://www.customs.go.jp/kobe/boueki/zenkokujuni/banzukehyo2025.pdf",
+        "https://www.mlit.go.jp/report/press/content/002017136.pdf",
+        "https://www.mlit.go.jp/k-toukei/content/001974168.pdf",
+        "https://www.pref.okayama.lg.jp/page/detail-53524.html",
+        "https://www.pref.okayama.lg.jp/uploaded/life/1049159_10159363_misc.pdf",
+        "https://www.pref.okayama.lg.jp/page/663985.html",
+        "https://www.pa.cgr.mlit.go.jp/uno/portinfo.html",
+        "https://www.pa.cgr.mlit.go.jp/kokusai/pdf/attempt/bukai/bukai_25/15_sankosiryou1.pdf"
+      ],
+      "checkedAt": "2026-12-17",
       "verify": true
     }
   ]
