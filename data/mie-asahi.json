@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-17",
   "attribution": "朝日町公式広報の公開情報を基に確認。所在地は公式公表範囲のみ記載。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -25,6 +25,32 @@
         "栗のベーグル",
         "朝日町特産品認定"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-asahi-mamabakery",
+      "name": "ママベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡朝日町向陽台3-2-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "営業時間・定休日は要確認"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "朝日町向陽台にあるパン屋",
+      "highlights": [
+        "朝日駅の近く",
+        "駐車場あり"
+      ],
+      "representativeProduct": "",
+      "checkedAt": "2026-12-17",
       "zone": "市内"
     }
   ],
