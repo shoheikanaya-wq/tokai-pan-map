@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -511,6 +511,8 @@
     {"placeId":"meisho-takayama-furuimachinami","name":"飛騨高山 古い町並","area":"高山市","type":"絶景・名所","address":"岐阜県高山市上三之町ほか","openingHours":["町並みの散策は自由","お店はおよそ9:00〜18:00(店ごとに異なる)","火曜か水曜が休みの店が多い"],"website":"https://www.hidatakayama.or.jp/spot/detail_1101.html","catchphrase":"格子の家と造り酒屋が続く、城下町の面影が残る通り","highlights":["国の重要伝統的建造物群保存地区","造り酒屋や工芸品の店がある","JR高山駅から歩いて約15分"],"verify":false,"checkedAt":"2026-12-16"},
     {"placeId":"meisho-tsubaki-okami-yashiro","name":"椿大神社","area":"鈴鹿市","type":"絶景・名所","address":"三重県鈴鹿市山本町1871","openingHours":["参拝できる時間は、公式の案内で確かめられなかったため要確認","初詣の時期は混み合うことがある"],"website":"https://www.kankomie.or.jp/spot/2917","catchphrase":"猿田彦大神をまつる、鈴鹿のふもとの神社","highlights":["「みちびきの神様」として知られる","境内に茶室の鈴松庵がある"],"verify":true,"checkedAt":"2026-12-16"},
     {"placeId":"meisho-tanigumisan-kegonji","name":"谷汲山華厳寺","area":"揖斐川町","type":"絶景・名所","address":"岐阜県揖斐郡揖斐川町谷汲徳積23","openingHours":["拝観は8:00〜17:00(拝観料は無料)","納経の受付は8:00〜16:30"],"website":"https://www.town.ibigawa.lg.jp/site/kankou/2418.html","catchphrase":"西国三十三所の満願の寺。参道の桜と紅葉でも知られる","highlights":["西国三十三所の33番目のお寺","春は参道の桜、秋はもみじ","「谷汲さん」の名で親しまれている"],"verify":false,"checkedAt":"2026-12-17"},
-    {"placeId":"meisho-ryotanji","name":"龍潭寺","area":"浜松市","type":"絶景・名所","address":"静岡県浜松市浜名区引佐町井伊谷1989","openingHours":["拝観は9:00〜16:00(16:30に閉門)","休みは8月15日と12月22日〜27日。行事などで臨時に休むことがある","拝観料は高校生以上700円、小中学生300円"],"website":"https://www.ryotanji.com/","catchphrase":"井伊家ゆかりの、国の名勝の庭園があるお寺","highlights":["小堀遠州の作と伝わる庭園","うぐいす張りの廊下","春はさつき、秋はドウダンツツジの紅葉"],"verify":false,"checkedAt":"2026-12-17"}
+    {"placeId":"meisho-ryotanji","name":"龍潭寺","area":"浜松市","type":"絶景・名所","address":"静岡県浜松市浜名区引佐町井伊谷1989","openingHours":["拝観は9:00〜16:00(16:30に閉門)","休みは8月15日と12月22日〜27日。行事などで臨時に休むことがある","拝観料は高校生以上700円、小中学生300円"],"website":"https://www.ryotanji.com/","catchphrase":"井伊家ゆかりの、国の名勝の庭園があるお寺","highlights":["小堀遠州の作と伝わる庭園","うぐいす張りの廊下","春はさつき、秋はドウダンツツジの紅葉"],"verify":false,"checkedAt":"2026-12-17"},
+    {"placeId":"meisho-iga-ueno-castle","name":"伊賀上野城","area":"伊賀市","type":"絶景・名所","address":"三重県伊賀市上野丸之内106","openingHours":["観光三重のページでは9:00〜17:00(入館は16:45まで)、休みは12月29日〜31日","入場料は観光三重のページに金額がなく、公式サイトも開けなかったため要確認"],"website":"https://www.kankomie.or.jp/spot/3156.html","catchphrase":"高い石垣と白い天守が目立つ、伊賀上野のお城","highlights":["高い石垣","白い天守","お城のまわりを歩ける公園"],"verify":true,"checkedAt":"2026-12-18"},
+    {"placeId":"meisho-izu-shuzenji","name":"修禅寺","area":"伊豆市","type":"絶景・名所","address":"静岡県伊豆市修善寺964","openingHours":["伊豆市観光情報サイトでは、宝物殿は8:30〜16:30(10〜3月は16:00まで)、休みなし","宝物殿の拝観料は大人300円(小中学生の金額は表記があいまいなため要確認)","境内そのものの開放時間は確かめられなかったため要確認"],"website":"https://kanko.city.izu.shizuoka.jp/sightseeing/shuzenji-temple/","catchphrase":"修善寺温泉の中心にある、歴史あるお寺","highlights":["修善寺温泉の街歩きの中心","宝物殿がある","近くを散策できる(竹林の小径など)"],"verify":true,"checkedAt":"2026-12-18"}
   ]
 }

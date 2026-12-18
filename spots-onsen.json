@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "attribution": "公開情報(下呂市・アクアイグニス・愛知県観光サイト・各公式サイト)を基に作成。営業時間や料金は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {"placeId":"onsen-gero-quagarden","name":"下呂温泉 クアガーデン露天風呂","area":"下呂市","type":"日帰り温泉","address":"岐阜県下呂市湯之島894-2","openingHours":["8:00〜20:45(受付は20:00まで)","定休日:毎週木曜(祝日の場合は翌日休業)","大人700円・小学生400円・幼児200円"],"website":"https://www.city.gero.lg.jp/site/kanko/1226.html","catchphrase":"日本三名泉・下呂温泉の露天風呂に気軽に入れる施設","highlights":["日本三名泉の下呂温泉","露天風呂","朝8時から入れる"],"verify":true},
@@ -55,6 +55,7 @@
     {"placeId":"onsen-yufunesawa","name":"中津川温泉 クアリゾート湯舟沢","area":"中津川市","type":"日帰り温泉","address":"岐阜県中津川市神坂280","openingHours":["平日10:00〜20:00(最終入館19:30)、土日祝10:00〜21:00(最終入館20:30)","月に1回、点検の休館日がある(日にちは月ごとに変わるので公式の案内で確認)","入浴は大人(中学生以上)平日700円・土日祝1,000円、子ども(3歳〜小学生)平日400円・土日祝700円。繁忙期は別の料金"],"website":"https://nakatsugawaonsen.com/information/","catchphrase":"神坂の山里で、天然温泉を楽しめる温泉施設","highlights":["天然温泉に入れる","屋外の流水プールは土日祝と繁忙期だけ","入浴だけの料金と、全館利用の料金がある"],"verify":false,"checkedAt":"2026-12-16"},
     {"placeId":"onsen-kawane-fureai","name":"川根温泉 ふれあいの泉","area":"島田市","type":"日帰り温泉","address":"静岡県島田市川根町笹間渡220","openingHours":["9:00〜19:00(受付は18:30まで)。季節により延びることがある","休みは第1・第3火曜(祝日の場合は次の平日)","料金は公式の案内で確認"],"website":"https://www.city.shimada.shizuoka.jp/kanko-docs/kankouspot_kawaneonsen.html","catchphrase":"川根の里で、温泉と食事を楽しめる日帰り温泉","highlights":["足湯がある","レストランがある","道の駅の売店とコテージもある"],"verify":false,"checkedAt":"2026-12-16"},
     {"placeId":"onsen-setoya-yuraku","name":"瀬戸谷温泉 ゆらく","area":"藤枝市","type":"日帰り温泉","address":"静岡県藤枝市本郷5437","openingHours":["9:00〜21:00","休みは月曜(祝日の場合は次の日)と年末年始","入館料は大人650円、子ども(3歳〜小学生)300円(3時間以内)"],"website":"http://yuraku.tv/","catchphrase":"藤枝の山あい、瀬戸川のそばの日帰り温泉","highlights":["天然温泉に入れる","炭酸泉とサウナがある","食事処がある"],"verify":false,"checkedAt":"2026-12-17"},
-    {"placeId":"onsen-yunohana-island","name":"湯の華アイランド(湯の華温泉)","area":"可児市","type":"日帰り温泉","address":"岐阜県可児市土田大脇4800-1","openingHours":["温泉は9:00〜翌1:00(受付は0:00まで)","年中無休(設備点検の休みを除く)。年末年始は時間が変わる","入浴料は公式の案内で金額を確かめられなかったため要確認"],"website":"https://www.spa-yunohana.com/spa/","catchphrase":"木曽川のそばで、温泉と岩盤浴を楽しめる施設","highlights":["天然温泉に入れる","岩盤浴の施設がある(受付時間は温泉と異なる)","2026年12月16日にサウナと炭酸風呂がリニューアル"],"verify":true,"checkedAt":"2026-12-17"}
+    {"placeId":"onsen-yunohana-island","name":"湯の華アイランド(湯の華温泉)","area":"可児市","type":"日帰り温泉","address":"岐阜県可児市土田大脇4800-1","openingHours":["温泉は9:00〜翌1:00(受付は0:00まで)","年中無休(設備点検の休みを除く)。年末年始は時間が変わる","入浴料は公式の案内で金額を確かめられなかったため要確認"],"website":"https://www.spa-yunohana.com/spa/","catchphrase":"木曽川のそばで、温泉と岩盤浴を楽しめる施設","highlights":["天然温泉に入れる","岩盤浴の施設がある(受付時間は温泉と異なる)","2026年12月16日にサウナと炭酸風呂がリニューアル"],"verify":true,"checkedAt":"2026-12-17"},
+    {"placeId":"onsen-shinshiro-yuyu-arina","name":"ゆ〜ゆ〜ありいな","area":"新城市","type":"日帰り温泉","address":"愛知県新城市能登瀬字壱輪23番地1","openingHours":["入浴料は大人620円、小人310円、幼児150円(1人1回)","営業時間と休館日は市の案内に書かれていないため要確認","燃料の供給が不安定で、時間の変更や臨時休業になることがある。来館前に公式サイトか公式LINEで確認"],"website":"https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/yuyu.html","catchphrase":"湯谷温泉の湯に入れる、新城市の入浴施設","highlights":["岩風呂の露天風呂と内風呂がある","同じ施設にプールとスポーツジムがある","入れ墨・タトゥーのある人は入浴できない"],"verify":true,"checkedAt":"2026-12-18"}
   ]
 }
