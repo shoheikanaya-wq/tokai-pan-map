@@ -17,11 +17,12 @@ body::before{content:"";position:fixed;inset:-30px;background:url(home-main.webp
 .app{min-height:100dvh;max-width:600px;margin:0 auto;display:flex;flex-direction:column}
 .logo{flex:none;width:100%;aspect-ratio:1200/232;background:url(home-logo.webp?v=1) center/cover}
 /* ホーム:大きい3つの柱 */
-.pillars{flex:1;display:flex;flex-direction:column;gap:10px;padding:10px}
-.pillar{flex:1;min-height:120px;position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;
-  background-size:cover;background-position:center;box-shadow:0 3px 8px rgba(0,0,0,.4);-webkit-tap-highlight-color:transparent;transition:transform .08s,filter .08s}
+.pillars{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:10px}
+.pillar{display:block;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.4);
+  -webkit-tap-highlight-color:transparent;transition:transform .08s,filter .08s}
 .pillar:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
-.pillar span{position:absolute;left:0;right:0;bottom:0;padding:8px 14px 9px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.pillar i{display:block;aspect-ratio:3.4/1;background-size:cover;background-position:center}
+.pillar span{display:block;padding:7px 14px 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .pillar span b{display:block;font-size:22px;font-weight:900;letter-spacing:.03em}
 .pillar span small{display:block;font-size:12px;opacity:.95}
 .p-odekake span{background:linear-gradient(90deg,#e07a1a,#c9302c)}
@@ -46,9 +47,9 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
 <main class="app">
  <div class="logo" role="img" aria-label="ぷらっと東海 食べて・見て・楽しむ 東海のおでかけMAP"></div>
  <section class="view pillars" id="v-home">
-  <a class="pillar p-odekake" href="#odekake" style="background-image:url(pillar-odekake.webp?v=1)"><span><b>ぷらっとおでかけ</b><small>パン・ラーメン・温泉・道の駅SAPA・絶景・秋田青森北海道</small></span></a>
-  <a class="pillar p-kurashi" href="#kurashi" style="background-image:url(pillar-kurashi.webp?v=1);background-position:88% center"><span><b>ぷらっと暮らし</b><small>不動産・未来</small></span></a>
-  <a class="pillar p-challenge" href="#challenge" style="background-image:url(pillar-challenge.webp?v=1)"><span><b>ぷらっとチャレンジ</b><small>ストイック・工作</small></span></a>
+  <a class="pillar p-odekake" href="#odekake"><i style="background-image:url(pillar-odekake.webp?v=1)"></i><span><b>ぷらっとおでかけ</b><small>パン・ラーメン・温泉・道の駅SAPA・絶景・秋田青森北海道</small></span></a>
+  <a class="pillar p-kurashi" href="#kurashi"><i style="background-image:url(pillar-kurashi.webp?v=2);background-position:60% center"></i><span><b>ぷらっと暮らし</b><small>不動産・未来</small></span></a>
+  <a class="pillar p-challenge" href="#challenge"><i style="background-image:url(pillar-challenge.webp?v=1)"></i><span><b>ぷらっとチャレンジ</b><small>ストイック・工作</small></span></a>
  </section>
  <section class="view" id="v-odekake" hidden>
   <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっとおでかけ</b></div>
