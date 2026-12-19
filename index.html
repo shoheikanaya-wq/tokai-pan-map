@@ -13,63 +13,89 @@
 *{box-sizing:border-box}
 html{background:#1f6fb8}
 html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
-/* 背景:同じ絵をぼかして全面に敷く(肌色の余白を出さない) */
 body::before{content:"";position:fixed;inset:-30px;background:url(home-main.webp?v=2) center/cover;filter:blur(18px) brightness(.8);z-index:-1}
-.app{height:100dvh;max-width:600px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden}
-.pic{background-image:url(home-main.webp?v=2);background-repeat:no-repeat}
-/* 上:タイトル絵(縦長の画面では少し大きく表示) */
-.top{flex:none;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.top .pic{flex:none;width:100%}
-/* 下:8つのボタン */
-.grid{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+.app{min-height:100dvh;max-width:600px;margin:0 auto;display:flex;flex-direction:column}
+.logo{flex:none;width:100%;aspect-ratio:1200/232;background:url(home-logo.webp?v=1) center/cover}
+/* ホーム:大きい3つの柱 */
+.pillars{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:10px}
+.pillar{display:block;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.4);
+  -webkit-tap-highlight-color:transparent;transition:transform .08s,filter .08s}
+.pillar:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
+.pillar i{display:block;aspect-ratio:3.4/1;background-size:cover;background-position:center}
+.pillar span{display:block;padding:7px 14px 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.pillar span b{display:block;font-size:22px;font-weight:900;letter-spacing:.03em}
+.pillar span small{display:block;font-size:12px;opacity:.95}
+.p-odekake span{background:linear-gradient(90deg,#e07a1a,#c9302c)}
+.p-kurashi span{background:linear-gradient(90deg,#7a5230,#2f6db3)}
+.p-challenge span{background:linear-gradient(90deg,#1b8a5a,#0f6f8f)}
+/* 各柱の中 */
+.bar{display:flex;align-items:center;gap:10px;padding:8px 8px 2px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.bar b{font-size:18px}
+.back{color:#fff;background:rgba(0,0,0,.45);border-radius:99px;padding:6px 14px;text-decoration:none;font-weight:bold;font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
 .tile{display:block;position:relative;border-radius:14px;background-image:url(home-main.webp?v=2);background-repeat:no-repeat;
   box-shadow:0 3px 6px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .08s,filter .08s}
 a.tile:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
 .tile.wide{grid-column:1/-1;background-size:100% 100%;aspect-ratio:2568/559;border-radius:12px}
-
-.soon i{position:absolute;top:6%;right:4%;font-style:normal;font-size:11px;font-weight:900;color:#fff;background:rgba(40,30,20,.75);border-radius:99px;padding:2px 8px}
+.view[hidden]{display:none}
+.view{flex:1}
 footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-align:center;color:#fff;font-size:9.5px;line-height:1.5;white-space:nowrap;text-shadow:0 1px 2px rgba(0,0,0,.6)}
-.tile.wide.soon i{left:2.5%;right:auto}
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <main class="app">
- <div class="top"><div class="pic" role="img" aria-label="ぷらっと東海 食べて・見て・楽しむ 東海のおでかけMAP" style="background-size:100.000% auto;background-position:0.000% 0.000%;aspect-ratio:1696/800"></div></div>
- <nav class="grid" aria-label="ぷらっと東海のメニュー">
+ <div class="logo" role="img" aria-label="ぷらっと東海 食べて・見て・楽しむ 東海のおでかけMAP"></div>
+ <section class="view pillars" id="v-home">
+  <a class="pillar p-odekake" href="#odekake"><i style="background-image:url(pillar-odekake.webp?v=1)"></i><span><b>ぷらっとおでかけ</b><small>パン・ラーメン・温泉・道の駅SAPA・絶景・秋田青森北海道</small></span></a>
+  <a class="pillar p-kurashi" href="#kurashi"><i style="background-image:url(pillar-kurashi.webp?v=2);background-position:60% center"></i><span><b>ぷらっと暮らし</b><small>不動産・未来</small></span></a>
+  <a class="pillar p-challenge" href="#challenge"><i style="background-image:url(pillar-challenge.webp?v=1)"></i><span><b>ぷらっとチャレンジ</b><small>ストイック・工作</small></span></a>
+ </section>
+ <section class="view" id="v-odekake" hidden>
+  <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっとおでかけ</b></div>
+  <nav class="grid" aria-label="ぷらっとおでかけのメニュー">
   <a class="tile" href="new-pan.html" style="background-size:221.121% auto;background-position:6.674% 45.436%;aspect-ratio:767/382" aria-label="ぷらっとパンへ"></a>
   <a class="tile" href="ramen.html" style="background-size:221.121% auto;background-position:93.541% 45.436%;aspect-ratio:767/382" aria-label="ぷらっとラーメンへ"></a>
   <a class="tile" href="onsen.html" style="background-size:221.121% auto;background-position:6.674% 64.694%;aspect-ratio:767/350" aria-label="ぷらっと温泉へ"></a>
   <a class="tile" href="sapa-michi.html" style="background-size:221.121% auto;background-position:93.541% 64.694%;aspect-ratio:767/350" aria-label="ぷらっと道の駅SAPAへ"></a>
   <a class="tile" href="zekkei.html" style="background-size:221.121% auto;background-position:6.674% 81.178%;aspect-ratio:767/307" aria-label="ぷらっと絶景へ"></a>
+  <a class="tile" href="akita-hokkaido.html" style="background-size:221.121% auto;background-position:93.541% 98.779%;aspect-ratio:767/345" aria-label="ぷらっと秋田青森北海道へ"></a>
+  </nav>
+ </section>
+ <section class="view" id="v-kurashi" hidden>
+  <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっと暮らし</b></div>
+  <nav class="grid" aria-label="ぷらっと暮らしのメニュー">
   <a class="tile" href="fudosan.html" style="background-size:221.121% auto;background-position:93.541% 81.178%;aspect-ratio:767/307" aria-label="ぷらっと不動産へ"></a>
   <a class="tile" href="mirai.html" style="background-size:221.121% auto;background-position:6.674% 98.779%;aspect-ratio:767/345" aria-label="ぷらっと未来へ"></a>
-  <a class="tile" href="akita-hokkaido.html" style="background-size:221.121% auto;background-position:93.541% 98.779%;aspect-ratio:767/345" aria-label="ぷらっと秋田青森北海道へ"></a>
+  </nav>
+ </section>
+ <section class="view" id="v-challenge" hidden>
+  <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっとチャレンジ</b></div>
+  <nav class="grid" aria-label="ぷらっとチャレンジのメニュー">
   <a class="tile wide" href="stoic.html" style="background-image:url(tile-stoic.webp?v=6)" aria-label="ぷらっとストイックへ"></a>
   <a class="tile wide" href="kousaku.html" style="background-image:url(tile-kousaku.webp?v=6)" aria-label="ぷらっと工作へ"></a>
- </nav>
+  </nav>
+ </section>
  <footer>
-  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.0.1</span><br>
+  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.1.0</span><br>
   Copyright &copy; 2026 SK. All Rights Reserved.<br>
   No part of this application may be reproduced without prior permission.
  </footer>
 </main>
 <script>
-// 画面の高さに合わせて、タイトル絵を少し大きく(タイトル文字が切れない範囲まで)
-function fitTop(){
-  const app=document.querySelector('.app'),top=document.querySelector('.top'),pic=top.querySelector('.pic');
-  const w=app.clientWidth,H=app.clientHeight,tw=(w-18)/2;
-  const tiles=tw*(382+350+307+345)/767+(w-12)*559/2568*2+42, foot=document.querySelector('footer').offsetHeight;
-  const avail=H-tiles-foot;
-  const pw=Math.min(w*1.8,avail*1696/800);
-  pic.style.width=pw+'px';top.style.height=(pw*800/1696)+'px';
+// ホーム(3つの柱)と、各柱の中を切りかえる。「戻る」でも正しく戻れるように #odekake などを使う
+function show(){
+  const k=location.hash.slice(1),ok=['odekake','kurashi','challenge'].includes(k);
+  document.querySelectorAll('.view').forEach(v=>v.hidden=true);
+  document.getElementById(ok?'v-'+k:'v-home').hidden=false;
+  scrollTo(0,0);
 }
-addEventListener('resize',fitTop);fitTop();
-// 「戻る」でホームに戻ったとき画面が青くなるのを防ぐ(読み込み直す)
+document.querySelectorAll('.back').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();history.length>1&&location.hash?history.back():(location.hash='');}));
+addEventListener('hashchange',show);show();
 addEventListener('pageshow',e=>{ if(e.persisted) location.reload(); });
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js?rev=20261211-home11').catch(err => console.warn('SW registration failed', err));
+    navigator.serviceWorker.register('./sw.js?rev=20261219-home3').catch(err => console.warn('SW registration failed', err));
   });
 }
 </script>
