@@ -13,21 +13,17 @@
 *{box-sizing:border-box}
 html{background:#1f6fb8}
 html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
-body::before{content:"";position:fixed;inset:-30px;background:url(home-main.webp?v=2) center/cover;filter:blur(18px) brightness(.8);z-index:-1}
+body::before{content:"";position:fixed;inset:-30px;background:url(home-v3.webp?v=1) center/cover;filter:blur(18px) brightness(.8);z-index:-1}
 .app{min-height:100dvh;max-width:600px;margin:0 auto;display:flex;flex-direction:column}
 .logo{flex:none;width:100%;aspect-ratio:1200/232;background:url(home-logo.webp?v=1) center/cover}
-/* ホーム:大きい3つの柱 */
-.pillars{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:10px}
-.pillar{display:block;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.4);
-  -webkit-tap-highlight-color:transparent;transition:transform .08s,filter .08s}
-.pillar:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
-.pillar i{display:block;aspect-ratio:3.4/1;background-size:cover;background-position:center}
-.pillar span{display:block;padding:7px 14px 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.pillar span b{display:block;font-size:22px;font-weight:900;letter-spacing:.03em}
-.pillar span small{display:block;font-size:12px;opacity:.95}
-.p-odekake span{background:linear-gradient(90deg,#e07a1a,#c9302c)}
-.p-kurashi span{background:linear-gradient(90deg,#7a5230,#2f6db3)}
-.p-challenge span{background:linear-gradient(90deg,#1b8a5a,#0f6f8f)}
+/* ホーム:1枚絵の上に3つの押せる場所 */
+#v-home{flex:1;display:flex;align-items:center;justify-content:center}
+#v-home[hidden]{display:none}
+.stage{position:relative;width:min(100%,calc(100dvh*1191/2576));aspect-ratio:1191/2576;background:url(home-v3.webp?v=1) center/100% 100% no-repeat}
+.hit{position:absolute;left:2.4%;width:95.2%;border-radius:4.5%/9%;-webkit-tap-highlight-color:transparent;transition:transform .08s,background .08s}
+.hit:active{transform:translateY(3px) scale(.985);background:rgba(0,0,0,.18)}
+body.home .logo.sub{display:none}
+body.home footer{position:fixed;left:0;right:0;bottom:0}
 /* 各柱の中 */
 .bar{display:flex;align-items:center;gap:10px;padding:8px 8px 2px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
 .bar b{font-size:18px}
@@ -45,11 +41,13 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
 </head>
 <body>
 <main class="app">
- <div class="logo" role="img" aria-label="ぷらっと東海 食べて・見て・楽しむ 東海のおでかけMAP"></div>
- <section class="view pillars" id="v-home">
-  <a class="pillar p-odekake" href="#odekake"><i style="background-image:url(pillar-odekake.webp?v=1)"></i><span><b>ぷらっとおでかけ</b><small>パン・ラーメン・温泉・道の駅SAPA・絶景・秋田青森北海道</small></span></a>
-  <a class="pillar p-kurashi" href="#kurashi"><i style="background-image:url(pillar-kurashi.webp?v=2);background-position:60% center"></i><span><b>ぷらっと暮らし</b><small>不動産・未来</small></span></a>
-  <a class="pillar p-challenge" href="#challenge"><i style="background-image:url(pillar-challenge.webp?v=1)"></i><span><b>ぷらっとチャレンジ</b><small>ストイック・工作</small></span></a>
+ <div class="logo sub" role="img" aria-label="ぷらっと東海"></div>
+ <section class="view" id="v-home">
+  <div class="stage" role="img" aria-label="ぷらっと東海 ホーム">
+   <a class="hit" href="#odekake" style="top:25.4%;height:19.1%" aria-label="ぷらっとおでかけ(パン・ラーメン・温泉・道の駅SAPA・絶景・秋田青森北海道)"></a>
+   <a class="hit" href="#kurashi" style="top:45.9%;height:19.1%" aria-label="ぷらっと暮らし(不動産・未来)"></a>
+   <a class="hit" href="#challenge" style="top:66.4%;height:19.1%" aria-label="ぷらっとチャレンジ(ストイック・工作)"></a>
+  </div>
  </section>
  <section class="view" id="v-odekake" hidden>
   <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっとおでかけ</b></div>
@@ -77,7 +75,7 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
   </nav>
  </section>
  <footer>
-  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.1.0</span><br>
+  <span style="color:#fff;font-weight:bold">ぷらっと東海 Ver.2.2.0</span><br>
   Copyright &copy; 2026 SK. All Rights Reserved.<br>
   No part of this application may be reproduced without prior permission.
  </footer>
@@ -87,7 +85,7 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
 function show(){
   const k=location.hash.slice(1),ok=['odekake','kurashi','challenge'].includes(k);
   document.querySelectorAll('.view').forEach(v=>v.hidden=true);
-  document.getElementById(ok?'v-'+k:'v-home').hidden=false;
+  document.getElementById(ok?'v-'+k:'v-home').hidden=false;document.body.classList.toggle('home',!ok);
   scrollTo(0,0);
 }
 document.querySelectorAll('.back').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();history.length>1&&location.hash?history.back():(location.hash='');}));
@@ -95,7 +93,7 @@ addEventListener('hashchange',show);show();
 addEventListener('pageshow',e=>{ if(e.persisted) location.reload(); });
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js?rev=20261219-home3').catch(err => console.warn('SW registration failed', err));
+    navigator.serviceWorker.register('./sw.js?rev=20261219-home5').catch(err => console.warn('SW registration failed', err));
   });
 }
 </script>
