@@ -32,6 +32,7 @@ body.home footer{position:fixed;left:0;right:0;bottom:0}
 .tile{display:block;position:relative;border-radius:14px;background-image:url(home-main.webp?v=2);background-repeat:no-repeat;
   box-shadow:0 3px 6px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .08s,filter .08s}
 a.tile:active{transform:translateY(3px) scale(.985);filter:brightness(.88)}
+.tile.fit{background-size:cover;background-position:center bottom;width:100%;height:min(calc((min(100vw,600px) - 18px)*var(--r)),max(84px,calc((100dvh - 200px)/6 - 6px)))}
 .tile.wide{grid-column:1/-1;background-size:100% 100%;aspect-ratio:2568/559;border-radius:12px}
 /* おでかけ・暮らしも、チャレンジと同じ「1行に1つ、よこいっぱい」にする */
 #v-odekake .grid,#v-kurashi .grid{grid-template-columns:1fr}
@@ -54,12 +55,12 @@ footer{flex:none;padding:2px 8px calc(6px + env(safe-area-inset-bottom));text-al
  <section class="view" id="v-odekake" hidden>
   <div class="bar"><a class="back" href="#">◀ もどる</a><b>ぷらっとおでかけ</b></div>
   <nav class="grid" aria-label="ぷらっとおでかけのメニュー">
-  <a class="tile" href="new-pan.html" style="background-size:221.121% auto;background-position:6.674% 45.436%;aspect-ratio:767/382" aria-label="ぷらっとパンへ"></a>
-  <a class="tile" href="ramen.html" style="background-size:221.121% auto;background-position:93.541% 45.436%;aspect-ratio:767/382" aria-label="ぷらっとラーメンへ"></a>
-  <a class="tile" href="onsen.html" style="background-size:221.121% auto;background-position:6.674% 64.694%;aspect-ratio:767/350" aria-label="ぷらっと温泉へ"></a>
-  <a class="tile" href="sapa-michi.html" style="background-size:221.121% auto;background-position:93.541% 64.694%;aspect-ratio:767/350" aria-label="ぷらっと道の駅SAPAへ"></a>
-  <a class="tile" href="zekkei.html" style="background-size:221.121% auto;background-position:6.674% 81.178%;aspect-ratio:767/307" aria-label="ぷらっと絶景へ"></a>
-  <a class="tile" href="akita-hokkaido.html" style="background-size:221.121% auto;background-position:93.541% 98.779%;aspect-ratio:767/345" aria-label="ぷらっと秋田青森北海道へ"></a>
+  <a class="tile fit" href="new-pan.html" style="background-image:url(tile-pan.webp?v=1);--r:0.4972" aria-label="ぷらっとパンへ"></a>
+  <a class="tile fit" href="ramen.html" style="background-image:url(tile-ramen.webp?v=1);--r:0.4972" aria-label="ぷらっとラーメンへ"></a>
+  <a class="tile fit" href="onsen.html" style="background-image:url(tile-onsen.webp?v=1);--r:0.4567" aria-label="ぷらっと温泉へ"></a>
+  <a class="tile fit" href="sapa-michi.html" style="background-image:url(tile-sapa.webp?v=1);--r:0.4567" aria-label="ぷらっと道の駅SAPAへ"></a>
+  <a class="tile fit" href="zekkei.html" style="background-image:url(tile-zekkei.webp?v=1);--r:0.3996" aria-label="ぷらっと絶景へ"></a>
+  <a class="tile fit" href="akita-hokkaido.html" style="background-image:url(tile-akita.webp?v=1);--r:0.4494" aria-label="ぷらっと秋田青森北海道へ"></a>
   </nav>
  </section>
  <section class="view" id="v-kurashi" hidden>
