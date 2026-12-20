@@ -91,6 +91,20 @@
    "zone": "中心部"
   },
   {
+   "name": "北海道ラーメン なまら",
+   "catchphrase": "辛味噌スープの味噌ラーメン専門店",
+   "openingHours": [
+    "公式サイト・公式SNSで営業時間を確かめられなかったため要確認"
+   ],
+   "address": "愛知県小牧市下小針天神1丁目133-3",
+   "verify": true,
+   "type": "ラーメン",
+   "area": "小牧",
+   "landmark": "名鉄小牧口駅から車で4分ほど",
+   "checkedAt": "2026-12-20",
+   "zone": "中心部"
+  },
+  {
    "name": "自家製麺 いづみ",
    "catchphrase": "自家製の麺で出す担々麺が看板の店",
    "openingHours": [
