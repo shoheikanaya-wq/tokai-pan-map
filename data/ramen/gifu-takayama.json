@@ -11,21 +11,20 @@
   "shops": [
     {
       "name": "宮川中華そば",
-      "catchphrase": "「みやちゅう」と呼ばれて親しまれる、1983年からの老舗。焼きそばも人気",
+      "catchphrase": "下岡本町にある、高山の中華そばの店",
       "openingHours": [
         "営業時間は要確認"
       ],
       "address": "岐阜県高山市下岡本町1360-19",
       "verify": true,
       "type": "ラーメン",
-      "landmark": "国道41号 高山バイパス沿い",
       "checkedAt": "2026-12-26",
       "pick": true,
       "zone": "市内"
     },
     {
       "name": "麺屋とと",
-      "catchphrase": "古民家で食べる、魚介のうまみが濃い高山中華そば",
+      "catchphrase": "総和町にあるラーメン店",
       "openingHours": [
         "営業時間は要確認"
       ],
@@ -38,14 +37,13 @@
     },
     {
       "name": "飛騨高山 中華そば専門店 M",
-      "catchphrase": "しょうゆの中華そばのほか、飛騨牛をのせた塩そばもある",
+      "catchphrase": "本町にある中華そばの専門店",
       "openingHours": [
         "営業時間は要確認"
       ],
       "address": "岐阜県高山市本町2-10",
       "verify": true,
       "type": "ラーメン",
-      "landmark": "高山駅から歩いて約9分",
       "checkedAt": "2026-12-26",
       "pick": true,
       "zone": "市内"

@@ -11,7 +11,7 @@
   "shops": [
     {
       "name": "らぁめん 登里勝",
-      "catchphrase": "寿司職人が作る、桑名のはまぐりを使ったラーメンで知られる店",
+      "catchphrase": "昼と夜でスープが変わる、京町のラーメン店",
       "openingHours": [
         "営業時間は要確認"
       ],
@@ -24,7 +24,7 @@
     },
     {
       "name": "らぁめん 五郎左",
-      "catchphrase": "登里勝が監修した豚骨や鶏しょうゆのラーメン。一品料理も多い",
+      "catchphrase": "登里勝が監修した、豚骨と鶏しょうゆのラーメン。一品料理もある",
       "openingHours": [
         "営業時間は要確認"
       ],
@@ -32,19 +32,6 @@
       "verify": true,
       "type": "ラーメン",
       "landmark": "桑名駅から歩いて約3分",
-      "checkedAt": "2026-12-26",
-      "pick": true,
-      "zone": "市内"
-    },
-    {
-      "name": "有楽家 桑名店",
-      "catchphrase": "豚骨しょうゆの横浜家系ラーメンの店",
-      "openingHours": [
-        "営業時間は要確認"
-      ],
-      "address": "三重県桑名市小貝須423-1",
-      "verify": true,
-      "type": "ラーメン",
       "checkedAt": "2026-12-26",
       "pick": true,
       "zone": "市内"

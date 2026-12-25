@@ -11,7 +11,7 @@
   "shops": [
     {
       "name": "碧天ラーメン 恵那店",
-      "catchphrase": "にんにくのきいた辛い「ベトコンラーメン」が名物の店",
+      "catchphrase": "ベトコンラーメンのある店",
       "openingHours": [
         "営業時間は要確認"
       ],
@@ -24,7 +24,7 @@
     },
     {
       "name": "麺屋ささいち",
-      "catchphrase": "極太麺に肉を山盛りにした、食べごたえのあるラーメン",
+      "catchphrase": "大井町にあるラーメン店",
       "openingHours": [
         "営業時間は要確認"
       ],
@@ -37,14 +37,13 @@
     },
     {
       "name": "来来亭 恵那店",
-      "catchphrase": "背脂の浮いた京都風しょうゆラーメンのチェーン店",
+      "catchphrase": "全国にあるラーメンチェーンの恵那の店",
       "openingHours": [
         "営業時間は要確認"
       ],
       "address": "岐阜県恵那市長島町中野1-7-6",
       "verify": true,
       "type": "ラーメン",
-      "landmark": "恵那文化センターの近く",
       "checkedAt": "2026-12-26",
       "pick": true,
       "zone": "市内"
