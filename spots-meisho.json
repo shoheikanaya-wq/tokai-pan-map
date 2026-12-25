@@ -113,7 +113,7 @@
         "駐車場あり(124台)"
       ],
       "website": "https://www.taharakankou.gr.jp/spot/spot.php?search_category1=&spot_id=6",
-      "catchphrase": "渥美半島の先っぽに弓なりに続く、太平洋の白い砂浜",
+      "catchphrase": "渥美半島の先端に弓なりに続く、太平洋の白い砂浜",
       "highlights": [
         "伊良湖岬灯台まで歩ける",
         "「椰子の実」の歌の舞台",
@@ -350,7 +350,7 @@
       "type": "絶景・名所",
       "address": "三重県熊野市から南牟婁郡紀宝町にかけての海岸",
       "openingHours": [
-        "海岸のため営業時間の案内はなし(熊野市・観光協会のページに記載なし)"
+        "海岸のため営業時間の案内はなし"
       ],
       "website": "https://www.kumano-kankou.info/tourism/interest/",
       "catchphrase": "熊野灘に沿って約22km続く、日本一長いといわれる砂礫の海岸",
@@ -393,7 +393,7 @@
       "address": "愛知県常滑市栄町3-8(とこなめ観光案内所)",
       "openingHours": [
         "散策自由・無料",
-        "沿道のお店や施設は休みがそれぞれちがうため要確認",
+        "沿道のお店や施設は休みがそれぞれ違うため要確認",
         "廻船問屋瀧田家 入場200円(中学生以下無料)"
       ],
       "website": "https://www.tokoname-kankou.net/spot/detail/1/",
@@ -435,7 +435,7 @@
       "type": "絶景・名所",
       "address": "静岡県伊東市富戸",
       "openingHours": [
-        "見学時間・入場料は公式サイトに記載がないため要確認",
+        "見学時間・入場料は要確認",
         "伊東市門脇駐車場 15分まで無料、それより長いと1日500円(乗用車123台)"
       ],
       "website": "https://itospa.com/spot/detail_54002.html",
@@ -456,7 +456,7 @@
       "address": "三重県熊野市井戸町",
       "openingHours": [
         "いつでも自由に見られる(年中無休・無料)",
-        "駐車場は案内によって「あり」「なし」とちがうため要確認"
+        "駐車場は案内によって「あり」「なし」と違うため要確認"
       ],
       "website": "https://kumano-kankou.com/?p=20",
       "catchphrase": "海に向かってほえるライオンのような形をした、高さ約25mの大岩",
@@ -468,12 +468,12 @@
       "verify": true,
       "checkedAt": "2026-12-01"
     },
-    {"placeId":"meisho-ena-iwamurajo-ato","name":"岩村城跡","area":"恵那市","type":"絶景・名所","address":"岐阜県恵那市岩村町字城山","openingHours":["駐車場は岩村歴史資料館の前と本丸にあり、資料館前は無料。本丸へ車で上る道は大型車(マイクロバスなど)は通れない","岩村歴史資料館から山道を歩いて約20〜30分。石段や坂が多いので歩きやすい靴で","恵那ICから車で約20分","見学できる時間・料金は確認できなかったため要確認(恵那市観光協会岩村支部 0573-43-3231)"],"website":"https://www.kankou-gifu.jp/spot/1344/","catchphrase":"標高713mの山の上にある、日本三大山城のひとつ","highlights":["備中松山城・高取城と並ぶ日本三大山城。城のあった城山は標高713m","本丸の北東に、石垣が6段かさなる「六段壁」がある","ふもとの城下町は、国の重要伝統的建造物群保存地区"],"verify":true,"checkedAt":"2026-12-13"},
+    {"placeId":"meisho-ena-iwamurajo-ato","name":"岩村城跡","area":"恵那市","type":"絶景・名所","address":"岐阜県恵那市岩村町字城山","openingHours":["駐車場は岩村歴史資料館の前と本丸にあり、資料館前は無料。本丸へ車で上る道は大型車(マイクロバスなど)は通れない","岩村歴史資料館から山道を歩いて約20〜30分。石段や坂が多いので歩きやすい靴で","恵那ICから車で約20分","見学できる時間・料金は要確認(恵那市観光協会岩村支部 0573-43-3231)"],"website":"https://www.kankou-gifu.jp/spot/1344/","catchphrase":"標高713mの山の上にある、日本三大山城のひとつ","highlights":["備中松山城・高取城と並ぶ日本三大山城。城のあった城山は標高713m","本丸の北東に、石垣が6段かさなる「六段壁」がある","ふもとの城下町は、国の重要伝統的建造物群保存地区"],"verify":true,"checkedAt":"2026-12-13"},
     {"placeId":"meisho-kawanehon-yume-no-tsuribashi","name":"夢の吊橋(寸又峡)","area":"榛原郡川根本町","type":"絶景・名所","address":"静岡県榛原郡川根本町千頭(寸又峡温泉)","openingHours":["営業時間 7:00〜17:00(季節により延長・短縮あり)","料金 1人500円(寸又峡エリア全体の保全協力金)","寸又峡温泉バス停から遊歩道で徒歩約30分、または有料駐車場から徒歩約20〜30分","大井川鐡道の千頭駅からバスで約40分。本数が少ない。新東名の島田金谷ICから車で約105分","最新の通行状況は川根本町観光協会(0547-59-2746)に要確認"],"website":"https://www.town.kawanehon.shizuoka.jp/material/files/group/22/YOKKA2.pdf","catchphrase":"エメラルドグリーンのダム湖の上をゆらゆら渡る、長さ90mの吊橋","highlights":["高さ8m・長さ90mの吊橋で、歩くと揺れる","周りの山の緑や紅葉と、ダム湖の水の色を橋の上から見られる","橋の真ん中で恋の願いごとをすると叶うといわれている"],"verify":true,"checkedAt":"2026-12-01"},
-    {"placeId":"meisho-kumano-hananoiwaya-shrine","name":"花の窟神社","area":"熊野市","type":"絶景・名所","address":"三重県熊野市有馬町130","openingHours":["神社の通常の参拝時間と料金は確認できなかったため要確認(熊野市観光協会 0597-89-0100)","駐車場は第1が満車のときだけ第2を使えます","JR熊野市駅からバスで約4分、熊野尾鷲道路の熊野大泊ICから車で約10分"],"website":"https://www.kankomie.or.jp/spot/6677.html","catchphrase":"社殿がなく、高さ45mの巨岩そのものをまつる世界遺産の古い聖地","highlights":["岩壁そのものがご神体","世界遺産「紀伊山地の霊場と参詣道」の一部","2月と10月の例大祭で大綱を掛け渡す「お綱掛け神事」","となりに道の駅 熊野・花の窟がある"],"verify":true,"checkedAt":"2026-12-02"},
-    {"placeId":"meisho-shinshiro-horaijisan","name":"鳳来寺山(鳳来寺)","area":"新城市","type":"絶景・名所","address":"愛知県新城市門谷字鳳来寺1","openingHours":["拝観時間は確認できなかったため要確認(鳳来寺 0536-35-1004)","入山は無料。鳳来寺山パークウェイ駐車場は8:00〜15:00(入場は16:00まで)・普通車550円(11月・12月29日〜1月3日などの繁忙期は倍額)","鳳来寺山もみじまつりは2026年12月6日(日)まで"],"website":"https://aichinow.pref.aichi.jp/spots/detail/50/","catchphrase":"1,425段の石段をのぼると古いお寺と深い森に出会える、紅葉の名所の山","highlights":["山ぜんたいが国の名勝・天然記念物","高さ約60m・樹齢約800年の傘杉と、国の重要文化財の仁王門","新東名の新城ICから車で約20分"],"verify":true,"checkedAt":"2026-12-02"},
+    {"placeId":"meisho-kumano-hananoiwaya-shrine","name":"花の窟神社","area":"熊野市","type":"絶景・名所","address":"三重県熊野市有馬町130","openingHours":["神社の通常の参拝時間と料金は要確認(熊野市観光協会 0597-89-0100)","駐車場は第1が満車のときだけ第2を使えます","JR熊野市駅からバスで約4分、熊野尾鷲道路の熊野大泊ICから車で約10分"],"website":"https://www.kankomie.or.jp/spot/6677.html","catchphrase":"社殿がなく、高さ45mの巨岩そのものをまつる世界遺産の古い聖地","highlights":["岩壁そのものがご神体","世界遺産「紀伊山地の霊場と参詣道」の一部","2月と10月の例大祭で大綱を掛け渡す「お綱掛け神事」","となりに道の駅 熊野・花の窟がある"],"verify":true,"checkedAt":"2026-12-02"},
+    {"placeId":"meisho-shinshiro-horaijisan","name":"鳳来寺山(鳳来寺)","area":"新城市","type":"絶景・名所","address":"愛知県新城市門谷字鳳来寺1","openingHours":["拝観時間は要確認(鳳来寺 0536-35-1004)","入山は無料。鳳来寺山パークウェイ駐車場は8:00〜15:00(入場は16:00まで)・普通車550円(11月・12月29日〜1月3日などの繁忙期は倍額)","鳳来寺山もみじまつりは2026年12月6日(日)まで"],"website":"https://aichinow.pref.aichi.jp/spots/detail/50/","catchphrase":"1,425段の石段をのぼると古いお寺と深い森に出会える、紅葉の名所の山","highlights":["山ぜんたいが国の名勝・天然記念物","高さ約60m・樹齢約800年の傘杉と、国の重要文化財の仁王門","新東名の新城ICから車で約20分"],"verify":true,"checkedAt":"2026-12-02"},
     {"placeId":"meisho-hamamatsu-jo","name":"浜松城","area":"浜松市","type":"絶景・名所","address":"静岡県浜松市中央区元城町100-2","openingHours":["8:30〜16:30(最終入場は閉館10分前まで)","休み:12月29日〜31日","観覧料 大人(高校生以上)200円。中学生以下と70歳以上は無料"],"website":"https://hamamatsu-daisuki.net/pickup/7915/","catchphrase":"家康ゆかりの城。天守の展望台から浜松の街を見わたせる","highlights":["徳川家康に関する展示","天守の展望台からの眺め","御城印がある"],"verify":false,"checkedAt":"2026-12-13"},
-    {"placeId":"meisho-shinshiro-abaki-nanataki","name":"阿寺の七滝","area":"新城市","type":"絶景・名所","address":"愛知県新城市下吉田沢谷下25-3(駐車場の住所)","openingHours":["通年開放。見学無料","駐車場は普通車300円・バイク100円。駐車場から滝まで徒歩約15分","売店は4〜11月の土日のみ営業","現地の通行止めなど最新の状況は確かめられなかったため要確認(新城市観光課 0536-23-7613)"],"website":"https://www.aichinow.pref.aichi.jp/spots/detail/138/","catchphrase":"七段に流れ落ちる、奥三河の名瀑","highlights":["断層の崖を七段に流れ落ちる滝","日本の滝百選に選ばれ、国の名勝・天然記念物に指定されている","近くで中央構造線を見られる"],"verify":true,"checkedAt":"2026-12-04"},
+    {"placeId":"meisho-shinshiro-abaki-nanataki","name":"阿寺の七滝","area":"新城市","type":"絶景・名所","address":"愛知県新城市下吉田沢谷下25-3(駐車場の住所)","openingHours":["通年開放。見学無料","駐車場は普通車300円・バイク100円。駐車場から滝まで徒歩約15分","売店は4〜11月の土日のみ営業","現地の通行止めなど最新の状況は要確認(新城市観光課 0536-23-7613)"],"website":"https://www.aichinow.pref.aichi.jp/spots/detail/138/","catchphrase":"七段に流れ落ちる、奥三河の名瀑","highlights":["断層の崖を七段に流れ落ちる滝","日本の滝百選に選ばれ、国の名勝・天然記念物に指定されている","近くで中央構造線を見られる"],"verify":true,"checkedAt":"2026-12-04"},
     {
       "placeId": "meisho-hirayu-ohtaki",
       "name": "平湯大滝",
@@ -495,24 +495,24 @@
       "verify": false,
       "checkedAt": "2026-12-13"
     },
-    {"placeId":"meisho-gifu-park","name":"岐阜公園","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市大宮町","openingHours":["休み:無休(岐阜の旅ガイドの掲載情報)","入園無料。乗用車で堤外駐車場を使うときは1日310円(1時間までは無料)。駐車場は8:30〜21:00","岐阜城の天守閣と資料館の改修工事にともない、金華山の登山道「めい想の小径」の一部が通行止め","公園の開園時間は案内に書かれていないため要確認"],"website":"http://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00002","catchphrase":"信長ゆかりの庭と、金華山のふもとをゆっくり歩く公園","highlights":["信長公居館跡や信長の庭がある","春は桜ごしの岐阜城、秋は紅葉が見どころ","ぎふ金華山ロープウェーの山麓駅と登山道の入口がある"],"verify":true,"checkedAt":"2026-12-13"},
+    {"placeId":"meisho-gifu-park","name":"岐阜公園","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市大宮町","openingHours":["休み:無休(岐阜の旅ガイドの掲載情報)","入園無料。乗用車で堤外駐車場を使うときは1日310円(1時間までは無料)。駐車場は8:30〜21:00","岐阜城の天守閣と資料館の改修工事にともない、金華山の登山道「めい想の小径」の一部が通行止め","公園の開園時間は要確認"],"website":"http://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00002","catchphrase":"信長ゆかりの庭と、金華山のふもとをゆっくり歩く公園","highlights":["信長公居館跡や信長の庭がある","春は桜ごしの岐阜城、秋は紅葉が見どころ","ぎふ金華山ロープウェーの山麓駅と登山道の入口がある"],"verify":true,"checkedAt":"2026-12-13"},
     {"placeId": "meisho-anorisaki-lighthouse", "name": "安乗埼灯台", "area": "志摩市", "type": "絶景・名所", "address": "三重県志摩市阿児町安乗794-1", "openingHours": ["9:00〜12:00、13:00〜16:00(3〜10月の土日祝は16:30まで)。入場は終了15分前まで", "年中無休(荒天などで中止や時間変更あり)", "参観寄付金 中学生以上300円、小学生以下無料"], "website": "https://www.kankomie.or.jp/spot/2241", "catchphrase": "太平洋に突き出た岬に立つ、四角い白い灯台", "highlights": ["全国でもめずらしい四角形の灯台に登れる", "まわりは芝生の広い岬の園地", "入館無料の灯台資料館がある"], "verify": false, "checkedAt": "2026-12-08"},
     {"placeId":"meisho-higashiyama-sky-tower","name":"東山スカイタワー","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市千種区田代町瓶杁1-8","openingHours":["9:00〜21:30(入館は21:00まで)","休み:月曜(祝日の場合は翌日)と年末年始","入館料 大人(高校生以上)300円、中学生以下無料"],"website":"https://higashiyamaskytower.jp/","catchphrase":"名古屋の街を高いところから見渡すタワー","highlights":["東山動植物園のとなりにある","360度のパノラマ展望室がある","上の階にスカイラウンジがある"],"verify":false,"checkedAt":"2026-12-13"},
-    {"placeId":"meisho-mino-udatsu-machinami","name":"うだつの上がる町並み","area":"美濃市","type":"絶景・名所","address":"岐阜県美濃市加治屋町1959-1(岐阜県観光公式サイトの所在地)","openingHours":["町並みの散策に入場料や決まった時間はない(店や施設ごとに異なり、確かめられなかったため要確認)","美濃市観光協会は2026年12月4日にもお知らせを更新している","駐車場:普通車は最初の30分無料、その後2時間100円(県観光サイト)"],"website":"https://www.kankou-gifu.jp/spot/detail_1189.html","catchphrase":"うだつが並ぶ江戸時代の商人の町並みを歩く","highlights":["屋根の両はしを高くした防火壁「うだつ」が多く残る","国の伝統的建造物群保存地区になっている","古民家のカフェや酒蔵、美濃和紙の店が並ぶ"],"verify":true,"checkedAt":"2026-12-09"},
+    {"placeId":"meisho-mino-udatsu-machinami","name":"うだつの上がる町並み","area":"美濃市","type":"絶景・名所","address":"岐阜県美濃市加治屋町1959-1(岐阜県観光公式サイトの所在地)","openingHours":["町並みの散策に入場料や決まった時間はない(店や施設の時間は要確認)","美濃市観光協会は2026年12月4日にもお知らせを更新している","駐車場:普通車は最初の30分無料、その後2時間100円(県観光サイト)"],"website":"https://www.kankou-gifu.jp/spot/detail_1189.html","catchphrase":"うだつが並ぶ江戸時代の商人の町並みを歩く","highlights":["屋根の両はしを高くした防火壁「うだつ」が多く残る","国の伝統的建造物群保存地区になっている","古民家のカフェや酒蔵、美濃和紙の店が並ぶ"],"verify":true,"checkedAt":"2026-12-09"},
     {"placeId":"meisho-kunozan-toshogu","name":"久能山東照宮","area":"静岡市","type":"絶景・名所","address":"静岡県静岡市駿河区根古屋390","openingHours":["拝観 9:00〜17:00、年中無休","社殿の拝観料 大人700円・小中学生300円(博物館は大人600円・小中学生300円、両方の券は大人1,200円・小中学生500円)","日本平ロープウェイで行ける(片道 大人700円・小人350円、静岡市の案内)"],"website":"https://www.toshogu.or.jp/worship/fees.php","catchphrase":"駿河湾を見下ろす山の上に建つ、徳川家康ゆかりの神社","highlights":["国宝の社殿が山の上にある","日本平ロープウェイで登れる","2026年秋には夜間ライトアップの特別拝観が行われた"],"verify":false,"checkedAt":"2026-12-13"},
-    {"placeId":"meisho-magomejuku","name":"馬籠宿","area":"中津川市","type":"絶景・名所","address":"岐阜県中津川市馬籠","openingHours":["町並みの散策は自由(店や施設の時間はそれぞれちがうため要確認)","宿場の中は10:00〜16:00に車が通れない。駐車場は上下の入口の近くにある","藤村記念館は12〜2月の水曜が休館"],"website":"https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/5/2/756.html","catchphrase":"石畳の坂道を歩いて、中山道の宿場町と山の景色を楽しむ","highlights":["中山道の43番目の宿場町","坂に沿って食事処や土産物店が並ぶ","作家・島崎藤村の生まれた場所に藤村記念館がある"],"verify":true,"checkedAt":"2026-12-10"},
+    {"placeId":"meisho-magomejuku","name":"馬籠宿","area":"中津川市","type":"絶景・名所","address":"岐阜県中津川市馬籠","openingHours":["町並みの散策は自由(店や施設の時間はそれぞれ違うため要確認)","宿場の中は10:00〜16:00に車が通れない。駐車場は上下の入口の近くにある","藤村記念館は12〜2月の水曜が休館"],"website":"https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/5/2/756.html","catchphrase":"石畳の坂道を歩いて、中山道の宿場町と山の景色を楽しむ","highlights":["中山道の43番目の宿場町","坂に沿って食事処や土産物店が並ぶ","作家・島崎藤村の生まれた場所に藤村記念館がある"],"verify":true,"checkedAt":"2026-12-10"},
     {"placeId":"meisho-arimatsu-machinami","name":"有松の町並み","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市緑区有松(有松・鳴海絞会館は有松3008)","openingHours":["町並みの散策は自由","有松・鳴海絞会館は9:30〜17:00(実演は16:30まで)","会館の年末年始の休みは2026年12月28日〜2027年1月4日。ほかに臨時休館がある","会館の資料室は大人300円、小中高生100円"],"website":"https://www.city.nagoya.jp/kankou/rekishi/1017254/1017261.html","catchphrase":"絞り染めで栄えた商家が並ぶ、東海道の町並み","highlights":["国の重要伝統的建造物群保存地区に選ばれている","絞り問屋の大きな建物が旧東海道沿いに残る","名鉄の有松駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-10"},
     {"placeId":"meisho-nagoyajo","name":"名古屋城","area":"名古屋市","type":"絶景・名所","address":"愛知県名古屋市中区本丸1-1","openingHours":["9:00〜16:30(本丸御殿の入場は16:00まで)","休みは12月29日〜1月1日","観覧料:大人1,000円、中学生以下は無料","天守閣の中は閉館中で入れない"],"website":"https://aichinow.pref.aichi.jp/spots/detail/17/","catchphrase":"金のしゃちほこの天守を見上げ、きらびやかな本丸御殿を歩く","highlights":["復元された本丸御殿を見学できる","2027年1月2日〜11日は「名古屋城冬まつり」がある","地下鉄の名古屋城駅から歩いて約5分"],"verify":false,"checkedAt":"2026-12-11"},
     {"placeId":"meisho-ise-naiku","name":"伊勢神宮 内宮(皇大神宮)","area":"伊勢市","type":"絶景・名所","address":"三重県伊勢市宇治館町1","openingHours":["10月〜12月の参拝は5:00〜17:00(1月〜4月は18:00まで)","年末年始は12月31日5:00から夜通し、1月1日〜3日は終日。1月4日は20:00まで、5日・6日は5:00〜20:00","年末年始は交通規制がある"],"website":"https://www.isejingu.or.jp/visit/","catchphrase":"宇治橋を渡って、静かな森の中のお宮へ","highlights":["入口の宇治橋では、冬至のころに鳥居の向こうから日が昇る","伊勢市駅・宇治山田駅からバスで約20分(内宮前)"],"verify":false,"checkedAt":"2026-12-12"},
     {"placeId":"meisho-nirayama-hansharo","name":"韮山反射炉","area":"伊豆の国市","type":"絶景・名所","address":"静岡県伊豆の国市中260-1","openingHours":["10月〜2月は9:00〜16:30(3月〜9月は17:00まで)","休みは第3水曜(祝日の場合は翌日)と12月31日・1月1日。臨時の休みもある","観覧料:大人(高校生以上)500円・小中学生などは50円"],"website":"https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/hansyaro/index.html","catchphrase":"幕末に大砲をつくるために築かれた、世界遺産の炉","highlights":["世界遺産「明治日本の産業革命遺産」のひとつ","ガイダンスセンターで歴史を学べる","江川邸との共通入場券がある"],"verify":false,"checkedAt":"2026-12-12"},
     {"placeId":"meisho-kakegawa-castle","name":"掛川城","area":"掛川市","type":"絶景・名所","address":"静岡県掛川市掛川1138-24","openingHours":["11月〜12月は9:00〜16:30(受付は16:00まで)。ふだんは17:00まで(受付は16:30まで)","年中無休","天守閣・御殿:大人410円・小中学生150円"],"website":"https://kakegawajo.com/user-guide/","catchphrase":"木造で建て直した天守閣と、江戸時代の御殿が見られる城","highlights":["天守閣と御殿をまとめて見学できる","近くに美術館などもある"],"verify":false,"checkedAt":"2026-12-13"},
     {"placeId":"meisho-ise-jingu-geku","name":"伊勢神宮 外宮(豊受大神宮)","area":"伊勢市","type":"絶景・名所","address":"三重県伊勢市豊川町279","openingHours":["10月〜12月は5:00〜17:00","1月〜4月と9月は5:00〜18:00、5月〜8月は5:00〜19:00","年末年始は時間が変わるため、公式の最新情報を確認"],"website":"https://www.isejingu.or.jp/visit/","catchphrase":"伊勢市駅から歩いて行ける、森に囲まれたお宮","highlights":["伊勢市駅から歩いて約5分","別宮の多賀宮・土宮・風宮もある","内宮とあわせてめぐれる"],"verify":false,"checkedAt":"2026-12-14"},
-    {"placeId":"meisho-mishima-taisha","name":"三嶋大社","area":"三島市","type":"絶景・名所","address":"静岡県三島市大宮町2-1-5","openingHours":["宝物館は9:00〜16:00(大人500円)","駐車場は1時間200円(2025年11月の案内)。年末年始は使い方が変わる","境内に入れる時間は、公式の案内で確かめられなかったため要確認"],"website":"https://www.mishimataisha.or.jp/treasure","catchphrase":"三島の町なかにある、歴史ある大きな神社","highlights":["本殿・幣殿・拝殿は国の重要文化財","宝物館がある","初詣の時期は混み合う"],"verify":true,"checkedAt":"2026-12-14"},
+    {"placeId":"meisho-mishima-taisha","name":"三嶋大社","area":"三島市","type":"絶景・名所","address":"静岡県三島市大宮町2-1-5","openingHours":["宝物館は9:00〜16:00(大人500円)","駐車場は1時間200円(2025年11月の案内)。年末年始は使い方が変わる","境内に入れる時間は要確認"],"website":"https://www.mishimataisha.or.jp/treasure","catchphrase":"三島の町なかにある、歴史ある大きな神社","highlights":["本殿・幣殿・拝殿は国の重要文化財","宝物館がある","初詣の時期は混み合う"],"verify":true,"checkedAt":"2026-12-14"},
     {"placeId":"meisho-takayama-furuimachinami","name":"飛騨高山 古い町並","area":"高山市","type":"絶景・名所","address":"岐阜県高山市上三之町ほか","openingHours":["町並みの散策は自由","お店はおよそ9:00〜18:00(店ごとに異なる)","火曜か水曜が休みの店が多い"],"website":"https://www.hidatakayama.or.jp/spot/detail_1101.html","catchphrase":"格子の家と造り酒屋が続く、城下町の面影が残る通り","highlights":["国の重要伝統的建造物群保存地区","造り酒屋や工芸品の店がある","JR高山駅から歩いて約15分"],"verify":false,"checkedAt":"2026-12-16"},
-    {"placeId":"meisho-tsubaki-okami-yashiro","name":"椿大神社","area":"鈴鹿市","type":"絶景・名所","address":"三重県鈴鹿市山本町1871","openingHours":["参拝できる時間は、公式の案内で確かめられなかったため要確認","初詣の時期は混み合うことがある"],"website":"https://www.kankomie.or.jp/spot/2917","catchphrase":"猿田彦大神をまつる、鈴鹿のふもとの神社","highlights":["「みちびきの神様」として知られる","境内に茶室の鈴松庵がある"],"verify":true,"checkedAt":"2026-12-16"},
+    {"placeId":"meisho-tsubaki-okami-yashiro","name":"椿大神社","area":"鈴鹿市","type":"絶景・名所","address":"三重県鈴鹿市山本町1871","openingHours":["参拝できる時間は要確認","初詣の時期は混み合うことがある"],"website":"https://www.kankomie.or.jp/spot/2917","catchphrase":"猿田彦大神をまつる、鈴鹿のふもとの神社","highlights":["「みちびきの神様」として知られる","境内に茶室の鈴松庵がある"],"verify":true,"checkedAt":"2026-12-16"},
     {"placeId":"meisho-tanigumisan-kegonji","name":"谷汲山華厳寺","area":"揖斐川町","type":"絶景・名所","address":"岐阜県揖斐郡揖斐川町谷汲徳積23","openingHours":["拝観は8:00〜17:00(拝観料は無料)","納経の受付は8:00〜16:30"],"website":"https://www.town.ibigawa.lg.jp/site/kankou/2418.html","catchphrase":"西国三十三所の満願の寺。参道の桜と紅葉でも知られる","highlights":["西国三十三所の33番目のお寺","春は参道の桜、秋はもみじ","「谷汲さん」の名で親しまれている"],"verify":false,"checkedAt":"2026-12-17"},
     {"placeId":"meisho-ryotanji","name":"龍潭寺","area":"浜松市","type":"絶景・名所","address":"静岡県浜松市浜名区引佐町井伊谷1989","openingHours":["拝観は9:00〜16:00(16:30に閉門)","休みは8月15日と12月22日〜27日。行事などで臨時に休むことがある","拝観料は高校生以上700円、小中学生300円"],"website":"https://www.ryotanji.com/","catchphrase":"井伊家ゆかりの、国の名勝の庭園があるお寺","highlights":["小堀遠州の作と伝わる庭園","うぐいす張りの廊下","春はさつき、秋はドウダンツツジの紅葉"],"verify":false,"checkedAt":"2026-12-17"},
-    {"placeId":"meisho-iga-ueno-castle","name":"伊賀上野城","area":"伊賀市","type":"絶景・名所","address":"三重県伊賀市上野丸之内106","openingHours":["観光三重のページでは9:00〜17:00(入館は16:45まで)、休みは12月29日〜31日","入場料は観光三重のページに金額がなく、公式サイトも開けなかったため要確認"],"website":"https://www.kankomie.or.jp/spot/3156.html","catchphrase":"高い石垣と白い天守が目立つ、伊賀上野のお城","highlights":["高い石垣","白い天守","お城のまわりを歩ける公園"],"verify":true,"checkedAt":"2026-12-18"},
-    {"placeId":"meisho-izu-shuzenji","name":"修禅寺","area":"伊豆市","type":"絶景・名所","address":"静岡県伊豆市修善寺964","openingHours":["伊豆市観光情報サイトでは、宝物殿は8:30〜16:30(10〜3月は16:00まで)、休みなし","宝物殿の拝観料は大人300円(小中学生の金額は表記があいまいなため要確認)","境内そのものの開放時間は確かめられなかったため要確認"],"website":"https://kanko.city.izu.shizuoka.jp/sightseeing/shuzenji-temple/","catchphrase":"修善寺温泉の中心にある、歴史あるお寺","highlights":["修善寺温泉の街歩きの中心","宝物殿がある","近くを散策できる(竹林の小径など)"],"verify":true,"checkedAt":"2026-12-18"}
+    {"placeId":"meisho-iga-ueno-castle","name":"伊賀上野城","area":"伊賀市","type":"絶景・名所","address":"三重県伊賀市上野丸之内106","openingHours":["9:00〜17:00(入館は16:45まで)、休みは12月29日〜31日","入場料は要確認"],"website":"https://www.kankomie.or.jp/spot/3156.html","catchphrase":"高い石垣と白い天守が目立つ、伊賀上野のお城","highlights":["高い石垣","白い天守","お城のまわりを歩ける公園"],"verify":true,"checkedAt":"2026-12-18"},
+    {"placeId":"meisho-izu-shuzenji","name":"修禅寺","area":"伊豆市","type":"絶景・名所","address":"静岡県伊豆市修善寺964","openingHours":["伊豆市観光情報サイトでは、宝物殿は8:30〜16:30(10〜3月は16:00まで)、休みなし","宝物殿の拝観料は大人300円(小中学生は要確認)","境内そのものの開放時間は要確認"],"website":"https://kanko.city.izu.shizuoka.jp/sightseeing/shuzenji-temple/","catchphrase":"修善寺温泉の中心にある、歴史あるお寺","highlights":["修善寺温泉の街歩きの中心","宝物殿がある","近くを散策できる(竹林の小径など)"],"verify":true,"checkedAt":"2026-12-18"}
   ]
 }

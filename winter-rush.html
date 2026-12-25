@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com https://tokai-pan-api-873562719766.asia-northeast1.run.app https://overpass-api.de https://overpass.private.coffee; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2f6fa8">
@@ -19,8 +19,8 @@
 <body>
 <header><div class="campaign"><div><div class="logo">❄ 冬のパンラッシュ</div><div class="season">WINTER BAKERY CAMPAIGN 2026-27</div></div><div class="badge">三河限定<br>ライト版</div></div></header>
 <main>
-<img src="tokai-pan-home.png" class="brand-visual" alt="東海パンMAPの女子高生と猫と犬">
-<section class="hero"><h1>たまには、<br>ちょっと遠くの<br>パン屋まで。</h1><div class="sub">ぷらっとパン 冬の季節キャンペーン</div><div class="ribbon">数時間〜半日で楽しむライトチャレンジ</div><div class="plates"><div class="plate">3店<br>ちょっと</div><div class="plate">5店<br>けっこう</div><div class="plate">8店<br>だいぶ遠く</div></div><div class="campaign-copy">白い息で、焼きたてを迎えに。</div></section>
+<img src="tokai-pan-home.png" class="brand-visual" alt="ぷらっとパンの女子高生と猫と犬">
+<section class="hero"><h1>たまには、<br>ちょっと遠くの<br>パン屋まで。</h1><div class="sub">ぷらっとパン 冬の季節キャンペーン</div><div class="ribbon">数時間〜半日で回れる、お手軽コース</div><div class="plates"><div class="plate">3店<br>ちょっと</div><div class="plate">5店<br>けっこう</div><div class="plate">8店<br>だいぶ遠く</div></div><div class="campaign-copy">白い息で、焼きたてを迎えに。</div></section>
 <section class="panel">
 <div class="grid">
 <label>三河エリア<select id="area"><option value="west">西三河</option><option value="east">東三河</option><option value="all">三河全域</option></select></label>
@@ -28,23 +28,23 @@
 <label>移動手段<select id="vehicle"><option value="bike">クロスカブ</option><option value="car">車</option></select></label>
 <label>出発時刻<div class="timepick"><select id="departHour" aria-label="出発時"></select><span>時</span><select id="departMinute" aria-label="出発分"></select><span>分</span></div></label>
 </div>
-<label class="quickcheck"><input id="openFirst" type="checkbox" checked> 営業中の店舗を優先して候補表示</label>
-<div class="row" style="margin-top:9px"><button id="load" class="primary" type="button">対象パン屋を探す</button><button id="locate" class="yellow" type="button">現在地取得</button></div>
-<div id="status" class="small" style="margin-top:8px">条件を選び「対象パン屋を探す」をタップしてください。</div>
+<label class="quickcheck"><input id="openFirst" type="checkbox" checked> 営業中のお店を優先して表示</label>
+<div class="row" style="margin-top:9px"><button id="load" class="primary" type="button">パン屋を探す</button><button id="locate" class="yellow" type="button">現在地取得</button></div>
+<div id="status" class="small" style="margin-top:8px">条件を選んで「パン屋を探す」を押してください。</div>
 <div class="area-note">西三河：豊田・岡崎・安城・刈谷・西尾・碧南・知立・高浜・みよし・幸田 ／ 東三河：豊橋・豊川・蒲郡・新城・田原</div>
 </section>
 <section id="pick" class="panel hidden"><strong>行きたい店を選ぶ</strong><div id="selectedCount" class="countline">選択 0店</div><div id="shops"></div><button id="plan" class="primary" type="button">❄ 冬のパンラッシュ開始</button></section>
 <section id="result" class="panel hidden"><strong>冬のパンラッシュ コース</strong><div id="summary" class="summary"></div><div class="stampboard" id="stamps"></div><div id="route"></div><a id="maps" class="primary" target="_blank" rel="noopener">Googleマップでコースを開く</a></section>
-<div class="footerlinks"><a href="panrush.html">⚡ 本家パンラッシュ</a><a href="./">← 東海パンMAP</a></div>
-<div class="area-note">Ver.1.6.0｜冬バージョン(春夏秋冬の季節版)。</div>
+<div class="footerlinks"><a href="panrush.html">⚡ 24時間のパンラッシュ</a><a href="new-pan.html">← ぷらっとパン</a></div>
+<div class="area-note">Ver.1.7.0</div>
 </main><footer style="margin:14px auto 8px;padding:8px;text-align:center;font-size:11px;line-height:1.6;color:#6f6257">
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 
+<script src="assets/rush-data.js?v=1"></script>
 <script>
 'use strict';
-const API='https://tokai-pan-api-873562719766.asia-northeast1.run.app';
 const $=id=>document.getElementById(id);
 const AREAS={
  west:{name:'西三河',cities:['豊田市','岡崎市','安城市','刈谷市','西尾市','碧南市','知立市','高浜市','みよし市','幸田町']},
@@ -60,43 +60,38 @@ function initTime(){
  const d=new Date(Date.now()+10*60*1000); h.value=String(d.getHours()).padStart(2,'0'); m.value=String(Math.floor(d.getMinutes()/10)*10).padStart(2,'0');
 }
 function departValue(){return `${$('departHour').value}:${$('departMinute').value}`}
-function score(p){return((p.rating||0)*20)+Math.min(30,Math.log10((p.userRatingCount||0)+1)*12)}
-function openNow(p){const v=p?.currentOpeningHours?.openNow;return v===true?2:v===false?0:1}
-async function cityFetch(city){
- const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({textQuery:'パン屋 愛知県'+city})});
- if(!r.ok)throw new Error(city+' HTTP '+r.status);
- const j=await r.json();
- return (j.places||[]).filter(p=>(p.types||[]).includes('bakery')&&(p.formattedAddress||'').includes(city)).map(p=>({...p,_city:city}));
-}
+function openText(p){const v=p?.currentOpeningHours?.openNow;return v===true?'いま営業中':v===false?'いまは営業時間外':'営業時間は要確認'}
+const cityFetch=city=>RushData.city(city);
 function uniq(list){const m=new Map();for(const p of list){const k=p.id||`${p.displayName?.text}|${p.formattedAddress}`;if(!m.has(k))m.set(k,p)}return [...m.values()]}
 function refreshSelected(){const n=document.querySelectorAll('#shops input:checked').length;$('selectedCount').textContent=`選択 ${n}店`}
 async function loadShops(){
- const b=$('load'); b.disabled=true; b.textContent='取得中…'; $('pick').classList.add('hidden'); $('result').classList.add('hidden');
- const cfg=AREAS[$('area').value]; $('status').className='small'; $('status').textContent=`${cfg.name}の候補を取得中…`;
+ const b=$('load'); b.disabled=true; b.textContent='さがしています…'; $('pick').classList.add('hidden'); $('result').classList.add('hidden');
+ const cfg=AREAS[$('area').value]; $('status').className='small'; $('status').textContent=`${cfg.name}のお店をさがしています…`;
  try{
   const settled=await Promise.allSettled(cfg.cities.map(city=>cityFetch(city)));
   const groups=settled.filter(x=>x.status==='fulfilled').map(x=>x.value);
-  shops=uniq(groups.flat()).sort((a,b)=>($('openFirst').checked?(openNow(b)-openNow(a)):0)||score(b)-score(a)).slice(0,40);
-  if(!shops.length)throw new Error('候補店舗を取得できませんでした');
+  shops=RushData.mix(uniq(groups.flat()),$('openFirst').checked).slice(0,40);
+  if(!shops.length)throw new Error('お店を読みこめませんでした');
   const pre=+$('course').value;
-  $('shops').innerHTML=shops.map((p,i)=>`<label class="shop"><input type="checkbox" data-i="${i}" ${i<pre?'checked':''}><span><span class="name">${esc(p.displayName?.text||'店舗')}</span><br><span class="small">${esc(p._city)} ／ ★${p.rating??'-'} ／ 口コミ ${p.userRatingCount??0}件</span></span><span class="tag">候補</span></label>`).join('');
-  $('pick').classList.remove('hidden'); refreshSelected(); $('status').className='small status-ok'; $('status').textContent=`${cfg.name}の候補 ${shops.length}店を取得しました。`;
- }catch(e){console.error(e);$('status').className='small status-error';$('status').textContent='取得に失敗しました。通信状態を確認して、もう一度タップしてください。'}
- finally{b.disabled=false;b.textContent='対象パン屋を探す'}
+  $('shops').innerHTML=shops.map((p,i)=>`<label class="shop"><input type="checkbox" data-i="${i}" ${i<pre?'checked':''}><span><span class="name">${esc(p.displayName?.text||'店舗')}</span><br><span class="small">${esc(p._city)}${p._area?' '+esc(p._area):''} ／ ${openText(p)}</span></span><span class="tag">候補</span></label>`).join('');
+  $('pick').classList.remove('hidden'); refreshSelected(); $('status').className='small status-ok'; $('status').textContent=`${cfg.name}のお店が${shops.length}店見つかりました。行きたいお店を選んでください。`;
+ }catch(e){console.error(e);$('status').className='small status-error';$('status').textContent='お店を読みこめませんでした。通信の状態を確かめて、もう一度押してください。'}
+ finally{b.disabled=false;b.textContent='パン屋を探す'}
 }
 function locate(){
- if(!navigator.geolocation){$('status').textContent='この端末では現在地取得に対応していません。';return}
+ if(!navigator.geolocation){$('status').textContent='この端末では現在地を使えません。';return}
  $('status').textContent='現在地を取得中…';
  navigator.geolocation.getCurrentPosition(p=>{origin={lat:p.coords.latitude,lng:p.coords.longitude};$('status').className='small status-ok';$('status').textContent='現在地を取得しました。';},e=>{$('status').className='small status-error';$('status').textContent='現在地を取得できませんでした。位置情報の許可を確認してください。';},{enableHighAccuracy:true,timeout:10000});
 }
 function addMinutes(base,min){const [h,m]=base.split(':').map(Number);const d=new Date(2000,0,1,h,m+min);return `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`}
 function plan(){
  const need=+$('course').value; let selected=[...document.querySelectorAll('#shops input:checked')].map(x=>shops[+x.dataset.i]);
- if(selected.length<need){alert(`${need}店舗以上選んでください`);return} selected=selected.slice(0,need);
+ if(selected.length<need){alert(`${need}店以上選んでください`);return} selected=selected.slice(0,need);
+ const cities=AREAS[$('area').value].cities;selected.sort((a,b)=>cities.indexOf(a._city)-cities.indexOf(b._city)); // 同じ町のお店を続けて回る
  const base=departValue(), vehicle=$('vehicle').value==='bike'?'クロスカブ':'車'; let elapsed=0;
- $('route').innerHTML=selected.map((p,i)=>{if(i)elapsed+=25;const arrival=addMinutes(base,elapsed);elapsed+=15;return `<div class="route"><b>${i+1}. ${esc(p.displayName?.text||'店舗')}</b><div class="small">${esc(p._city)} ／ 到着目安 ${arrival} ／ 滞在15分</div></div>`}).join('');
+ $('route').innerHTML=selected.map((p,i)=>{if(i)elapsed+=25;const arrival=addMinutes(base,elapsed);elapsed+=15;return `<div class="route"><b>${i+1}. ${esc(p.displayName?.text||'店舗')}</b><div class="small">${esc(p._city)} ／ 到着の目安 ${arrival} ／ 滞在15分</div></div>`}).join('');
  $('stamps').innerHTML=selected.map((_,i)=>`<div class="stamp">${i+1}店<br>GET!</div>`).join('');
- $('summary').innerHTML=`<b>${AREAS[$('area').value].name}｜${need}店舗｜${vehicle}</b><br>出発 ${base} ／ 終了目安 ${addMinutes(base,elapsed)}`;
+ $('summary').innerHTML=`<b>${AREAS[$('area').value].name}｜${need}店｜${vehicle}</b><br>出発 ${base} ／ 終了の目安 ${addMinutes(base,elapsed)}<br><span class="small">移動は1区間25分で計算した目安です。営業時間と休みは、出発前に各店の公式情報でご確認ください。</span>`;
  const last=selected[selected.length-1];const q=new URLSearchParams({api:'1',destination:last.formattedAddress||last.displayName?.text||'',travelmode:'driving'});if(origin)q.set('origin',`${origin.lat},${origin.lng}`);if(selected.length>1)q.set('waypoints',selected.slice(0,-1).map(p=>p.formattedAddress||p.displayName?.text||'').join('|'));$('maps').href='https://www.google.com/maps/dir/?'+q.toString();$('result').classList.remove('hidden');$('result').scrollIntoView({behavior:'smooth'});
 }
 function savePrefs(){try{localStorage.setItem('autumnRushPrefs',JSON.stringify({area:$('area').value,course:$('course').value,vehicle:$('vehicle').value,openFirst:$('openFirst').checked,h:$('departHour').value,m:$('departMinute').value}))}catch(e){}}

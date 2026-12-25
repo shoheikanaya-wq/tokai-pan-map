@@ -61,7 +61,7 @@
 <script>
 (function(){
 // ===== 決まりごと =====
-// 価格は出どころのあるものだけ数字で出す。ないものは「確かめていない」と書く。
+// 価格は出どころのあるものだけ数字で出す。ないものは「未確認」と書く。
 var CHECKED='2026年12月9日';
 var USE={
  talk:{t:'💬 話し相手',d:'会話を中心に、毎日そばにいる',rec:{talk:3,move:1,power:1,time:3,look:2}},
@@ -124,7 +124,7 @@ function warns(){
  if(p.power===3&&p.time===3)w.push('力と動く時間を両方上げると、モーターも電池も大きくなり、とても重くなります。');
  if(p.move===3)w.push('関節を増やすと人らしく動けますが、部品代が上がり、動かすプログラムも難しくなります。');
  if(S.size==='desk'&&S.use==='chore')w.push('卓上の大きさでは、家事の手伝いはほぼできません。動かし方の練習用と考えてください。');
- if(S.size==='desk'&&p.look===3)w.push('小さい体で顔を細かく作りこむのは難しく、費用も確かめていません。');
+ if(S.size==='desk'&&p.look===3)w.push('小さい体で顔を細かく作りこむのは難しく、費用も未確認です。');
  if(p.talk===3)w.push('会話を強くするには、ネットのAIにつなぐことが多くなります。会話の記録や個人情報の扱いに気をつけてください。');
  return w;
 }
@@ -178,25 +178,25 @@ function doc(){
   h+='<h3>🔩 部品の組み合わせ</h3><table>';
   h+='<tr><td>関節のモーター(サーボ)</td><td class="y">'+nServo+'個 × '+sv.y.toLocaleString('ja-JP')+'円</td></tr>';
   h+='<tr><td>'+(brain?'頭脳:Raspberry Pi 5(8GB)':'頭脳:今あるスマホをつなぐ')+'</td><td class="y">'+(brain?PRICE.pi.y.toLocaleString('ja-JP')+'円':'0円')+'</td></tr>';
-  h+='<tr><td>骨組み・電池・充電器・制御基板</td><td class="y">確かめていない</td></tr>';
-  h+='<tr><td>カメラ・マイク・スピーカー</td><td class="y">確かめていない</td></tr>';
-  h+='<tr><td>外装・顔('+star(p.look)+')</td><td class="y">確かめていない</td></tr></table>';
-  h+='<div class="sum">出どころのある部品だけで <b>'+yen(sum)+'</b><br>＋ 確かめていない部品(骨組み・電池・外装など)</div>';
+  h+='<tr><td>骨組み・電池・充電器・制御基板</td><td class="y">未確認</td></tr>';
+  h+='<tr><td>カメラ・マイク・スピーカー</td><td class="y">未確認</td></tr>';
+  h+='<tr><td>外装・顔('+star(p.look)+')</td><td class="y">未確認</td></tr></table>';
+  h+='<div class="sum">出どころのある部品だけで <b>'+yen(sum)+'</b><br>＋ 未確認の部品(骨組み・電池・外装など)</div>';
   h+='<p class="mini">別の始め方：サーボ17個と電池がそろった組み立てキット(KHR-3HV Ver.2)は '+PRICE.kit.y.toLocaleString('ja-JP')+'円(在庫なしのことがあります)。部品をひとつずつ選ぶより、最初はキットのほうが失敗が少ないです。</p>';
   steps=['無料のシミュレーター(MuJoCo)で、人型ロボを動かしてみる(0円)','キットか部品をそろえる','組み立てて、立つ・歩くを試す','頭脳(スマホかRaspberry Pi)をのせる','目と耳と声(カメラ・マイク・スピーカー)をつける','会話のAIとつなぐ','見た目(外装・顔・髪・服)をつくる','安全の確認(熱・電池・はさみこみ)'];
  }else{
   h+='<h3>🛒 体の選び方(買う)</h3>';
   if(S.size==='mid'){
-   h+='<table><tr><td>入門の人型ロボ(R1・大きさは確かめていない)</td><td class="y">約73万円から</td></tr><tr><td>人型ロボ(G1・身長約127cm・約35kg・動く時間 約1〜2時間)</td><td class="y">約250万円から</td></tr></table>';
-   h+='<p class="mini">どちらも報道の値(R1は2026年6月、G1は2024年5月の発売時)。今の値段と日本での買い方は確かめていません。</p>';
+   h+='<table><tr><td>入門の人型ロボ(R1・大きさは未確認)</td><td class="y">約73万円から</td></tr><tr><td>人型ロボ(G1・身長約127cm・約35kg・動く時間 約1〜2時間)</td><td class="y">約250万円から</td></tr></table>';
+   h+='<p class="mini">どちらも報道の値(R1は2026年6月、G1は2024年5月の発売時)。今の値段と日本での買い方は未確認です。</p>';
    srcs.push({n:'R1の値段(レスポンス 2026年6月27日)',u:'https://response.jp/article/2026/06/27/413269.html'});
    srcs.push({n:'G1の値段・大きさ(GIGAZINE 2024年5月21日)',u:'https://gigazine.net/news/20240521-unitree-g1/'});
-   cost='<b>約73万〜250万円から</b>(体の代金)＋ 外装・見た目(確かめていない)';
+   cost='<b>約73万〜250万円から</b>(体の代金)＋ 外装・見た目(未確認)';
   }else{
    h+='<table><tr><td>家庭向けの人型ロボ(米国で予約受付と報道)</td><td class="y">約2万ドル</td></tr></table>';
-   h+='<p class="mini">日本で買えるか、技適マークがあるかは確かめていません。</p>';
+   h+='<p class="mini">日本で買えるか、技適マークがあるかは未確認です。</p>';
    srcs.push({n:'家庭向け人型ロボの予約(Notebookcheck・英語)',u:'https://www.notebookcheck.net/1X-opens-pre-orders-for-20-000-NEO-humanoid-home-robot.1149203.0.html'});
-   cost='<b>約2万ドル</b>(体の代金。日本での値段は未確認)＋ 外装・見た目(確かめていない)';
+   cost='<b>約2万ドル</b>(体の代金。日本での値段は未確認)＋ 外装・見た目(未確認)';
   }
   h+='<div class="sum">費用の目安：'+cost+'</div>';
   h+='<p class="mini">この大きさを個人が部品から作るのは、費用も安全面もとても難しいです。体は買い、会話や記憶(心)を自分でつくってつなぐのが現実的です。</p>';
