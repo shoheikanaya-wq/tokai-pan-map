@@ -35,7 +35,7 @@
         all.push(y);
       });
     });
-    if(!all.length){$('panel').innerHTML='<p class="empty">データを読みこめませんでした。<br>時間をおいて開き直してください。</p>';return}
+    if(!all.length){$('panel').innerHTML='<p class="empty">データを読みこめませんでした。<br>少し時間をおいて、もう一度開いてください。</p>';return}
     render();
   });
 

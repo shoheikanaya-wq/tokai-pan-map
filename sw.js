@@ -1,4 +1,4 @@
-const CACHE_NAME = 'puratto-tokai-v237';
+const CACHE_NAME = 'puratto-tokai-v238';
 
 const FILES = [
   './',
@@ -8,6 +8,8 @@ const FILES = [
   './ramen.html',
   './panrush.html',
   './autumn-rush.html',
+  './winter-rush.html',
+  './assets/rush-data.js?v=1',
   './manifest.webmanifest',
   './data/static-catalog.json',
   './aichi-top10.json',
@@ -41,7 +43,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.mode === 'navigate') {
     event.respondWith(
-      fetch(event.request).catch(() => caches.match(event.request, {ignoreSearch:true}) || caches.match('./'))
+      fetch(event.request).catch(() => caches.match(event.request, {ignoreSearch:true}).then(hit => hit || caches.match('./')))
     );
     return;
   }

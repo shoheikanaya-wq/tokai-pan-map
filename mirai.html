@@ -39,14 +39,14 @@ main{max-width:600px;margin:0 auto;padding:10px 12px 28px}
  <div class="hero">
  <div class="top"><div><h1>🚄 ぷらっと未来</h1><div class="sub">東海のこれから — できるもの・変わるもの</div></div><a href="index.html">← ホーム</a></div>
  <div class="banner" role="img" aria-label="ぷらっと未来"></div>
- <p class="lead">東海3県で、これから開業・開通するものを近い順に並べました。「豊田市と周辺」で豊田・岡崎・知立あたり、「交通・道路」で道路や鉄道の予定だけにしぼれます。「あと◯日」は今日から数えた目安です。</p>
+ <p class="lead">東海4県で、これから開業・開通するものを近い順に並べました。「豊田市と周辺」で豊田・岡崎・知立あたり、「交通・道路」で道路や鉄道の予定だけにしぼれます。「あと◯日」は今日から数えた目安です。</p>
  </div>
  <div class="filter" id="filter"><button type="button" data-a="all" class="on">東海ぜんぶ</button><button type="button" data-a="t">🚗 豊田市と周辺</button><button type="button" data-a="k">🚦 交通・道路</button></div>
  <div id="list"></div>
- <p class="note">日付は各社・行政の公表情報をもとにした予定です。「春」「年度中」などは目安の日付で数えています。予定は変わることがあるので、お出かけ前は出典で最新情報を確かめてください。(2026年11月20日時点)</p>
+ <p class="note">日付は各社・行政の公表情報をもとにした予定です。「春」「年度中」などは目安の日付で数えています。予定は変わることがあるので、お出かけ前は出典で最新情報を確かめてください。(各情報は少しずつ見直しています)</p>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっと未来</div>
- <div>Ver.1.21</div>
+ <div>Ver.1.22</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
@@ -57,7 +57,7 @@ main{max-width:600px;margin:0 auto;padding:10px 12px 28px}
 // date:数える目安の日(YYYY-MM-DD)。when:画面に出す時期。date:null は時期未定。done:true は開業済み。
 var ITEMS=[
  {t:'国道155号 豊田南バイパス 全線開通',p:'豊田市(東新町〜逢妻町)',when:'2026年度中(見込み)',date:'2027-03-31',e:'🛣',a:'t',k:1,
-  d:'残る東新町〜逢妻町の3.7kmが暫定2車線でつながり、全線開通。市の中心を通らずに東海環状道・東名・伊勢湾岸道を行き来しやすくなります。',
+  d:'残る東新町〜逢妻町の3.7kmが暫定2車線でつながり、全線開通。市の中心を通らずに東海環状道・東名・伊勢湾岸道を行き来しやすくなる見込みです。',
   s:'https://trafficnews.jp/post/132460'},
  {t:'国道153号 豊田北バイパス',p:'豊田市(逢妻町〜勘八町)',when:'開通時期は未定',date:null,e:'🛣',a:'t',k:1,
   d:'豊田南バイパスと逢妻町でつながる、豊田市中心部をぐるっと囲む外環状道路の一部。建設中です。',
@@ -72,7 +72,7 @@ var ITEMS=[
   d:'名鉄豊田市駅の高架下に8店舗。丸亀製麺、タリーズ、スギ薬局、パン屋さんのエピシェールなどが入りました。',
   s:'https://tetsudo-ch.com/13032487.html'},
  {t:'トヨタの新しい研究拠点(フォレスタヒルズ跡)',p:'豊田市(旧フォレスタヒルズ)',when:'2028年3月 完成目標',date:'2028-03-31',e:'🤖',a:'t',
-  d:'AIやロボットなどの研究拠点。緑地や歩道、駐車場の一般開放や、市民が使えるホール・レストランも計画されているそうです。',
+  d:'AIやロボットなどの研究拠点。緑地や歩道、駐車場の一般開放や、市民が使えるホール・レストランも計画されています。',
   s:'https://www.kenbiya.com/ar/ns/region/toukai/10536.html'},
  {t:'豊田市駅まわりの再整備 全面完成',p:'豊田市(豊田市駅・新豊田駅周辺)',when:'2029年度末 完成目標',date:'2030-03-31',e:'🚉',a:'t',k:1,
   d:'西口・駅の中・東口の3エリアを順に整備。駅前を人が歩いて楽しめる広い空間に生まれ変わらせる計画です。',
@@ -172,7 +172,7 @@ var ITEMS=[
   d:'東名高速の三ヶ日IC〜豊川ICのあいだにできる新しい出入口で、上り・下りどちらも出入りでき、24時間使えます。ETC車載器をつけた車が対象で、時期は資材の調達が順調な場合の見込みです。',
   s:'https://www.c-nexco.co.jp/corporate/pressroom/news_release/6651.html'},
  {t:'岐阜城 天守閣のリニューアルオープン',p:'岐阜県岐阜市(金華山・岐阜公園)',when:'2027年秋 再開予定(10月下旬〜11月・日にちは未発表)',date:'2027-11-30',e:'🏯',r:'gifu',
-  d:'耐震補強の工事のため、天守閣は2026年から休館しています。岐阜市は再開を2027年11月ごろと説明していて、観光サイトでは10月下旬の予定となっているため、日にちが決まるのを待ちましょう。',
+  d:'耐震補強の工事のため、天守閣は2026年から休館しています。岐阜市は再開を2027年11月ごろと説明していて、観光サイトでは10月下旬の予定となっています。くわしい日にちは未発表です。',
   s:'https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/035/418/20250926.pdf'}
 ];
 function $(i){return document.getElementById(i)}

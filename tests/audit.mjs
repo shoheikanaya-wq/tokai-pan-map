@@ -131,8 +131,9 @@ assert.ok(panrush.includes('rushRetry'),'パンラッシュ: 通信失敗時の�
 assert.ok(panrush.includes("addEventListener('online'"),'パンラッシュ: 通信復帰検知');
 assert.ok(panrush.includes("addEventListener('offline'"),'パンラッシュ: オフライン検知');
 assert.ok(panrush.includes("if(!groups.length)throw Error"),'パンラッシュ: 全地域通信失敗を候補0件と誤認しない');
-assert.match(panrush,/24時間内立寄り可能/,'パンラッシュ: 24時間内立寄り可能数');
-assert.match(panrush,/開店待ち/,'パンラッシュ: 待ち時間反映');
+assert.match(panrush,/24時間以内に寄れる店/,'パンラッシュ: 24時間以内に寄れる店の数');
+assert.equal(/run\.app/.test(panrush),false,'パンラッシュ: 止まった外のサーバーを使わない');
+assert.match(panrush,/開店を待つ時間/,'パンラッシュ: 待ち時間反映');
 assert.match(panrush,/value="bike">クロスカブ/,'パンラッシュ: クロスカブ');
 assert.match(panrush,/value="car">車/,'パンラッシュ: 車');
 assert.match(panrush,/西三河耐久/);

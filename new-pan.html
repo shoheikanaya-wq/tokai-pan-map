@@ -735,7 +735,7 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
   })();
   </script>
   <div id="homeMascots" class="mascot-whitespace" aria-hidden="true"></div>
-  <div class="notice">⚡ パンラッシュは「おまかせで始める」または条件指定から直感的に開始できます。TOP10で実店舗写真が未取得の店は、複数のAI生成外観イメージを店舗ごとに分け、明記して表示します。</div><div class="rush-entry-grid" id="rushEntryGrid">
+  <div class="notice">⚡ パンラッシュは、愛知県内のパン屋をどんどんめぐるチャレンジです。町の絵や紹介の絵は、AIで作ったイメージです。</div><div class="rush-entry-grid" id="rushEntryGrid">
     <a class="rush-entry rush-main" href="panrush.html?v=20260908-start">
       <span class="rush-icon">⚡</span><span><strong>パンラッシュ</strong><small>愛知県内・24時間耐久</small></span>
     </a>
@@ -747,7 +747,7 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     </a>
   </div>
   
-  <div class="tabs"><button id="tabAichi" class="active">愛知県</button><button id="tabGifu">岐阜県</button><button id="tabMie">三重県</button></div><div class="notice"><strong>Ver.1.87</strong>　PC版TOP10店舗名のみ最大2行で読みやすく表示</div><div id="aichiPanel"><h2>西三河</h2><div class="cities"><button id="toyota">豊田市</button><button id="okazaki">岡崎市</button><button id="anjo">安城市</button><button id="kariya">刈谷市</button><button id="nishio">西尾市</button>
+  <div class="tabs"><button id="tabAichi" class="active">愛知県</button><button id="tabGifu">岐阜県</button><button id="tabMie">三重県</button></div><div class="notice">市町村をえらぶと、営業を確かめたパン屋が地区ごとに出ます。</div><div id="aichiPanel"><h2>西三河</h2><div class="cities"><button id="toyota">豊田市</button><button id="okazaki">岡崎市</button><button id="anjo">安城市</button><button id="kariya">刈谷市</button><button id="nishio">西尾市</button>
 <button id="hekinan">碧南市</button>
 <button id="chiryu">知立市</button>
 <button id="takahama">高浜市</button>
@@ -828,17 +828,17 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <button id="yamagata">山県市</button><button id="motosu">本巣市</button><button id="kaizu">海津市</button><button id="gero">下呂市</button><button id="takayama">高山市</button><button id="hida">飛騨市</button><button id="shirakawaVillage">白川村</button>
   </div>
   <div style="margin-top:18px"><button id="gifuTop10" disabled title="作り直し中">🏆 岐阜県 10選(準備中)</button></div>
-  <div class="notice">岐阜県42市町村すべてに対応。市町村別TOP10と岐阜県TOP10を、愛知県と同じランキング・店舗詳細方式で表示します。</div>
+  <div class="notice">市町村をえらぶと、岐阜県のパン屋が出ます。お店は少しずつ増やしています。</div>
 </div>
 <div id="miePanel" class="hidden">
   <h2>北勢</h2><div class="cities"><button id="yokkaichi">四日市市</button><button id="kuwana">桑名市</button><button id="suzuka">鈴鹿市</button><button id="inabe">いなべ市</button><button id="kisosaki">木曽岬町</button><button id="toin">東員町</button><button id="komono">菰野町</button><button id="asahiMie">朝日町</button><button id="kawagoe">川越町</button></div>
   <h2>中勢・伊賀</h2><div class="cities"><button id="tsu">津市</button><button id="matsusaka">松阪市</button><button id="kameyama">亀山市</button><button id="iga">伊賀市</button><button id="nabari">名張市</button><button id="taki">多気町</button><button id="meiwa">明和町</button><button id="odai">大台町</button></div>
   <h2>伊勢志摩・東紀州</h2><div class="cities"><button id="ise">伊勢市</button><button id="toba">鳥羽市</button><button id="shima">志摩市</button><button id="owase">尾鷲市</button><button id="kumano">熊野市</button><button id="tamaki">玉城町</button><button id="watarai">度会町</button><button id="taiki">大紀町</button><button id="minamiise">南伊勢町</button><button id="kihoku">紀北町</button><button id="mihamaMie">御浜町</button><button id="kiho">紀宝町</button></div>
   <div style="margin-top:18px"><button id="mieTop10" disabled title="作り直し中">🏆 三重県 10選(準備中)</button></div>
-  <div class="notice">三重県29市町すべてに対応。市町別TOP10と三重県TOP10を利用できます。</div>
+  <div class="notice">市町をえらぶと、三重県のパン屋が出ます。お店は少しずつ増やしています。</div>
 </div>
 <div style="margin-top:18px"><button id="tokaiTop10" disabled title="作り直し中">🏆 東海三県 10選(準備中)</button></div>
-<div class="notice">愛知・岐阜・三重の候補をまとめた東海三県TOP10です。通常MAPのみの機能で、パンラッシュは愛知県内限定です。</div>
+<div class="notice">広い地域の10選は、いま作り直しています。パンラッシュで回れるのは愛知県内だけです。</div>
 </section>
 <section id="ranking" class="hidden">
   <div class="ranking-hero" id="rankingHero">
@@ -846,7 +846,7 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <div class="nav-buttons">
       <button class="back" id="back">← 戻る</button>
     </div>
-  </div><h2 id="rankingTitle">豊田市 パン屋 10選</h2><div class="muted" id="rankingNote">ぷらっと東海が、営業を確かめられたお店から選びました(順位ではありません)。評価や口コミは「地図」ボタンで見られます。</div><div id="areaChips" class="area-chips" hidden></div><div id="list"></div>
+  </div><h2 id="rankingTitle">豊田市 パン屋 10選</h2><div class="muted" id="rankingNote">ぷらっと東海が、営業を確かめたお店を紹介しています(順位ではありません)。評価や口コミは「地図」ボタンで見られます。</div><div id="areaChips" class="area-chips" hidden></div><div id="list"></div>
   <div class="ranking-bottom-nav">
     <button class="back" id="backBottom">← 戻る</button>
   </div>
@@ -878,7 +878,7 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <div id="dspecial" class="detail-info-block hidden"></div>
     <div class="detail-info-block"><p id="dphone"></p></div>
 
-    <p class="muted">営業時間・定休日・特別営業などは変更される場合があります。来店前に公式情報またはGoogle Mapsでも最新情報をご確認ください。</p>
+    <p class="muted">営業時間や定休日は変わることがあります。お出かけ前に、公式情報かGoogleマップで最新の情報をご確認ください。</p>
   </div>
   <div id="detailMascots" class="mascot-whitespace" aria-hidden="true"></div>
   <div class="detail-bottom-nav">
@@ -894,13 +894,13 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <div class="muted">管理用。利用状況のサーバー保存は管理API認証・永続保存の準備完了後に有効化します。</div>
   </div><footer id="appFooter" class="app-footer">
 <div>ぷらっとパン</div>
-<div>Ver.1.92</div>
+<div>Ver.1.93</div>
   <div>Personal Bakery Discovery Project</div>
   <div>Created & Managed by S.K.</div>
   <div>© 2026 S.K. All Rights Reserved.</div>
 
   <details class="version-history">
-    <summary>更新履歴を見る</summary>\n    <div>Ver.1.92　ホームに「グルテンフリーのパン屋」(小麦を使わない東海3県のお店)の入口を追加</div>\n    <div>Ver.1.91　市町村ページを地区別の「○選」に(地区ボタンで切りかえ、店数は地区ごとにそのまま)</div>\n    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>\n    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>\n    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>\n    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>\n    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>\n    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>\n    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>\n    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>\n    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>\n    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>\n    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>\n    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>\n    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>\n    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>\n    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>\n    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>\n    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>\n    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>\n    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>\n    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
+    <summary>更新履歴を見る</summary>\n    <div>Ver.1.93　画面の文章を読みやすく直しました。止まっていたパンラッシュを直しました</div>\n    <div>Ver.1.92　ホームに「グルテンフリーのパン屋」(小麦を使わない東海3県のお店)の入口を追加</div>\n    <div>Ver.1.91　市町村ページを地区別の「○選」に(地区ボタンで切りかえ、店数は地区ごとにそのまま)</div>\n    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>\n    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>\n    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>\n    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>\n    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>\n    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>\n    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>\n    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>\n    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>\n    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>\n    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>\n    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>\n    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>\n    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>\n    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>\n    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>\n    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>\n    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>\n    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>\n    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
     <div>Ver.1.4　店舗詳細・営業状況・地域表示・画面移動を改善</div>
     <div>Ver.1.2 β　店舗詳細機能を追加</div>
     <div>Ver.1.1 β　市町村・地域ランキングを改善</div>
@@ -1135,7 +1135,7 @@ out center tags;`;
     const endpoint=OVERPASS_ENDPOINTS[i];
     try{
       if(i>0 && currentCity===city && !ranking.classList.contains('hidden')){
-        list.innerHTML='<div class="loading">別の無料取得先を試しています…</div>';
+        list.innerHTML='<div class="loading">別のデータを読みこんでいます…</div>';
       }
       const r=await fetchWithTimeout(endpoint,{
         method:'POST',
@@ -1183,16 +1183,16 @@ out center tags;`;
         });
       });
       const shops=[...seen.values()].sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name,'ja')).slice(0,10);
-      if(!shops.length) throw new Error('公開地図データにパン屋登録がありません');
+      if(!shops.length) throw new Error('この地域のパン屋は、地図データにありませんでした');
       writeOsmCache(prefecture,city,shops);
       return shops;
     }catch(e){
       lastError = (e?.name==='AbortError')
-        ? new Error('無料公開データの取得が15秒でタイムアウトしました')
+        ? new Error('地図データの読みこみに時間がかかりすぎました')
         : e;
     }
   }
-  throw lastError||new Error('無料公開データを取得できません');
+  throw lastError||new Error('地図データを読みこめませんでした');
 }
 
 let staticCatalogPromise=null;
@@ -1209,12 +1209,12 @@ function showPendingMunicipality(prefecture,city){
   const mapUrl='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('パン屋 '+prefecture+city);
   rankingTitle.textContent=`${city} パン屋一覧`;
   const note=byId('rankingNote');
-  if(note) note.textContent='この地域では現在、常設パン店の静的データを確認できていません。地図検索でも最新状況を確認できます。';
+  if(note) note.textContent='この町のパン屋は、まだ載せていません。';
   list.innerHTML=`
     <div class="load-error">
-      <strong>この地域では現在、確認済みの常設パン店データがありません。</strong><br>
-      外部APIには接続せず、待機画面も出しません。<br>
-      <a class="detail-action" href="${mapUrl}" target="_blank" rel="noopener" style="margin-top:10px;display:inline-flex">📍 Google Mapsでパン屋を探す</a>
+      <strong>この町のパン屋は、準備中です。</strong><br>
+      下のボタンから、地図でさがせます。<br>
+      <a class="detail-action" href="${mapUrl}" target="_blank" rel="noopener" style="margin-top:10px;display:inline-flex">📍 Googleマップでパン屋を探す</a>
     </div>`;
 }
 
@@ -1225,15 +1225,15 @@ async function loadBakeries(prefecture,city) {
   if(entry?.status==='reviewed'){
     const err=new Error('STATIC_REVIEWED');
     err.code='STATIC_REVIEWED';
-    err.reviewNote=entry.note||'調査済み：現在掲載できる常設パン店を確認できていません';
+    err.reviewNote=entry.note||'いま載せられるパン屋は見つかっていません';
     throw err;
   }
 
   if(entry?.status==='ready' && entry.file){
     const r=await fetch('./'+entry.file+'?rev=20260919-static1',{cache:'no-store'});
-    if(!r.ok) throw new Error('静的データを読み込めません');
+    if(!r.ok) throw new Error('お店の情報を読みこめませんでした');
     const data=await r.json();
-    if(!Array.isArray(data.shops) || !data.shops.length) throw new Error('静的データが空です');
+    if(!Array.isArray(data.shops) || !data.shops.length) throw new Error('お店の情報がありません');
     if(Array.isArray(data.zones)){const h={}; data.zones.forEach(z=>{if(z&&z.name) h[z.name]=z.hint||'';}); panZoneHints[city]=h;}
 
     const staticShops=data.shops.map(s=>({
@@ -1493,8 +1493,8 @@ function showRanking() {
   const usingOsm=shops.some(s=>s.dataSource==='osm-free');
   if(rankingNote){
     rankingNote.textContent=usingOsm
-      ? '無料公開地図データ（OpenStreetMap）から取得した店舗候補です。Googleの評価・口コミ順位ではなく、登録情報の充実度を参考に表示しています。'
-      : 'ぷらっと東海が、営業を確かめられたお店から選びました(順位ではありません)。評価や口コミは「地図」ボタンで見られます。';
+      ? 'みんなで作る無料の地図(OpenStreetMap)にのっているお店です。人気や評価の順ではありません。'
+      : 'ぷらっと東海が、営業を確かめたお店を紹介しています(順位ではありません)。評価や口コミは「地図」ボタンで見られます。';
   }
   const usedFeatureLabels=new Set();
   // 2026-11-27: 最初は10選。地区ボタンを押すと、その地区の営業中のお店をすべて出す
@@ -1559,7 +1559,7 @@ function showRanking() {
     const areaMatch=addressText.match(/(?:愛知県)?([^市郡]+市|名古屋市[^区]*区|[^郡]+郡[^町村]*[町村])/);
     const areaLabel=areaMatch ? areaMatch[1] : (currentCity||currentPrefecture||'東海');
     const hasSymbolVisual=Boolean(s.symbolVisual);
-    const photoAlt=hasRealPhoto ? (s.photoAlt || (displayName+' 店舗写真')) : (displayName+' 店舗紹介ビジュアル');
+    const photoAlt=hasRealPhoto ? (s.photoAlt || (displayName+' 店舗写真')) : (displayName+' 紹介用のイメージ');
     const photo = hasRealPhoto
       ? `<span class="shop-photo"><img src="${escapeHtml(s.photo)}" alt="${escapeHtml(photoAlt)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></span>`
       : (hasSymbolVisual ? `<span class="shop-photo"><span class="shop-visual" role="img" aria-label="${escapeHtml(photoAlt)}"><strong>${escapeHtml(s.symbolVisual)}</strong><small>${escapeHtml(areaLabel)}</small></span></span>` : '');
@@ -1575,7 +1575,7 @@ function showRanking() {
       : '';
     const attribution = hasRealPhoto
       ? (s.photoAttribution ? `<span class="shop-source">写真: ${escapeHtml(s.photoAttribution)}</span>` : '')
-      : (hasSymbolVisual ? '<span class="shop-source">店舗を象徴する紹介ビジュアル</span>' : '');
+      : (hasSymbolVisual ? '<span class="shop-source">紹介用のイメージ</span>' : '');
     const productLine = s.representativeProduct && !String(s.catchphrase||'').includes(s.representativeProduct) && !(Array.isArray(s.highlights)&&s.highlights.some(v=>String(v).includes(s.representativeProduct)))
       ? '<span class="shop-signature">🥖 '+escapeHtml(s.representativeProduct)+'</span>' : '';
     const distinctive = `${catchphrase}${points}${productLine}${attribution}`;
@@ -1730,12 +1730,12 @@ async function loadDetailReviews(shop){
       const when=v?.relativePublishTimeDescription||v?.publishTime||'';
       const body=v?.text?.text||v?.originalText?.text||v?.text||'';
       return '<div class="review-item"><div class="review-meta">'+escapeHtml([rating,author,when].filter(Boolean).join(' ／ '))+'</div><div class="review-text">'+escapeHtml(body)+'</div></div>';
-    }).join('')+'<div class="review-note">口コミは取得元の公開情報です。内容・営業情報は来店前に最新情報をご確認ください。</div>';
+    }).join('')+'<div class="review-note">口コミは公開されている情報です。営業については、お出かけ前に最新の情報をご確認ください。</div>';
     const closeBtn=document.getElementById('dreviewClose');
     if(closeBtn) closeBtn.onclick=()=>dreviewPanel.classList.add('hidden');
   }catch(e){
     console.warn('reviews',e);
-    dreviewPanel.innerHTML='<div class="review-panel-head"><strong>💬 口コミ</strong><button type="button" class="review-close" id="dreviewClose">閉じる</button></div><div class="review-note">現在アプリ内口コミを取得できません。地図ボタンから最新の口コミを確認できます。</div>';
+    dreviewPanel.innerHTML='<div class="review-panel-head"><strong>💬 口コミ</strong><button type="button" class="review-close" id="dreviewClose">閉じる</button></div><div class="review-note">いまは、ここに口コミを出せません。地図ボタンから最新の口コミを確認できます。</div>';
     const closeBtn=document.getElementById('dreviewClose');
     if(closeBtn) closeBtn.onclick=()=>dreviewPanel.classList.add('hidden');
   }
@@ -1801,9 +1801,9 @@ drank.textContent =
 if (s.openNow === true) {
   dopening.innerHTML = '<div class="detail-status open">🟢 現在営業中</div>';
 } else if (s.openNow === false) {
-  dopening.innerHTML = '<div class="detail-status closed">🔴 現在は営業時間外</div>';
+  dopening.innerHTML = '<div class="detail-status closed">🔴 いまは営業時間外</div>';
 } else {
-  dopening.innerHTML = '<div class="detail-status unknown">⚪ 現在の営業状況は要確認</div>';
+  dopening.innerHTML = '<div class="detail-status unknown">⚪ いま営業しているかは要確認</div>';
 }
 
   dclosed.innerHTML='';
@@ -1869,7 +1869,7 @@ currentVisualKey = '';
     const loadedShops=await hardTimeout(
       loadBakeries(selectedPrefecture,city),
       5000,
-      '静的データの読込が5秒でタイムアウトしました'
+      'お店の情報の読みこみに時間がかかりすぎました'
     );
     if(loadSeq!==cityLoadSeq || currentPrefecture!==selectedPrefecture || currentCity!==city) return;
     shops=loadedShops;
@@ -1878,7 +1878,7 @@ currentVisualKey = '';
     const catalog=await loadStaticCatalog();
     const note=byId('rankingNote');
     if(note && catalog?.updatedAt){
-      note.textContent='データ確認日：'+catalog.updatedAt+' ／ 営業前に店舗公式情報をご確認ください。';
+      note.textContent='データの確認日：'+catalog.updatedAt+' ／ お出かけ前に、お店の公式情報をご確認ください。';
     }
   } catch(e) {
     if(loadSeq!==cityLoadSeq) return;
@@ -1886,12 +1886,12 @@ currentVisualKey = '';
     if(e?.code==='STATIC_REVIEWED'){
       rankingTitle.textContent=`${city} パン屋情報`;
       const note=byId('rankingNote');
-      if(note) note.textContent=e.reviewNote||'調査済み：現在掲載できる常設パン店を確認できていません';
-      list.innerHTML='<div class="load-error"><strong>この地域は調査済みです。</strong><br>現在、掲載条件を満たす常設パン店を確認できていません。<br>新店・営業再開を確認後に更新します。</div>';
+      if(note) note.textContent=e.reviewNote||'いま載せられるパン屋は見つかっていません';
+      list.innerHTML='<div class="load-error"><strong>この町には、いま載せられるパン屋がありません。</strong><br>新しいお店や営業の再開がわかったら、追加します。</div>';
     }else if(e?.code==='STATIC_PENDING' || String(e?.message||'').includes('STATIC_PENDING')){
       showPendingMunicipality(selectedPrefecture,city);
     }else{
-      list.innerHTML = '<div class="load-error"><strong>静的データを読み込めませんでした。</strong><br>再読み込みしても直らない場合は、この地域を整備対象として扱います。<br><button id="cityRetry">再試行</button></div>';
+      list.innerHTML = '<div class="load-error"><strong>お店の情報を読みこめませんでした。</strong><br>通信の状態を確かめて、もう一度押してください。<br><button id="cityRetry">再試行</button></div>';
       document.getElementById('cityRetry')?.addEventListener('click',()=>button.click());
     }
   } finally {
@@ -2428,9 +2428,9 @@ clearRankingCache.onclick=()=>{
 };
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js?rev=20261009-174').then(reg => {
-    reg.update();
-  });
+  navigator.serviceWorker.register('./sw.js?rev=20261226-175').then(reg => {
+    reg?.update();
+  }).catch(()=>{});
 }
 
 window.addEventListener('popstate',e=>{
