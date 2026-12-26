@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-11",
-  "attribution": "513BAKERY公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "513BAKERY公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-komono-513",
@@ -89,6 +89,186 @@
       "pick": true,
       "zone": "市内",
       "landmark": "アクアイグニス内"
+    },
+    {
+      "placeId": "static-komono-255701d5",
+      "name": "ベルナール 菰野店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町竹成高原3998-7 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-396-4311",
+      "website": "https://www.fujipanstore.com/store/store031747/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "竹成",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-25d62016",
+      "name": "ふじっこぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町菰野4003-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "菰野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "菰野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-30dddf3f",
+      "name": "おうちぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町竹成1914",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-396-1322",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "竹成のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "竹成",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-510a345c",
+      "name": "パン工房 ポラン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町杉谷1573 ワークセンターひのき",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-394-1595",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "杉谷のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "杉谷",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-6d261dc5",
+      "name": "三瀧屋製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町菰野1152-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-393-2201",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "菰野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "菰野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-9df084b7",
+      "name": "阪急ベーカリー&カフェ イオンタウン菰野店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町宿野字神明田357 イオンタウン菰野1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-329-6257",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "宿野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "宿野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-e1483b15",
+      "name": "猫に小パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町小島658",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0593-40-4105",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "小島のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "小島",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-665c90b3",
+      "name": "te pain",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町田口新田2537-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-340-7772",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "田口新田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "田口新田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
     }
   ],
   "zones": [

@@ -1,1 +1,449 @@
-{"source":"static-free-verified","updatedAt":"2026-11-12","attribution":"伊勢市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-ise-mugi","name":"パン屋 麦","rating":0,"reviews":0,"address":"三重県伊勢市本町13-6","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"0596-64-8626","website":"https://ise-kanko.jp/tabisaki.gift/list/?area=1&cate=2","googleMaps":"","photo":"","catchphrase":"外宮前のお食事パンの店","highlights":["素材にこだわるパン"],"zone":"市内"},{"placeId":"static-ise-513","name":"513BAKERY 三重伊勢店","rating":0,"reviews":0,"address":"三重県伊勢市藤里町587-2","type":"パン屋","types":["bakery"],"openingHours":["07:30–19:30","定休日 月（祝日の場合は火）"],"phone":"0596-24-0513","website":"https://www.513bakery.jp/shop/ise","googleMaps":"","photo":"","catchphrase":"スペイン製石窯で焼く焼きたてベーカリー","highlights":["石窯パン","イートイン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "伊勢市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-ise-mugi",
+      "name": "パン屋 麦",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市本町13-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-64-8626",
+      "website": "https://ise-kanko.jp/tabisaki.gift/list/?area=1&cate=2",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "外宮前のお食事パンの店",
+      "highlights": [
+        "素材にこだわるパン"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-1621ef74",
+      "name": "ブーランジェリートンチン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市宮後1-7-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-63-8655",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "宮後のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "宮後",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-09e2353a",
+      "name": "パン・ドーラ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市神田久志本町1636-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-28-9626",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "神田久志本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "神田久志本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-2c3630e4",
+      "name": "COFFEE&BAKERY Y's kitchen",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市辻久留3-20",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-20-6550",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "辻久留のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "辻久留",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-3deec3b3",
+      "name": "丸与製パン所",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市八日市場町1-26",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-28-2708",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "八日市場町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "八日市場町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-f198e48f",
+      "name": "patisserie&boulangerie mukai",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市中島2-15-29",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-28-0744",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中島のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中島",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-86bfcce2",
+      "name": "COBO pan(コボパン)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市船江4-24-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-24-3565",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "船江のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "船江",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-428bcc5b",
+      "name": "ベーカリーショップトム",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市宮町1-12-18",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-23-5255",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "宮町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "宮町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ise-74f9cc4f",
+      "name": "パリクロアッサン 伊勢みその店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市御薗町長屋2136 伊勢みそのショッピングセンター",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-23-4177",
+      "website": "https://www.fujipanstore.com/store/store039500/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "伊勢みそのSCの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "御薗町",
+      "landmark": "伊勢みそのSCの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-bc1f67c6",
+      "name": "パンみみ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市御薗町長屋702",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御薗町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御薗町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-bfb42af3",
+      "name": "あんぱん 御薗店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市御薗町新開725-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-36-7200",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御薗町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御薗町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-ec6009e4",
+      "name": "PETIT PAIN",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市小俣町本町804",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "小俣町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "小俣町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-3f00918d",
+      "name": "Opus.Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市御薗町小林1908-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御薗町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御薗町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-513",
+      "name": "513BAKERY 三重伊勢店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市藤里町587-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:30–19:30",
+        "定休日 月（祝日の場合は火）"
+      ],
+      "phone": "0596-24-0513",
+      "website": "https://www.513bakery.jp/shop/ise",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン製石窯で焼く焼きたてベーカリー",
+      "highlights": [
+        "石窯パン",
+        "イートイン"
+      ],
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-1cae86df",
+      "name": "ベーカーシェフ 伊勢店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市楠部町乙160 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-26-1581",
+      "website": "https://www.fujipanstore.com/store/store017132/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "楠部町",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-a92419ca",
+      "name": "手作りのパンの店 あんぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市東豊浜町3213-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-37-4482",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東豊浜町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東豊浜町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-74903688",
+      "name": "ブランカベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市朝熊町4228-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-65-7000",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "朝熊町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "朝熊町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-6f046434",
+      "name": "アルチザン ブランジュリー ゼンゾー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市楠部町202-23",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-27-2258",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "楠部町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "楠部町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-aade3c70",
+      "name": "サイとパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市楠部町203-72",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "楠部町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "楠部町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "伊勢市駅・宮町・船江・辻久留あたり"
+    },
+    {
+      "name": "小俣・御薗",
+      "hint": "小俣・御薗あたり"
+    },
+    {
+      "name": "東部・北部",
+      "hint": "楠部・朝熊・藤里・豊浜あたり"
+    }
+  ]
+}

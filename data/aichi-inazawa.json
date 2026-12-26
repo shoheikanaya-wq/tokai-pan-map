@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -111,6 +111,59 @@
       "area": "稲沢",
       "checkedAt": "2026-12-12",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-inazawa-0d90bbec",
+      "name": "グラーノグラーノ 稲沢東店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県稲沢市下津穂所1-1-1 MEGAドン・キホーテUNY",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-32-5811",
+      "website": "https://www.fujipanstore.com/store/store033138/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MEGAドン・キホーテUNYの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "下津穂所",
+      "landmark": "MEGAドン・キホーテUNYの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-inazawa-c69330a6",
+      "name": "ハートブレッドアンティーク リーフウォーク稲沢店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県稲沢市長野7-1-2 リーフウォーク稲沢1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:30"
+      ],
+      "phone": "0587-22-8399",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "長野",
+      "landmark": "リーフウォークの1階",
+      "checkedAt": "2026-12-27",
       "zone": "市内"
     }
   ],

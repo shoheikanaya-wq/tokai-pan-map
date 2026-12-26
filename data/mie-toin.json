@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "東員町公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "東員町公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-toin-nine",
@@ -26,6 +26,107 @@
         "大豆のミルクハース",
         "食物繊維食パン"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toin-e0d78d90",
+      "name": "ベルナール 東員店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県員弁郡東員町六把野新田村西785-6 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-75-0751",
+      "website": "https://www.fujipanstore.com/store/store017582/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "六把野新田",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toin-6cd27028",
+      "name": "ハートブレッドアンティーク イオンモール東員店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県員弁郡東員町大字長深字築田510-1 イオンモール東員1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "0594-41-5350",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "長深",
+      "landmark": "イオンモール東員の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toin-00f8efc0",
+      "name": "カンテボーレ 東員店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県員弁郡東員町長深字築田510-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンモール東員の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "長深",
+      "landmark": "イオンモール東員の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toin-9acdcf7b",
+      "name": "パン工房いずみ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県員弁郡東員町山田1546-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-76-4126",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "山田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "山田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

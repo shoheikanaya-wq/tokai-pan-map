@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
-  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 パンヤモギは奥三河観光協議会公式の2026年朝活Cafe情報で所在地・開催営業を確認。 もっくるベーカリーは愛知県公式情報および道の駅公式で存在を確認。 2026-09-23新城市監査：石窯パン工房ちゃっと、自然酵母パンRaisin、パンヤモギ、もっくるベーカリーを公式・観光協会・2026年現行情報で再照合し、住所・営業時間・評価・特色を補完。 2026-09-23新城市補完：手作りの店ぱんやさん、高原のパン屋麦の家、北欧倶楽部バロー新城店を現行情報で確認し追加。ベルナール新城店は現行の一次情報確認を継続し保留。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 パンヤモギは奥三河観光協議会公式の2026年朝活Cafe情報で所在地・開催営業を確認。 もっくるベーカリーは愛知県公式情報および道の駅公式で存在を確認。 2026-09-23新城市監査：石窯パン工房ちゃっと、自然酵母パンRaisin、パンヤモギ、もっくるベーカリーを公式・観光協会・2026年現行情報で再照合し、住所・営業時間・評価・特色を補完。 2026-09-23新城市補完：手作りの店ぱんやさん、高原のパン屋麦の家、北欧倶楽部バロー新城店を現行情報で確認し追加。ベルナール新城店は現行の一次情報確認を継続し保留。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-shinshiro-chat",
@@ -113,6 +113,54 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "新城・鳳来"
+    },
+    {
+      "placeId": "static-shinshiro-d83f0488",
+      "name": "ベルナール 新城店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県新城市宮ノ後68-3 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0536-22-0226",
+      "website": "https://www.fujipanstore.com/store/store035238/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "宮ノ後",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "新城・鳳来"
+    },
+    {
+      "placeId": "static-shinshiro-d28717ad",
+      "name": "ぱんの家",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県新城市川田字山田平2-25",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0536-23-3391",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "川田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "川田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "新城・鳳来"
     },
     {

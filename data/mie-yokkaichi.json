@@ -1,32 +1,135 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
-      "placeId": "static-yokkaichi-513",
-      "name": "513BAKERY 三重四日市笹川通り店",
+      "placeId": "static-yokkaichi-c64e2f7e",
+      "name": "べるなーる 久保田店",
       "rating": 0,
       "reviews": 0,
-      "address": "三重県四日市市日永西2-17-8",
+      "address": "三重県四日市市久保田1-3-25 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-355-2077",
+      "website": "https://www.fujipanstore.com/store/store039977/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "久保田",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-yokkaichi-88969e46",
+      "name": "ドンク アピタ四日市店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市安島1-3-31 アピタ四日市店1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-327-7155",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "安島",
+      "landmark": "アピタ四日市の1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-yokkaichi-af68a369",
+      "name": "Sourdough @ Mawara",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市堀木2-4-12",
       "type": "パン屋",
       "types": [
         "bakery"
       ],
       "openingHours": [
-        "07:30–19:30",
-        "定休日 月（祝日の場合は火）"
+        "火 15:00–19:00",
+        "土 11:00–18:00"
       ],
-      "phone": "059-345-0513",
-      "website": "https://www.513bakery.jp/shop/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=513BAKERY%20%E4%B8%89%E9%87%8D%E5%9B%9B%E6%97%A5%E5%B8%82%E7%AC%B9%E5%B7%9D%E9%80%9A%E3%82%8A%E5%BA%97%20%E4%B8%89%E9%87%8D%E7%9C%8C%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82%E6%97%A5%E6%B0%B8%E8%A5%BF2-17-8",
+      "phone": "070-9144-2592",
+      "website": "",
+      "googleMaps": "",
       "photo": "",
-      "catchphrase": "スペイン製石窯で焼く焼きたてベーカリー",
-      "highlights": [
-        "石窯パン",
-        "イートイン"
+      "catchphrase": "堀木のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "堀木",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-yokkaichi-e466a2b7",
+      "name": "パン屋 Roki",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市本郷町1-7 グリーンベル",
+      "type": "パン屋",
+      "types": [
+        "bakery"
       ],
-      "zone": "市内"
+      "openingHours": [
+        "7:00–19:00",
+        "定休日 日"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "本郷町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "本郷町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-yokkaichi-d1a0d275",
+      "name": "ヒネモス ベイクアンドデリ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市東新町5-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "11:00–18:00",
+        "定休日 火・水"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東新町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東新町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
     },
     {
       "placeId": "static-yokkaichi-eiche",
@@ -51,13 +154,250 @@
         "国産小麦",
         "低温長時間発酵"
       ],
-      "zone": "市内"
+      "zone": "北部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-yokkaichi-ba10d85c",
+      "name": "カンテボーレ 四日市北店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市富州原町2-40",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "富州原町",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-yokkaichi-6c30ae75",
+      "name": "Coppe",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市下海老町4392-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "木〜土 11:30–18:00",
+        "定休日 日〜水"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "下海老町のコッペパンのお店",
+      "highlights": [
+        "コッペパン"
+      ],
+      "representativeProduct": "",
+      "area": "下海老町",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-yokkaichi-e9589174",
+      "name": "ブーランジェリー セコ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市川北1-18-8-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:30–18:30",
+        "定休日 日・月"
+      ],
+      "phone": "050-8892-7450",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "川北のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "川北",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-yokkaichi-0f6fde0d",
+      "name": "リスドール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市富田4-2-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "5:00–19:00",
+        "定休日 日"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "富田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "富田",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-yokkaichi-513",
+      "name": "513BAKERY 三重四日市笹川通り店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市日永西2-17-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:30–19:30",
+        "定休日 月（祝日の場合は火）"
+      ],
+      "phone": "059-345-0513",
+      "website": "https://www.513bakery.jp/shop/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=513BAKERY%20%E4%B8%89%E9%87%8D%E5%9B%9B%E6%97%A5%E5%B8%82%E7%AC%B9%E5%B7%9D%E9%80%9A%E3%82%8A%E5%BA%97%20%E4%B8%89%E9%87%8D%E7%9C%8C%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82%E6%97%A5%E6%B0%B8%E8%A5%BF2-17-8",
+      "photo": "",
+      "catchphrase": "スペイン製石窯で焼く焼きたてベーカリー",
+      "highlights": [
+        "石窯パン",
+        "イートイン"
+      ],
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-yokkaichi-72eff389",
+      "name": "カンテボーレ 四日市尾平店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市尾平町字天王川原1805",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "尾平町",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-yokkaichi-61a710b5",
+      "name": "ピーグリーンベーカリー 四日市本店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市智積町6716-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜金 10:00–18:00",
+        "土・日 9:00–18:00",
+        "定休日 月"
+      ],
+      "phone": "059-340-6701",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "智積町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "智積町",
+      "checkedAt": "2026-12-27",
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-yokkaichi-0d711b84",
+      "name": "hara peco pain",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市笹川1-81",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–17:00",
+        "定休日 日・月"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "笹川のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "笹川",
+      "checkedAt": "2026-12-27",
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-yokkaichi-9e8b2499",
+      "name": "Kasane Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県四日市市小古曽5-27-13",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "水〜土 9:00–17:00",
+        "定休日 日〜火"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "小古曽のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "小古曽",
+      "checkedAt": "2026-12-27",
+      "zone": "南部・西部"
     }
   ],
   "zones": [
     {
-      "name": "市内",
-      "hint": ""
+      "name": "中心部",
+      "hint": "近鉄四日市駅・久保田・堀木あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "富田・富州原・川北・下海老あたり"
+    },
+    {
+      "name": "南部・西部",
+      "hint": "尾平・智積・笹川・小古曽あたり"
     }
   ]
 }

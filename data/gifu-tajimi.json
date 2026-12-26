@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "店舗公式サイト・岐阜県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイト・岐阜県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-tajimi-artigiano",
@@ -25,7 +25,8 @@
         "石窯パン",
         "カフェ"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-tajimi-hachipan",
@@ -72,6 +73,80 @@
         "バゲット",
         "パンドミ"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tajimi-deb21bf3",
+      "name": "ベルナール 多治見店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県多治見市住吉町3-19-1 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0572-25-0131",
+      "website": "https://www.fujipanstore.com/store/store032026/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "住吉町",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tajimi-e6016a78",
+      "name": "ヴィ・ド・フランス 多治見店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県多治見市音羽町2-79-1 アスティ多治見1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0572-56-2626",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "音羽町",
+      "landmark": "JR多治見駅 アスティ1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tajimi-945be9ea",
+      "name": "ひとパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県多治見市笠原町3262-26",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "笠原町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "笠原町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

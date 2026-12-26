@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "南伊勢町観光協会の公開情報を基に、パン販売を確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "南伊勢町観光協会の公開情報を基に、パン販売を確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-minamiise-aozora",
@@ -25,6 +25,50 @@
         "パン販売",
         "地域産品"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-minamiise-7e2231c9",
+      "name": "マル田製パン所",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡南伊勢町田曽浦3596",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-69-2177",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "田曽浦のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "田曽浦",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-minamiise-4172011e",
+      "name": "パン工房 庵",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡南伊勢町道方1324-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "道方のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "道方",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

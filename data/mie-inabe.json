@@ -1,1 +1,285 @@
-{"source":"static-free-verified","updatedAt":"2026-12-11","attribution":"三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-inabe-mahonopan","name":"魔法のぱん","rating":0,"reviews":0,"address":"三重県いなべ市北勢町阿下喜31 にぎわいの森","type":"パン屋","types":["bakery"],"openingHours":["09:00–18:00（売り切れ次第終了）"],"phone":"0594-87-7007","website":"https://www.kankomie.or.jp/spot/23773","googleMaps":"","photo":"","catchphrase":"いなべの水と地域食材を使うブーランジェリー","highlights":["魔法のぱん","食パン"],"zone":"市内","pick":true},{"placeId":"static-inabe-knutt","name":"Bakery knutt（クヌート）","rating":0,"reviews":0,"address":"三重県いなべ市大安町平塚892-5","type":"パン屋","types":["bakery"],"openingHours":["09:00–19:00","日曜・月曜定休"],"phone":"0594-37-5112","website":"https://www.instagram.com/knutt____/","googleMaps":"","photo":"","catchphrase":"デニッシュ系のパンに力を入れる大安町のベーカリー","highlights":["デニッシュ","食パン","バゲット"],"representativeProduct":"デニッシュ","area":"大安","checkedAt":"2026-12-11","pick":true,"zone":"市内"},{"placeId":"static-inabe-freibacker","name":"フライベッカーハウス","rating":0,"reviews":0,"address":"三重県いなべ市藤原町下野尻946-3","type":"パン屋","types":["bakery"],"openingHours":["金・土 10:00–16:00","木曜は予約したパンの受け取りのみ"],"phone":"0594-37-5301","website":"https://matsukazecompany.com/saya","googleMaps":"","photo":"","catchphrase":"ライ麦や古代小麦を使うドイツパンの店","highlights":["ライ麦パン","古代小麦のパン","プレッツェル"],"representativeProduct":"ライ麦パン","area":"藤原","checkedAt":"2026-12-11","pick":true,"zone":"市内"},{"placeId":"static-inabe-tsumiki","name":"tsumiki bakery（つみきベーカリー）","rating":0,"reviews":0,"address":"三重県いなべ市大安町中央ヶ丘3丁目2966-90","type":"パン屋","types":["bakery"],"openingHours":["水曜 10:00から（売り切れ次第終了）"],"phone":"","website":"https://tsumiki-bakery.jimdofree.com/","googleMaps":"","photo":"","catchphrase":"天然酵母と国産小麦で焼く、水曜営業の小さなパン屋","highlights":["天然酵母","国産小麦","国産バター"],"representativeProduct":"天然酵母パン","area":"大安","checkedAt":"2026-12-11","pick":true,"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-inabe-mahonopan",
+      "name": "魔法のぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市北勢町阿下喜31 にぎわいの森",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00（売り切れ次第終了）"
+      ],
+      "phone": "0594-87-7007",
+      "website": "https://www.kankomie.or.jp/spot/23773",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "いなべの水と地域食材を使うブーランジェリー",
+      "highlights": [
+        "魔法のぱん",
+        "食パン"
+      ],
+      "zone": "北勢・藤原",
+      "pick": true
+    },
+    {
+      "placeId": "static-inabe-freibacker",
+      "name": "フライベッカーハウス",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市藤原町下野尻946-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "金・土 10:00–16:00",
+        "木曜は予約したパンの受け取りのみ"
+      ],
+      "phone": "0594-37-5301",
+      "website": "https://matsukazecompany.com/saya",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ライ麦や古代小麦を使うドイツパンの店",
+      "highlights": [
+        "ライ麦パン",
+        "古代小麦のパン",
+        "プレッツェル"
+      ],
+      "representativeProduct": "ライ麦パン",
+      "area": "藤原",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "北勢・藤原"
+    },
+    {
+      "placeId": "static-inabe-c0dbea2f",
+      "name": "リヨちゃんパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市藤原町市場720-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "藤原町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "藤原町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北勢・藤原"
+    },
+    {
+      "placeId": "static-inabe-78e92ff3",
+      "name": "ベーカリー米藤",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市北勢町阿下喜2071",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-72-2170",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北勢町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北勢町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北勢・藤原"
+    },
+    {
+      "placeId": "static-inabe-79becd2b",
+      "name": "ヤマネコベイク",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市北勢町阿下喜2599-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北勢町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北勢町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北勢・藤原"
+    },
+    {
+      "placeId": "static-inabe-knutt",
+      "name": "Bakery knutt（クヌート）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市大安町平塚892-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–19:00",
+        "日曜・月曜定休"
+      ],
+      "phone": "0594-37-5112",
+      "website": "https://www.instagram.com/knutt____/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "デニッシュ系のパンに力を入れる大安町のベーカリー",
+      "highlights": [
+        "デニッシュ",
+        "食パン",
+        "バゲット"
+      ],
+      "representativeProduct": "デニッシュ",
+      "area": "大安",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "大安・員弁"
+    },
+    {
+      "placeId": "static-inabe-tsumiki",
+      "name": "tsumiki bakery（つみきベーカリー）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市大安町中央ヶ丘3丁目2966-90",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "水曜 10:00から（売り切れ次第終了）"
+      ],
+      "phone": "",
+      "website": "https://tsumiki-bakery.jimdofree.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天然酵母と国産小麦で焼く、水曜営業の小さなパン屋",
+      "highlights": [
+        "天然酵母",
+        "国産小麦",
+        "国産バター"
+      ],
+      "representativeProduct": "天然酵母パン",
+      "area": "大安",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "大安・員弁"
+    },
+    {
+      "placeId": "static-inabe-9d7d2c91",
+      "name": "パン工房あん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市大安町大井田2669-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-88-0613",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大安町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大安町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大安・員弁"
+    },
+    {
+      "placeId": "static-inabe-7daaa3c1",
+      "name": "パリクロアッサン 員弁店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市員弁町石仏段1902-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-74-5457",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "員弁町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "員弁町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大安・員弁"
+    },
+    {
+      "placeId": "static-inabe-c6bb8b2f",
+      "name": "小さなパン屋 teto",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市員弁町笠田新田441-15",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "員弁町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "員弁町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大安・員弁"
+    },
+    {
+      "placeId": "static-inabe-741f70cc",
+      "name": "松ぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市員弁町岡丁田2112-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-74-5251",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "員弁町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "員弁町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大安・員弁"
+    }
+  ],
+  "zones": [
+    {
+      "name": "北勢・藤原",
+      "hint": "阿下喜・藤原あたり"
+    },
+    {
+      "name": "大安・員弁",
+      "hint": "大安・員弁あたり"
+    }
+  ]
+}

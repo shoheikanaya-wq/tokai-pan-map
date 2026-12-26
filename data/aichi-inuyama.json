@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
-  "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に公式情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に公式情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-inuyama-pourvous-station",
@@ -86,6 +86,50 @@
         "カフェ"
       ],
       "representativeProduct": "パン各種",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-inuyama-6dd90347",
+      "name": "ステファンペペ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県犬山市喜六屋敷118-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "喜六屋敷のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "喜六屋敷",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-inuyama-337a3146",
+      "name": "パン工房 ブルーメン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県犬山市大字犬山字東古券637",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "犬山のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "犬山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

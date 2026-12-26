@@ -1,7 +1,7 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-12-01",
-  "attribution": "店舗情報は公開情報を基にした復旧用スナップショット。来店前に公式情報をご確認ください。 ジャックは店舗公式サイトで住所・営業時間・定休日を再確認。 ペンギンベーカリー豊田浄水店は公式店舗一覧で住所・電話・営業時間を再確認。 HORNはフジパンストアー公式、Picoはメグリア井上店公式施設情報を確認。Google Maps導線は店名・住所検索URLで全店舗に付与。 実店舗写真は権利・利用条件を確認できたものだけをphoto/photoAttribution/photoSource/photoLicenseへ登録し、旧tokai-pan-apiには依存しない。 サンクス洋菓子店は2026-09-20に公開情報で店名・住所・営業時間を再確認。 2026-09-23に豊田市公式パンマルシェおよび地域公式情報で現役店舗候補を再照合。Risoを現役確認済み店舗として追加。 Risoは地域公式掲載と第三者掲載保留が競合するため確定掲載から除外し再確認対象へ変更。ジャックは店舗公式の商品情報を反映。 2026-09-23にcoripan・ミカヅキ・サンクス洋菓子店を公開情報で再照合し営業時間・特色を補完。 Cantevole豊田店は2026-09-23に現行公開情報で店名・電話・営業時間を再照合。 ホルン高橋店はフジパンストアー公式、ピコはメグリア井上店の現行公式案内を優先して2026-09-23再照合。 ペンギンベーカリー豊田浄水店・ミッチのパン工房豊田店は2026-09-23に店舗公式情報で再確認し、営業時間・商品特色を更新。 幸せのパンは2026-09-23に店舗公式サイトの現行情報（住所・電話・営業時間・定休日・商品情報）を確認し10店目として追加。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗情報は公開情報を基にした復旧用スナップショット。来店前に公式情報をご確認ください。 ジャックは店舗公式サイトで住所・営業時間・定休日を再確認。 ペンギンベーカリー豊田浄水店は公式店舗一覧で住所・電話・営業時間を再確認。 HORNはフジパンストアー公式、Picoはメグリア井上店公式施設情報を確認。Google Maps導線は店名・住所検索URLで全店舗に付与。 実店舗写真は権利・利用条件を確認できたものだけをphoto/photoAttribution/photoSource/photoLicenseへ登録し、旧tokai-pan-apiには依存しない。 サンクス洋菓子店は2026-09-20に公開情報で店名・住所・営業時間を再確認。 2026-09-23に豊田市公式パンマルシェおよび地域公式情報で現役店舗候補を再照合。Risoを現役確認済み店舗として追加。 Risoは地域公式掲載と第三者掲載保留が競合するため確定掲載から除外し再確認対象へ変更。ジャックは店舗公式の商品情報を反映。 2026-09-23にcoripan・ミカヅキ・サンクス洋菓子店を公開情報で再照合し営業時間・特色を補完。 Cantevole豊田店は2026-09-23に現行公開情報で店名・電話・営業時間を再照合。 ホルン高橋店はフジパンストアー公式、ピコはメグリア井上店の現行公式案内を優先して2026-09-23再照合。 ペンギンベーカリー豊田浄水店・ミッチのパン工房豊田店は2026-09-23に店舗公式情報で再確認し、営業時間・商品特色を更新。 幸せのパンは2026-09-23に店舗公式サイトの現行情報（住所・電話・営業時間・定休日・商品情報）を確認し10店目として追加。 一部の店は豊田市「食品営業許可施設一覧」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "ChIJ22dl6EagBGAROlRfruKCPZI",
@@ -95,7 +95,8 @@
       "area": "崇化館",
       "landmark": "イオンスタイル豊田1階",
       "pick": true,
-      "zone": "中心部"
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJfdZhtN46rKERKChPRq5x0oU",
@@ -162,6 +163,189 @@
       "zone": "中心部"
     },
     {
+      "placeId": "static-toyota-2274faef",
+      "name": "エピシェール 豊田市駅店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市若宮町1-35 μPLAT豊田市",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–20:00"
+      ],
+      "phone": "0565-42-2280",
+      "website": "https://www.fujipanstore.com/store/store012394/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "豊田市駅直結 μPLATの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "若宮町",
+      "landmark": "豊田市駅直結 μPLATの中",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-0ef786bc",
+      "name": "グラーノグラーノ トヨタ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市山之手8-92 メグリア本店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-28-5080",
+      "website": "https://www.fujipanstore.com/store/store001724/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "メグリア本店の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "山之手",
+      "landmark": "メグリア本店の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-85a19b8d",
+      "name": "ドンク T-FACE豊田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市若宮町1-57-1 T-FACE A館1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-37-3151",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "若宮町",
+      "landmark": "豊田市駅前 T-FACE A館",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-875e5d0e",
+      "name": "HARE/PAN 豊田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市元城町1-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00(売り切れ次第終了)",
+        "無休"
+      ],
+      "phone": "0565-41-8080",
+      "website": "https://hare-pan.com/chubu/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "純生食パンの専門店",
+      "highlights": [
+        "純生食パン"
+      ],
+      "representativeProduct": "",
+      "area": "元城町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-84eb1a22",
+      "name": "リトルマーメイド メグリアエムパーク店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市前山町1-27 メグリアエムパーク店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 10:00–21:00",
+        "土・日・祝 9:00–21:00"
+      ],
+      "phone": "0565-47-1519",
+      "website": "https://www.littlemermaid.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "メグリアエムパークの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "前山町",
+      "landmark": "メグリアエムパークの中",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-4e49bcc9",
+      "name": "マタクルベーグル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市喜多町1-140 GAZAビル1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-60-6028",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "喜多町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "喜多町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyota-06682906",
+      "name": "KOKO BAGEL",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市三軒町1-11-2 丸兼ビル101",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三軒町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "三軒町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
       "placeId": "ChIJxXddO4xfA2ARO4Qc__g87lE",
       "name": "ペンギンベーカリー 豊田浄水店",
       "rating": 3.8,
@@ -190,7 +374,8 @@
       "representativeLabel": "公式店舗情報掲載の人気商品",
       "area": "浄水",
       "pick": true,
-      "zone": "北部"
+      "zone": "北部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJ61TViH5gA2ARIP25jDVoimQ",
@@ -223,37 +408,6 @@
       "zone": "北部"
     },
     {
-      "placeId": "ChIJg7lDtPqgBGARZgyxOYO8nk0",
-      "name": "ホルン 高橋店",
-      "rating": 3.7,
-      "reviews": 6,
-      "address": "愛知県豊田市東山町1-5-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "10:00–20:00",
-        "無休"
-      ],
-      "phone": "0565-88-8002",
-      "website": "https://www.fujipanstore.com/store/store001392/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=HORN%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%9D%B1%E5%B1%B1%E7%94%BA1-5-1",
-      "photo": "",
-      "catchphrase": "グリーンシティ1階の焼き立てパン店",
-      "highlights": [
-        "フジパンストアー運営の店内焼成ベーカリー",
-        "食事パンから菓子パンまで幅広く展開"
-      ],
-      "photoAttribution": "",
-      "photoSource": "",
-      "photoLicense": "",
-      "area": "美里",
-      "landmark": "グリーンシティの中",
-      "pick": true,
-      "zone": "北部"
-    },
-    {
       "placeId": "ChIJZ5kLG_FfA2ARr0hYaoeMQQY",
       "name": "ピコ メグリア井上店",
       "rating": 4.8,
@@ -281,7 +435,7 @@
       "photoLicense": "",
       "area": "井郷",
       "pick": true,
-      "zone": "南部"
+      "zone": "北部"
     },
     {
       "placeId": "ChIJB7nKugpfA2ARNr7BOZoe0Y4",
@@ -311,6 +465,476 @@
       "specialNotice": "営業日は公式営業日カレンダーで要確認。",
       "area": "井郷",
       "pick": true,
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-50546979",
+      "name": "ホルン 藤岡店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市西中山町道貝101 メグリア",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-76-5101",
+      "website": "https://www.fujipanstore.com/store/store023876/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "メグリアの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西中山町",
+      "landmark": "メグリアの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-00dac7c9",
+      "name": "ハートブレッドアンティーク 豊田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市上原町一丁田64-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–20:00"
+      ],
+      "phone": "0565-85-1180",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "上原町",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-202a19a0",
+      "name": "Bagel Kuu",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市加納町垣ノ内15",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加納町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "加納町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-1b55d067",
+      "name": "土屋パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市大清水町大清水116",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大清水町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大清水町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-95420267",
+      "name": "ぱん屋 まるきゅう",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市西中山町稲場170-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-76-4515",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西中山町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西中山町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-492bdb75",
+      "name": "豊田厚生病院 焼きたてパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市浄水町1-58-1 豊田厚生病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-46-8257",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "浄水町の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "浄水町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-toyota-dc76dd4b",
+      "name": "えりママの手作りパン屋さん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市市場町小原91-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-65-2268",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "市場町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "市場町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "ChIJg7lDtPqgBGARZgyxOYO8nk0",
+      "name": "ホルン 高橋店",
+      "rating": 3.7,
+      "reviews": 6,
+      "address": "愛知県豊田市東山町1-5-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–20:00",
+        "無休"
+      ],
+      "phone": "0565-88-8002",
+      "website": "https://www.fujipanstore.com/store/store001392/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=HORN%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E6%9D%B1%E5%B1%B1%E7%94%BA1-5-1",
+      "photo": "",
+      "catchphrase": "グリーンシティ1階の焼き立てパン店",
+      "highlights": [
+        "フジパンストアー運営の店内焼成ベーカリー",
+        "食事パンから菓子パンまで幅広く展開"
+      ],
+      "photoAttribution": "",
+      "photoSource": "",
+      "photoLicense": "",
+      "area": "美里",
+      "landmark": "グリーンシティの中",
+      "pick": true,
+      "zone": "東部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-toyota-0742cb80",
+      "name": "BAGEL&BAGEL 豊田高橋キッチン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市高上1-22-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-47-8680",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高上のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "高上",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-e25d6167",
+      "name": "ぐうちょき・パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市坂上町日面23",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-58-1923",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "坂上町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "坂上町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-26083f6e",
+      "name": "山のぱん屋さん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市四ツ松町河西26",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-63-2618",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "四ツ松町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "四ツ松町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-44f5cecb",
+      "name": "昇匠 SHOW BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市大沼町根崎14-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-90-3888",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大沼町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大沼町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-bfcc71ac",
+      "name": "ベーカリー バーバラはうす",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市足助町東貝戸10 百年草",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-62-0100",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "足助町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "足助町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-eaedc9a2",
+      "name": "足助病院 焼きたてパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市岩神町仲田20 足助病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-61-1206",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩神町の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "岩神町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-toyota-899c8117",
+      "name": "ベルナール 豊田元町店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市土橋町2-65 MEGAドン・キホーテUNY",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-27-1411",
+      "website": "https://www.fujipanstore.com/store/store023590/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MEGAドン・キホーテUNYの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "土橋町",
+      "landmark": "MEGAドン・キホーテUNYの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-toyota-c90d5111",
+      "name": "AN VAT AICHI BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市若林東町上外根76-14",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "若林東町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "若林東町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-toyota-4b568286",
+      "name": "手作りパン こむぎ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市花園町観音山6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "花園町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "花園町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-toyota-ddbefce2",
+      "name": "Bakery Gen",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市大島町旭8-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-77-0550",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大島町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大島町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-toyota-8d41d86a",
+      "name": "椿ベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市高岡本町中部314",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-41-8788",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高岡本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "高岡本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-toyota-e3dec302",
+      "name": "パン工房 ボン・シャンテ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊田市鴛鴨町石川155-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0565-24-5557",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "鴛鴨町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "鴛鴨町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "南部"
     }
   ],
@@ -321,11 +945,15 @@
     },
     {
       "name": "北部",
-      "hint": "浄水・高橋あたり"
+      "hint": "浄水・四郷・猿投・藤岡・小原あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "高橋・松平・足助・下山あたり"
     },
     {
       "name": "南部",
-      "hint": "井上・四郷あたり"
+      "hint": "土橋・高岡・上郷あたり"
     }
   ]
 }

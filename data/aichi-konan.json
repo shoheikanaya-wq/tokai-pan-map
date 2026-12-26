@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
-  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-konan-pan-no-ie",
@@ -103,6 +103,104 @@
         "直売店",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-konan-52408815",
+      "name": "ベルナール 布袋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県江南市布袋下山町西19 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-55-7061",
+      "website": "https://www.fujipanstore.com/store/store035556/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "布袋下山町",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-konan-7795ad3e",
+      "name": "ファラール アピタ江南西店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県江南市松竹町上野205 アピタ江南西店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタ江南西店の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "松竹町",
+      "landmark": "アピタ江南西店の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-konan-d7f18226",
+      "name": "ほていぱん 江南店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県江南市寄木町秋葉230",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-50-5688",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "寄木町の食パンのお店",
+      "highlights": [
+        "食パン"
+      ],
+      "representativeProduct": "",
+      "area": "寄木町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-konan-4cb5ae06",
+      "name": "BAKERY HANS PETER(ハンス ペーター)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県江南市古知野町朝日50",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-51-3466",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "古知野町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "古知野町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

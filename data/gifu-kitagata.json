@@ -1,1 +1,85 @@
-{"source":"static-free-verified","updatedAt":"2026-12-16","attribution":"公開店舗情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-kitagata-nagaya","name":"パンの家 Nagaya","rating":0,"reviews":0,"address":"岐阜県本巣郡北方町天狗堂1-20","type":"パン屋","types":["bakery"],"openingHours":["08:00–18:00","定休日 月・火"],"phone":"058-322-7752","website":"https://yattoruyo.jp/gifu/detail/605/","googleMaps":"","photo":"","catchphrase":"季節の食材と製法にこだわるパン屋","highlights":["食パン","惣菜パン"],"zone":"市内"},{"placeId":"static-kitagata-mafias","name":"マフィアズベーカリー BOSSのパン店","rating":0,"reviews":0,"address":"岐阜県本巣郡北方町曲路東三丁目1-1 イオンタウン岐阜北方内","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"","website":"","googleMaps":"","photo":"","catchphrase":"2026年3月にイオンタウン岐阜北方に開いたベーカリー","highlights":["クロワッサン","惣菜パン"],"checkedAt":"2026-12-16","pick":true,"zone":"市内","landmark":"イオンタウン岐阜北方内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "公開店舗情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-kitagata-nagaya",
+      "name": "パンの家 Nagaya",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣郡北方町天狗堂1-20",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "定休日 月・火"
+      ],
+      "phone": "058-322-7752",
+      "website": "https://yattoruyo.jp/gifu/detail/605/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "季節の食材と製法にこだわるパン屋",
+      "highlights": [
+        "食パン",
+        "惣菜パン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kitagata-mafias",
+      "name": "マフィアズベーカリー BOSSのパン店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣郡北方町曲路東三丁目1-1 イオンタウン岐阜北方内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "2026年3月にイオンタウン岐阜北方に開いたベーカリー",
+      "highlights": [
+        "クロワッサン",
+        "惣菜パン"
+      ],
+      "checkedAt": "2026-12-16",
+      "pick": true,
+      "zone": "市内",
+      "landmark": "イオンタウン岐阜北方内"
+    },
+    {
+      "placeId": "static-kitagata-d5357e84",
+      "name": "Le Pain Artisan",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣郡北方町高屋太子2-71",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-208-2427",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高屋太子のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "高屋太子",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

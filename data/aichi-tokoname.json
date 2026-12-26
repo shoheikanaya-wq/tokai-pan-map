@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "店舗公式サイトおよび常滑市観光サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトおよび常滑市観光サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-tokoname-viennois",
@@ -48,6 +48,81 @@
       "photo": "",
       "catchphrase": "たまご農家のベーカリー",
       "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokoname-eeaac286",
+      "name": "ハートブレッドアンティーク イオンモール常滑店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県常滑市りんくう町2-20-3 イオンモール常滑1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "0569-35-6270",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "りんくう町",
+      "landmark": "イオンモール常滑の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokoname-478d3124",
+      "name": "カンテボーレ 常滑店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県常滑市りんくう町2-20-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンモール常滑の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "りんくう町",
+      "landmark": "イオンモール常滑の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokoname-666dc129",
+      "name": "Nories Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県常滑市金山字六治68",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "金山のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "金山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

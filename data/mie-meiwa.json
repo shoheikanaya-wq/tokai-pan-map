@@ -1,1 +1,64 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-meiwa-baba","name":"BABA BAKERY.","rating":0,"reviews":0,"address":"三重県多気郡明和町有爾中1327-1","type":"パン屋","types":["bakery"],"openingHours":["09:00–17:00（売り切れ次第終了）","定休日 日・月"],"phone":"0596-62-2087","website":"https://bababakery0416.com/shop/","googleMaps":"","photo":"","catchphrase":"国産小麦にこだわる焼きたてパンの店","highlights":["50〜60種類","国産小麦"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-meiwa-baba",
+      "name": "BABA BAKERY.",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県多気郡明和町有爾中1327-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–17:00（売り切れ次第終了）",
+        "定休日 日・月"
+      ],
+      "phone": "0596-62-2087",
+      "website": "https://bababakery0416.com/shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国産小麦にこだわる焼きたてパンの店",
+      "highlights": [
+        "50〜60種類",
+        "国産小麦"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-meiwa-5833cd4e",
+      "name": "パン工場 明和店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県多気郡明和町中村1223 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-55-6207",
+      "website": "https://www.fujipanstore.com/store/store020931/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

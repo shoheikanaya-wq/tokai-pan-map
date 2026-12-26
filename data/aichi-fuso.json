@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-27",
   "attribution": "公開店舗情報および公式SNS導線を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -95,6 +95,32 @@
       "highlights": [
         "パン"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-fuso-d2e881a0",
+      "name": "パン工場 扶桑店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県丹羽郡扶桑町南山名高塚5-1 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-91-3203",
+      "website": "https://www.fujipanstore.com/store/store021857/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "南山名",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

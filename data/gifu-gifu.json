@@ -1,108 +1,804 @@
 {
- "source": "static-free-verified",
- "updatedAt": "2026-11-12",
- "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops": [
-  {
-   "placeId": "static-gifu-demain",
-   "name": "石窯パン工房 Demain",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県岐阜市柳津町蓮池2丁目38",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "08:30–18:00",
-    "定休日 火・水"
-   ],
-   "phone": "058-387-8816",
-   "website": "https://www.bakerydemain.com/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "スペイン製石窯で約120種類を焼くベーカリー",
-   "highlights": [
-    "石窯生食パン"
-   ],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-gifu-dada",
-   "name": "ブーランジェリー・ダダ 岐阜本店",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県岐阜市清本町7-60-103",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "08:00–18:00",
-    "定休日 火・水"
-   ],
-   "phone": "058-215-7845",
-   "website": "https://blg-dada.com/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "良質な素材にこだわる岐阜市のベーカリー",
-   "highlights": [],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-gifu-guruman",
-   "name": "グルマンヴィタル 岐阜店",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県岐阜市江添1丁目1-12",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "09:00–18:00",
-    "定休日 火・水（祝日は営業）"
-   ],
-   "phone": "058-201-4011",
-   "website": "https://guruman.co.jp/storeinfo_post/gifu",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "垂井の森の工房から焼きたてを届ける大型店",
-   "highlights": [
-    "クラフトオーブンスイーツ"
-   ],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-gifu-lechamedeble",
-   "name": "le chame de ble（ルシャンドゥブレ）",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県岐阜市市橋2-4-3",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "07:00–15:30",
-    "定休日 水"
-   ],
-   "phone": "058-201-6955",
-   "website": "https://lechamedeble.com/shopinfo/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "モーニングも楽しめるカフェ併設のパン屋",
-   "highlights": [
-    "モーニング",
-    "イートイン"
-   ],
-   "zone": "市内"
-  }
- ],
- "zones": [
-  {
-   "name": "市内",
-   "hint": ""
-  }
- ]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜市「食品営業許可施設一覧」を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-gifu-dada",
+      "name": "ブーランジェリー・ダダ 岐阜本店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市清本町7-60-103",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "定休日 火・水"
+      ],
+      "phone": "058-215-7845",
+      "website": "https://blg-dada.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "良質な素材にこだわる岐阜市のベーカリー",
+      "highlights": [],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-38944d02",
+      "name": "ヴィ・ド・フランス 岐阜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市橋本町1-10-1 アスティ岐阜1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-262-4544",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "橋本町",
+      "landmark": "JR岐阜駅 アスティ1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-d580545e",
+      "name": "MOON BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市加納大黒町6-15 1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加納大黒町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "加納大黒町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-8d7730c9",
+      "name": "パンシノン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市神田町3-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-215-1028",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "神田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "神田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-ffc31180",
+      "name": "ららベーグル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市生田町20",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "生田町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "生田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-b16a5ee8",
+      "name": "MAFIA'S BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市金宝町2-4 ヴィアーレカーサ1BA",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-215-7448",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "金宝町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "金宝町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-bad2fc3a",
+      "name": "ベーカリーショップ ロンドン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市日ノ出町1-10 中出ビル1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-262-8936",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "日ノ出町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "日ノ出町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-26e8159c",
+      "name": "一惠庵 ロバのパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市岩栄町2-17 三栄ビル103",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-213-8188",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩栄町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "岩栄町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-9abfed10",
+      "name": "サカエパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市加納栄町通1-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-271-0290",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加納栄町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "加納栄町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-gifu-demain",
+      "name": "石窯パン工房 Demain",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市柳津町蓮池2丁目38",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:30–18:00",
+        "定休日 火・水"
+      ],
+      "phone": "058-387-8816",
+      "website": "https://www.bakerydemain.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン製石窯で約120種類を焼くベーカリー",
+      "highlights": [
+        "石窯生食パン"
+      ],
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-guruman",
+      "name": "グルマンヴィタル 岐阜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市江添1丁目1-12",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–18:00",
+        "定休日 火・水（祝日は営業）"
+      ],
+      "phone": "058-201-4011",
+      "website": "https://guruman.co.jp/storeinfo_post/gifu",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "垂井の森の工房から焼きたてを届ける大型店",
+      "highlights": [
+        "クラフトオーブンスイーツ"
+      ],
+      "zone": "南部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-gifu-lechamedeble",
+      "name": "le chame de ble（ルシャンドゥブレ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市市橋2-4-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:00–15:30",
+        "定休日 水"
+      ],
+      "phone": "058-201-6955",
+      "website": "https://lechamedeble.com/shopinfo/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "モーニングも楽しめるカフェ併設のパン屋",
+      "highlights": [
+        "モーニング",
+        "イートイン"
+      ],
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-1d0b1191",
+      "name": "ハートブレッドアンティーク カラフルタウン岐阜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市柳津町丸野3-3-6 カラフルタウン岐阜1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "058-201-7774",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "柳津町",
+      "landmark": "カラフルタウンの1階",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-d80c3237",
+      "name": "ころぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市茜部新所3-116-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-201-1030",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "茜部新所のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "茜部新所",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-35951e85",
+      "name": "こっぺとコルネ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市中鶉3-31-1 アーバンクレスト1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "050-8883-6778",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中鶉のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中鶉",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-1a7efe6e",
+      "name": "パン工房 エスポワール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市西川手1-124",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-268-2882",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西川手のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西川手",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-283ae55a",
+      "name": "クラゲパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市天池2-10-8 高畑ビル1-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-216-3688",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天池のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "天池",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-537e8321",
+      "name": "うずらベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市東鶉1-64",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-213-1070",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東鶉のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東鶉",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-gifu-e67f0088",
+      "name": "ベーカリーカフェ くまのパン屋さん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市北一色9-10-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-213-9473",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北一色のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北一色",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-gifu-d09635ec",
+      "name": "TAKAHASHI BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市芥見5-13-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "芥見のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "芥見",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-gifu-62ba8174",
+      "name": "ゆ,コッペ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市岩地1-7-12",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-247-0360",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩地のコッペパンのお店",
+      "highlights": [
+        "コッペパン"
+      ],
+      "representativeProduct": "",
+      "area": "岩地",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-gifu-657827d4",
+      "name": "ふらいiNGぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市北一色2-9-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-247-0828",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北一色のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北一色",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-gifu-7ea4f4f0",
+      "name": "米粉パンちか",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市岩田西1-215-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩田西の米粉パンのお店",
+      "highlights": [
+        "米粉パン"
+      ],
+      "representativeProduct": "",
+      "area": "岩田西",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-gifu-2d72cdcb",
+      "name": "グラーノグラーノ マーサ21店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市正木中1-2-1 マーサ21",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-297-0015",
+      "website": "https://www.fujipanstore.com/store/store036706/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マーサ21の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "正木中",
+      "landmark": "マーサ21の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-9514f4f9",
+      "name": "パン工場 岐阜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市正木中1-2-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マーサ21の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "正木中",
+      "landmark": "マーサ21の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-e968e4b0",
+      "name": "つくしぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市則武東2-2-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-337-5824",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "則武東のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "則武東",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-e74ad450",
+      "name": "HANAMAZA PAN BAKERY&CAFE",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市尻毛2-84-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "尻毛のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "尻毛",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-e200b64a",
+      "name": "パン・カフェ なゆた",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市黒野59-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "黒野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "黒野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-bbc62fed",
+      "name": "パンとコーヒーの店 はじまりのうた",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市岩崎3-5-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩崎のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "岩崎",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-3b5a66cd",
+      "name": "the PAN noritake",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市則武中2-19-13 フェリシア則武105",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-333-1025",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "則武中のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "則武中",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-1951b285",
+      "name": "ミイベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市萱場南2-7-2 サンテラスNAWA2 02",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-337-8411",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "萱場南のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "萱場南",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-84646b2d",
+      "name": "Bakery 季々",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市三輪962-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三輪のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "三輪",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-04d8592d",
+      "name": "パン・マルシェ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市太郎丸北郷253",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-229-0050",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "太郎丸北郷のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "太郎丸北郷",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-gifu-8c40a139",
+      "name": "小麦工房 長良製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県岐阜市福光西3-17-19",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-201-1132",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "福光西のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "福光西",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "岐阜駅・柳ケ瀬・加納あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "茜部・鶉・柳津・江添・西川手あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "北一色・岩地・岩田・芥見あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "長良・則武・正木・黒野・岩崎・三輪あたり"
+    }
+  ]
 }

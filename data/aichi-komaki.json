@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
-  "attribution": "店舗公式サイト・小牧市関連公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイト・小牧市関連公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-komaki-avance",
@@ -50,7 +50,8 @@
         "北海道産小麦",
         "焼きたてパン"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-komaki-painbell",
@@ -96,6 +97,52 @@
       "photo": "",
       "catchphrase": "小牧中心部のベーカリー",
       "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komaki-f694ef2b",
+      "name": "Pan Bulldog(パンブルドッグ)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県小牧市岩崎1533-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0568-70-0238",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩崎のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "岩崎",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-komaki-d41e8ec4",
+      "name": "食パン専門店 ほていぱん 桃花台店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県小牧市大字池之内字山下3201-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0568-39-5388",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "池之内の食パンのお店",
+      "highlights": [
+        "食パン"
+      ],
+      "representativeProduct": "",
+      "area": "池之内",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

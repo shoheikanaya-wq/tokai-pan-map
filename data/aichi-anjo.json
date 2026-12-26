@@ -1,7 +1,7 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-12-11",
-  "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にパンのトラ安城本店・しあわせをはこぶパン・ボンルーンを現行公開情報で再照合し営業時間・特色・評価情報を更新。 2026-09-23にパニーノ安城店・おりひめandひこぼし・コアステージ三河安城店を現行公開情報で再照合し、住所・営業時間・公式導線・特色を補完。 グラーノグラーノ安城南店は2026-09-23に安城市公式対象店舗一覧を優先して現行住所・営業時間を更新。 2026-09-23安城市TOP10最終監査を実施。",
+  "updatedAt": "2026-12-27",
+  "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にパンのトラ安城本店・しあわせをはこぶパン・ボンルーンを現行公開情報で再照合し営業時間・特色・評価情報を更新。 2026-09-23にパニーノ安城店・おりひめandひこぼし・コアステージ三河安城店を現行公開情報で再照合し、住所・営業時間・公式導線・特色を補完。 グラーノグラーノ安城南店は2026-09-23に安城市公式対象店舗一覧を優先して現行住所・営業時間を更新。 2026-09-23安城市TOP10最終監査を実施。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "",
@@ -84,7 +84,8 @@
       "representativeLabel": "公式案内の看板食パン",
       "zone": "中心部",
       "area": "安祥",
-      "pick": true
+      "pick": true,
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJK2F3BKWZBGARbnSMxUbDJyU",
@@ -145,6 +146,83 @@
       "zone": "中心部",
       "area": "安城南",
       "pick": true
+    },
+    {
+      "placeId": "static-anjo-f89812ac",
+      "name": "パンのトラ ららぽーと安城店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県安城市大東町9-30 ららぽーと安城1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 9:00–20:00",
+        "土・日・祝 9:00–21:00"
+      ],
+      "phone": "0566-91-3017",
+      "website": "https://pannotora.com/bakeries",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン窯で焼く、食パンが人気のパン屋",
+      "highlights": [
+        "スペイン窯",
+        "食パン"
+      ],
+      "representativeProduct": "",
+      "area": "大東町",
+      "landmark": "ららぽーと安城の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-anjo-c88c3b47",
+      "name": "八千代病院 焼きたてパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県安城市住吉町2-2-7 八千代病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "住吉町の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "住吉町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-anjo-b6bff1ac",
+      "name": "チキチキベーグル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県安城市大東町6-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0566-91-4605",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大東町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "大東町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
     },
     {
       "placeId": "",
@@ -225,7 +303,56 @@
       "zone": "北部",
       "area": "安城西",
       "pick": true,
-      "landmark": "ラフーズコア1階"
+      "landmark": "ラフーズコア1階",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-anjo-d4167e00",
+      "name": "パリクロアッサン 安城福釜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県安城市福釜町矢場16-5 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0566-77-3533",
+      "website": "https://www.fujipanstore.com/store/store004618/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "福釜町",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-anjo-3a6b8b10",
+      "name": "70BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県安城市三河安城本町1-21-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0566-70-9677",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三河安城本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "三河安城本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
     },
     {
       "placeId": "",
@@ -282,7 +409,8 @@
       "zone": "南部",
       "area": "桜井",
       "pick": true,
-      "landmark": "アピタ安城南店内"
+      "landmark": "アピタ安城南店内",
+      "checkedAt": "2026-12-27"
     }
   ],
   "zones": [

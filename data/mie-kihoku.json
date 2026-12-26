@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "三重県観光連盟・三重県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "三重県観光連盟・三重県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-kihoku-burejan",
@@ -44,6 +44,50 @@
       "highlights": [
         "約90〜100種類"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kihoku-f9babd8a",
+      "name": "パン工房 バッケン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県北牟婁郡紀北町船津739-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0597-35-0496",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "船津のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "船津",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kihoku-4c39742d",
+      "name": "ベーカリー麦",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県北牟婁郡紀北町海野183-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0597-31-0535",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "海野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "海野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

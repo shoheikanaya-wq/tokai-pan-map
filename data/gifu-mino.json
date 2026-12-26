@@ -1,69 +1,91 @@
 {
- "source": "static-free-verified",
- "updatedAt": "2026-12-14",
- "attribution": "美濃市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops": [
-  {
-   "placeId": "static-mino-kandaya",
-   "name": "ベーカリー 神田屋",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県美濃市松栄町5丁目11",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "08:00–18:00",
-    "定休日 日・祝"
-   ],
-   "phone": "0575-35-0052",
-   "website": "https://minokanko.com/buy/category/%E9%A3%9F%E3%81%B9%E7%89%A9%E3%83%BB%E9%A3%B2%E6%96%99/p7521/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "美濃市で愛される老舗のパン屋",
-   "highlights": [
-    "あんパン",
-    "デニッシュ食パン",
-    "フランスパン"
-   ],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-mino-mams",
-   "name": "美濃町家 Mam's",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県美濃市加治屋町1992-1",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "10:30–17:00",
-    "定休日 日・月"
-   ],
-   "phone": "0575-35-0073",
-   "website": "",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "うだつの上がる町並みのそばで楽しむ町家のパン屋カフェ",
-   "highlights": [
-    "町家の建物",
-    "イートインあり",
-    "スコーンもある"
-   ],
-   "representativeProduct": "パン・スコーン",
-   "area": "中心部",
-   "checkedAt": "2026-12-14",
-   "pick": true,
-   "zone": "市内"
-  }
- ],
- "zones": [
-  {
-   "name": "市内",
-   "hint": ""
-  }
- ]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "美濃市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-mino-kandaya",
+      "name": "ベーカリー 神田屋",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃市松栄町5丁目11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–18:00",
+        "定休日 日・祝"
+      ],
+      "phone": "0575-35-0052",
+      "website": "https://minokanko.com/buy/category/%E9%A3%9F%E3%81%B9%E7%89%A9%E3%83%BB%E9%A3%B2%E6%96%99/p7521/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "美濃市で愛される老舗のパン屋",
+      "highlights": [
+        "あんパン",
+        "デニッシュ食パン",
+        "フランスパン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mino-mams",
+      "name": "美濃町家 Mam's",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃市加治屋町1992-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:30–17:00",
+        "定休日 日・月"
+      ],
+      "phone": "0575-35-0073",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "うだつの上がる町並みのそばで楽しむ町家のパン屋カフェ",
+      "highlights": [
+        "町家の建物",
+        "イートインあり",
+        "スコーンもある"
+      ],
+      "representativeProduct": "パン・スコーン",
+      "area": "中心部",
+      "checkedAt": "2026-12-14",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mino-744a9cf3",
+      "name": "ヤマダパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃市泉町44",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0575-33-0329",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "泉町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "泉町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
 }

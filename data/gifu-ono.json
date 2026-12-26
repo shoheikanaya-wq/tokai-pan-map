@@ -1,1 +1,60 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"道の駅公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-ono-miopa","name":"ベーカリー・デリ みおぱ","rating":0,"reviews":0,"address":"岐阜県揖斐郡大野町下磯313-2 道の駅パレットピアおおの","type":"パン屋","types":["bakery"],"openingHours":["09:00–売り切れ次第終了"],"phone":"0585-34-1001","website":"https://pallettepia-ono.com/","googleMaps":"","photo":"","catchphrase":"毎朝店内で焼き上げる道の駅ベーカリー","highlights":["食パン","菓子パン","総菜パン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "道の駅公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-ono-miopa",
+      "name": "ベーカリー・デリ みおぱ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県揖斐郡大野町下磯313-2 道の駅パレットピアおおの",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–売り切れ次第終了"
+      ],
+      "phone": "0585-34-1001",
+      "website": "https://pallettepia-ono.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎朝店内で焼き上げる道の駅ベーカリー",
+      "highlights": [
+        "食パン",
+        "菓子パン",
+        "総菜パン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ono-5f8a08fb",
+      "name": "明治ベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県揖斐郡大野町黒野968-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0585-32-1148",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "黒野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "黒野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

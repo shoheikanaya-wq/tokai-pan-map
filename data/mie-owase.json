@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "尾鷲市公式の2026年度商品券参加店一覧を基に現行店舗を確認。住所等の未確認情報は記載していません。",
+  "updatedAt": "2026-12-27",
+  "attribution": "尾鷲市公式の2026年度商品券参加店一覧を基に現行店舗を確認。住所等の未確認情報は記載していません。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-owase-hashimoto",
@@ -39,6 +39,76 @@
       "photo": "",
       "catchphrase": "尾鷲市公式の2026年度参加店一覧に掲載されるパン店",
       "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-owase-a7a820a6",
+      "name": "フレッシュベーカリー 尾鷲店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県尾鷲市倉ノ谷町2-17 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0597-23-2070",
+      "website": "https://www.fujipanstore.com/store/store000558/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "倉ノ谷町",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-owase-cc0759f1",
+      "name": "手作りパンAnela",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県尾鷲市南陽町8-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南陽町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "南陽町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-owase-68cfc681",
+      "name": "Bread Studio Ogawa",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県尾鷲市中村町6-18",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中村町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中村町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

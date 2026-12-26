@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
-  "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-toyoake-pangapangaa",
@@ -77,6 +77,54 @@
         "カフェ",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toyoake-239ad75f",
+      "name": "べるなーる 豊明店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊明市三崎町井ノ花5-1 MEGAドン・キホーテUNY",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0562-92-5281",
+      "website": "https://www.fujipanstore.com/store/store039918/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MEGAドン・キホーテUNYの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "三崎町",
+      "landmark": "MEGAドン・キホーテUNYの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toyoake-fa9890a8",
+      "name": "BAKERY NO DOUBT",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊明市西川町島原9-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

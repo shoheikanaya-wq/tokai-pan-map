@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "大紀町観光協会およびNPO大紀町日本一のふるさと村公式情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "大紀町観光協会およびNPO大紀町日本一のふるさと村公式情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-taiki-furusatomura",
@@ -23,6 +23,72 @@
         "かまど炊きごはんパン",
         "手づくり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-taiki-ec44ef02",
+      "name": "手作りパンの店 山小屋",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡大紀町柏野2690",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-74-0680",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "柏野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "柏野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-taiki-6ca92ed0",
+      "name": "パン工房どんぐり",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡大紀町崎643",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-74-1246",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "崎のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "崎",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-taiki-c5a46bcd",
+      "name": "手作りパン工房 monkey titi",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡大紀町野原3009-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-85-0624",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "野原のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "野原",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -47,6 +47,32 @@
       "photo": "",
       "catchphrase": "国産小麦の焼きたてパン",
       "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kanie-1bdeafda",
+      "name": "ベルナール 蟹江店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県海部郡蟹江町源氏3-230-1 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0567-96-7510",
+      "website": "https://www.fujipanstore.com/store/store034932/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "源氏",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-12-10",
-  "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にグランクレール日名・六ツ美、パンリゴレ、Papa D' Nukuを現行公開情報で再照合し住所・営業時間・電話・特色を補完。 2026-09-23にラ・ヴィ・デュ・パン、プース、パンのトラNEOPASA岡崎、バプールを公式情報で再照合し営業時間・公式導線・特色を補完。 F to BREAD・ききょうやは2026-09-23に現行公開情報を再照合し営業時間・公式導線・特色を補完。岡崎TOP10全店の基本情報監査を完了。",
+  "updatedAt": "2026-12-27",
+  "attribution": "無料復旧用スナップショット。公開情報を基に構成し、来店前に公式情報をご確認ください。 2026-09-23にグランクレール日名・六ツ美、パンリゴレ、Papa D' Nukuを現行公開情報で再照合し住所・営業時間・電話・特色を補完。 2026-09-23にラ・ヴィ・デュ・パン、プース、パンのトラNEOPASA岡崎、バプールを公式情報で再照合し営業時間・公式導線・特色を補完。 F to BREAD・ききょうやは2026-09-23に現行公開情報を再照合し営業時間・公式導線・特色を補完。岡崎TOP10全店の基本情報監査を完了。 一部の店は岡崎市「食品等営業許可・届出一覧」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "",
@@ -175,6 +175,548 @@
       "zone": "中心部"
     },
     {
+      "placeId": "static-okazaki-16bb0fd1",
+      "name": "グラーノグラーノ 岡崎北店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市日名北町4-46 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-24-2151",
+      "website": "https://www.fujipanstore.com/store/store021393/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "日名北町",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-2ba08d50",
+      "name": "ドンク 名古屋タカシマヤ岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市戸崎町字外山38-5 イオンモール岡崎東棟1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-71-1241",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "戸崎町",
+      "landmark": "イオンモール岡崎の1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-6eaef4fe",
+      "name": "パン工場 イオンスタイル岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市戸崎町字ばら山1-1 イオンスタイル岡崎",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンスタイルの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "戸崎町",
+      "landmark": "イオンスタイルの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-45cb4a76",
+      "name": "ハートブレッドアンティーク イオンモール岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市戸崎町字外山38-5 イオンモール岡崎1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "0564-58-7000",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "戸崎町",
+      "landmark": "イオンモール岡崎の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-21f50780",
+      "name": "ペンギンベーカリー 岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市稲熊町字4丁目108-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:30–19:00"
+      ],
+      "phone": "0564-73-7075",
+      "website": "https://www.penguinbakery.com/shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北海道生まれのベーカリー。カレーパンが名物",
+      "highlights": [
+        "カレーパン",
+        "北海道生まれ"
+      ],
+      "representativeProduct": "",
+      "area": "稲熊町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-349224e6",
+      "name": "HARE/PAN 岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市東明大寺町11-2 イエローボックス101",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:30–(売り切れ次第終了)",
+        "不定休"
+      ],
+      "phone": "0564-73-3326",
+      "website": "https://hare-pan.com/chubu/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "純生食パンの専門店",
+      "highlights": [
+        "純生食パン"
+      ],
+      "representativeProduct": "",
+      "area": "東明大寺町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-26faef75",
+      "name": "四季パン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市八帖町字往還通137-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-66-1112",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "八帖町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "八帖町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-9dc951be",
+      "name": "クラストパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市三崎町8-15",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-47-7784",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三崎町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "三崎町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-a31d833a",
+      "name": "マルヤス(丸安製パン)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市伝馬通2-55",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-21-1996",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "伝馬通のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "伝馬通",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-e865da84",
+      "name": "SASAGO BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市上六名3-11-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上六名のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上六名",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-f5901927",
+      "name": "ヤマモトベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市上六名3-2-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-51-2786",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上六名のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上六名",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-f95a66b0",
+      "name": "アユミベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市材木町1-28 吉野ビル半地下1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "材木町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "材木町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-13c7af34",
+      "name": "Rパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市稲熊町字6-117-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "稲熊町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "稲熊町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-e32470bb",
+      "name": "おうちパン工房 yumi-levure*",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市明大寺町字天白前7-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-21-5340",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "明大寺町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "明大寺町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-4cafef65",
+      "name": "Present Bakery Mitten",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市梅園町字1-9-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-74-4429",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "梅園町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "梅園町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-okazaki-512fbd3d",
+      "name": "マチュパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市東本郷町字古塚15",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-89-0662",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東本郷町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東本郷町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-okazaki-cce6daac",
+      "name": "ブーランジェリー スリジェリカ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市西大友町字寺山26",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西大友町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西大友町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-okazaki-114c84f5",
+      "name": "さちパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市宇頭町字後久18-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-34-2667",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "宇頭町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "宇頭町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-okazaki-e2bfce74",
+      "name": "パンのトラ 三井アウトレットパーク岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市舞木町金森 三井アウトレットパーク岡崎1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–20:00"
+      ],
+      "phone": "0564-83-8313",
+      "website": "https://pannotora.com/bakeries",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン窯で焼く、食パンが人気のパン屋",
+      "highlights": [
+        "スペイン窯",
+        "食パン"
+      ],
+      "representativeProduct": "",
+      "area": "舞木町",
+      "landmark": "アウトレットパークの1階",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-okazaki-c2262b15",
+      "name": "ベーカーハウス",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市大平町石亀99-98",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-64-5660",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大平町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大平町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-okazaki-4d211ffe",
+      "name": "岡崎市民病院内 パン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市高隆寺町字五所合3-1 岡崎市民病院1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高隆寺町の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "高隆寺町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-okazaki-e3db4047",
+      "name": "Boulangerie Petrir",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市上衣文町字一ノ木7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-48-6015",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上衣文町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上衣文町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-okazaki-e77f9a7a",
+      "name": "喫茶 ohana pan 工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市大西3-18-32",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-47-8884",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大西のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大西",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
       "placeId": "",
       "name": "スペイン窯 パンのトラ NEOPASA岡崎店",
       "rating": 3.42,
@@ -201,6 +743,81 @@
       "area": "岩津",
       "landmark": "新東名NEOPASA岡崎の中",
       "pick": true,
+      "zone": "北部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-okazaki-7377d391",
+      "name": "ブーランジェ 岡崎北店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市井ノ口新町2-10 アルテ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-26-7811",
+      "website": "https://www.fujipanstore.com/store/store021385/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アルテの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "井ノ口新町",
+      "landmark": "アルテの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-okazaki-0d16908c",
+      "name": "ハートブレッドアンティーク 北岡崎店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市百々西町6-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:00–19:00"
+      ],
+      "phone": "0564-64-2400",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "百々西町",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-okazaki-756ab647",
+      "name": "イエベイカーズ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市大門3-19-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大門のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大門",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "北部"
     },
     {
@@ -289,20 +906,166 @@
       "area": "大平",
       "pick": true,
       "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-eb310266",
+      "name": "ベルナール 上和田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市上和田町字サジ10 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-54-9306",
+      "website": "https://www.fujipanstore.com/store/store036471/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "上和田町",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-6dd54c38",
+      "name": "ぐーちょき Pane",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市上地6-1-24",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-52-0209",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上地のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上地",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-712a26c2",
+      "name": "ぱんやまんまる",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市緑丘3-12-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緑丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "緑丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-5f01a68e",
+      "name": "パンパイ パン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市蓑川町字山ノ田1-129",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-52-8407",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "蓑川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "蓑川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-b75d4aba",
+      "name": "ベーグルの森",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市若松東3-7-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-73-7275",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "若松東のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "若松東",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-okazaki-8ffdff46",
+      "name": "パン工房 リュネット",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岡崎市中島町字井龍43 岡崎第二東海ビル103",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0564-47-8206",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中島町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中島町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
     }
   ],
   "zones": [
     {
       "name": "中心部",
-      "hint": "東岡崎・康生・日名・欠あたり"
+      "hint": "東岡崎・康生・日名・六名あたり"
+    },
+    {
+      "name": "西部",
+      "hint": "矢作・宇頭・東本郷・西大友あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "大平・大西・舞木・高隆寺あたり"
     },
     {
       "name": "北部",
-      "hint": "岩津・宮石あたり"
+      "hint": "岩津・百々・大門・宮石あたり"
     },
     {
       "name": "南部",
-      "hint": "六ツ美・緑丘あたり"
+      "hint": "上和田・上地・六ツ美・緑丘・若松あたり"
     }
   ]
 }

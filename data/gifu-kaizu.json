@@ -1,65 +1,87 @@
 {
- "source": "static-free-verified",
- "updatedAt": "2026-12-17",
- "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops": [
-  {
-   "placeId": "static-kaizu-151a",
-   "name": "Bakery Cafe 151@",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県海津市海津町馬目403-3",
-   "type": "ベーカリーカフェ",
-   "types": [
-    "bakery",
-    "cafe"
-   ],
-   "openingHours": [
-    "ベーカリー 08:00–18:00",
-    "カフェ 08:00–15:00",
-    "定休日 火、第3・第4月"
-   ],
-   "phone": "0584-53-0999",
-   "website": "https://www.bakerycafe-151a.com/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "米粉や天然酵母を使うベーカリーカフェ",
-   "highlights": [
-    "冷やしクリームあんパン"
-   ],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-kaizu-fuwakoppe",
-   "name": "ふわこっぺ 海津店",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県海津市海津町馬目362",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "営業時間・定休日は要確認"
-   ],
-   "phone": "",
-   "website": "",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "海津町馬目にあるコッペパンの専門店",
-   "highlights": [
-    "コッペパン専門店",
-    "ふわふわの食感"
-   ],
-   "representativeProduct": "コッペパン",
-   "checkedAt": "2026-12-17",
-   "zone": "市内"
-  }
- ],
- "zones": [
-  {
-   "name": "市内",
-   "hint": ""
-  }
- ]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-kaizu-151a",
+      "name": "Bakery Cafe 151@",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県海津市海津町馬目403-3",
+      "type": "ベーカリーカフェ",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "ベーカリー 08:00–18:00",
+        "カフェ 08:00–15:00",
+        "定休日 火、第3・第4月"
+      ],
+      "phone": "0584-53-0999",
+      "website": "https://www.bakerycafe-151a.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "米粉や天然酵母を使うベーカリーカフェ",
+      "highlights": [
+        "冷やしクリームあんパン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kaizu-fuwakoppe",
+      "name": "ふわこっぺ 海津店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県海津市海津町馬目362",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "営業時間・定休日は要確認"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "海津町馬目にあるコッペパンの専門店",
+      "highlights": [
+        "コッペパン専門店",
+        "ふわふわの食感"
+      ],
+      "representativeProduct": "コッペパン",
+      "checkedAt": "2026-12-17",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kaizu-9a6e4ef7",
+      "name": "みやこ製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県海津市南濃町駒野1005",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0584-55-0071",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南濃町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "南濃町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
 }

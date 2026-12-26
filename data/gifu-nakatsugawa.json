@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-05",
-  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-nakatsugawa-thepan",
@@ -60,6 +60,56 @@
       "area": "手賀野",
       "checkedAt": "2026-12-05",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nakatsugawa-1c8fdb40",
+      "name": "パリクロアッサン 中津川店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県中津川市淀川町3-8 ルビットタウン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0573-65-1411",
+      "website": "https://www.fujipanstore.com/store/store038164/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ルビットタウンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "淀川町",
+      "landmark": "ルビットタウンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nakatsugawa-d97fb897",
+      "name": "Hug & Bagel",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県中津川市落合837-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0573-69-5036",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "落合のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "落合",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

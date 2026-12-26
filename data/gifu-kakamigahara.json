@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-08",
-  "attribution": "各務原商工会議所グルメサイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "各務原商工会議所グルメサイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-kakamigahara-hananoki",
@@ -90,6 +90,127 @@
       "area": "那加",
       "checkedAt": "2026-12-08",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kakamigahara-fb4159d8",
+      "name": "パン工場 各務原那加店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市那加桐野外二ケ所大字入会地8-46 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-383-1055",
+      "website": "https://www.fujipanstore.com/store/store035416/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "那加",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kakamigahara-96e96787",
+      "name": "ベルナール 各務原鵜沼店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市鵜沼各務原町8-7 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-385-5311",
+      "website": "https://www.fujipanstore.com/store/store032565/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "鵜沼各務原町",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kakamigahara-fc223ffd",
+      "name": "カンテボーレ 各務原店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市那加萱場町3-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "那加",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kakamigahara-2e030035",
+      "name": "ぱんごころ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市那加桜町2-307",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-389-4400",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "那加のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "那加",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kakamigahara-1b05a15e",
+      "name": "Boulangerie108+OYATSU",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県各務原市蘇原青雲町3-30",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "058-389-7533",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "蘇原のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "蘇原",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

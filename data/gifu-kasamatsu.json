@@ -1,0 +1,35 @@
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "岐阜県の公開情報(食品営業許可施設一覧)を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-kasamatsu-d01c838f",
+      "name": "ベーカリーippo",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県羽島郡笠松町米野451 リバーサイドマルセイユ101",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "米野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "米野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

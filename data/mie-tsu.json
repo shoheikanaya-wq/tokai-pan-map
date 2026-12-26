@@ -1,33 +1,8 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-11-12",
-  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
-    {
-      "placeId": "static-tsu-paindemain",
-      "name": "Pain de main",
-      "rating": 0,
-      "reviews": 0,
-      "address": "三重県津市栗真町屋町1415-1",
-      "type": "パン屋",
-      "types": [
-        "bakery"
-      ],
-      "openingHours": [
-        "11:00–売り切れ次第終了",
-        "定休日 水・木・金"
-      ],
-      "phone": "080-5103-7884",
-      "website": "https://paindemain.com/",
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pain%20de%20main%20%E4%B8%89%E9%87%8D%E7%9C%8C%E6%B4%A5%E5%B8%82%E6%A0%97%E7%9C%9F%E7%94%BA%E5%B1%8B%E7%94%BA1415-1",
-      "photo": "",
-      "catchphrase": "天然酵母と三重素材を生かすハード系パン屋",
-      "highlights": [
-        "食パン",
-        "ハード系パン"
-      ],
-      "zone": "市内"
-    },
     {
       "placeId": "static-tsu-513kencho",
       "name": "513BAKERY 三重津県庁前店",
@@ -51,7 +26,585 @@
         "石窯パン",
         "イートイン"
       ],
-      "zone": "市内"
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-4d1657f0",
+      "name": "ブーランジェ 津新町店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市博多町136-1 アルテ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-224-7231",
+      "website": "https://www.fujipanstore.com/store/store010707/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アルテの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "博多町",
+      "landmark": "アルテの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-0f034afa",
+      "name": "ドンク 津松菱店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市東丸之内4-10 津松菱1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-227-6621",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "東丸之内",
+      "landmark": "津松菱の1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-88b36aea",
+      "name": "ヴィ・ド・フランス 津店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市羽所町1191-1 津チャム2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-246-9891",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "羽所町",
+      "landmark": "津チャムの2階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-490b4daa",
+      "name": "ベーカリーデリシャス",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市丸之内養正町1-12",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-225-1136",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "丸之内養正町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "丸之内養正町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-b8b71da5",
+      "name": "BLOIS(ブロワ)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市上浜町4-27-347",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-253-8830",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上浜町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上浜町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-8b25482e",
+      "name": "Cafeしょぱん 和流津",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市渋見町283-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-253-2532",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "渋見町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "渋見町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-dbe471f1",
+      "name": "ぐるぐるベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市修成町7-19",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "修成町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "修成町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-f449e8b3",
+      "name": "ミーベのパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市江戸橋2-174 三重大学医学部附属病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-232-0510",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "江戸橋のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "江戸橋",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-21279fb0",
+      "name": "LET IT BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市西丸之内10-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西丸之内のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西丸之内",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-9829d1d6",
+      "name": "ベーカリーぷっさん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市大倉14-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大倉のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大倉",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-330e14a1",
+      "name": "日下部製パン所",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市博多町3-24",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "博多町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "博多町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-tsu-bc683ef2",
+      "name": "パン工場 久居店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居明神町2660 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-255-1820",
+      "website": "https://www.fujipanstore.com/store/store000191/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "久居明神町",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-3065e6c9",
+      "name": "パリクロアッサン 津城山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居小野辺町1130-7 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-259-1134",
+      "website": "https://www.fujipanstore.com/store/store033901/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "久居小野辺町",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-2f93b487",
+      "name": "パン屋ゆたか",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居元町2083-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-253-7730",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "久居元町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "久居元町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-d8113ccd",
+      "name": "わしの津こっぺ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居本町1396-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-261-7987",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "久居本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "久居本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-cc83145c",
+      "name": "おやまのぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市一志町小山539-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-273-5807",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "一志町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "一志町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-e6e10ab1",
+      "name": "ラヴィアンローズ・ベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居野村町445-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-256-6680",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "久居野村町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "久居野村町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-a260927f",
+      "name": "La Michette(ラ・ミシェット)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市久居西鷹跡町364-1 ぎゅーとらラブリー久居",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-259-0283",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "久居西鷹跡町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "久居西鷹跡町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-7b85e1c8",
+      "name": "ベーカリーカフェ あまつち",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市白山町三ケ野3393-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "白山町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "白山町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "久居・一志・白山"
+    },
+    {
+      "placeId": "static-tsu-paindemain",
+      "name": "Pain de main",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市栗真町屋町1415-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "11:00–売り切れ次第終了",
+        "定休日 水・木・金"
+      ],
+      "phone": "080-5103-7884",
+      "website": "https://paindemain.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pain%20de%20main%20%E4%B8%89%E9%87%8D%E7%9C%8C%E6%B4%A5%E5%B8%82%E6%A0%97%E7%9C%9F%E7%94%BA%E5%B1%8B%E7%94%BA1415-1",
+      "photo": "",
+      "catchphrase": "天然酵母と三重素材を生かすハード系パン屋",
+      "highlights": [
+        "食パン",
+        "ハード系パン"
+      ],
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-tsu-32ab02c2",
+      "name": "パン工場 津東店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市白塚町445 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-231-2251",
+      "website": "https://www.fujipanstore.com/store/store031437/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "白塚町",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-tsu-1c9bca50",
+      "name": "手づくりパンの店 パナデリーア",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市一身田町441-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "一身田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "一身田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-tsu-389985a1",
+      "name": "メープルLeaf-pan",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市夢が丘2-6-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "夢が丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "夢が丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-tsu-670e664d",
+      "name": "焼きたてパン工房 GALLO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市白塚町3529",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-233-2115",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "白塚町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "白塚町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-tsu-386bbdeb",
+      "name": "パン工房 アンジュール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市一身田上津部田2033-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-231-0780",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "一身田上津部田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "一身田上津部田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
     },
     {
       "placeId": "static-tsu-513takachaya",
@@ -76,13 +629,236 @@
         "石窯パン",
         "イートイン"
       ],
-      "zone": "市内"
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-108b450d",
+      "name": "ハートブレッドアンティーク イオンモール津南店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市高茶屋小森町145 イオンモール津南1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "059-264-7866",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "高茶屋小森町",
+      "landmark": "イオンモール津南の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-efa592c4",
+      "name": "Ryoma パン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市垂水2864-17",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-253-7501",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "垂水のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "垂水",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-025ce4dc",
+      "name": "ブーランジェリー ヒローズ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市半田243-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-253-8221",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "半田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "半田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-26322e3b",
+      "name": "クローバーハウス さとのパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市城山1-8-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-238-0303",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "城山のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "城山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-0aca80ab",
+      "name": "おいしいパン工房オリーブ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市垂水1265-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-246-8080",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "垂水のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "垂水",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-e94a6ef6",
+      "name": "Dear Bagle",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市垂水2970-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "垂水のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "垂水",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-ca6656fb",
+      "name": "BAGEL1004",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市半田1262-38",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "半田のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "半田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-d06a2b1b",
+      "name": "ベーグルノート",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市南が丘3-19-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南が丘のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "南が丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-tsu-087ee357",
+      "name": "スペイン石窯パン 513BAKERY 津ヨットハーバー店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県津市柳山津興388-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-221-0513",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "柳山津興の石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "柳山津興",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
     }
   ],
   "zones": [
     {
-      "name": "市内",
-      "hint": ""
+      "name": "中心部",
+      "hint": "津駅・津新町・丸之内・江戸橋あたり"
+    },
+    {
+      "name": "久居・一志・白山",
+      "hint": "久居・一志・白山あたり"
+    },
+    {
+      "name": "北部",
+      "hint": "一身田・栗真・白塚・河芸・夢が丘あたり"
+    },
+    {
+      "name": "南部",
+      "hint": "高茶屋・垂水・半田・南が丘あたり"
     }
   ]
 }

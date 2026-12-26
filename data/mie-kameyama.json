@@ -1,1 +1,288 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-kameyama-littlemermaid","name":"LITTLE MERMAID 亀山PA上り","rating":0,"reviews":0,"address":"三重県亀山市 亀山パーキングエリア上り","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"0595-82-7660","website":"https://www.kankomie.or.jp/spot/3995","googleMaps":"","photo":"","catchphrase":"亀山PA上りの焼きたてパンショップ","highlights":["デニッシュバー"],"zone":"市内"},{"placeId":"static-kameyama-bonbon","name":"pan de BONBON","rating":0,"reviews":0,"address":"三重県亀山市 亀山ハイウェイオアシス館","type":"パン屋","types":["bakery"],"openingHours":["09:00–20:00"],"phone":"","website":"https://www.kankomie.or.jp/report/331","googleMaps":"","photo":"","catchphrase":"亀山ハイウェイオアシスの手づくりパンショップ","highlights":["カメロンパン","パイクロワッサン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-kameyama-littlemermaid",
+      "name": "LITTLE MERMAID 亀山PA上り",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市 亀山パーキングエリア上り",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-82-7660",
+      "website": "https://www.kankomie.or.jp/spot/3995",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "亀山PA上りの焼きたてパンショップ",
+      "highlights": [
+        "デニッシュバー"
+      ],
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-kameyama-bonbon",
+      "name": "pan de BONBON",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市 亀山ハイウェイオアシス館",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–20:00"
+      ],
+      "phone": "",
+      "website": "https://www.kankomie.or.jp/report/331",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "亀山ハイウェイオアシスの手づくりパンショップ",
+      "highlights": [
+        "カメロンパン",
+        "パイクロワッサン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-5f6ef78b",
+      "name": "リトルマーメイド 亀山PA(下り)店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市布気町字岨942-2 東名阪道 亀山パーキングエリア下り",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:00–20:00"
+      ],
+      "phone": "0595-82-3631",
+      "website": "https://www.littlemermaid.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "亀山PA(下り)の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "布気町",
+      "landmark": "亀山PA(下り)の中",
+      "checkedAt": "2026-12-27",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-f191cb07",
+      "name": "パン・デ・ボンボン 亀山ハイウェイオアシス店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市布気町801-1 亀山ハイウェイオアシス",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-84-4114",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "布気町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "布気町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-5dd7c2d2",
+      "name": "シャトー(焼き立てパンの店)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市東町1-7-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-98-4336",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-c9aacdb6",
+      "name": "パンぱんパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市住山町121",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-97-3979",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "住山町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "住山町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-b55209d5",
+      "name": "パンぱんパン 亀山エコータウン店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市東御幸町222 亀山エコータウン1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東御幸町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東御幸町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-079c134d",
+      "name": "パン焼き小屋Tonoca",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市能褒野町25-52",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-86-4373",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "能褒野町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "能褒野町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-d64308f3",
+      "name": "名阪関ドライブイン 焼きたてパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市関町萩原39",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-96-1414",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "関町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "関町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-d72ede4c",
+      "name": "やまなみベーグル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市川崎町4298",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "川崎町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "川崎町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-1f59fa15",
+      "name": "一本堂 三重亀山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市長明寺町615",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-86-5268",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "長明寺町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "長明寺町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kameyama-0ee3e143",
+      "name": "くるくる・ベーグル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県亀山市加太市場3315",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加太市場のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "加太市場",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

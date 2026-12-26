@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 HEART BREAD ANTIQUE イオンモール東浦店はブランド公式・イオンモール公式で現行営業を確認。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 HEART BREAD ANTIQUE イオンモール東浦店はブランド公式・イオンモール公式で現行営業を確認。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-higashiura-pankobo",
@@ -24,7 +24,8 @@
       "highlights": [
         "喫茶スペースあり"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-higashiura-antique",
@@ -50,6 +51,53 @@
         "チーズフランス",
         "あん食パン"
       ],
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-higashiura-5e0e8e13",
+      "name": "カレーパンの店 ガラムとマサラ イオンモール東浦店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡東浦町大字緒川字旭13-2 イオンモール東浦1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0562-85-5821",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緒川のカレーパンのお店",
+      "highlights": [
+        "カレーパン"
+      ],
+      "representativeProduct": "",
+      "area": "緒川",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-higashiura-c35d5e15",
+      "name": "なぎさベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡東浦町大字緒川字葭池65-17",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0562-57-0737",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緒川のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "緒川",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-27",
   "attribution": "御嵩町観光協会公式サイト・公式グルメガイドの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -55,6 +55,32 @@
       ],
       "representativeProduct": "",
       "checkedAt": "2026-12-17",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mitake-9e0bfd40",
+      "name": "グラーノグラーノ 御嵩店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県可児郡御嵩町上恵土1052-1 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0574-67-1511",
+      "website": "https://www.fujipanstore.com/store/store032700/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "上恵土",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

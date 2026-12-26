@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
-  "attribution": "北名古屋市商工会・店舗公開情報等を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "北名古屋市商工会・店舗公開情報等を基に確認。来店前に最新情報をご確認ください。 一部の店は名古屋市「食品営業許可施設一覧」を加工して作成。",
   "shops": [
     {
       "placeId": "static-kitanagoya-toki",
@@ -49,6 +49,50 @@
         "パン専門店",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kitanagoya-63db1288",
+      "name": "こっぺちゃん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県北名古屋市中之郷諏訪91",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中之郷のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中之郷",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kitanagoya-4568676d",
+      "name": "ブーランジェリー Andare",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県北名古屋市熊之庄十二社34-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "熊之庄のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "熊之庄",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

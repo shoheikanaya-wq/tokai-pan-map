@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-27",
   "mode": "static-first",
   "policy": "User-facing municipality pages never call Cloud Run or Overpass. Missing static data shows an immediate map-search fallback.",
   "totals": {
     "municipalities": 125,
-    "ready": 119,
+    "ready": 120,
     "pending": 0,
-    "reviewed": 6
+    "reviewed": 5
   },
   "municipalities": [
     {
@@ -467,10 +467,8 @@
     {
       "prefecture": "岐阜県",
       "city": "笠松町",
-      "status": "reviewed",
-      "file": null,
-      "reviewedAt": "2026-09-19",
-      "note": "調査済み：確認済み店舗は移転のため休業中。再開後に再確認"
+      "status": "ready",
+      "file": "data/gifu-kasamatsu.json"
     },
     {
       "prefecture": "岐阜県",

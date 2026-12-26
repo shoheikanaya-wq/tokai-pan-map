@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-27",
   "attribution": "岐阜県公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -116,6 +116,60 @@
       "area": "土岐口",
       "checkedAt": "2026-12-10",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toki-38798aa9",
+      "name": "B.FACTORY 土岐店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市土岐津町土岐口1372-1 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0572-53-2379",
+      "website": "https://www.fujipanstore.com/store/store001945/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "土岐津町",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toki-55abab4d",
+      "name": "ハートブレッドアンティーク イオンモール土岐店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県土岐市土岐津町土岐口1372-1 イオンモール土岐1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月〜木 10:00–20:00",
+        "金〜日・祝 10:00–21:00"
+      ],
+      "phone": "0572-56-8851",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "土岐津町",
+      "landmark": "イオンモール土岐の1階",
+      "checkedAt": "2026-12-27",
       "zone": "市内"
     }
   ],
