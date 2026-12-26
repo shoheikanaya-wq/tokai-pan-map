@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式・地域公開情報等を基に確認。営業日は変動するため来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -55,6 +55,32 @@
         "駐車場あり"
       ],
       "representativeProduct": "季節の野菜パン",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-agui-b71f48be",
+      "name": "ベルナール 阿久比北店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県知多郡阿久比町卯坂字惣山65 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-48-6645",
+      "website": "https://www.fujipanstore.com/store/store035297/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "卯坂",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

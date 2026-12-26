@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-12",
-  "attribution": "津島商工会議所の公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "津島商工会議所の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-tsushima-yusahimi",
@@ -61,6 +61,81 @@
       "area": "上新田",
       "checkedAt": "2026-12-12",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tsushima-37d79ee1",
+      "name": "ブーランジェ 神守店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県津島市蛭間町新田376-1 ヤマナカ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0567-23-3709",
+      "website": "https://www.fujipanstore.com/store/store017140/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ヤマナカの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "蛭間町",
+      "landmark": "ヤマナカの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tsushima-914bc355",
+      "name": "HARE/PAN 津島店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県津島市莪原町字不毛69",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "11:00–18:00(売り切れ次第終了)",
+        "無休"
+      ],
+      "phone": "0567-58-3077",
+      "website": "https://hare-pan.com/chubu/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "純生食パンの専門店",
+      "highlights": [
+        "純生食パン"
+      ],
+      "representativeProduct": "",
+      "area": "莪原町",
+      "checkedAt": "2026-12-27",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tsushima-67aae778",
+      "name": "パリクロアッサン 津島北テラス店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県津島市片岡町60 津島北テラス",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "片岡町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "片岡町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

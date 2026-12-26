@@ -1,1 +1,557 @@
-{"source":"static-free-verified","updatedAt":"2026-11-17","attribution":"店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-suzuka-pandekoko","name":"石窯パン工房 Pan De KOKO","rating":0,"reviews":0,"address":"三重県鈴鹿市野町東2丁目4-10","type":"パン屋","types":["bakery"],"openingHours":["平日 07:00–19:00","土日祝 07:00–18:00","定休日 月（祝日の場合は翌日）"],"phone":"059-337-8882","website":"https://pan-de-koko.co.jp/","googleMaps":"","photo":"","catchphrase":"石窯で焼きたてを提供するパン工房","highlights":["石窯パン","カレーパン"],"zone":"市内"},{"placeId":"static-suzuka-milk","name":"洋菓子・パン ミルク","rating":0,"reviews":0,"address":"三重県鈴鹿市寺家7丁目19-13","type":"パン・洋菓子・カフェ","types":["bakery","cafe"],"openingHours":["09:00–19:00","定休日 月（祝日の場合は火）"],"phone":"059-388-0369","website":"https://www.kankomie.or.jp/spot/21936","googleMaps":"","photo":"","catchphrase":"ケーキと焼き菓子とパンがそろう店。カフェコーナーあり","highlights":["パン","ケーキ"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-suzuka-pandekoko",
+      "name": "石窯パン工房 Pan De KOKO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市野町東2丁目4-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 07:00–19:00",
+        "土日祝 07:00–18:00",
+        "定休日 月（祝日の場合は翌日）"
+      ],
+      "phone": "059-337-8882",
+      "website": "https://pan-de-koko.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "石窯で焼きたてを提供するパン工房",
+      "highlights": [
+        "石窯パン",
+        "カレーパン"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-milk",
+      "name": "洋菓子・パン ミルク",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市寺家7丁目19-13",
+      "type": "パン・洋菓子・カフェ",
+      "types": [
+        "bakery",
+        "cafe"
+      ],
+      "openingHours": [
+        "09:00–19:00",
+        "定休日 月（祝日の場合は火）"
+      ],
+      "phone": "059-388-0369",
+      "website": "https://www.kankomie.or.jp/spot/21936",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ケーキと焼き菓子とパンがそろう店。カフェコーナーあり",
+      "highlights": [
+        "パン",
+        "ケーキ"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-2b8850ce",
+      "name": "ホルン 鈴鹿中央店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市西條町364-1 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-383-6911",
+      "website": "https://www.fujipanstore.com/store/store010952/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西條町",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-74b2781b",
+      "name": "ベルナール 鈴鹿店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市南玉垣町3628 MEGAドン・キホーテUNY",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-368-3301",
+      "website": "https://www.fujipanstore.com/store/store022276/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MEGAドン・キホーテUNYの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "南玉垣町",
+      "landmark": "MEGAドン・キホーテUNYの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-0af4011d",
+      "name": "Boulangerie Couque",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市神戸2-10-1 ベルコモン神戸105",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-383-7739",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "神戸のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "神戸",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-81be2536",
+      "name": "BAKERY TORINESE PAN(トリネーゼ パン)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市十宮3-30-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-384-2649",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "十宮のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "十宮",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-29a317ac",
+      "name": "pain de Ble",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市道伯3-25-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-370-8370",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "道伯のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "道伯",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-8b520e62",
+      "name": "小さなベーカリー HAPPY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市池田町68-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "池田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "池田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-1a18ffe7",
+      "name": "ケンちゃんのぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市算所4-5-47",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "算所のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "算所",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-suzuka-19958771",
+      "name": "カンテボーレ 鈴鹿白子店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市白子駅前3-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "白子駅前",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-340e7efb",
+      "name": "ブーランジェリー ビオトープ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市東磯山2-23-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-387-1277",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東磯山のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東磯山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-aeb126cd",
+      "name": "いろはパン 2号店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市江島本町30-17",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-386-0168",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "江島本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "江島本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-1c9a8c15",
+      "name": "いろはパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市江島本町31-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-386-0168",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "江島本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "江島本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-eaa0bcc3",
+      "name": "ボンジュール神戸 鈴鹿店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市稲生4-1-1 Fマート",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "稲生のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "稲生",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-5c81c689",
+      "name": "いそやまベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市東磯山2-18-30",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-387-3811",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東磯山のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東磯山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-f06a5a71",
+      "name": "ドミニクドゥーセの店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市南江島町17-30",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-387-7300",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南江島町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "南江島町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-f8c4eda6",
+      "name": "Carin Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市江島本町33-25",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "江島本町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "江島本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-e02d757b",
+      "name": "ANCHOR BREAD",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市白子町8232 白子SOHOビル1C",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-392-8058",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "白子町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "白子町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "白子・海側"
+    },
+    {
+      "placeId": "static-suzuka-2334272d",
+      "name": "パン工場 鈴鹿店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市庄野羽山4-1-2 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-375-0716",
+      "website": "https://www.fujipanstore.com/store/store011355/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "庄野羽山",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-suzuka-99a0f7c5",
+      "name": "ハートブレッドアンティーク イオンモール鈴鹿店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市庄野羽山4-1-2 イオンモール鈴鹿1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–21:00"
+      ],
+      "phone": "059-392-7909",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "庄野羽山",
+      "landmark": "イオンモール鈴鹿の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-suzuka-0fe50e94",
+      "name": "ぱん工房Meri",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市国府町4922-614",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国府町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "国府町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-suzuka-a5f8e0b8",
+      "name": "スペイン石窯パン 513BAKERY 鈴鹿店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市庄野羽山4-20-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-379-0513",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "庄野羽山の石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "庄野羽山",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-suzuka-3469be02",
+      "name": "パン・菓子工房 ツジ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鈴鹿市三宅町2369",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-372-0726",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三宅町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "三宅町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "鈴鹿市駅・神戸・玉垣・算所あたり"
+    },
+    {
+      "name": "白子・海側",
+      "hint": "白子・江島・磯山・稲生あたり"
+    },
+    {
+      "name": "西部",
+      "hint": "国府・三宅・加佐登・庄野あたり"
+    }
+  ]
+}

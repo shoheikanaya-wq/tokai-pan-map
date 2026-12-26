@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトの公開情報を基に確認。営業日は不定のため来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -86,6 +86,33 @@
       "area": "文殊",
       "checkedAt": "2026-12-10",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-motosu-c32075a2",
+      "name": "ハートブレッドアンティーク モレラ岐阜店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県本巣市三橋1100 モレラ岐阜1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–21:00"
+      ],
+      "phone": "058-201-7217",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "三橋",
+      "landmark": "モレラ岐阜の1階",
+      "checkedAt": "2026-12-27",
       "zone": "市内"
     }
   ],

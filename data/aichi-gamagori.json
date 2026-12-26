@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
-  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 Gama Cafe & Bakery・ベーカリーショパン蒲郡店・パンとお菓子トレフルは蒲郡市観光協会の現行掲載でパン提供を確認。 2026-09-23蒲郡市監査：メロンだメロン、Gama Cafe & Bakery、ベーカリーショパン蒲郡店、パンとお菓子トレフルを公式・蒲郡市観光協会・2026年利用情報で再照合。Gama Cafeは2026年8月12日〜10月1日の営業休止を明記。 2026-09-23蒲郡市TOP10補完：アネモネパン、GRAN CAFE三谷店、パン工場蒲郡、ベルナール蒲郡店、リンドバーグ、石窯パン工房あらじんを現行公式・2026年利用情報で確認し追加。パンビュセスは2026年9月に営業不確実情報があるため保留。ベーカリーショパン蒲郡店の電話番号を現行情報へ修正。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 Gama Cafe & Bakery・ベーカリーショパン蒲郡店・パンとお菓子トレフルは蒲郡市観光協会の現行掲載でパン提供を確認。 2026-09-23蒲郡市監査：メロンだメロン、Gama Cafe & Bakery、ベーカリーショパン蒲郡店、パンとお菓子トレフルを公式・蒲郡市観光協会・2026年利用情報で再照合。Gama Cafeは2026年8月12日〜10月1日の営業休止を明記。 2026-09-23蒲郡市TOP10補完：アネモネパン、GRAN CAFE三谷店、パン工場蒲郡、ベルナール蒲郡店、リンドバーグ、石窯パン工房あらじんを現行公式・2026年利用情報で確認し追加。パンビュセスは2026年9月に営業不確実情報があるため保留。ベーカリーショパン蒲郡店の電話番号を現行情報へ修正。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-gamagori-melondamelon",
@@ -141,6 +141,31 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-gamagori-00e40ed4",
+      "name": "蒲郡市民病院ベーカリーカフェ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県蒲郡市平田町向田1-1 蒲郡市民病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0533-69-0653",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "向田の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "向田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "中心部"
     },
     {
@@ -227,7 +252,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "西部"
+      "zone": "西部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJUTcGHrzABGARt_XJfMszWoc",

@@ -1,7 +1,7 @@
 {
   "source": "static-free-recovery",
-  "updatedAt": "2026-12-13",
-  "attribution": "公開店舗情報を基にした無料復旧用スナップショット。評価・口コミ数は取得できた公開情報を使用し、未取得項目は0または空欄。来店前に公式情報をご確認ください。 愛慶食品・あいけいcafeは西尾市公式ウェブサイトで住所・営業時間・定休日・揚げパン販売を確認。 2026-09-23西尾市監査：BAKERY MITROND、Happy Bakery TAKU TAKU、グラーノグラーノ西尾店を公式・愛知県営業許可情報で再照合し、営業時間・特色・評価等を更新。 バプール西尾店・やちよ・あいけいcafeは2026-09-23に公式・西尾市・現行利用情報で再照合し、営業時間・特色を補完。 2026-09-23西尾市TOP10最終監査：Kouziya、寺田屋、三和パン、矢田平パンを現行店舗情報・愛知県パン協同組合・東海農政局・事業者公開情報で再照合。営業時間と店舗特性を補完し、矢田平パンは予約販売中心であることを明記。",
+  "updatedAt": "2026-12-27",
+  "attribution": "公開店舗情報を基にした無料復旧用スナップショット。評価・口コミ数は取得できた公開情報を使用し、未取得項目は0または空欄。来店前に公式情報をご確認ください。 愛慶食品・あいけいcafeは西尾市公式ウェブサイトで住所・営業時間・定休日・揚げパン販売を確認。 2026-09-23西尾市監査：BAKERY MITROND、Happy Bakery TAKU TAKU、グラーノグラーノ西尾店を公式・愛知県営業許可情報で再照合し、営業時間・特色・評価等を更新。 バプール西尾店・やちよ・あいけいcafeは2026-09-23に公式・西尾市・現行利用情報で再照合し、営業時間・特色を補完。 2026-09-23西尾市TOP10最終監査：Kouziya、寺田屋、三和パン、矢田平パンを現行店舗情報・愛知県パン協同組合・東海農政局・事業者公開情報で再照合。営業時間と店舗特性を補完し、矢田平パンは予約販売中心であることを明記。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "12287510",
@@ -88,7 +88,7 @@
       "zone": "中心部",
       "area": "西尾中・鶴城中",
       "landmark": "ヴェルサウォーク西尾1階",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-27",
       "pick": true
     },
     {
@@ -148,6 +148,33 @@
       "area": "西尾中・鶴城中",
       "checkedAt": "2026-12-13",
       "pick": true
+    },
+    {
+      "placeId": "static-nishio-ff1fb6a2",
+      "name": "HARE/PAN 西尾店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県西尾市丁田町五助47",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "11:00–18:00(売り切れ次第終了)",
+        "不定休"
+      ],
+      "phone": "090-7712-4321",
+      "website": "https://hare-pan.com/chubu/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "純生食パンの専門店",
+      "highlights": [
+        "純生食パン"
+      ],
+      "representativeProduct": "",
+      "area": "丁田町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
     },
     {
       "placeId": "ChIJIVfdeY6XBGARB4UBTCaNU7I",
@@ -292,6 +319,28 @@
       "zone": "周辺",
       "area": "寺津中・平坂中",
       "pick": true
+    },
+    {
+      "placeId": "static-nishio-6caf40fc",
+      "name": "THE FLAPPER",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県西尾市熊味町道万1-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0563-95-9815",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "熊味町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "熊味町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "周辺"
     }
   ],
   "zones": [

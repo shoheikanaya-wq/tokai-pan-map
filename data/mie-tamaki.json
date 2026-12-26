@@ -1,1 +1,82 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"513BAKERY・運営会社公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-tamaki-513","name":"513BAKERY 三重伊勢玉城店","rating":0,"reviews":0,"address":"三重県度会郡玉城町世古268","type":"パン屋","types":["bakery"],"openingHours":["07:30–19:30","定休日 火（祝日の場合は水）"],"phone":"0596-58-0513","website":"https://www.513bakery.jp/shop/","googleMaps":"","photo":"","catchphrase":"スペイン製石窯で焼く焼きたてベーカリー","highlights":["石窯パン","イートイン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "513BAKERY・運営会社公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-tamaki-513",
+      "name": "513BAKERY 三重伊勢玉城店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡玉城町世古268",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:30–19:30",
+        "定休日 火（祝日の場合は水）"
+      ],
+      "phone": "0596-58-0513",
+      "website": "https://www.513bakery.jp/shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン製石窯で焼く焼きたてベーカリー",
+      "highlights": [
+        "石窯パン",
+        "イートイン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tamaki-f787849a",
+      "name": "クロワッサンマルタマ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡玉城町田丸353-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-58-2738",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "田丸のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "田丸",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tamaki-0f087f64",
+      "name": "パン屋 丹生軒",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県度会郡玉城町蚊野2148-41",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "蚊野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "蚊野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

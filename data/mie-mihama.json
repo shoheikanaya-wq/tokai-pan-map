@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "御浜町地域プロモーション公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "御浜町地域プロモーション公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-mihama-guchokipan",
@@ -26,6 +26,28 @@
         "無添加パン",
         "惣菜パン"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-mihama-d8d943d8",
+      "name": "ちいさいパン屋 クボサンチ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県南牟婁郡御浜町下市木3392-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "下市木のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "下市木",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

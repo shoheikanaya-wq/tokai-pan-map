@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
-  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23豊川市監査：ベークショップカノウ、ヤマトパン、ブーランジェリーガルボ、PORCO、ボン・ボヤージュを公式・豊川市・現行店舗情報で再照合し、営業時間・特色・代表商品等を更新。 2026-09-23豊川市TOP10補完：RICE BRAN SU-ZAN、ブーランジュリーヨシオカ、スイートショップやなぎ、カフェベーカリーPannaPan、PoCAFE豊川稲荷店を2026年の現役情報で確認し追加。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗情報は公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23豊川市監査：ベークショップカノウ、ヤマトパン、ブーランジェリーガルボ、PORCO、ボン・ボヤージュを公式・豊川市・現行店舗情報で再照合し、営業時間・特色・代表商品等を更新。 2026-09-23豊川市TOP10補完：RICE BRAN SU-ZAN、ブーランジュリーヨシオカ、スイートショップやなぎ、カフェベーカリーPannaPan、PoCAFE豊川稲荷店を2026年の現役情報で確認し追加。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-toyokawa-kanou",
@@ -179,6 +179,106 @@
       "zone": "中心部"
     },
     {
+      "placeId": "static-toyokawa-4da18aa6",
+      "name": "ドンクエディテ イオンモール豊川店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市白鳥町兎足1-16 イオンモール豊川1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0533-95-9115",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "白鳥町",
+      "landmark": "イオンモール豊川の1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyokawa-a751d767",
+      "name": "カンテボーレ 豊川開運通店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市開運通2-31",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "開運通",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyokawa-9f345613",
+      "name": "カンテボーレ 豊川店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市白鳥町兎足1-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンモール豊川の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "白鳥町",
+      "landmark": "イオンモール豊川の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-toyokawa-9d73b9b1",
+      "name": "acona bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市松久町1-97-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0533-74-1518",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "松久町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "松久町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
       "placeId": "static-toyokawa-yamato",
       "name": "ヤマトパン",
       "rating": 0,
@@ -286,6 +386,50 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "西部・南部"
+    },
+    {
+      "placeId": "static-toyokawa-330cf4eb",
+      "name": "ラ・サンテ ベーカリー ヤマナカ御油店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市御油町堺畑13 ヤマナカ御油店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0533-88-3360",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御油町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御油町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部・南部"
+    },
+    {
+      "placeId": "static-toyokawa-60b0a865",
+      "name": "ホームベーカリー ハセガワ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県豊川市御津町広石小前35-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0533-75-4475",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御津町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御津町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "西部・南部"
     }
   ],

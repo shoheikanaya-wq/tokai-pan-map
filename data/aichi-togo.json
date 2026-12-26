@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -32,6 +32,33 @@
         "駐車場22台"
       ],
       "representativeProduct": "天然酵母くるみレーズン",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-togo-7cefe58e",
+      "name": "ドンク ららぽーと愛知東郷店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県愛知郡東郷町東郷中央土地区画整理事業62街区1・3 ららぽーと愛知東郷1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0561-56-1620",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "東郷中央",
+      "landmark": "ららぽーとの1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

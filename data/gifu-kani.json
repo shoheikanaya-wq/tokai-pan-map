@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-08",
-  "attribution": "ペンギンベーカリー公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "ペンギンベーカリー公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-kani-penguin",
@@ -27,7 +27,8 @@
       ],
       "area": "広見",
       "pick": true,
-      "zone": "市内"
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-kani-maejima",
@@ -57,6 +58,28 @@
       "area": "今渡",
       "checkedAt": "2026-12-08",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-kani-b92a706f",
+      "name": "カフェ&ベーカリー 麦の丘",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県可児市東帷子3827-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0574-65-0127",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東帷子のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "東帷子",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

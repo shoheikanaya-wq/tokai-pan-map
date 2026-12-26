@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイト等の公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23瀬戸市監査：モンタナベーカリー、anopan、カルムを現行情報へ更新し、ペンギンベーカリー瀬戸苗場店、ベルナール瀬戸店、北欧倶楽部バロー品野店を現役確認のうえ追加。 2026-09-23瀬戸市TOP10補完：天使のぱん屋、エムルパン、パリクロアッサン瀬戸菱野店、コンディトライ アキクマザワ瀬戸本店を2026年の現役情報・公式情報で確認し追加。",
   "shops": [
     {
@@ -58,7 +58,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "中心部"
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJUQHwkLdoA2ARhcl1g58fKfU",
@@ -201,7 +202,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "南部・西部"
+      "zone": "南部・西部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-seto-paris-croissant",
@@ -260,6 +262,32 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "南部・西部"
+    },
+    {
+      "placeId": "static-seto-92c4eaee",
+      "name": "パン工場 瀬戸みずの店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県瀬戸市みずの坂2-253 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0561-86-8317",
+      "website": "https://www.fujipanstore.com/store/store020613/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "みずの坂",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "南部・西部"
     },
     {

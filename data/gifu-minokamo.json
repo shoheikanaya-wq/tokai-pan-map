@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-10",
-  "attribution": "美濃加茂市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "美濃加茂市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-minokamo-wakao",
@@ -90,6 +90,74 @@
       "area": "蜂屋",
       "checkedAt": "2026-12-10",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-minokamo-404bd1af",
+      "name": "ちいさな米粉パン工房 ねこのしっぽ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃加茂市川合町1-19-12",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "川合町の米粉パンのお店",
+      "highlights": [
+        "米粉パン"
+      ],
+      "representativeProduct": "",
+      "area": "川合町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-minokamo-accac2a4",
+      "name": "まちのパン屋さんマルイチ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃加茂市野笹町2-5-65 MEGAドン・キホーテUNY美濃加茂店1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "野笹町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "野笹町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-minokamo-0d7c70e1",
+      "name": "えびぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県美濃加茂市加茂川町2-9-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0574-25-1120",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加茂川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "加茂川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

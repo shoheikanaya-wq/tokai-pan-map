@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-08",
-  "attribution": "岐阜県観光公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "岐阜県観光公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-gujo-atsu",
@@ -56,6 +56,50 @@
       "landmark": "大和リバーサイドタウンPio内",
       "checkedAt": "2026-12-08",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-gujo-d0f990b2",
+      "name": "ひるがの高原パン工房 Paku・Paku",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県郡上市高鷲町ひるがの4670-3932",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0575-73-2321",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高鷲町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "高鷲町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-gujo-402e3a3a",
+      "name": "中川製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県郡上市八幡町島谷1088",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0575-65-2448",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "八幡町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "八幡町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

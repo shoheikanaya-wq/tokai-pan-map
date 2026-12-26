@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-20",
-  "attribution": "東海農政局・愛知県/長久手観光関連情報・店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "東海農政局・愛知県/長久手観光関連情報・店舗公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-nagakute-agrin",
@@ -167,6 +167,101 @@
         "イートイン",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nagakute-7fa8f8b6",
+      "name": "パリクロアッサン 長久手店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県長久手市東原山46-93 フレンドタウン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0561-61-1350",
+      "website": "https://www.fujipanstore.com/store/store034940/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フレンドタウンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "東原山",
+      "landmark": "フレンドタウンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nagakute-714dac2e",
+      "name": "カンテボーレ 長久手店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県長久手市勝入塚501",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "勝入塚",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nagakute-56ce4587",
+      "name": "あったかパン屋 はぴくる",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県長久手市岩作三ヶ峯3-315",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0561-62-5808",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩作のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "岩作",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nagakute-32f99948",
+      "name": "橋のたもとのパンやさん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県長久手市岩作南島36-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "岩作のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "岩作",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

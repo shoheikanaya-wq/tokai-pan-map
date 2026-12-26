@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
-  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23一宮市監査：既存2店を現行情報へ更新し、●▲■パン、Waganse、GRANO GRANO一宮店、リトルマーメイド一宮店、パンとビバーク、ピク・ニケ、HARE/PAN一宮店、東海パンを2026年の現役情報で追加して10店構成へ。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23一宮市監査：既存2店を現行情報へ更新し、●▲■パン、Waganse、GRANO GRANO一宮店、リトルマーメイド一宮店、パンとビバーク、ピク・ニケ、HARE/PAN一宮店、東海パンを2026年の現役情報で追加して10店構成へ。 一部の店は一宮市「食品営業許可台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "ChIJze3Pfa2gA2ARCHQsAS1maR0",
@@ -30,7 +30,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "中心部"
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJgQ21es2gA2ARA7QgrBUQ_mI",
@@ -58,7 +59,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "中心部"
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJz0fuhtWgA2ARB_ihTfHqblo",
@@ -87,6 +89,232 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-50c59330",
+      "name": "ブーランジェリー リヴィエール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市大江3-17-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-71-3736",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大江のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大江",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-70f5b3ed",
+      "name": "One Hundred BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市栄3-4-22",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-52-6260",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "栄のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "栄",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-79410c1f",
+      "name": "ベーカリー キキ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市昭和1-2-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "昭和のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "昭和",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-37c0cd05",
+      "name": "パンと蜜",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市朝日1-5-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "朝日のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "朝日",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-da77db7b",
+      "name": "mills by Truffle BAKERY JR一宮駅店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市栄3-1-2 尾州ビレッジC棟",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-48-5575",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "栄のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "栄",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-e39e1c78",
+      "name": "一宮市立市民病院 焼きたてパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市文京2-2-22 一宮市立市民病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-28-0030",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "文京の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "文京",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-d655c9c6",
+      "name": "SPICE UP! COCOICHI BAKERY μPLAT一宮店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市新生1-1-1 μPLAT一宮",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-82-5320",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "新生のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "新生",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-260e06fe",
+      "name": "すみっこベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市向山町2-40-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "向山町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "向山町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-e004f11c",
+      "name": "TRIP TIP BAGEL",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市天王2-7-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-45-4581",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天王のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "天王",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-ichinomiya-9d8f058d",
+      "name": "石窯ベーカリー モンタボー 一宮店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市富士2-3-23",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-85-8811",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "富士の石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "富士",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "中心部"
     },
     {
@@ -171,6 +399,348 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-dc65b842",
+      "name": "ベルナール 木曽川店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市木曽川町黒田八ノ通り51-4 アピタパワー",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-87-3671",
+      "website": "https://www.fujipanstore.com/store/store019518/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタパワーの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "木曽川町",
+      "landmark": "アピタパワーの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-ed54be06",
+      "name": "グルマンヴィタル 一宮店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市伝法寺3-6-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–18:30",
+        "定休日 水(祝日は営業)"
+      ],
+      "phone": "0586-76-8800",
+      "website": "https://guruman.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "伝法寺",
+      "checkedAt": "2026-12-27",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-2fd5a3ad",
+      "name": "カンテボーレ 木曽川店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市木曽川町黒田字南八ッヶ池25-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "木曽川町",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-784bc088",
+      "name": "○△□パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市北方町北方字狐塚郷174-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北方町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北方町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-8a6f1fe3",
+      "name": "パン工房 Black house",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市北方町曽根字村前東262",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-84-3305",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北方町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北方町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-43ed1a3a",
+      "name": "ベーカリー・キッチン ドゥマン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市大毛字小松寺東53",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-85-7633",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大毛のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大毛",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-59eb0af4",
+      "name": "ことりベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市千秋町浅野羽根字長楽寺16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "千秋町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "千秋町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-50ee46cc",
+      "name": "テッペンパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市浅井町尾関上川田57",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-82-4007",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "浅井町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "浅井町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-c9fb57ff",
+      "name": "ぱん家",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市丹陽町三ツ井2-11-18",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "丹陽町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "丹陽町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-02994638",
+      "name": "ベーカリー工房 いずみ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市浅井町西浅井字弐軒家60",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-51-3005",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "浅井町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "浅井町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-9a321e4b",
+      "name": "ori cafeベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市時之島字妙光寺6-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-64-8491",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "時之島のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "時之島",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-a7e80386",
+      "name": "パン工房 産直広場南小渕店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市南小渕字小森6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-81-2022",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南小渕のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "南小渕",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-0763a3f6",
+      "name": "BAKERY ダイニー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市木曽川町玉ノ井字大縄場三ノ切65 第二きそがわ作業所2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-84-1102",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "木曽川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "木曽川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-1fed531a",
+      "name": "かこのパンやさん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市木曽川町玉ノ井字大縄場九ノ切10-1 Nokotan Hanare1号室",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "木曽川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "木曽川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ichinomiya-d58777c4",
+      "name": "103ベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市木曽川町黒田字井桁畔185",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-27-3410",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "木曽川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "木曽川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "東部・北部"
     },
     {
@@ -259,7 +829,8 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
-      "zone": "西部"
+      "zone": "西部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "ChIJ8ezoMRwKA2AR2Q_OW3VdA_k",
@@ -289,6 +860,148 @@
       "photoAttribution": "",
       "photoSource": "",
       "photoLicense": "",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-3a4a5a57",
+      "name": "ブーランジェ 一宮西店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市大和町毛受辻畑5-1 フランテ館",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-43-5115",
+      "website": "https://www.fujipanstore.com/store/store007447/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランテ館の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "大和町",
+      "landmark": "フランテ館の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-081d868c",
+      "name": "Bagle & Cafe CROCE",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市開明字教堂池41-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0586-64-9288",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "開明のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "開明",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-9d35ccf6",
+      "name": "三条のパン屋 錦",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市三条字郷東藤25-13",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "三条のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "三条",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-9f2d382e",
+      "name": "パン アジル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市祐久字九百坪224-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "祐久のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "祐久",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-de66ce05",
+      "name": "米粉と大豆粉ベーカリーカフェ ぽけっと",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市奥町字貴船前63 奥町コーポラス102",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "奥町の米粉パンのお店",
+      "highlights": [
+        "米粉パン"
+      ],
+      "representativeProduct": "",
+      "area": "奥町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "西部"
+    },
+    {
+      "placeId": "static-ichinomiya-237bb93b",
+      "name": "噂のコッペ亭 一宮奥町店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県一宮市小信中島仁井北7-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "小信中島のコッペパンのお店",
+      "highlights": [
+        "コッペパン"
+      ],
+      "representativeProduct": "",
+      "area": "小信中島",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "西部"
     }
   ],

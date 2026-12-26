@@ -1,1 +1,630 @@
-{"source":"static-free-verified","updatedAt":"2026-11-17","attribution":"513BAKERY公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-matsusaka-513","name":"513BAKERY 松阪川井町店","rating":0,"reviews":0,"address":"三重県松阪市川井町749-1","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"","website":"https://www.513bakery.jp/","googleMaps":"","photo":"","catchphrase":"石窯で焼く焼きたてベーカリー","highlights":["石窯パン"],"zone":"市内"},{"placeId":"static-matsusaka-513-takamachi","name":"513BAKERY 三重松阪高町店","rating":0,"reviews":0,"address":"三重県松阪市高町203-5","type":"パン屋","types":["bakery"],"openingHours":["07:30–19:30","定休日 月（祝日の場合は火）"],"phone":"0598-50-0777","website":"https://www.pref.mie.lg.jp/common/content/001090247.pdf","googleMaps":"","photo":"","catchphrase":"石窯で焼く焼きたてベーカリー","highlights":["石窯パン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "513BAKERY公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-matsusaka-513",
+      "name": "513BAKERY 松阪川井町店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市川井町749-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.513bakery.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "石窯で焼く焼きたてベーカリー",
+      "highlights": [
+        "石窯パン"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-513-takamachi",
+      "name": "513BAKERY 三重松阪高町店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市高町203-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:30–19:30",
+        "定休日 月（祝日の場合は火）"
+      ],
+      "phone": "0598-50-0777",
+      "website": "https://www.pref.mie.lg.jp/common/content/001090247.pdf",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "石窯で焼く焼きたてベーカリー",
+      "highlights": [
+        "石窯パン"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-bd328424",
+      "name": "ホルン サンフラワー店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市大黒田町522 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-23-6186",
+      "website": "https://www.fujipanstore.com/store/store022268/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "大黒田町",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-226edb54",
+      "name": "ヴィ・ド・フランス 松阪店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市京町301 アスティ松阪1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-22-3375",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "京町",
+      "landmark": "アスティ松阪の1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-082c6530",
+      "name": "カンテボーレ 松阪船江店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市船江町1392-27",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "船江町",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-de3af575",
+      "name": "コパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市高町187-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "木〜日 9:00–16:00",
+        "定休日 月〜水"
+      ],
+      "phone": "0598-51-3349",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "高町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "高町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-012f89db",
+      "name": "ローゼンボルグ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市中央町453",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–18:00",
+        "不定休"
+      ],
+      "phone": "0598-51-1234",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中央町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中央町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-9adf75fb",
+      "name": "ル・プチ・ソレイユ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市大黒田町550-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–17:00(なくなり次第終了)",
+        "定休日 月・第2第4火"
+      ],
+      "phone": "0598-67-2022",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大黒田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大黒田町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-b7b9f93a",
+      "name": "サンクベーカリー(CINQ BAKERY)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市西之庄町85-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–18:00",
+        "定休日 火・水"
+      ],
+      "phone": "0598-67-6255",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西之庄町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西之庄町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-298278c5",
+      "name": "リエゾン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市阪内町507-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "木〜土 10:00–17:00",
+        "定休日 日〜水"
+      ],
+      "phone": "0598-36-1884",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阪内町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阪内町",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-2e3dbfc6",
+      "name": "ほんわりパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市中央町392-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-51-0670",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中央町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中央町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-8a0a8196",
+      "name": "pane de soia",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市山室町2264-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-29-0210",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "山室町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "山室町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-5dcdfed8",
+      "name": "パン工房まきの",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市荒木町40",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-52-1652",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "荒木町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "荒木町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-7e204244",
+      "name": "パン工房Momo",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市清水町341-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "清水町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "清水町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-dece3ca2",
+      "name": "ぶーるぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市西之庄町93-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-23-2204",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西之庄町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西之庄町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-380e8852",
+      "name": "パン工房メロンズテイル",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市中央町550-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-50-3055",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中央町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中央町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-8de1248a",
+      "name": "ブレッド・カメイドー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市川井町828-7",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-21-1608",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "川井町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "川井町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-46a4fd48",
+      "name": "PA・PA・PA PANDA",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市内五曲町40-14",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "内五曲町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "内五曲町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-matsusaka-ab886ca7",
+      "name": "Marusugi Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市嬉野中川新町1-16",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜金 9:00–17:00",
+        "土・日・祝 10:00–17:00(なくなり次第終了)",
+        "定休日 月・第3日"
+      ],
+      "phone": "0598-31-2131",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "嬉野中川新町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "嬉野中川新町",
+      "checkedAt": "2026-12-27",
+      "zone": "嬉野・飯南・西部"
+    },
+    {
+      "placeId": "static-matsusaka-8122ce02",
+      "name": "木琴堂",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市飯南町横野663",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "金・土 12:00–(なくなり次第終了)"
+      ],
+      "phone": "0598-32-3253",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "飯南町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "飯南町",
+      "checkedAt": "2026-12-27",
+      "zone": "嬉野・飯南・西部"
+    },
+    {
+      "placeId": "static-matsusaka-d15f5776",
+      "name": "松阪農業公園ベルファーム パンとほっぺ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市伊勢寺町551-3 ベルファーム",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-63-0050",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "伊勢寺町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "伊勢寺町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "嬉野・飯南・西部"
+    },
+    {
+      "placeId": "static-matsusaka-091bea12",
+      "name": "天然酵母パン れおん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市嬉野森本町721-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-67-0305",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "嬉野森本町の酵母にこだわるパン屋",
+      "highlights": [
+        "酵母パン"
+      ],
+      "representativeProduct": "",
+      "area": "嬉野森本町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "嬉野・飯南・西部"
+    },
+    {
+      "placeId": "static-matsusaka-95757d5e",
+      "name": "清水パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市飯南町粥見765-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-32-2462",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "飯南町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "飯南町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "嬉野・飯南・西部"
+    },
+    {
+      "placeId": "static-matsusaka-98acb8d7",
+      "name": "Boulangerie ままごと",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市松名瀬999",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-59-0326",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "松名瀬のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "松名瀬",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-matsusaka-7e8de592",
+      "name": "自家製酵母パン みsunぽ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市東黒部町337",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-59-1075",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東黒部町の酵母にこだわるパン屋",
+      "highlights": [
+        "酵母パン"
+      ],
+      "representativeProduct": "",
+      "area": "東黒部町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-matsusaka-f36f878f",
+      "name": "ぱんカンぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県松阪市上川町1921-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0598-28-5285",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上川町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "上川町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "松阪駅・川井町・大黒田・高町あたり"
+    },
+    {
+      "name": "嬉野・飯南・西部",
+      "hint": "嬉野・飯南・伊勢寺あたり"
+    },
+    {
+      "name": "東部",
+      "hint": "上川・松名瀬・東黒部あたり"
+    }
+  ]
+}

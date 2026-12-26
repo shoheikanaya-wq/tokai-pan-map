@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-27",
   "attribution": "岩倉市商工会公開資料を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -52,6 +52,58 @@
         "サンドイッチ",
         "モーニング"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iwakura-b0c8e848",
+      "name": "パリクロアッサン 岩倉店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岩倉市旭町1-25 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-37-3100",
+      "website": "https://www.fujipanstore.com/store/store036897/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "旭町",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iwakura-22a58f6e",
+      "name": "ベルナール 岩倉八剱店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県岩倉市八剱町長野1-3 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0587-66-4521",
+      "website": "https://www.fujipanstore.com/store/store020672/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "八剱町",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

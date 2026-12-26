@@ -1,85 +1,188 @@
 {
- "source": "static-free-verified",
- "updatedAt": "2026-11-12",
- "attribution": "大垣観光協会・大垣市公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
- "shops": [
-  {
-   "placeId": "static-ogaki-tsukiakari",
-   "name": "BAKERY TSUKIAKARI",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県大垣市築捨町3丁目89-1",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "火–金 09:30–18:00",
-    "土 09:00–18:00",
-    "定休日 日・月・祝"
-   ],
-   "phone": "0584-51-0698",
-   "website": "https://bakery-tsukiakari.jimdofree.com/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "焼きたて・揚げたて・作りたてのベーカリー",
-   "highlights": [
-    "Gold塩バターロール"
-   ],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-ogaki-montblanc",
-   "name": "大垣モンブラン",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県大垣市藤江町7-25",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "07:30–18:00",
-    "定休日 土"
-   ],
-   "phone": "0584-78-3836",
-   "website": "https://www.ogakikanko.jp/kanko/sp/app/sdata.php?dataid=404",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "自社製造のパンと菓子を扱うベーカリー",
-   "highlights": [],
-   "zone": "市内"
-  },
-  {
-   "placeId": "static-ogaki-maasa",
-   "name": "パン工房 まあさ",
-   "rating": 0,
-   "reviews": 0,
-   "address": "岐阜県大垣市東町4丁目21-1",
-   "type": "パン屋",
-   "types": [
-    "bakery"
-   ],
-   "openingHours": [
-    "08:00–売り切れ次第終了",
-    "定休日 第2・最終火曜"
-   ],
-   "phone": "0584-71-7886",
-   "website": "https://pankobo-maasa.tkc.best-hp.jp/",
-   "googleMaps": "",
-   "photo": "",
-   "catchphrase": "天然酵母や米粉を使うやさしいパンの店",
-   "highlights": [
-    "メロンパン",
-    "クロワッサン"
-   ],
-   "zone": "市内"
-  }
- ],
- "zones": [
-  {
-   "name": "市内",
-   "hint": ""
-  }
- ]
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "大垣観光協会・大垣市公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "shops": [
+    {
+      "placeId": "static-ogaki-tsukiakari",
+      "name": "BAKERY TSUKIAKARI",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市築捨町3丁目89-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火–金 09:30–18:00",
+        "土 09:00–18:00",
+        "定休日 日・月・祝"
+      ],
+      "phone": "0584-51-0698",
+      "website": "https://bakery-tsukiakari.jimdofree.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたて・揚げたて・作りたてのベーカリー",
+      "highlights": [
+        "Gold塩バターロール"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-montblanc",
+      "name": "大垣モンブラン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市藤江町7-25",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "07:30–18:00",
+        "定休日 土"
+      ],
+      "phone": "0584-78-3836",
+      "website": "https://www.ogakikanko.jp/kanko/sp/app/sdata.php?dataid=404",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "自社製造のパンと菓子を扱うベーカリー",
+      "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-maasa",
+      "name": "パン工房 まあさ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市東町4丁目21-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:00–売り切れ次第終了",
+        "定休日 第2・最終火曜"
+      ],
+      "phone": "0584-71-7886",
+      "website": "https://pankobo-maasa.tkc.best-hp.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天然酵母や米粉を使うやさしいパンの店",
+      "highlights": [
+        "メロンパン",
+        "クロワッサン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-da1dbac1",
+      "name": "グラーノグラーノ 大垣店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市林町6-80-21 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0584-77-6911",
+      "website": "https://www.fujipanstore.com/store/store032174/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "林町",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-5efbb9d3",
+      "name": "パリクロアッサン 鶴見店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市鶴見町641-2 アル・プラザ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0584-75-2511",
+      "website": "https://www.fujipanstore.com/store/store031534/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アル・プラザの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "鶴見町",
+      "landmark": "アル・プラザの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-ccd273fb",
+      "name": "ヴィ・ド・フランス 大垣店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市高屋町1-145 アスティ大垣2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0584-75-3480",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "高屋町",
+      "landmark": "JR大垣駅 アスティ2階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-ogaki-86387728",
+      "name": "カンテボーレ 大垣店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県大垣市外野2-100",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "外野",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
 }

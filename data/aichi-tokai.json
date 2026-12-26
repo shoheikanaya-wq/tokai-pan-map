@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-12",
-  "attribution": "店舗公式アカウント・東海市/愛知県等の公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式アカウント・東海市/愛知県等の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-tokai-chezkobe",
@@ -114,6 +114,80 @@
       "landmark": "フラリモ1階",
       "checkedAt": "2026-12-12",
       "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokai-85881f8f",
+      "name": "ベルナール 東海荒尾店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県東海市荒尾町山王前60 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-601-3411",
+      "website": "https://www.fujipanstore.com/store/store021520/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "荒尾町",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokai-3c3f2d97",
+      "name": "ブーランジェ 高横須賀店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県東海市高横須賀町6-119 ヤマナカ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0562-36-1071",
+      "website": "https://www.fujipanstore.com/store/store017485/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ヤマナカの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "高横須賀町",
+      "landmark": "ヤマナカの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-tokai-ebde1080",
+      "name": "ナチュラルパン工房 和み",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県東海市加木屋町陀々法師14-332",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0562-34-3447",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "加木屋町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "加木屋町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

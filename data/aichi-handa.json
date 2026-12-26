@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "店舗公式サイト・公式アカウントの公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイト・公式アカウントの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は愛知県「食品営業者台帳」を加工して作成。",
   "shops": [
     {
       "placeId": "static-handa-aoi",
@@ -51,7 +51,8 @@
         "食パン",
         "約120種類"
       ],
-      "zone": "市内"
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-handa-tsukushido",
@@ -98,6 +99,142 @@
         "自然派パン",
         "駐車場あり"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-c0606f28",
+      "name": "パン工場 半田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市有楽町8-7 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-26-0381",
+      "website": "https://www.fujipanstore.com/store/store020818/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "有楽町",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-7cd0aaa1",
+      "name": "R Baker 半田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市亀崎大洞町3-28-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-59-3341",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "亀崎大洞町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "亀崎大洞町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-23218f8e",
+      "name": "Pain Est",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市泉町1-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-26-6226",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "泉町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "泉町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-c92ac21d",
+      "name": "イシハラフード 製パン部",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市寺町131",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-25-2622",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "寺町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "寺町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-cfb305fd",
+      "name": "パン工房 Pain de mie",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市住吉町3-135-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0569-77-0808",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "住吉町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "住吉町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-handa-13201d1e",
+      "name": "そらとこめぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県半田市乙川太田町1-61-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "乙川太田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "乙川太田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

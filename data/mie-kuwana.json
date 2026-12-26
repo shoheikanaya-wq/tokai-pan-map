@@ -1,1 +1,474 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-kuwana-namopan","name":"なもパン","rating":0,"reviews":0,"address":"三重県桑名市城山台121","type":"パン屋","types":["bakery"],"openingHours":["火・水・木 10:00–売り切れまで"],"phone":"0594-73-8652","website":"https://www.namopan.jp/","googleMaps":"","photo":"","catchphrase":"地元三重の食材を使う手作りパンの店","highlights":["食パン","フォカッチャ","惣菜パン"],"zone":"市内"},{"placeId":"static-kuwana-kuwapan","name":"桑ぱん","rating":0,"reviews":0,"address":"三重県桑名市新西方2丁目1番地","type":"パン屋","types":["bakery"],"openingHours":["定休日 水・木"],"phone":"0594-88-5114","website":"https://kuwapan.stores.jp/about","googleMaps":"","photo":"","catchphrase":"国産小麦100%全粒粉パン専門店","highlights":["全粒粉パン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は名古屋市「食品営業許可施設一覧」を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-kuwana-namopan",
+      "name": "なもパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市城山台121",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火・水・木 10:00–売り切れまで"
+      ],
+      "phone": "0594-73-8652",
+      "website": "https://www.namopan.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "地元三重の食材を使う手作りパンの店",
+      "highlights": [
+        "食パン",
+        "フォカッチャ",
+        "惣菜パン"
+      ],
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-kuwana-172bea4d",
+      "name": "Boulangère Le Copain avec de chocolat",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市北鍋屋町74",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-24-3780",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北鍋屋町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北鍋屋町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-kuwana-402debec",
+      "name": "ドロシーGooZoo 桑名店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市中央町3-21 アピタ桑名店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-27-0073",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中央町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中央町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-kuwana-18217656",
+      "name": "パンとエスプレッソと 桑名",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市桑栄町1-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "桑栄町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "桑栄町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-kuwana-67b92d4a",
+      "name": "ジャムおじさんのパン工場 名古屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市長島町浦安108-4 名古屋アンパンマンこどもミュージアム",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-45-8411",
+      "website": "https://www.fujipanstore.com/store/store033650/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "長島町",
+      "landmark": "アンパンマンミュージアム",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "長島・多度"
+    },
+    {
+      "placeId": "static-kuwana-441c81c1",
+      "name": "なばなの里 ベーカリー工房「10-2-5」",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市長島町駒江漆畑270",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-41-0787",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "長島町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "長島町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "長島・多度"
+    },
+    {
+      "placeId": "static-kuwana-7062e7e7",
+      "name": "パン屋ハナコ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市長島町松ケ島162",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-73-1607",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "長島町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "長島町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "長島・多度"
+    },
+    {
+      "placeId": "static-kuwana-adcf679e",
+      "name": "ヒラノベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市多度町小山台1-4-18",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "多度町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "多度町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "長島・多度"
+    },
+    {
+      "placeId": "static-kuwana-kuwapan",
+      "name": "桑ぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市新西方2丁目1番地",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "定休日 水・木"
+      ],
+      "phone": "0594-88-5114",
+      "website": "https://kuwapan.stores.jp/about",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "国産小麦100%全粒粉パン専門店",
+      "highlights": [
+        "全粒粉パン"
+      ],
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-32b0f864",
+      "name": "カンテボーレ 桑名店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市新西方1-22",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "新西方",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-a5358cfe",
+      "name": "ホンテーヌ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市大仲新田新井水下84-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-33-3934",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大仲新田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大仲新田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-3947aaa2",
+      "name": "壱番窯",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市大仲新田宮前181-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大仲新田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大仲新田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-b316ea18",
+      "name": "C'est du pain bénit.(セ・デュ・パン・ベニ)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市陽だまりの丘1-1603",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-33-3123",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "陽だまりの丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "陽だまりの丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-760eea15",
+      "name": "石窯パン工房 パンデココ 桑名店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市西別所296-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-84-7390",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西別所の石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "西別所",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-8a6dcbb6",
+      "name": "カフェ&パン工房 さらい",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市星川785 サンシティ1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-41-3123",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "星川のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "星川",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-f26ab66e",
+      "name": "パン屋NICO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市大山田5-7-54",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-73-0898",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "大山田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "大山田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-bbf0f684",
+      "name": "パン工房 康(KOH)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市北別所358-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-22-5051",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北別所のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "北別所",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-1760bf7e",
+      "name": "513BAKERY 桑名大山田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市五反田1880",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-31-0513",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "五反田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "五反田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-1bff5473",
+      "name": "Hiro pan 工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市星見ヶ丘8-602-14",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "星見ヶ丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "星見ヶ丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    },
+    {
+      "placeId": "static-kuwana-0b6f6ffe",
+      "name": "T/S Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県桑名市能部1317-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "能部のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "能部",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "大山田・西部"
+    }
+  ],
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "桑名駅・寺町・中央町あたり"
+    },
+    {
+      "name": "長島・多度",
+      "hint": "長島・多度あたり"
+    },
+    {
+      "name": "大山田・西部",
+      "hint": "大山田・星川・西別所あたり"
+    }
+  ]
+}

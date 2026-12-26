@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
       "placeId": "static-nabari-siamiel",
@@ -46,6 +46,183 @@
       "highlights": [
         "とべない食パン"
       ],
+      "zone": "市内",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-nabari-5f8d11c2",
+      "name": "KoBoれもんぐらす にこぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市西原町2590-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-66-1351",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西原町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西原町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-9deb0279",
+      "name": "のどかな丘のパン店 honoka",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市百合が丘東1番町89",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "百合が丘東のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "百合が丘東",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-b5a268b7",
+      "name": "ぱんごっこ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市桔梗が丘4番町5-7-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-66-1035",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "桔梗が丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "桔梗が丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-bb029c11",
+      "name": "パン工房 あうる",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市美旗中村2326",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-66-0020",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "美旗中村のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "美旗中村",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-5528c0ea",
+      "name": "ハセガワベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市つつじが丘北3番町3-8",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-44-6527",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "つつじが丘北のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "つつじが丘北",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-7dc1e901",
+      "name": "青空パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市長瀬1560",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-69-1149",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "長瀬のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "長瀬",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-49d48f6f",
+      "name": "パンロード",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市安部田4806-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-64-7536",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "安部田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "安部田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-956c5475",
+      "name": "すみちゃんパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市富貴ケ丘5番町72",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "富貴ケ丘のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "富貴ケ丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

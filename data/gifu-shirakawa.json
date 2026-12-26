@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-19",
-  "attribution": "白川町公式メディア「ヤゴーシラカワ」の公開情報を基に確認。来店前に最新情報をご確認ください。",
+  "updatedAt": "2026-12-27",
+  "attribution": "白川町公式メディア「ヤゴーシラカワ」の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は岐阜県「食品営業許可施設情報」(CC BY)を加工して作成。",
   "shops": [
     {
       "placeId": "static-shirakawa-pan-imai",
@@ -23,6 +23,28 @@
         "手作りパン",
         "地域密着"
       ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shirakawa-f2adb406",
+      "name": "菓子・パン工房 SORAKARA",
+      "rating": 0,
+      "reviews": 0,
+      "address": "岐阜県加茂郡白川町黒川2219",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0574-77-1661",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "黒川のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "黒川",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
   ],

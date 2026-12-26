@@ -1,7 +1,7 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-23",
-  "attribution": "各店舗・ブランドの公式公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23名古屋市監査：焼きたてJaパン、SURIPU、テーラ・テール、baguette rabbit社口本店、パンのトラ八事店、Le Supreme.栄生本店、つばめパン尼ヶ坂本店・神の倉店、Boulangerieぱんのいえを現行公式・2026年現行情報で再照合し、住所・営業時間・電話・定休日・特色を更新。",
+  "updatedAt": "2026-12-27",
+  "attribution": "各店舗・ブランドの公式公開情報を基に確認。来店前に公式情報をご確認ください。 2026-09-23名古屋市監査：焼きたてJaパン、SURIPU、テーラ・テール、baguette rabbit社口本店、パンのトラ八事店、Le Supreme.栄生本店、つばめパン尼ヶ坂本店・神の倉店、Boulangerieぱんのいえを現行公式・2026年現行情報で再照合し、住所・営業時間・電話・定休日・特色を更新。 一部の店は名古屋市「食品営業許可施設一覧」を加工して作成。",
   "shops": [
     {
       "placeId": "static-nagoya-suripu",
@@ -58,7 +58,8 @@
       ],
       "representativeProduct": "サリュー",
       "specialNotice": "カフェ利用は16:00まで。",
-      "zone": "中心部"
+      "zone": "中心部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-nagoya-le-supreme-sako",
@@ -112,6 +113,655 @@
         "モーニング"
       ],
       "representativeProduct": "小倉トースト",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-e54a83e1",
+      "name": "ベルナール 中村店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区大門町27 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-482-8211",
+      "website": "https://www.fujipanstore.com/store/store011037/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-a2e47a54",
+      "name": "ドンク 松坂屋名古屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区栄3-16-1 松坂屋名古屋店B2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-264-3873",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "landmark": "松坂屋の地下2階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-e4a6ab6e",
+      "name": "ドンク&RF1 高岳店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市東区泉2-29-20 グランヴェルデ高岳1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-325-2308",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン"
+      ],
+      "representativeProduct": "",
+      "area": "東区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-9fb370a9",
+      "name": "ドンクエディテ メイチカ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅3-14-15先 MEICHIKA",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-526-5558",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "地下鉄名古屋駅に直結",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-c1984eeb",
+      "name": "PAUL ジェイアール名古屋タカシマヤ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-4 ジェイアール名古屋タカシマヤ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランス発の老舗ベーカリー",
+      "highlights": [
+        "フランスパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "JR名古屋駅の高島屋の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-444a885c",
+      "name": "フォション JR名古屋高島屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-4 ジェイアール名古屋タカシマヤB2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "JR名古屋駅の高島屋の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "JR名古屋駅の高島屋の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-4b505fc4",
+      "name": "パン工場 イオンスタイルナゴヤドーム前店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市東区矢田南4-102-3 イオンスタイルナゴヤドーム前",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンスタイルの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "東区",
+      "landmark": "イオンスタイルの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-bf4d0c1b",
+      "name": "パスコ ヤマナカ大曽根店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市東区矢田2-1-95 ヤマナカ大曽根店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ヤマナカの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "東区",
+      "landmark": "ヤマナカの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-78d6a997",
+      "name": "アンドアンティーク 栄店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区栄2-4-18 岡谷鋼機ビルディング1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:30–18:00"
+      ],
+      "phone": "052-218-4809",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "landmark": "岡谷鋼機ビルの1階",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-366f711f",
+      "name": "デリフランス KITTE名古屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-1 KITTE名古屋B1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-433-1738",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "KITTE名古屋の地下1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-21a2105f",
+      "name": "ヴィ・ド・フランス 上前津店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区大須4-11-15 地下鉄上前津駅構内",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-238-9860",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "landmark": "地下鉄上前津駅の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-e5eac863",
+      "name": "ヴィ・ド・フランス 栄地下店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区栄3-5-12 栄森の地下街 南2番街",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-951-7811",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "landmark": "栄森の地下街 南2番街",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-395d8b6a",
+      "name": "ヴィ・ド・フランス 金山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区金山1-17-18 ループ金山B2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-331-2051",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "landmark": "ループ金山の地下2階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-78695d3e",
+      "name": "グルマンヴィタル 名古屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区錦3-1-26 ウメムラビル1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "定休日 日・祝(時間は要確認)"
+      ],
+      "phone": "052-219-5333",
+      "website": "https://guruman.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "石窯で焼くパンのお店",
+      "highlights": [
+        "石窯パン"
+      ],
+      "representativeProduct": "",
+      "area": "中区",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-bbb78e2b",
+      "name": "ペンギンベーカリーCoco 名駅サンロード店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅4-25先 名古屋地下街 サンロード",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00"
+      ],
+      "phone": "052-756-2120",
+      "website": "https://www.penguinbakery.com/shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "北海道生まれのベーカリー。カレーパンが名物",
+      "highlights": [
+        "カレーパン",
+        "北海道生まれ"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "地下街サンロードの中",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-b9d84f30",
+      "name": "リトルマーメイド JR名古屋駅店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-4 名古屋うまいもん通り広小路口",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:00–22:00"
+      ],
+      "phone": "052-526-1024",
+      "website": "https://www.littlemermaid.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中村区",
+      "landmark": "うまいもん通り 広小路口",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-178860be",
+      "name": "大須ベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区大須3-27-18",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:30–17:30",
+        "定休日 火・水"
+      ],
+      "phone": "052-262-0075",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中区",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-66511242",
+      "name": "パン屋To Smile",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区栄2-10-5",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00(なくなり次第終了)",
+        "定休日 月(祝日の場合は翌火)"
+      ],
+      "phone": "052-204-9135",
+      "website": "https://www.quinci.jp/tosmile/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中区",
+      "checkedAt": "2026-12-27",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-77495757",
+      "name": "ヨシノベーカリー サンロード店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅4-7-25先 サンロード",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中村区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中村区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-9f0df876",
+      "name": "am(アム)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区葵1-22-15",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-990-0179",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-21f96d55",
+      "name": "ル・シュプレーム ジェイアール名古屋タカシマヤ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-4 ジェイアール名古屋タカシマヤ1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中村区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中村区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-5571fe11",
+      "name": "National Bakery & Canteen",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区錦3-25-1 HAERA B1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-3b3706f8",
+      "name": "POLBAGEL",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市東区豊前町2-53-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "東区のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "東区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-77700aaa",
+      "name": "Pain d'or まるたけ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中区新栄1-47-15 千早グリーンハイツ102",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-79533ef6",
+      "name": "VUONG THUY BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区稲葉地町8-83-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中村区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中村区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "中心部"
+    },
+    {
+      "placeId": "static-nagoya-adc37c22",
+      "name": "THE CITY BAKERY ジェイアール名古屋タカシマヤ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中村区名駅1-1-4 ジェイアール名古屋タカシマヤ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中村区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中村区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "中心部"
     },
     {
@@ -193,7 +843,8 @@
       ],
       "representativeProduct": "パンのトラ食パン",
       "representativeLabel": "公式案内の看板食パン",
-      "zone": "東部"
+      "zone": "東部",
+      "checkedAt": "2026-12-27"
     },
     {
       "placeId": "static-nagoya-pannoie",
@@ -220,6 +871,725 @@
       ],
       "representativeProduct": "ちくわパン",
       "representativeLabel": "店舗紹介で取り上げられる人気商品",
+      "zone": "東部",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "placeId": "static-nagoya-cfa8a1ca",
+      "name": "グラーノグラーノ 千代田橋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区千代田橋2-1-1 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-722-1911",
+      "website": "https://www.fujipanstore.com/store/store022241/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-f583b27c",
+      "name": "B.FACTORY 名古屋東店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市名東区猪子石原2-1701 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-778-2159",
+      "website": "https://www.fujipanstore.com/store/store001635/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "名東区",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-a8f9b26a",
+      "name": "ベルナール 植田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区元植田1-302 ピアゴ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-804-1155",
+      "website": "https://www.fujipanstore.com/store/store010480/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "天白区",
+      "landmark": "ピアゴの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-04d70370",
+      "name": "パリクロアッサン 平針店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区平針2-1201",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-806-2280",
+      "website": "https://www.fujipanstore.com/store/store003395/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "天白区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-c85fa909",
+      "name": "エピシェール 原店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区原1-301 原アベニュー",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-808-8651",
+      "website": "https://www.fujipanstore.com/store/store017094/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "原アベニューの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "天白区",
+      "landmark": "原アベニューの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-b1ebac0f",
+      "name": "エピシェール 八事店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区八事石坂501-1 フランテ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-835-6811",
+      "website": "https://www.fujipanstore.com/store/store031798/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランテの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "天白区",
+      "landmark": "フランテの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-0f2305e4",
+      "name": "パン工場 マックスバリュ千種店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区千種2-16-13 マックスバリュ千種店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-fe976b80",
+      "name": "ブレクレール イオン八事店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市昭和区広路町字石坂2-1 イオン八事店",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオン八事店の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "昭和区",
+      "landmark": "イオン八事店の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-b1892c67",
+      "name": "パネス 覚王山フランテ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区丘上町1-39 覚王山フランテ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "覚王山フランテの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "覚王山フランテの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-0ed1c00e",
+      "name": "ハートブレッドアンティーク イオンタウン千種店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区千種2-16-13 イオンタウン千種1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–20:00"
+      ],
+      "phone": "052-784-8845",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "イオンタウン千種の1階",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-a6e6b7f7",
+      "name": "ヴィ・ド・フランス 本郷店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市名東区本郷2-153 地下鉄本郷駅改札外",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-776-2165",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "名東区",
+      "landmark": "地下鉄本郷駅の改札の外",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-321a2f87",
+      "name": "ヴィ・ド・フランス 池下店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区覚王山通7-11 チカシン池下北館",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-761-8630",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "チカシン池下北館の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-345721e6",
+      "name": "ヴィ・ド・フランス 自由ヶ丘店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区自由ヶ丘3-2-27 自由ヶ丘プラザ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-764-1521",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "千種区",
+      "landmark": "自由ヶ丘プラザの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-7e4731e4",
+      "name": "カンテボーレExpress 高針原店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市名東区高針原2-1604",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "名東区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-0304f389",
+      "name": "HARE/PAN 瑞穂店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市瑞穂区田辺通2-27",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00(売り切れ次第終了)",
+        "無休"
+      ],
+      "phone": "052-680-8833",
+      "website": "https://hare-pan.com/chubu/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "純生食パンの専門店",
+      "highlights": [
+        "純生食パン"
+      ],
+      "representativeProduct": "",
+      "area": "瑞穂区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-fe2fc263",
+      "name": "ブランジェリー ぱぴ・ぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区植田3-1209-1 サンテラスタカギ1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00",
+        "定休日 火・水"
+      ],
+      "phone": "052-808-7539",
+      "website": "https://www.papi-pain.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天白区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "天白区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-cf9925ee",
+      "name": "ぱん兄弟",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区植田山3-1705-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00(なくなり次第終了)",
+        "定休日 火・水"
+      ],
+      "phone": "052-770-6322",
+      "website": "https://www.instagram.com/pankyoudai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天白区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "天白区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-d55a30f9",
+      "name": "KISO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市昭和区広見町1-7 桜山SUITE1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "8:00–17:00",
+        "定休日 火・水"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/kiso_nagoya/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "昭和区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "昭和区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-bab72cb5",
+      "name": "BOULANGERIE SUN",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区新池町3-43 セレニティ東山1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–18:00",
+        "定休日 月(祝日は営業)"
+      ],
+      "phone": "052-734-8634",
+      "website": "https://boulangeriesun.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "千種区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "千種区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-867178ac",
+      "name": "bruder(ブルーデル)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市瑞穂区駒場町3-9",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月・木〜土 9:00–19:00",
+        "日・祝 9:00–18:30",
+        "定休日 火・水"
+      ],
+      "phone": "052-851-2015",
+      "website": "https://instagram.com/bruder.nagoya",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "瑞穂区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "瑞穂区",
+      "checkedAt": "2026-12-27",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-f58372a1",
+      "name": "Sun's Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区千種1-14-39",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "千種区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "千種区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-2fbb862b",
+      "name": "BEN'S BAGEL",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市天白区相川2-39-1 オオシマビル101",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "天白区のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "天白区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-b926bb43",
+      "name": "名古屋市立大学病院 焼き立てパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市瑞穂区瑞穂町字川澄1 名古屋市立大学病院",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "瑞穂区の病院の中の焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "瑞穂区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-f1f27e6f",
+      "name": "SALT BAKERY",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市昭和区鶴舞1-1-169 ツルマガーデンA棟",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "昭和区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "昭和区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-9268725e",
+      "name": "あらくさ作業室 ベーカリーあらくさ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区神田町14-5 サンサンビル1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "千種区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "千種区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-b54b7e74",
+      "name": "クラウドベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市瑞穂区駒場町4-9-4 メゾン日向1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "瑞穂区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "瑞穂区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-b778f53b",
+      "name": "Meister かきぬま's Backstube",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市千種区桜が丘58",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "千種区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "千種区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-066eb911",
+      "name": "ともパン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市名東区平和が丘1-89-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "名東区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "名東区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "東部"
+    },
+    {
+      "placeId": "static-nagoya-a1ac8511",
+      "name": "パン工房 あすぴしゃす",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市瑞穂区平郷町2-9-3",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "瑞穂区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "瑞穂区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "東部"
     },
     {
@@ -247,7 +1617,309 @@
         "オムレツサンドは11時から"
       ],
       "representativeProduct": "天然酵母の食パン",
-      "zone": "北部・南部"
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-63acbcc9",
+      "name": "ベルナール 新守山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市守山区新守山2830 アピタパワー",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-795-6331",
+      "website": "https://www.fujipanstore.com/store/store020710/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタパワーの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "守山区",
+      "landmark": "アピタパワーの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-b0cf125b",
+      "name": "ブーランジェ 庄内通店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区庄内通1-40-1 ヤマナカ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-532-4781",
+      "website": "https://www.fujipanstore.com/store/store017833/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ヤマナカの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西区",
+      "landmark": "ヤマナカの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-a1b30ca5",
+      "name": "ベーカーシェフ 名西店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区名西2-33-8 ヨシヅヤ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-532-6011",
+      "website": "https://www.fujipanstore.com/store/store031402/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ヨシヅヤの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西区",
+      "landmark": "ヨシヅヤの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-8a905b28",
+      "name": "ボンデール 四軒家フランテ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市守山区白山1-101 フランテ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランテの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "守山区",
+      "landmark": "フランテの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-24c1eef2",
+      "name": "パンのトラ 志段味店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市守山区中志段味73街区97",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:00–19:00"
+      ],
+      "phone": "052-768-5666",
+      "website": "https://pannotora.com/bakeries",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "スペイン窯で焼く、食パンが人気のパン屋",
+      "highlights": [
+        "スペイン窯",
+        "食パン"
+      ],
+      "representativeProduct": "",
+      "area": "守山区",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-8b3a48fd",
+      "name": "カンテボーレ 上飯田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市北区織部町1-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "北区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-51857827",
+      "name": "カンテボーレ 守山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市守山区笹ヶ根3-1228",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "守山区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-9f48a4ba",
+      "name": "カンテボーレ 名古屋則武店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区則武新町3-1-17",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-222f6c18",
+      "name": "カンテボーレ ワンダーシティ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区二方町40",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "西区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-67f55881",
+      "name": "芒種(ぼうしゅ)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区那古野1-35-16 1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "11:00–18:00(なくなり次第終了)",
+        "定休日 火・水"
+      ],
+      "phone": "052-551-8170",
+      "website": "https://ec.endojishotengai.com/shop/bousyu",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西区",
+      "checkedAt": "2026-12-27",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-e064e23a",
+      "name": "ぱんや うえすとえんど",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市守山区弁天が丘303",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "守山区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "守山区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
+    },
+    {
+      "placeId": "static-nagoya-1e3938a6",
+      "name": "しおパン専門店 Nero",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市西区市場木町77 伊藤ビル1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西区のしおパンのお店",
+      "highlights": [
+        "しおパン"
+      ],
+      "representativeProduct": "",
+      "area": "西区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "北部"
     },
     {
       "placeId": "static-nagoya-tsubame-kaminokura",
@@ -274,7 +1946,685 @@
         "テラス席あり"
       ],
       "representativeProduct": "天然酵母の食パン",
-      "zone": "北部・南部"
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-c5a07d71",
+      "name": "エピシェール 徳重店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区元徳重1-505 ピアゴラフーズコア",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-877-6061",
+      "website": "https://www.fujipanstore.com/store/store034290/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴラフーズコアの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "緑区",
+      "landmark": "ピアゴラフーズコアの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-3502eda8",
+      "name": "パン工場 昭和橋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区法蔵町2-20 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-654-0810",
+      "website": "https://www.fujipanstore.com/store/store030023/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中川区",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-88d14aec",
+      "name": "ブーランジェ 新中島店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区中島新町2-202 フランテ館",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-352-2381",
+      "website": "https://www.fujipanstore.com/store/store031399/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランテ館の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "中川区",
+      "landmark": "フランテ館の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-b634d4f0",
+      "name": "グラーノグラーノ みなと店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市港区当知2-1501 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-382-7610",
+      "website": "https://www.fujipanstore.com/store/store036382/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "港区",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-273ba4d6",
+      "name": "パン工場 熱田店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市熱田区六野1-2-11 イオン",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-884-0308",
+      "website": "https://www.fujipanstore.com/store/store021814/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "イオンの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "熱田区",
+      "landmark": "イオンの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-54d89630",
+      "name": "コア・ステージ 神野店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市熱田区神野町2-59 ピアゴラフーズコア",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-681-7511",
+      "website": "https://www.fujipanstore.com/store/store021652/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ピアゴラフーズコアの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "熱田区",
+      "landmark": "ピアゴラフーズコアの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-6b34c6db",
+      "name": "ベルナール アラタマ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市南区駆上1-1-31 MEGAドン・キホーテUNY",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-811-0308",
+      "website": "https://www.fujipanstore.com/store/store036137/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MEGAドン・キホーテUNYの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "南区",
+      "landmark": "MEGAドン・キホーテUNYの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-29eed56d",
+      "name": "パン工場 有松店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区鳴海町有松裏200 マックスバリュ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-626-0611",
+      "website": "https://www.fujipanstore.com/store/store023078/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "マックスバリュの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "緑区",
+      "landmark": "マックスバリュの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-5f05091f",
+      "name": "グラーノグラーノ 鳴海店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区鳴海町伝治山3-9 アピタ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-892-1100",
+      "website": "https://www.fujipanstore.com/store/store022292/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "アピタの中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "緑区",
+      "landmark": "アピタの中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-cbae722a",
+      "name": "ドンク ららぽーと名古屋みなとアクルス店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市港区港明2-3-2 ららぽーと名古屋みなとアクルス1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-655-6368",
+      "website": "https://donq.co.jp/shop/tokai/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランスパンで知られるベーカリー",
+      "highlights": [
+        "フランスパン",
+        "ミニクロワッサン"
+      ],
+      "representativeProduct": "",
+      "area": "港区",
+      "landmark": "ららぽーとの1階",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-50776f65",
+      "name": "PAUL キャナルドアーズ店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区運河町2-7-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.realpasco.jp/shop-list",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "フランス発の老舗ベーカリー",
+      "highlights": [
+        "フランスパン"
+      ],
+      "representativeProduct": "",
+      "area": "中川区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-26f4e6fa",
+      "name": "アンドアンティーク メイカーズピア店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市港区金城ふ頭2-7-1 メイカーズピア",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "平日 10:00–17:00",
+        "土・日・祝 10:00–18:30"
+      ],
+      "phone": "052-387-5523",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "港区",
+      "landmark": "メイカーズピアの中",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-2ae08a49",
+      "name": "ヴィ・ド・フランス 鳴海店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区鳴海向田1-3 名鉄鳴海駅改札外",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-629-5120",
+      "website": "https://shop.viedefrance.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "毎日使いやすいベーカリーカフェ",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "緑区",
+      "landmark": "名鉄鳴海駅の改札の外",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-09689d6b",
+      "name": "カンテボーレ 新瑞橋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市南区菊住1-7-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "南区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-bd5d3065",
+      "name": "カンテボーレ 名古屋茶屋店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市港区西茶屋2-11",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "港区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-1e4febe5",
+      "name": "カンテボーレ 大高店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区南大高2-450",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.aeon-bakery.co.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "緑区",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-b750bf01",
+      "name": "ぱんとねことごはん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区小碓通4-13",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–19:00",
+        "定休日 月・火"
+      ],
+      "phone": "052-886-4314",
+      "website": "https://www.instagram.com/pantonecotogohan/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中川区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中川区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-2d485570",
+      "name": "神宮パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市熱田区三本松町16-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "月〜土 10:30–18:00",
+        "定休日 日"
+      ],
+      "phone": "052-626-5795",
+      "website": "https://jingu-pan.jp/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "熱田区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "熱田区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-d3e036b0",
+      "name": "つむぎこむぎ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市熱田区四番1-11-20 コンフォート六番1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:30–18:30",
+        "定休日 月・火"
+      ],
+      "phone": "052-671-3388",
+      "website": "https://www.instagram.com/tsumugi_komugi/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "熱田区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "熱田区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-ebda8959",
+      "name": "小さなパン家 クロまる",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区神郷町1-29",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–18:00",
+        "定休日 月・火"
+      ],
+      "phone": "052-355-6260",
+      "website": "https://kuromaru.shop/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中川区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中川区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-8204d3e7",
+      "name": "バーミキュラ ポットメイドベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市中川区舟戸町4 VERMICULAR VILLAGE",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "10:00–18:00",
+        "定休日 水"
+      ],
+      "phone": "052-355-6801",
+      "website": "https://www.vermicular.jp/village/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "中川区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "中川区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-ed209f98",
+      "name": "Y's bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市南区三吉町1-25",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–18:00",
+        "定休日 日・月・第2第4火"
+      ],
+      "phone": "052-602-9699",
+      "website": "https://www.instagram.com/ys___bakery/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "南区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "南区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-dae642f3",
+      "name": "ぱんやSUNとえふ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市港区東茶屋2-408",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "7:00–18:00",
+        "定休日 月(営業する月曜もあり)"
+      ],
+      "phone": "052-387-6030",
+      "website": "https://panyasuntof.com/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "港区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "港区",
+      "checkedAt": "2026-12-27",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-9d1776f9",
+      "name": "ヨシノベーカリー 大高店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区定納山1-901 カインズ名古屋大高インター",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緑区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "緑区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-22ab3c3a",
+      "name": "Singe Bread(サンジュブレッド)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区鎌倉台2-801",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緑区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "緑区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-d374b523",
+      "name": "Brot yanagi",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市熱田区新尾頭3-3-10",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "熱田区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "熱田区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
+    },
+    {
+      "placeId": "static-nagoya-b613dd35",
+      "name": "パン・ド・ボヌール",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県名古屋市緑区篠の風2-251 平和堂グリーンプラザ",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "緑区のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "緑区",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "南部"
     }
   ],
   "zones": [
@@ -284,11 +2634,15 @@
     },
     {
       "name": "東部",
-      "hint": "千種区・名東区・昭和区"
+      "hint": "千種区・名東区・昭和区・瑞穂区・天白区"
     },
     {
-      "name": "北部・南部",
-      "hint": "北区・緑区"
+      "name": "北部",
+      "hint": "北区・西区・守山区"
+    },
+    {
+      "name": "南部",
+      "hint": "熱田区・中川区・港区・緑区・南区"
     }
   ]
 }

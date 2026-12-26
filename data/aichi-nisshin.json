@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-09-21",
+  "updatedAt": "2026-12-27",
   "attribution": "店舗公式サイトおよび日進市公開資料を基に確認。来店前に最新情報をご確認ください。",
   "shops": [
     {
@@ -132,6 +132,59 @@
         "イートイン"
       ],
       "representativeProduct": "焼きたて食パン",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nisshin-a96a721e",
+      "name": "パリクロアッサン 香久山店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県日進市香久山5-1801 MIO香久山",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "052-807-5801",
+      "website": "https://www.fujipanstore.com/store/store039349/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "MIO香久山の中にある、焼きたてパンのお店",
+      "highlights": [
+        "焼きたてパン"
+      ],
+      "representativeProduct": "",
+      "area": "香久山",
+      "landmark": "MIO香久山の中",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nisshin-bf93496a",
+      "name": "ハートブレッドアンティーク プライムツリー赤池店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "愛知県日進市赤池町箕ノ手1 プライムツリー赤池1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "9:00–21:00"
+      ],
+      "phone": "052-838-7203",
+      "website": "https://www.heart-bread.com/shops",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "チョコリングが人気のベーカリー",
+      "highlights": [
+        "チョコリング"
+      ],
+      "representativeProduct": "",
+      "area": "赤池町",
+      "landmark": "プライムツリー赤池の1階",
+      "checkedAt": "2026-12-27",
       "zone": "市内"
     }
   ],

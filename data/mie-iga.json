@@ -1,1 +1,303 @@
-{"source":"static-free-verified","updatedAt":"2026-12-11","attribution":"三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-iga-sa","name":"伊賀サービスエリア（上り線） 自家製パン","rating":0,"reviews":0,"address":"三重県伊賀市柘植6427","type":"ベーカリー販売","types":["bakery"],"openingHours":[],"phone":"0595-45-3511","website":"https://www.kankomie.or.jp/spot/3978","googleMaps":"","photo":"","catchphrase":"サービスエリアで販売する自家製パン","highlights":["自家製パン"],"zone":"市内","pick":true},{"placeId":"static-iga-nico","name":"Bakery Nico（ベーカリー ニコ）","rating":0,"reviews":0,"address":"三重県伊賀市富永822","type":"パン屋","types":["bakery"],"openingHours":["金・土・日 10:00–18:00","月〜木曜定休"],"phone":"","website":"https://www.instagram.com/bakery_nico2026/","googleMaps":"","photo":"","catchphrase":"2026年3月に開店した、週末営業の富永のパン屋","highlights":["キタノカオリ食パン","あんぱん","フォカッチャ"],"representativeProduct":"キタノカオリ食パン","area":"大山田","checkedAt":"2026-12-11","pick":true,"zone":"市内"},{"placeId":"static-iga-base-torta-rosso","name":"BASE TORTA ROSSO（ベース トルタロッソ）","rating":0,"reviews":0,"address":"三重県伊賀市上野丸之内62-2","type":"パン屋","types":["bakery"],"openingHours":["火〜日 11:00–17:00","月曜定休"],"phone":"0595-51-0027","website":"","googleMaps":"","photo":"","catchphrase":"軟水で仕込むパンを出す上野丸之内の店","highlights":["いかぱん","軟水仕込み"],"representativeProduct":"いかぱん","area":"上野","checkedAt":"2026-12-11","pick":true,"zone":"市内"},{"placeId":"static-iga-nagomiya","name":"ぱん処 和水や 伊賀上野店","rating":0,"reviews":0,"address":"三重県伊賀市上野丸之内500 ハイトピア伊賀2F","type":"パン屋","types":["bakery"],"openingHours":["08:30–18:00","水曜・木曜定休"],"phone":"","website":"","googleMaps":"","photo":"","catchphrase":"上野市駅近くのビル2階にあるパン屋","highlights":["明太子チーズ","パニーニ","アップルパイ"],"representativeProduct":"明太子チーズ","area":"上野","checkedAt":"2026-12-11","pick":true,"zone":"市内","landmark":"ハイトピア伊賀2階"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-iga-sa",
+      "name": "伊賀サービスエリア（上り線） 自家製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市柘植6427",
+      "type": "ベーカリー販売",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-45-3511",
+      "website": "https://www.kankomie.or.jp/spot/3978",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "サービスエリアで販売する自家製パン",
+      "highlights": [
+        "自家製パン"
+      ],
+      "zone": "市内",
+      "pick": true
+    },
+    {
+      "placeId": "static-iga-nico",
+      "name": "Bakery Nico（ベーカリー ニコ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市富永822",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "金・土・日 10:00–18:00",
+        "月〜木曜定休"
+      ],
+      "phone": "",
+      "website": "https://www.instagram.com/bakery_nico2026/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "2026年3月に開店した、週末営業の富永のパン屋",
+      "highlights": [
+        "キタノカオリ食パン",
+        "あんぱん",
+        "フォカッチャ"
+      ],
+      "representativeProduct": "キタノカオリ食パン",
+      "area": "大山田",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-base-torta-rosso",
+      "name": "BASE TORTA ROSSO（ベース トルタロッソ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市上野丸之内62-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "火〜日 11:00–17:00",
+        "月曜定休"
+      ],
+      "phone": "0595-51-0027",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "軟水で仕込むパンを出す上野丸之内の店",
+      "highlights": [
+        "いかぱん",
+        "軟水仕込み"
+      ],
+      "representativeProduct": "いかぱん",
+      "area": "上野",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-nagomiya",
+      "name": "ぱん処 和水や 伊賀上野店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市上野丸之内500 ハイトピア伊賀2F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "08:30–18:00",
+        "水曜・木曜定休"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "上野市駅近くのビル2階にあるパン屋",
+      "highlights": [
+        "明太子チーズ",
+        "パニーニ",
+        "アップルパイ"
+      ],
+      "representativeProduct": "明太子チーズ",
+      "area": "上野",
+      "checkedAt": "2026-12-11",
+      "pick": true,
+      "zone": "市内",
+      "landmark": "ハイトピア伊賀2階"
+    },
+    {
+      "placeId": "static-iga-9ff6f2dc",
+      "name": "モモの手づくりパン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市長田1048",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-21-4310",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "長田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "長田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-81694f86",
+      "name": "nana bagel",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市諏訪1718",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-23-8807",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "諏訪のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "諏訪",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-368e75b6",
+      "name": "パン工房 マームベランダ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市木興町2160-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-51-6996",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "木興町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "木興町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-05402580",
+      "name": "小麦工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市西湯舟3609",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-43-2011",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "西湯舟のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "西湯舟",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-1d2291d5",
+      "name": "パン工房 杏",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市下友田2451",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "下友田のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "下友田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-8ebf594d",
+      "name": "メナード青山リゾート パン工房",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市霧生2356 メナード青山リゾート",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-54-1321",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "霧生のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "霧生",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-777ce2eb",
+      "name": "ブーランジェリー エ カフェ リエゾン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市小田町701-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-48-6480",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "小田町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "小田町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-d9818509",
+      "name": "pan paw pad",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市平野六反田240-6",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "平野のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "平野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

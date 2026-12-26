@@ -1,1 +1,111 @@
-{"source":"static-free-verified","updatedAt":"2026-12-17","attribution":"伊勢志摩観光コンベンション機構公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-toba-baikado","name":"ベーカリー BAIKADO","rating":0,"reviews":0,"address":"三重県鳥羽市大明西町1番1号 鳥羽ショッピングプラザハロー1F","type":"パン屋","types":["bakery"],"openingHours":["09:00–20:00","年中無休"],"phone":"0599-21-2211","website":"https://www.iseshima-kanko.jp/gourmet/113460","googleMaps":"","photo":"","catchphrase":"創業40年以上の老舗ベーカリー","highlights":["マーブル食パン","菓子パン","調理パン"],"zone":"市内"},{"placeId":"static-toba-hamayoshi","name":"ベーカリー はまよし","rating":0,"reviews":0,"address":"三重県鳥羽市答志町412-4","type":"パン屋","types":["bakery"],"openingHours":["営業日・時間は要確認"],"phone":"","website":"","googleMaps":"","photo":"","catchphrase":"答志島にある島のパン屋","highlights":["答志港から徒歩約10分","あんぱん"],"representativeProduct":"まる八あんぱん","checkedAt":"2026-12-17","zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "伊勢志摩観光コンベンション機構公式サイトの公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-toba-baikado",
+      "name": "ベーカリー BAIKADO",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鳥羽市大明西町1番1号 鳥羽ショッピングプラザハロー1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "09:00–20:00",
+        "年中無休"
+      ],
+      "phone": "0599-21-2211",
+      "website": "https://www.iseshima-kanko.jp/gourmet/113460",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "創業40年以上の老舗ベーカリー",
+      "highlights": [
+        "マーブル食パン",
+        "菓子パン",
+        "調理パン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toba-hamayoshi",
+      "name": "ベーカリー はまよし",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鳥羽市答志町412-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [
+        "営業日・時間は要確認"
+      ],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "答志島にある島のパン屋",
+      "highlights": [
+        "答志港から徒歩約10分",
+        "あんぱん"
+      ],
+      "representativeProduct": "まる八あんぱん",
+      "checkedAt": "2026-12-17",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toba-729e6bdf",
+      "name": "パン工房フジワラ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鳥羽市鳥羽3-1-50",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "鳥羽のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "鳥羽",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-toba-277cecbb",
+      "name": "べっぴんさんBagelヒロ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県鳥羽市浦村町1482",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-32-5020",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "浦村町のベーグルのお店",
+      "highlights": [
+        "ベーグル"
+      ],
+      "representativeProduct": "",
+      "area": "浦村町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}

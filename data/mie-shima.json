@@ -1,1 +1,230 @@
-{"source":"static-free-verified","updatedAt":"2026-09-19","attribution":"志摩市観光協会の2026年公開情報を基に確認。来店前に最新情報をご確認ください。","shops":[{"placeId":"static-shima-marusen","name":"丸仙製パン","rating":0,"reviews":0,"address":"三重県志摩市阿児町甲賀4106","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"0599-45-0011","website":"https://www.kanko-shima.com/memberlist/","googleMaps":"","photo":"","catchphrase":"志摩市観光協会加盟の製パン店","highlights":[],"zone":"市内"},{"placeId":"static-shima-mugin穂","name":"パン工房志摩 麦の穂","rating":0,"reviews":0,"address":"三重県志摩市阿児町甲賀","type":"パン屋","types":["bakery"],"openingHours":[],"phone":"","website":"https://www.kanko-shima.com/cms/wp-content/uploads/2026/02/20260128ivento5.pdf","googleMaps":"","photo":"","catchphrase":"あんパンやクリームパンを扱うパン工房","highlights":["あんパン","クリームパン"],"zone":"市内"}],"zones":[{"name":"市内","hint":""}]}
+{
+  "source": "static-free-verified",
+  "updatedAt": "2026-12-27",
+  "attribution": "志摩市観光協会の2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
+  "shops": [
+    {
+      "placeId": "static-shima-marusen",
+      "name": "丸仙製パン",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町甲賀4106",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-45-0011",
+      "website": "https://www.kanko-shima.com/memberlist/",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "志摩市観光協会加盟の製パン店",
+      "highlights": [],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-mugin穂",
+      "name": "パン工房志摩 麦の穂",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町甲賀",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "https://www.kanko-shima.com/cms/wp-content/uploads/2026/02/20260128ivento5.pdf",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "あんパンやクリームパンを扱うパン工房",
+      "highlights": [
+        "あんパン",
+        "クリームパン"
+      ],
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-e21634a5",
+      "name": "ブーランジュリーナカニシ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町立神2149-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-45-3696",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-9a98ae35",
+      "name": "笑ぱん",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市志摩町片田2565",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "050-1365-3021",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "志摩町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "志摩町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-8c527b97",
+      "name": "ぱん屋 ふじ田",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町立神2038-4",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-77-7755",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-f93ba7d8",
+      "name": "ユタニベーカリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町鵜方441-649",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-43-6633",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-5866bc0f",
+      "name": "Maki's Bakery",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町国府3519-56",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-47-3002",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-f5981511",
+      "name": "石村パン店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町甲賀4633-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0599-45-4705",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-26fa2d67",
+      "name": "パンどころ iCHi",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町鵜方4975-2",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-shima-59c09a29",
+      "name": "BEIKA",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県志摩市阿児町甲賀651-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "阿児町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "阿児町",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    }
+  ],
+  "zones": [
+    {
+      "name": "市内",
+      "hint": ""
+    }
+  ]
+}
