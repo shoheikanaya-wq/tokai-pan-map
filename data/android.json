@@ -1,0 +1,533 @@
+{
+ "updatedAt": "2026-12-27",
+ "parts": [
+  {
+   "no": "1",
+   "name": "頭脳のボード Arduino Uno R4 Minima",
+   "use": "サーボと目に命令を出す",
+   "qty": 1,
+   "yen": 3850,
+   "shop": "スイッチサイエンス",
+   "url": "https://www.switch-science.com/products/9000",
+   "checkedAt": "2026-12-27"
+  },
+  {
+   "no": "2",
+   "name": "小型サーボ SG-90(180度の型)",
+   "use": "首2個・腕2個の関節",
+   "qty": 4,
+   "yen": 699,
+   "shop": "マルツ",
+   "url": "https://www.marutsu.co.jp/pc/i/2240000/",
+   "checkedAt": "2026-12-27",
+   "note": "取り寄せで約20営業日。「360度・回り続ける型」は使えない"
+  },
+  {
+   "no": "3",
+   "name": "首の台 SG90用 2軸カメラマウント",
+   "use": "首を左右・上下に動かす",
+   "qty": 1,
+   "yen": 490,
+   "shop": "共立エレショップ",
+   "url": "https://eleshop.jp/shop/g/gH3P319/",
+   "checkedAt": "2026-12-27",
+   "note": "サーボは別に用意"
+  },
+  {
+   "no": "4",
+   "name": "ACアダプター 5V 4A(2.1mm・センタープラス・PSEマークつき)",
+   "use": "サーボの電源",
+   "qty": 1,
+   "yen": 1980,
+   "shop": "akibaLED ピカリ館",
+   "url": "https://www.akiba-led.jp/product/973",
+   "checkedAt": "2026-12-27"
+  },
+  {
+   "no": "5",
+   "name": "ブレッドボード 830穴",
+   "use": "はんだなしで線をつなぐ",
+   "qty": 1,
+   "yen": 700,
+   "shop": "電子工作ステーション",
+   "url": "https://electronicwork.shop/items/63cd4e67a63f951962f5f190",
+   "checkedAt": "2026-12-27"
+  },
+  {
+   "no": "6",
+   "name": "ジャンプワイヤセット(オス-オス 約60本)",
+   "use": "部品どうしをつなぐ線",
+   "qty": 1,
+   "yen": 715,
+   "shop": "共立エレショップ",
+   "url": "https://eleshop.jp/shop/g/gL35121/",
+   "checkedAt": "2026-11-01"
+  },
+  {
+   "no": "7",
+   "name": "ブレッドボード用 DCジャック(2.1mm)",
+   "use": "ACアダプターの差しこみ口",
+   "qty": 1,
+   "yen": null,
+   "note": "4A以上に対応と書かれたもの"
+  },
+  {
+   "no": "8",
+   "name": "LED 5mm(好きな色)",
+   "use": "目",
+   "qty": 2,
+   "yen": null
+  },
+  {
+   "no": "9",
+   "name": "抵抗 1kΩ(茶・黒・赤)",
+   "use": "目のLEDを守る",
+   "qty": 2,
+   "yen": null
+  },
+  {
+   "no": "10",
+   "name": "電解コンデンサー 1000µF・16V",
+   "use": "電源のゆれをおさえる",
+   "qty": 1,
+   "yen": null
+  },
+  {
+   "no": "11",
+   "name": "USB-Cケーブル(データ通信できるもの)",
+   "use": "パソコンとつなぐ",
+   "qty": 1,
+   "yen": null,
+   "note": "充電専用のケーブルは使えない"
+  },
+  {
+   "no": "12",
+   "name": "厚さ3mmの段ボールか工作ボード(A4・4枚分)",
+   "use": "体と頭の箱",
+   "qty": 1,
+   "yen": null
+  }
+ ],
+ "robots": [
+  {
+   "name": "Unitree R1 AIR / R1",
+   "price": "4,900ドル / 5,900ドル",
+   "sub": "税・送料・関税は別",
+   "program": "no",
+   "text": "自作プログラムでは動かせない。リモコンで楽しむ版",
+   "url": "https://physicalailab.io/en/unitree-r1-air-r1-edu-comparison/"
+  },
+  {
+   "name": "Unitree R1 EDU",
+   "price": "1万5,950ドルから",
+   "sub": "米国の販売店の値。見積もり制で、店によって違う",
+   "program": "yes",
+   "text": "開発用。公式の開発キットに「手をふる」などの命令がある",
+   "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026"
+  },
+  {
+   "name": "Unitree G1(基本版)",
+   "price": "約370万円から",
+   "sub": "GMO AIR の国内販売価格・税抜(2026年6月)",
+   "program": "no",
+   "text": "基本版は自作プログラムでは動かせない。開発用は見積もり",
+   "url": "https://ai-robotics.gmo/blog/article/?id=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E4%BE%A1%E6%A0%BC%E3%81%AF%EF%BC%9F5%E6%A9%9F%E7%A8%AE%E3%82%92%E5%AE%9F%E6%A9%9F%E8%B3%BC"
+  },
+  {
+   "name": "Booster K1 Pro",
+   "price": "274万8,900円",
+   "sub": "スイッチサイエンス・税込",
+   "program": "ask",
+   "text": "国内の店で買える。自作プログラムに使えるかは、店に確認",
+   "url": "https://robot.digirise.ai/ja/blog/humanoid-robot-price-list"
+  },
+  {
+   "name": "1X NEO(家庭向け)",
+   "price": "2万ドル",
+   "sub": "月499ドルの払い方もある。米国から",
+   "program": "ask",
+   "text": "日本での販売は未確認",
+   "url": "https://www.cobesa.ai/news/1x-neo-december-shipments"
+  }
+ ],
+ "diy": [
+  {
+   "name": "Amazing Hand",
+   "size": "手・指4本・約400g",
+   "price": "約200ユーロ",
+   "text": "第7段の手。部品表と組み立てガイドつき",
+   "lic": "設計を公開",
+   "url": "https://github.com/pollen-robotics/AmazingHand"
+  },
+  {
+   "name": "PhoneBot",
+   "size": "48cm・1.8kg・二足歩行",
+   "price": "約400ドル＋スマホ",
+   "text": "古い Android スマホが目と頭脳になる。関節は13。歩く、人についていく、会話する、転んでも起きる",
+   "lic": "商用は不可",
+   "url": "https://phonebot.dev"
+  },
+  {
+   "name": "DIY Reachy Mini",
+   "size": "卓上",
+   "price": "約1万5,000円",
+   "text": "サーボ9個で首と触角が動く。3Dプリンターとはんだごてが必要。開発の途中",
+   "lic": "商用は不可",
+   "url": "https://github.com/vjg28/diy-reachy-mini"
+  },
+  {
+   "name": "Microban",
+   "size": "30cm・二足歩行",
+   "price": "約550〜600ドル",
+   "text": "サーボ19個と小型コンピューター。組み立てガイドつき",
+   "lic": "商用は不可",
+   "url": "https://github.com/Rhoban/microban"
+  },
+  {
+   "name": "ToddlerBot",
+   "size": "56cm・3.4kg",
+   "price": "6,000ドル未満",
+   "text": "大学の研究から生まれた人型。設計を公開",
+   "lic": "商用は不可",
+   "url": "https://robopulse.net/guides/open-source-humanoid-robots/"
+  },
+  {
+   "name": "Berkeley Humanoid Lite",
+   "size": "80cm・16kg",
+   "price": "約4,300ドル",
+   "text": "家庭用の3Dプリンターで部品を作る。上級者向けで、3か月以上かかる見積もり",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://github.com/HybridRobotics/berkeley-humanoid-lite"
+  }
+ ],
+ "status": [
+  {
+   "when": "past",
+   "text": "画面の中で体を動かす",
+   "sub": "無料の道具で、今日から"
+  },
+  {
+   "when": "past",
+   "text": "自分のパソコンだけで会話する",
+   "sub": "ネットに送らない会話AI"
+  },
+  {
+   "when": "past",
+   "text": "机の上の小さな体を作る",
+   "sub": "1〜2万円ほどから"
+  },
+  {
+   "when": "past",
+   "text": "人の動きをまねる・ふれて反応する",
+   "sub": "家のパソコンと、数千円のセンサーで"
+  },
+  {
+   "when": "now",
+   "text": "二足歩行の人型を買う",
+   "sub": "4,900ドルから。日本でも販売"
+  },
+  {
+   "when": "now",
+   "text": "買った人型を自分で動かす",
+   "sub": "開発用モデルだけ。高い"
+  },
+  {
+   "when": "now",
+   "text": "人型を3Dプリントで自作する",
+   "sub": "スマホを使う小型は約400ドルから。大型は上級者向け"
+  },
+  {
+   "when": "now",
+   "text": "人に近い肌と表情をもつ",
+   "sub": "中国や米国で発売・予約が始まった"
+  },
+  {
+   "when": "fut",
+   "text": "家事をまかせる",
+   "sub": "2026年10月時点で、お金を払った家庭に届いた例は見つかっていない"
+  },
+  {
+   "when": "fut",
+   "text": "人工筋肉で歩く",
+   "sub": "Clone Robotics の歩くデモは2027年の予定"
+  },
+  {
+   "when": "fut",
+   "text": "人そっくりの見た目で、家の仕事もする",
+   "sub": "見た目と会話は人に近づいた。家事はまだできない"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026年12月26日",
+   "text": "2026年の人型ロボの出荷は、中国の会社が世界の9割をこえた。",
+   "src": "CRI",
+   "url": "https://japanese.cri.cn/2026/12/26/ARTI1798274278963753"
+  },
+  {
+   "date": "2026年12月25日",
+   "text": "GMO が、米国のロボットの手「Ability Hand」の注文受け付けを国内で始めた。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
+  {
+   "date": "2026年12月24日",
+   "text": "ルネサスとアトムが、人型ロボのための半導体をいっしょに作ることで合意した。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
+  {
+   "date": "2026年12月22日",
+   "text": "Figure の400台のロボットが、食器洗いの作業を練習しながら、結果を5分ごとに共有している。",
+   "src": "RobotToday(英語)",
+   "url": "https://robottoday.com/article/robottoday-weekly-december-21-25-2026"
+  },
+  {
+   "date": "2026年12月21日",
+   "text": "ドーナッツ ロボティクスが、人型「cinnamon 2」を月25万円で貸し出し始めた。50台限定。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
+  {
+   "date": "2026年12月8日",
+   "text": "学生2人が作った、会話に合わせて顔と口が動く頭「IRIS」が公開された。3Dプリントの部品とシリコーンの肌でできている。",
+   "src": "PCBWay(英語)",
+   "url": "https://www.pcbway.com/project/shareproject/IRIS_Animatronic_Humanoid_Head_with_Conversational_AI_Face_Tracking_and_Real_T_91375eae.html"
+  },
+  {
+   "date": "2026年12月",
+   "text": "家庭向けの人型「NEO」(1X)が、米国で開発者と一部の利用者への出荷を12月に始める予定。11月の時点では、届いたという発表はなし。",
+   "src": "cobesa",
+   "url": "https://www.cobesa.ai/news/1x-neo-december-shipments"
+  },
+  {
+   "date": "2026年11月30日",
+   "text": "卓上ロボ「Reachy Mini」を、約1万5,000円の汎用部品で作る設計が公開された。",
+   "src": "FabScene",
+   "url": "https://fabscene.com/new/make/bitluni-ch570-composite-usb-text-to-tv-20-cent-mcu-2/"
+  },
+  {
+   "date": "2026年11月",
+   "text": "やわらかい肌をもつシャオペンの人型「IRON」は、9月に生産ラインが動きだした。11月13日の時点で客に届いた物はなく、中国の外での販売は2027年4〜6月の予定。",
+   "src": "Humanoza(英語)",
+   "url": "https://humanoza.com/robots/xpeng-iron"
+  },
+  {
+   "date": "2026年9月",
+   "text": "人工筋肉のアンドロイド「Protoclone」は、つり下げて動かす試作品のまま。売られていない。",
+   "src": "Humanoid Observer(英語)",
+   "url": "https://humanoid.observer/robots/clone-protoclone/"
+  },
+  {
+   "date": "2026年10月6日",
+   "text": "UCLA の研究チームが、スマホを頭脳にして歩く人型「PhoneBot」を発表。高さ48cm、部品は約400ドル(スマホは別)。",
+   "src": "論文(英語)",
+   "url": "https://arxiv.org/html/2610.08737v1"
+  }
+ ],
+ "sources": [
+  {
+   "name": "MuJoCo の説明書(英語)",
+   "url": "https://mujoco.readthedocs.io/en/3.11.0/python.html"
+  },
+  {
+   "name": "Ollama のはじめ方(英語)",
+   "url": "https://docs.ollama.com/quickstart"
+  },
+  {
+   "name": "Unitree 公式の開発キット(英語)",
+   "url": "https://github.com/unitreerobotics/unitree_sdk2_python/blob/master/README.md"
+  },
+  {
+   "name": "SG90 の仕様(M5Stack)",
+   "url": "https://docs.m5stack.com/ja/accessory/SG90_Servo"
+  },
+  {
+   "name": "技適の特例(総務省)",
+   "url": "https://www.soumu.go.jp/main_content/000987309.pdf"
+  },
+  {
+   "name": "リチウムイオン電池の注意(NITE)",
+   "url": "https://www.nite.go.jp/data/000158238.pdf"
+  },
+  {
+   "name": "人型ロボの値段一覧(フィジカルAIラボ)",
+   "url": "https://robot.digirise.ai/ja/blog/humanoid-robot-price-list"
+  },
+  {
+   "name": "自作できる人型の一覧(Robo Pulse・英語)",
+   "url": "https://robopulse.net/guides/open-source-humanoid-robots/"
+  },
+  {
+   "name": "家庭向け人型の出荷状況(robotsforthat・英語)",
+   "url": "https://robotsforthat.com/for/humanoid/"
+  },
+  {
+   "name": "人の姿勢を見つける MediaPipe(Google)",
+   "url": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker?hl=ja"
+  },
+  {
+   "name": "筋電センサーの使い方と感電の注意(MyoWare・英語)",
+   "url": "https://myoware.com/wp-content/uploads/2022/03/MyoWare_v2_QuickStartGuide.pdf"
+  },
+  {
+   "name": "シリコーンゴムのえらび方",
+   "url": "https://geson-anko.github.io/blog/silicone-series-choosing-silicone-rubber/"
+  },
+  {
+   "name": "人工筋肉のアンドロイドの今(英語)",
+   "url": "https://humanoza.com/robots/clone-alpha"
+  },
+  {
+   "name": "ロボットの触覚の歩み(論文・英語)",
+   "url": "https://arxiv.org/pdf/2512.01106"
+  }
+ ],
+ "later": [
+  {
+   "no": "13",
+   "name": "感圧センサー GROVE FSR402(円型)",
+   "use": "第5段。ふれたことを感じる",
+   "yen": 2786,
+   "shop": "スイッチサイエンス",
+   "url": "https://www.switch-science.com/products/3989",
+   "checkedAt": "2026-12-27"
+  },
+  {
+   "no": "14",
+   "name": "筋電センサー MyoWare 2.0",
+   "use": "第6段。力の合図を受けとる",
+   "yen": 9449,
+   "shop": "スイッチサイエンス",
+   "url": "https://www.switch-science.com/products/10492",
+   "checkedAt": "2026-12-25",
+   "note": "見た時は売り切れ。電極パッドも必要"
+  },
+  {
+   "no": "15",
+   "name": "単3ニッケル水素電池4本と電池ボックス",
+   "use": "第6段で、机の上の体も動かす時だけ",
+   "yen": null
+  }
+ ],
+ "future": [
+  {
+   "power": "やわらかい筋肉",
+   "now": "人工筋肉で動くアンドロイドを作る会社があるが、歩く姿はまだ公開されていない"
+  },
+  {
+   "power": "全身で感じる肌",
+   "now": "触覚の研究は進み、2025年から広がりはじめると見る研究者がいる"
+  },
+  {
+   "power": "家の中で役に立つ手",
+   "now": "つかむことはできても、家事をまかせられる段階ではない"
+  },
+  {
+   "power": "長く動ける電源",
+   "now": "買える小型の人型は、1回の充電で約1時間"
+  },
+  {
+   "power": "ずっと続く記憶",
+   "now": "記録は残せる。何を覚え、何を忘れるかを決めるしくみは、これから"
+  }
+ ],
+ "life": [
+  {
+   "name": "UBTECH U1 シリーズ(中国)",
+   "price": "11万9,800〜99万元",
+   "sub": "約250万〜2,080万円",
+   "text": "女性型と男性型がある。関節は88。座った形の2機種と、自分で歩く最上位の機種。会話は得意だが、家事はできないと報じられている。会社は9月に出荷を始めたと発表",
+   "url": "https://robopulse.net/guides/female-humanoid-robots/"
+  },
+  {
+   "name": "DroidUp Moya(中国)",
+   "price": "約17万3,000ドルから",
+   "sub": "約2,600万円から・報道の値",
+   "text": "身長165cm。人の体温に近い肌と、小さな表情をもち、歩く。展示の段階で、一般への販売は確かめられていない",
+   "url": "https://dreamingofrobots.com/robot/moya"
+  },
+  {
+   "name": "Realbotix Series 1(米国)",
+   "price": "卓上 1万1,950ドル / 全身 5万9,950ドル",
+   "sub": "約180万円 / 約900万円",
+   "text": "卓上型は頭と上半身だけ。高さ約80cm・動く所17。全身型も歩かない。届くのは2027年の後半の予定で、米国だけ",
+   "url": "https://shop.realbotix.com/products/aria"
+  },
+  {
+   "name": "Ameca(英国)",
+   "price": "見積もり・貸し出しのみ",
+   "sub": "",
+   "text": "灰色の肌で、とても細かい表情を作る研究・展示用",
+   "url": "https://en.wikipedia.org/wiki/Ameca_(robot)"
+  }
+ ],
+ "plan": [
+  {
+   "date": "2027年1月",
+   "text": "英国 Humanoid の人型が、ドイツの工場2か所で試験を始める",
+   "url": "https://archyde.com/schaeffler-test-humanoid-robots-german-plants-starting-january-2027",
+   "src": "Archyde(英語)"
+  },
+  {
+   "date": "2027年1月から",
+   "text": "GMO がロボットの手「Ability Hand」を国内で順に届ける",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/",
+   "src": "innovaTopia"
+  },
+  {
+   "date": "2027年4〜6月",
+   "text": "シャオペンの人型「IRON」を、中国の外で売り始める計画",
+   "url": "https://humanoza.com/robots/xpeng-iron",
+   "src": "Humanoza(英語)"
+  },
+  {
+   "date": "2027年",
+   "text": "人工筋肉のアンドロイドが歩く公開実験の予定(Clone Robotics)",
+   "url": "https://humanoza.com/robots/clone-alpha",
+   "src": "Humanoza(英語)"
+  },
+  {
+   "date": "2027年の後半",
+   "text": "人に近い見た目の卓上ロボ「Realbotix Series 1」が米国で届き始める予定",
+   "url": "https://shop.realbotix.com/products/aria",
+   "src": "Realbotix(英語)"
+  },
+  {
+   "date": "2030年ごろ",
+   "text": "たよれる家事ロボがふえるという予測。ほぼ全部の家事を安くまかせられるのは、2030年代より先という見方",
+   "url": "https://newmarketpitch.com/blogs/news/humanoid-robotics-home-when",
+   "src": "New Market Pitch(英語)"
+  }
+ ],
+ "budget": [
+  [
+   "0円",
+   "画面の中で話し、まねるアンドロイド(第1・3・4段)"
+  ],
+  [
+   "約1万5千円",
+   "机の上の体(第2段)"
+  ],
+  [
+   "約6万円＋スマホ",
+   "スマホが頭脳になる、歩く小さな人型(PhoneBot・約400ドル)"
+  ],
+  [
+   "約65万円",
+   "身長80cmの人型を自作(Berkeley Humanoid Lite の部品)"
+  ],
+  [
+   "約180万円",
+   "人に近い顔の卓上型(Realbotix)"
+  ],
+  [
+   "約240万円",
+   "自分で動かせる二足歩行の人型(R1 EDU)"
+  ],
+  [
+   "約1,850万〜2,600万円",
+   "人に近い見た目で歩く全身(U1 の最上位・Moya)"
+  ]
+ ]
+}

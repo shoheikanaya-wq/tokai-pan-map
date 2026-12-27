@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと工作 第2段の型紙</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#f3efe6;color:#2b2118;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
+.bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;padding:8px 12px;background:#7a4b20;color:#fff}
+.bar a,.bar button{display:flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-weight:900;font-size:15px;padding:0 12px;border:2px solid #fff;border-radius:12px;background:transparent;font-family:inherit}
+.bar h1{margin:0;flex:1;font-size:18px;line-height:1.25}
+.note{max-width:760px;margin:10px auto;padding:0 16px;font-size:16px;line-height:1.7}
+.note li{margin:4px 0}
+.sheet{max-width:760px;margin:0 auto 16px;padding:10px;background:#fff;border:2px solid #e2d6bd}
+.sheet h2{margin:0 0 4px;font-size:16px;color:#7a4b20}
+svg{display:block;width:100%;height:auto}
+.cut{fill:none;stroke:#000;stroke-width:.4}
+.ln{fill:none;stroke:#777;stroke-width:.3}
+.mk{fill:#c0392b}
+text{font-family:inherit;fill:#2b2118;font-size:3.6px}
+.n{font-size:6px;font-weight:900;text-anchor:middle}.d,.m{text-anchor:middle}
+.m,.l{font-size:3.2px;fill:#a32a1d}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+ .bar,.note{display:none}html,body{background:#fff}
+ .sheet{width:190mm;max-width:none;margin:0;padding:0;border:0;break-after:page;break-inside:avoid}
+ .sheet:last-of-type{break-after:auto}
+ .sheet h2{height:8mm;margin:0;font-size:12pt}
+ svg{width:190mm;height:260mm}
+}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="bar"><a href="kousaku-kiseki.html#b5">← もどる</a><h1>✂️ 第2段の型紙</h1><button type="button" onclick="print()">🖨 印刷</button></div>
+<div class="note"><ul>
+<li>印刷の画面で「A4」「倍率100%(実際のサイズ)」をえらぶ。「用紙に合わせる」は、大きさが変わるので使わない。</li>
+<li>厚さ3mmの板に合わせた寸法。黒い線を切る。灰色の線は、絵をかくときの目安。</li>
+<li>前と後ろの板(①⑥、⑧⑨)で、ほかの板をはさんで組む。横の板は、上の板と下の板の間に入れる。</li>
+<li>サーボや首の台は、メーカーで大きさが少しちがう。切る前に、実物を当てて確かめる。</li>
+</ul></div>
+<section class="sheet"><h2>型紙 1枚目</h2><svg viewBox="0 0 190 260" role="img" aria-label="型紙1枚目"><path d="M5 6h50M5 3v6M55 3v6M15 4.5v3M25 4.5v3M35 4.5v3M45 4.5v3" class="ln"/><text x="58" y="7.5" class="l">ここが50mmなら正しい大きさ</text><rect x="35" y="14" width="120" height="130" class="cut" /><text x="95.0" y="79.0" class="n">① 体の前</text><text x="95.0" y="85.0" class="d">120×130mm</text><rect x="35" y="152" width="120" height="80" class="cut" /><text x="95" y="163" class="n">② 体の上</text><text x="95" y="169" class="d">120×80mm</text><rect x="87" y="184" width="16" height="8" class="cut" /><text x="105" y="189" class="l">線を通す穴</text><path d="M95 197v-0M75 205h40M95 198v14" class="ln"/><text x="95" y="218" class="m">＋の所に首の台</text></svg></section><section class="sheet"><h2>型紙 2枚目</h2><svg viewBox="0 0 190 260" role="img" aria-label="型紙2枚目"><path d="M5 6h50M5 3v6M55 3v6M15 4.5v3M25 4.5v3M35 4.5v3M45 4.5v3" class="ln"/><text x="58" y="7.5" class="l">ここが50mmなら正しい大きさ</text><rect x="10" y="14" width="80" height="124" class="cut" /><text x="50.0" y="76.0" class="n">③ 体の右</text><text x="50.0" y="82.0" class="d">80×124mm</text><rect x="100" y="14" width="80" height="124" class="cut" /><text x="140.0" y="76.0" class="n">④ 体の左</text><text x="140.0" y="82.0" class="d">80×124mm</text><rect x="43.65" y="27" width="12.7" height="23.5" class="cut" /><circle cx="50.0" cy="33" r="1.6" class="mk"/><text x="59.0" y="34" class="l">●うでの軸</text><rect x="133.65" y="27" width="12.7" height="23.5" class="cut" /><circle cx="140.0" cy="33" r="1.6" class="mk"/><text x="149.0" y="34" class="l">●うでの軸</text><rect x="35" y="150" width="120" height="80" class="cut" /><text x="95.0" y="190.0" class="n">⑤ 体の下</text><text x="95.0" y="196.0" class="d">120×80mm</text></svg></section><section class="sheet"><h2>型紙 3枚目</h2><svg viewBox="0 0 190 260" role="img" aria-label="型紙3枚目"><path d="M5 6h50M5 3v6M55 3v6M15 4.5v3M25 4.5v3M35 4.5v3M45 4.5v3" class="ln"/><text x="58" y="7.5" class="l">ここが50mmなら正しい大きさ</text><rect x="8" y="14" width="120" height="130" class="cut" /><text x="68.0" y="79.0" class="n">⑥ 体の後ろ</text><text x="68.0" y="85.0" class="d">120×130mm</text><rect x="56" y="128" width="24" height="10" class="cut" /><text x="68" y="126" class="m">USBと電源の線の穴</text><rect x="134" y="14" width="25" height="90" class="cut" rx="10"/><circle cx="146.5" cy="24" r="1.6" class="mk"/><text x="146.5" y="60" class="n">⑦</text><text x="146.5" y="66" class="d">25×90mm</text><text x="146.5" y="31" class="m">●軸</text><rect x="163" y="14" width="25" height="90" class="cut" rx="10"/><circle cx="175.5" cy="24" r="1.6" class="mk"/><text x="175.5" y="60" class="n">⑦</text><text x="175.5" y="66" class="d">25×90mm</text><text x="175.5" y="31" class="m">●軸</text><text x="161" y="112" class="m">うで(2枚)</text></svg></section><section class="sheet"><h2>型紙 4枚目</h2><svg viewBox="0 0 190 260" role="img" aria-label="型紙4枚目"><path d="M5 6h50M5 3v6M55 3v6M15 4.5v3M25 4.5v3M35 4.5v3M45 4.5v3" class="ln"/><text x="58" y="7.5" class="l">ここが50mmなら正しい大きさ</text><rect x="5" y="14" width="90" height="80" class="cut" /><rect x="12" y="25" width="76" height="48" class="ln"/><circle cx="30" cy="46" r="2.5" class="cut"/><circle cx="70" cy="46" r="2.5" class="cut"/><text x="50" y="57" class="n">⑧ 頭の前</text><text x="50" y="63" class="d">90×80mm・目の穴は直径5mm</text><rect x="100" y="14" width="90" height="80" class="cut" /><text x="145.0" y="54.0" class="n">⑨ 頭の後ろ</text><text x="145.0" y="60.0" class="d">90×80mm</text><rect x="20" y="100" width="70" height="74" class="cut" /><text x="55.0" y="137.0" class="n">⑩ 頭の右</text><text x="55.0" y="143.0" class="d">70×74mm</text><rect x="100" y="100" width="70" height="74" class="cut" /><text x="135.0" y="137.0" class="n">⑪ 頭の左</text><text x="135.0" y="143.0" class="d">70×74mm</text><rect x="5" y="180" width="90" height="70" class="cut" /><text x="50.0" y="215.0" class="n">⑫ 頭の上</text><text x="50.0" y="221.0" class="d">90×70mm</text><rect x="100" y="180" width="90" height="70" class="cut" /><text x="145.0" y="215.0" class="n">⑬ 頭の下</text><text x="145.0" y="221.0" class="d">90×70mm</text><rect x="137" y="232" width="16" height="10" class="cut" /><text x="145" y="230" class="m">線の穴</text><text x="145" y="205" class="m">まん中を首の台にはる</text></svg></section>
+</body>
+</html>

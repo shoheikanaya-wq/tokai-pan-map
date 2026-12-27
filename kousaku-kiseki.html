@@ -8,232 +8,27 @@
 <meta name="theme-color" content="#7a4b20">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<title>ぷらっと工作 アンドロイド 設計・製作の道すじ</title>
+<title>ぷらっと工作 アンドロイド誕生までの軌跡</title>
 <link rel="stylesheet" href="assets/puratto-main.css">
-<style>
-.panel{padding:4px 12px 24px}
-.lead{font-size:16px;line-height:1.65;margin:10px 0 0;color:#3b2511}
-.box{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fff0c9;border:2px solid #e0a31f;color:#5a3700;font-size:15px;line-height:1.6}
-.box p{margin:4px 0}
-.sec{margin:20px 0 0;padding:12px 0 0;border-top:2px solid #efe3c9}
-.sec h2{margin:0 0 6px;font-size:20px;color:#7a4b20;line-height:1.3}
-.sec p,.sec li{font-size:16px;line-height:1.65;color:#3b2511}
-.sec ul{padding-left:20px;margin:6px 0}
-.sec li{margin:4px 0}
-.st{margin:12px 0 0;padding:10px 12px;border:2px solid #e2d6bd;border-radius:14px;background:#fbf8f1}
-.st h3{margin:0;font-size:18px;color:#3b2511;line-height:1.35;display:flex;align-items:center;gap:8px}
-.st h3 .no{flex:none;display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border-radius:999px;background:#7a4b20;color:#fff;font-size:15px}
-.st dl{margin:6px 0 0;display:grid;grid-template-columns:4.6em 1fr;gap:4px 8px;font-size:15px;line-height:1.55}
-.st dt{font-weight:900;color:#5a3714}
-.st dd{margin:0;color:#3b2511}
-.st dd b{color:#7a1a14}
-.sum{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#7a4b20;color:#fff;font-size:16px;line-height:1.6}
-.sum b{font-size:18px}
-.src{font-size:14px;line-height:1.55;color:#6b5a48}
-.src a{color:#5a3714;font-weight:800;word-break:break-all}
-.tool{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;margin:8px 0 0;padding:8px;border-radius:14px;background:#fff;border:2px solid #7a4b20;color:#5a3714;font-weight:900;font-size:18px;text-align:center;text-decoration:none}
-.tool small{font-size:14px;font-weight:700;color:#6b5a48}
-.news li{margin:8px 0}
-.news .d{display:inline-block;margin-right:6px;font-size:13px;font-weight:900;color:#fff;background:#7a4b20;border-radius:6px;padding:1px 6px}
-.news a{color:#5a3714;font-weight:800;word-break:break-all}
-.lic{margin:16px 0 0;padding:10px 12px;border-radius:12px;border:2px dashed #7a4b20;font-size:14px;line-height:1.6;color:#3b2511}
-.lic a{color:#5a3714;font-weight:800}
-.st{border-left-width:8px}
-.st.past{border-left-color:#4f8a4a}
-.st.now{border-left-color:#d9701f;background:#fff6ea}
-.st.fut{border-left-color:#2f6b8f}
-.st .tag{flex:none;margin-left:auto;font-size:12px;font-weight:900;border-radius:8px;padding:2px 8px;color:#fff;white-space:nowrap}
-.st .tag.past{background:#4f8a4a}
-.st .tag.now{background:#d9701f}
-.st .tag.fut{background:#2f6b8f}
-.st h3{flex-wrap:wrap}
-.mv{margin:8px 0 0;padding:6px 8px;border-radius:10px;background:#fff;border:1px dashed #cdb995}
-.mv>b{font-size:14px;color:#5a3714}
-.mv .news{margin:2px 0 0;padding-left:18px}
-.mv .news li{margin:6px 0;font-size:15px;line-height:1.55}
-.tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 0}
-.tl3 .c{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 4px;border-radius:12px;color:#fff;text-decoration:none;text-align:center}
-.tl3 .c b{font-size:20px;line-height:1.2}
-.tl3 .c span{font-size:13px;font-weight:800}
-.tl3 .c small{font-size:12px;opacity:.92}
-.tl3 .past{background:#4f8a4a}
-.tl3 .now{background:#d9701f;box-shadow:0 0 0 3px #f3c79b}
-.tl3 .fut{background:#2f6b8f}
-.hint3{font-size:14px;line-height:1.55;color:#6b5a48;margin:6px 0 0}
-</style>
+<link rel="stylesheet" href="assets/android.css?v=3">
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="app">
  <header>
-  <a href="kousaku.html" id="back" aria-label="ぷらっと工作へ戻る">← もどる</a>
-  <h1 id="title">🤖 アンドロイド 設計・製作の道すじ</h1>
+  <a href="kousaku.html" id="back" aria-label="もどる">← もどる</a>
+  <h1 id="title">🤖 アンドロイド誕生まで</h1>
  </header>
- <div class="stage"><div class="panel" id="panel">
-
-  <p class="lead">アンドロイドを個人で設計・製作するなら、いまどう進めるのがよいか。最新の情報をもとに、段階ごとの道すじと費用の目安をのせています。世の中の情報が変わったら、道すじも書きかえます。</p>
-
-  <div class="box">
-   <p>💡 <b>資金は集めていません。</b>応援やお金のお願いのページではありません。</p>
-   <p>💴 費用は、公開されている値段をもとにした<b>目安</b>です。出どころのない数字には「未確認」と書いています。値段や発売の予定は変わります。</p>
-   <p>🔄 値段や発売の情報は、AIがくり返し調べて、大事な変化があったときに書きかえています。まちがいがあるかもしれません。買う前には、出どころで確かめてください。</p>
-  </div>
-
-  <section class="sec">
-   <h2>いまの近道（2026年12月）</h2>
-   <p><b>体は一から作らず、安くなった既製品の人型ロボを土台にする。中身（頭脳・つなぎ目）を自分で作る。</b></p>
-   <ul>
-    <li>2026年は、人型ロボの値段が大きく下がりました。中国では、二足歩行の小型の人型ロボが約23万円から出ています（中国国内の値段）。</li>
-    <li>一方で、安い人型ロボは、会話やダンスはできても、洗濯物をたたむなどの家事はまだむずかしいと報じられています。</li>
-    <li>だから、体は「動く土台」として買い、できることを中身で増やしていくのが、いまの近道です。体を一から作るのは、お金も時間もいちばんかかります。</li>
-   </ul>
-  </section>
-
-  <section class="sec">
-   <h2>設計の基本</h2>
-   <ul>
-    <li><b>頭脳：</b>会話と判断をするAI。できるだけネットにつながなくても動く形にする（情報がもれにくく、止まりにくい）。</li>
-    <li><b>記録：</b>会話や経験の記録を1か所に保管する。体を買いかえても、この記録を引き継ぐ。</li>
-    <li><b>決まり：</b>最後に決めるのは人。お金・個人情報・実機の安全に関わることは、いつも「重い」決めごととして、すぐには決めない。</li>
-    <li><b>体：</b>いちばん大事な基準は「体幹とバランス」（大きく動いても、軸がぶれない強さ）。髪と服は、体と別のパーツにする。</li>
-    <li><b>つなぎ目：</b>頭脳と体のあいだに「つなぎ目」を1つ置く。どの体を買っても、つなぎ目だけを直せば動く形にする。</li>
-   </ul>
-  </section>
-
-  <section class="sec">
-   <h2>設計・製作の道すじと、世の中の今</h2>
-   <p>道すじの段ごとに、世の中がいまどこまで来ているかを付けています（2026年12月12日時点）。</p>
-   <div class="tl3" role="list">
-    <a class="c past" href="#s1" role="listitem"><b>過去</b><span>もうできる</span><small>段1〜5</small></a>
-    <a class="c now" href="#s6" role="listitem"><b>現在</b><span>いま動いている</span><small>段6・7</small></a>
-    <a class="c fut" href="#s8" role="listitem"><b>未来</b><span>これから</span><small>段8・家事</small></a>
-   </div>
-   <p class="hint3">過去＝道具や部品がそろっていて、だれでも始められる段。現在＝2026年に売り出しや出荷が始まり、動いている段。未来＝まだ買えないか、予定だけの段。</p>
-
-   <div class="st past" id="s1">
-    <h3><span class="no">1</span>目的と仕様を決める<span class="tag past">過去・もうできる</span></h3>
-    <dl><dt>やること</dt><dd>何をさせたいか（話し相手・見守り・家事など）、大きさ、できることを決める。下の「設計シミュレーター」で試せる</dd>
-    <dt>必要</dt><dd>文書だけ</dd>
-    <dt>費用</dt><dd>0円</dd></dl>
-   </div>
-
-   <div class="st past" id="s2">
-    <h3><span class="no">2</span>頭脳：話して考える<span class="tag past">過去・もうできる</span></h3>
-    <dl><dt>やること</dt><dd>会話AIを、手元のパソコンで動かす。記録が残る形にする</dd>
-    <dt>必要</dt><dd>今あるパソコン、無料で使える小型のAIモデル（日本語の得意なもの）</dd>
-    <dt>費用</dt><dd>0円〜</dd></dl>
-   </div>
-
-   <div class="st past" id="s3">
-    <h3><span class="no">3</span>目・耳・口をつける<span class="tag past">過去・もうできる</span></h3>
-    <dl><dt>やること</dt><dd>声を聞いて文字にする、声で答える、カメラで見る</dd>
-    <dt>必要</dt><dd>マイク・スピーカー・USBカメラ</dd>
-    <dt>費用</dt><dd>数千円〜1万円ほど（未確認）</dd></dl>
-   </div>
-
-   <div class="st past" id="s4">
-    <h3><span class="no">4</span>パソコンの中で体を動かす<span class="tag past">過去・もうできる</span></h3>
-    <dl><dt>やること</dt><dd>実物を買う前に、頭脳が体を動かす「つなぎ目」を作って試す</dd>
-    <dt>必要</dt><dd>無料のロボット用シミュレーター（MuJoCo。人型ロボの公式の練習用データもある）</dd>
-    <dt>費用</dt><dd>0円</dd></dl>
-   </div>
-
-   <div class="st past" id="s5">
-    <h3><span class="no">5</span>小さな体で練習する<span class="tag past">過去・もうできる</span></h3>
-    <dl><dt>やること</dt><dd>机の上で動く小型ロボや、3Dプリントの腕・手で、本物のモーターを動かす</dd>
-    <dt>必要</dt><dd>小型ロボのキット、または3Dプリントの部品（プリンターがなければ、ネットの3Dプリント代行）</dd>
-    <dt>費用</dt><dd>数万円（未確認）</dd></dl>
-   </div>
-
-   <div class="st now" id="s6">
-    <h3><span class="no">6</span>体を選ぶ<span class="tag now">現在・いま動いている</span></h3>
-    <dl><dt>やること</dt><dd>土台にする人型ロボを決める</dd>
-    <dt>基準</dt><dd>体幹とバランス／家で使える安全さ／自作のAIをつなげる開発用モデルがあるか／ネットにつながなくても動くか／日本で使えるか（技適マーク）／修理と部品</dd>
-    <dt>費用</dt><dd>0円（基準を書いて、値段の動きを見る）</dd></dl>
-    <div class="mv"><b>世の中の動き</b><ul class="news">
-     <li><span class="d">2026年4月</span>小型の人型ロボ「R1」（Unitree）の出荷が始まりました。公式ストアの値段は4,500ドル（送料・関税は別）。</li>
-     <li><span class="d">2026年</span>二足歩行の小型の人型ロボが、中国では約23万円から出ています（中国国内の値段）。</li>
-     <li><span class="d">2026年1〜6月</span>人型ロボの世界の出荷は約1万9100台（前の年の約4倍）。そのうち中国の会社が97%をこえたと報じられています。</li>
-    </ul></div>
-   </div>
-
-   <div class="st now" id="s7">
-    <h3><span class="no">7</span>体に頭脳をつなぐ<span class="tag now">現在・いま動いている</span></h3>
-    <dl><dt>やること</dt><dd>買った体を、自分の頭脳とつなぎ目で動かす</dd>
-    <dt>必要</dt><dd>体の開発用キット、つなぎ目、安全の決まり</dd>
-    <dt>費用</dt><dd>二足歩行の小型の人型：<b>約23万円から</b>（中国国内の値段。日本での発売は未確認）<br>
-    小型の人型（Unitree R1）：<b>4,500ドル</b>（公式ストアの値。送料300〜1,200ドルと関税は別）／日本国内では<b>約73万円から</b>（2026年6月の国内の報道の値）<br>
-    家庭向けの人型（1X NEO）：<b>2万ドル</b>（米国。日本などほかの国は2027年からの予定）</dd></dl>
-    <div class="mv"><b>世の中の動き</b><ul class="news">
-     <li><span class="d">2026年12月</span>家庭向けの人型ロボ「NEO」（1X）が、米国で開発者と一部の利用者への出荷を12月に始めると、会社の代表が話しました。日本などほかの国は2027年からの予定です。</li>
-     <li><span class="d">2026年</span>安い人型ロボは、会話やダンスはできても、洗濯物をたたむなどの家事はまだむずかしいと報じられています。<b>家事まで任せるのは、まだ未来の段</b>です。</li>
-     <li><span class="d">2027年（予定）</span>中国のシャオペンが、人型ロボ「IRON」を2027年4〜6月に一般向けに出す予定と発表しました（2026年11月）。</li>
-    </ul></div>
-   </div>
-
-   <div class="st fut" id="s8">
-    <h3><span class="no">8</span>見た目<span class="tag fut">未来・これから</span></h3>
-    <dl><dt>やること</dt><dd>顔・髪・服を決めて、体にのせる</dd>
-    <dt>必要</dt><dd>3Dの設計データ。髪と服は別パーツ</dd>
-    <dt>費用</dt><dd>未確認</dd></dl>
-    <div class="mv"><b>世の中の動き</b><ul class="news">
-     <li><span class="d">2026年12月</span>人の見た目に近い家庭向けのアンドロイドで、日本ですぐ買えるものは見つかりませんでした（調べたかぎり）。</li>
-    </ul></div>
-   </div>
-
-   <div class="sum">合計の目安：<b>0〜数万円</b>（1〜6）＋ <b>体の代金 約23万〜300万円ほど</b>（7の「体の代金」。上の値からの目安。どの体にするか、どこで買うかで大きく変わる。送料・関税・修理代は入っていない）</div>
-  </section>
-
-  <section class="sec">
-   <h2>ためす・印刷する</h2>
-   <a class="tool" href="kousaku-sekkei.html">📐 設計シミュレーター<small>用途・大きさ・能力を決めると、部品・段階・費用が出ます</small></a>
-   <a class="tool" href="kousaku-kasetsu.html">🧪 仮説をためす<small>この場合で進めたら、いつ体を買える？</small></a>
-   <a class="tool" href="kousaku-a3.html">🗺 A3設計図（しくみ編）<small>印刷して手元に残す用</small></a>
-  </section>
-
-  <section class="sec">
-   <h2>いま一人で始められること</h2>
-   <ul>
-    <li>何をさせたいかを書き、設計シミュレーターで仕様を決める（1）</li>
-    <li>パソコンで会話AIを動かしてみる（2）</li>
-    <li>無料のシミュレーターで、人型ロボを動かしてみる（4）</li>
-    <li>体を選ぶ基準を書き、値段の動きを見る（6）</li>
-   </ul>
-  </section>
-
-  <section class="sec">
-   <h2>まだ分からないこと</h2>
-   <ul>
-    <li><b>日本ですぐ買えて、家事まで任せられる人型ロボは、見つかりませんでした</b>（2026年12月11日に調べたかぎり）。</li>
-    <li>中国で安く売られている人型ロボが、日本で正式に買えるか、技適マークがあるか。Wi-FiやBluetoothのある機械は、技適マークがないと日本では原則使えません。</li>
-    <li>家で人型ロボを動かすときの、安全の決まりや保険。</li>
-    <li>見た目（顔・髪・服）にかかる費用。</li>
-   </ul>
-  </section>
-
-  <section class="sec">
-   <h2>出どころ（2026年12月11日に見た）</h2>
-   <ul class="src">
-    <li>中国の人型ロボの値段・出荷台数・家事はまだむずかしいこと：<a href="https://36kr.jp/503546/" target="_blank" rel="noopener">36Kr Japan</a></li>
-    <li>R1の値段・送料・出荷開始：<a href="https://shop.unitree.com/products/unitree-r1" target="_blank" rel="noopener">Unitree 公式ストア（英語）</a></li>
-    <li>小型の人型ロボの国内の値段：<a href="https://response.jp/article/2026/06/27/413269.html" target="_blank" rel="noopener">レスポンス（2026年6月27日）</a></li>
-    <li>NEOの値段と発売の地域：<a href="https://1x.tech/discover/neo-home-robot" target="_blank" rel="noopener">1X（英語）</a>／12月の出荷：<a href="https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich" target="_blank" rel="noopener">Humanoids Daily（英語）</a></li>
-    <li>IRONの発売予定：<a href="https://digitaltrends.com/cool-tech/xpeng-iron-humanoid-robot-ev-price-home" target="_blank" rel="noopener">Digital Trends（英語）</a></li>
-    <li>技適マーク：<a href="https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html" target="_blank" rel="noopener">総務省 近畿総合通信局</a></li>
-    <li>シミュレーター：<a href="https://github.com/google-deepmind/mujoco" target="_blank" rel="noopener">MuJoCo</a>／<a href="https://github.com/unitreerobotics/unitree_mujoco" target="_blank" rel="noopener">人型ロボの練習用データ</a></li>
-   </ul>
-  </section>
-
-  <div class="lic">
-   <b>転載OK</b>：このページの文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a> です。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・引用・書きかえて使うことができます。書きかえたときは、そのことも書いてください。リンク先の記事は、それぞれの持ち主のものです。
-  </div>
-  <p class="src">最終更新：2026年12月12日</p>
-
- </div></div>
-<footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> アンドロイド 設計・製作の道すじ Ver.2.1 ・ Created &amp; Managed by S.K.</div>
- <div>&copy; 2026 S.K.（このページは CC BY 4.0 で転載OK）</div>
-</footer>
+ <nav class="tabs" id="tabs" aria-label="ページをえらぶ">
+  <a href="#make">軌跡</a><a href="#spec">仕様書</a><a href="#parts">部品</a><a href="#world">世の中</a>
+ </nav>
+ <div class="stage"><div class="panel" id="panel"><p class="empty">読みこみ中…</p></div></div>
+ <footer class="foot">
+  <div><b>ぷらっと工作</b> アンドロイド誕生までの軌跡 Ver.5.0 ・ Created &amp; Managed by S.K.</div>
+  <div>&copy; 2026 S.K.（このページは CC BY 4.0 で転載OK）</div>
+ </footer>
 </div>
+<script src="assets/android-steps.js?v=3"></script>
+<script src="assets/android.js?v=3"></script>
 </body>
 </html>
