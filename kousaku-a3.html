@@ -20,7 +20,7 @@ html,body{margin:0;background:#f3efe6;color:#2b2118;font-family:system-ui,-apple
 .ttl{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-bottom:4px solid #7a4b20;padding-bottom:6px}
 .ttl h2{margin:0;font-size:24px;color:#7a4b20}
 .ttl span{font-size:13px;color:#6b5a48}
-.blk{border:2px solid #cdb995;border-radius:10px;padding:8px 10px;break-inside:avoid}
+.blk{min-width:0;border:2px solid #cdb995;border-radius:10px;padding:8px 10px;break-inside:avoid}
 .blk h3{margin:0 0 6px;font-size:16px;color:#fff;background:#7a4b20;border-radius:6px;padding:3px 8px;display:inline-block}
 .blk p,.blk li,.blk td,.blk th{font-size:13px;line-height:1.5}
 .blk ul{margin:4px 0;padding-left:18px}
@@ -58,7 +58,7 @@ td.n{white-space:nowrap}
 </head>
 <body>
 <div class="bar">
- <a href="kousaku-kiseki.html" aria-label="アンドロイド 設計・製作の道すじへ戻る">← もどる</a>
+ <a href="kousaku-kiseki.html" aria-label="アンドロイド 組み立て説明書へ戻る">← もどる</a>
  <h1>🗺 A3設計図（しくみ編）</h1>
  <button type="button" id="print">🖨 印刷</button>
 </div>
@@ -67,18 +67,18 @@ td.n{white-space:nowrap}
 <main class="sheet">
  <div class="ttl">
   <h2>アンドロイド設計図（しくみ編）</h2>
-  <span>ぷらっと工作 ・ 版 2.0 ・ 2026年12月11日の情報にもとづく ・ 値段はすべて目安</span>
+  <span>ぷらっと工作 ・ 版 3.0 ・ 2026年12月27日の情報にもとづく ・ 値段はすべて目安</span>
  </div>
 
  <section class="blk s2 wide">
   <h3>① 全体のしくみ</h3>
-  <div class="fig"><svg viewBox="0 0 640 230" role="img" aria-label="心・つなぎ目・体のしくみ図">
+  <div class="fig"><svg viewBox="0 0 640 230" role="img" aria-label="頭脳・つなぎ目・体のしくみ図">
    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#7a4b20"/></marker></defs>
    <rect x="8" y="10" width="190" height="210" rx="12" fill="#fff6e0" stroke="#7a4b20" stroke-width="2"/>
-   <text x="103" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#7a4b20">心（ソフト）</text>
+   <text x="103" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#7a4b20">頭脳（ソフト）</text>
    <g font-size="13" fill="#2b2118">
-    <rect x="22" y="46" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="68" text-anchor="middle">性格・話し方・約束</text>
-    <rect x="22" y="88" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="110" text-anchor="middle">記憶・記録（引き継ぐ物）</text>
+    <rect x="22" y="46" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="68" text-anchor="middle">名前・役目・話し方</text>
+    <rect x="22" y="88" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="110" text-anchor="middle">会話の記録</text>
     <rect x="22" y="130" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="152" text-anchor="middle">決まり（人が最後に決める）</text>
     <rect x="22" y="172" width="162" height="34" rx="6" fill="#fff" stroke="#cdb995"/><text x="103" y="194" text-anchor="middle">会話・判断（AI）</text>
    </g>
@@ -89,56 +89,55 @@ td.n{white-space:nowrap}
    <line x1="200" y1="115" x2="236" y2="115" stroke="#7a4b20" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
    <line x1="392" y1="115" x2="428" y2="115" stroke="#7a4b20" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
    <rect x="432" y="10" width="200" height="210" rx="12" fill="#eef4f7" stroke="#2f6b8f" stroke-width="2"/>
-   <text x="532" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#2f6b8f">体（買う）</text>
+   <text x="532" y="34" text-anchor="middle" font-size="17" font-weight="900" fill="#2f6b8f">体（作る・買う）</text>
    <g font-size="13" fill="#2b2118">
     <text x="448" y="62">👁 センサー：カメラ・マイク・傾き</text>
     <text x="448" y="90">🧠 頭脳：小型コンピューター</text>
     <text x="448" y="118">🦾 動き：関節のモーター</text>
-    <text x="448" y="146">🔋 電源：バッテリー</text>
+    <text x="448" y="146">🔋 電源：コンセントか電池</text>
     <text x="448" y="174">🛑 安全：非常停止・力の制限</text>
-    <text x="448" y="202">📶 通信：Wi-Fi（技適が要る）</text>
+    <text x="448" y="202">📶 通信：無線なら技適が必要</text>
    </g>
   </svg></div>
-  <p>心は先に育て、体は最後に選ぶ。体を買いかえても、心と記録はそのまま引き継ぐ。</p>
+  <p>頭脳と体は別の部品。体を取りかえても、頭脳と会話の記録はそのまま使える。</p>
  </section>
 
  <section class="blk">
-  <h3>② いまの近道（2026年12月）</h3>
+  <h3>② 進め方</h3>
   <ul>
-   <li><b>体は一から作らない。</b>安くなった既製品の人型ロボを土台にする。</li>
-   <li><b>中身を自分で作る。</b>頭脳とつなぎ目は、今あるパソコンで0円から。</li>
-   <li><b>つなぎ目を先に作る。</b>無料のシミュレーターで練習しておけば、どの体にも早くつなげる。</li>
-   <li><b>安い人型ロボは、家事はまだむずかしい。</b>できることは中身で増やす。</li>
+   <li><b>1号：画面の中。</b>パソコンだけで、会話して動くロボットを作る。0円。</li>
+   <li><b>2号：机の上。</b>同じ頭脳を、サーボ4個の小さな体に移す。約1万円から。</li>
+   <li><b>3号：市販の人型。</b>開発用モデルに、同じ頭脳をつなぐ。約240万円から。</li>
+   <li><b>もっと作りたい人。</b>公開されている設計図から、人型を3Dプリントで作る。</li>
   </ul>
  </section>
 
  <section class="blk s2 wide">
-  <h3>③ 道すじ（1〜8）と世の中の今（2026年12月）</h3>
-  <div class="fig"><svg viewBox="0 0 640 120" role="img" aria-label="1から8までの道すじ">
+  <h3>③ 工程と、世の中の今（2026年12月）</h3>
+  <div class="fig"><svg viewBox="0 0 640 120" role="img" aria-label="1から8までの工程">
    <line x1="30" y1="40" x2="610" y2="40" stroke="#cdb995" stroke-width="6"/>
    <g font-size="12" text-anchor="middle">
-    <circle cx="30" cy="40" r="15" fill="#4f8a4a"/><text x="30" y="45" fill="#fff" font-weight="900">1</text><text x="30" y="76">目的と仕様</text><text x="30" y="92" fill="#4f8a4a" font-weight="900">過去</text>
-    <circle cx="113" cy="40" r="15" fill="#4f8a4a"/><text x="113" y="45" fill="#fff" font-weight="900">2</text><text x="113" y="76">頭脳</text><text x="113" y="92" fill="#4f8a4a" font-weight="900">過去</text>
-    <circle cx="196" cy="40" r="15" fill="#4f8a4a"/><text x="196" y="45" fill="#fff" font-weight="900">3</text><text x="196" y="76">目・耳・口</text><text x="196" y="92" fill="#4f8a4a" font-weight="900">過去</text>
-    <circle cx="279" cy="40" r="15" fill="#4f8a4a"/><text x="279" y="45" fill="#fff" font-weight="900">4</text><text x="279" y="76">PCで動かす</text><text x="279" y="92" fill="#4f8a4a" font-weight="900">過去</text>
-    <circle cx="361" cy="40" r="15" fill="#4f8a4a"/><text x="361" y="45" fill="#fff" font-weight="900">5</text><text x="361" y="76">小さな体</text><text x="361" y="92" fill="#4f8a4a" font-weight="900">過去</text>
-    <circle cx="444" cy="40" r="15" fill="#d9701f"/><text x="444" y="45" fill="#fff" font-weight="900">6</text><text x="444" y="76">体を選ぶ</text><text x="444" y="92" fill="#d9701f" font-weight="900">現在</text>
-    <circle cx="527" cy="40" r="15" fill="#d9701f"/><text x="527" y="45" fill="#fff" font-weight="900">7</text><text x="527" y="76">頭脳をつなぐ</text><text x="527" y="92" fill="#d9701f" font-weight="900">現在</text>
-    <circle cx="610" cy="40" r="15" fill="#2f6b8f"/><text x="610" y="45" fill="#fff" font-weight="900">8</text><text x="610" y="76">見た目</text><text x="610" y="92" fill="#2f6b8f" font-weight="900">未来</text>
+    <circle cx="30" cy="40" r="15" fill="#4f8a4a"/><text x="30" y="45" fill="#fff" font-weight="900">1</text><text x="30" y="76">仕様</text><text x="30" y="92" fill="#4f8a4a" font-weight="900">できる</text>
+    <circle cx="113" cy="40" r="15" fill="#4f8a4a"/><text x="113" y="45" fill="#fff" font-weight="900">2</text><text x="113" y="76">頭脳</text><text x="113" y="92" fill="#4f8a4a" font-weight="900">できる</text>
+    <circle cx="196" cy="40" r="15" fill="#4f8a4a"/><text x="196" y="45" fill="#fff" font-weight="900">3</text><text x="196" y="76">画面で動かす</text><text x="196" y="92" fill="#4f8a4a" font-weight="900">できる</text>
+    <circle cx="279" cy="40" r="15" fill="#4f8a4a"/><text x="279" y="45" fill="#fff" font-weight="900">4</text><text x="279" y="76">声と耳</text><text x="279" y="92" fill="#4f8a4a" font-weight="900">できる</text>
+    <circle cx="361" cy="40" r="15" fill="#4f8a4a"/><text x="361" y="45" fill="#fff" font-weight="900">5</text><text x="361" y="76">机の上の体</text><text x="361" y="92" fill="#4f8a4a" font-weight="900">できる</text>
+    <circle cx="444" cy="40" r="15" fill="#d9701f"/><text x="444" y="45" fill="#fff" font-weight="900">6</text><text x="444" y="76">人型を選ぶ</text><text x="444" y="92" fill="#d9701f" font-weight="900">動きはじめ</text>
+    <circle cx="527" cy="40" r="15" fill="#d9701f"/><text x="527" y="45" fill="#fff" font-weight="900">7</text><text x="527" y="76">頭脳をつなぐ</text><text x="527" y="92" fill="#d9701f" font-weight="900">動きはじめ</text>
+    <circle cx="610" cy="40" r="15" fill="#2f6b8f"/><text x="610" y="45" fill="#fff" font-weight="900">8</text><text x="610" y="76">家事・見た目</text><text x="610" y="92" fill="#2f6b8f" font-weight="900">これから</text>
    </g>
-   <text x="30" y="114" font-size="11" fill="#6b5a48">1〜6：0〜数万円</text>
-   <text x="610" y="114" font-size="11" fill="#6b5a48" text-anchor="end">7：体の代金（約23万〜300万円ほどの目安）</text>
+   <text x="30" y="114" font-size="11" fill="#6b5a48">1〜4：0円 ／ 5：約1万円から</text>
+   <text x="610" y="114" font-size="11" fill="#6b5a48" text-anchor="end">7：開発用モデル 約240万円から</text>
   </svg></div>
  </section>
 
  <section class="blk">
   <h3>④ 費用の目安</h3>
   <table>
-   <tr><th>段</th><th>費用</th></tr>
-   <tr><td class="n">1・2・4・6</td><td>0円</td></tr>
-   <tr><td class="n">3</td><td>数千円〜1万円ほど（マイク・スピーカー・カメラ。未確認）</td></tr>
-   <tr><td class="n">5</td><td>小型ロボ・3Dプリント部品 数万円（未確認）</td></tr>
-   <tr><td class="n">7</td><td>小型の人型 約23万円から（中国国内）／R1 4,500ドル（公式）・国内約73万円から／家庭向け 2万ドル（米国）</td></tr>
+   <tr><th>工程</th><th>費用</th></tr>
+   <tr><td class="n">1〜4</td><td>0円</td></tr>
+   <tr><td class="n">5</td><td>値段を確かめた部品だけで 10,531円。ほかに、LED・抵抗・板など</td></tr>
+   <tr><td class="n">7</td><td>Unitree R1 EDU 1万5,950ドルから。安い R1（4,900ドルから）は、自作プログラムでは動かせない</td></tr>
    <tr><td class="n">8</td><td>未確認</td></tr>
   </table>
   <p>送料・関税・修理代は入っていない。</p>
@@ -152,7 +151,7 @@ td.n{white-space:nowrap}
    <tr><td>頭脳</td><td>体の中で動きを計算する</td></tr>
    <tr><td>関節</td><td>モーターと減速機で動く</td></tr>
    <tr><td>電源</td><td>バッテリー。動ける時間が決まる</td></tr>
-   <tr><td>外側</td><td>髪・服は体と別パーツ</td></tr>
+   <tr><td>外側</td><td>箱・カバー・服</td></tr>
   </table>
  </section>
 
@@ -161,11 +160,11 @@ td.n{white-space:nowrap}
   <ul class="cb">
    <li>体幹とバランス（大きく動いても軸がぶれない）</li>
    <li>家で使える安全さ（非常停止・力の制限）</li>
-   <li>自作のAIをつなげる開発キットがある</li>
+   <li>自作プログラムで動かせる「開発用モデル」である</li>
    <li>ネットにつながなくても動く</li>
    <li>日本で使える（技適マーク）</li>
    <li>修理と部品の手に入りやすさ</li>
-   <li>値段が積み立ての範囲</li>
+   <li>送料・関税・修理をふくめて予算に合う</li>
   </ul>
  </section>
 
@@ -175,15 +174,15 @@ td.n{white-space:nowrap}
    <li>非常停止は、いつも手の届く所に。</li>
    <li>初めての動きは、人のいない所で、ゆっくり試す。</li>
    <li>人のそばでは、力と速さをおさえる。</li>
-   <li>心の更新や体への移し入れは、人が目の前で確かめてから。</li>
-   <li>お金・個人情報・実機の安全は、いつも「重い」決めごと。</li>
+   <li>プログラムを変えたら、画面の中で試してから体に入れる。</li>
+   <li>使わない時は電源をぬく。電池の充電は、起きている時に。</li>
   </ul>
  </section>
 
  <section class="blk">
   <h3>⑧ まだ分からないこと</h3>
   <ul>
-   <li>日本ですぐ買えて、家事まで任せられる人型ロボは、見つかっていない（2026年12月11日）。</li>
+   <li>日本ですぐ買えて、家事まで任せられる人型ロボは、見つかっていない（2026年12月27日）。</li>
    <li>日本での正式な発売と技適。</li>
    <li>家で動かすときの安全の決まりと保険。</li>
    <li>見た目にかかる費用。</li>
@@ -193,10 +192,10 @@ td.n{white-space:nowrap}
  <section class="blk">
   <h3>⑨ いま一人で始められること</h3>
   <ul class="cb">
-   <li>何をさせたいかを書き、仕様を決める</li>
-   <li>パソコンで会話AIを動かす</li>
-   <li>無料のシミュレーターで人型ロボを動かす</li>
-   <li>⑥の基準を自分の言葉で書き、値段の動きを見る</li>
+   <li>名前・役目・話し方を決める</li>
+   <li>画面の中のロボットを動かす</li>
+   <li>会話AIをつなぐ</li>
+   <li>2号の部品をそろえる</li>
   </ul>
  </section>
 
@@ -207,7 +206,7 @@ td.n{white-space:nowrap}
    <li><b>開発キット</b>：自分で作ったプログラムで、ロボットを動かすための道具。</li>
    <li><b>技適マーク</b>：日本の電波のきまりに合っているしるし。</li>
    <li><b>体幹</b>：体の軸。ここが強いと、たおれにくい。</li>
-   <li><b>つなぎ目</b>：心と体のあいだの、通訳のような部分。</li>
+   <li><b>つなぎ目</b>：頭脳と体のあいだの、通訳のような部分。</li>
   </ul>
  </section>
 
@@ -217,8 +216,8 @@ td.n{white-space:nowrap}
  </section>
 
  <div class="foot">
-  出どころ（2026年12月11日に見た）：中国の人型ロボの値段＝36Kr Japan https://36kr.jp/503546/ ／ R1＝Unitree公式ストア https://shop.unitree.com/products/unitree-r1 ／ 国内の値段＝レスポンス（2026年6月27日）https://response.jp/article/2026/06/27/413269.html ／ NEO＝1X https://1x.tech/discover/neo-home-robot ／ 技適＝総務省 近畿総合通信局 ／ シミュレーター＝MuJoCo。<br>
-  転載OK：この設計図の文と図は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・書きかえができます（書きかえたときは、そのことも書く）。&copy; 2026 S.K. ・ 最新の情報は「アンドロイド 設計・製作の道すじ」のページで。
+  出どころ（2026年12月27日に見た）：R1の値段と開発用モデル＝Robotics Center https://www.roboticscenter.ai/blog/unitree-price-list-2026 、Physical AI Lab https://physicalailab.io/en/unitree-r1-air-r1-edu-comparison/ ／ 部品の値段＝「組み立て説明書」の部品表にある各店 ／ 技適＝総務省 近畿総合通信局 ／ シミュレーター＝MuJoCo。<br>
+  転載OK：この設計図の文と図は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>。「ぷらっと東海 ぷらっと工作」と出どころを書けば、転載・書きかえができます（書きかえたときは、そのことも書く）。&copy; 2026 S.K. ・ 最新の情報は「アンドロイド 組み立て説明書」のページで。
  </div>
 </main>
 <script>

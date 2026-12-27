@@ -54,7 +54,7 @@
  </header>
  <div class="stage"><div class="box" id="box"></div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> 設計シミュレーター Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> 設計シミュレーター Ver.1.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
@@ -187,11 +187,12 @@ function doc(){
  }else{
   h+='<h3>🛒 体の選び方(買う)</h3>';
   if(S.size==='mid'){
-   h+='<table><tr><td>入門の人型ロボ(R1・大きさは未確認)</td><td class="y">約73万円から</td></tr><tr><td>人型ロボ(G1・身長約127cm・約35kg・動く時間 約1〜2時間)</td><td class="y">約250万円から</td></tr></table>';
-   h+='<p class="mini">どちらも報道の値(R1は2026年6月、G1は2024年5月の発売時)。今の値段と日本での買い方は未確認です。</p>';
-   srcs.push({n:'R1の値段(レスポンス 2026年6月27日)',u:'https://response.jp/article/2026/06/27/413269.html'});
-   srcs.push({n:'G1の値段・大きさ(GIGAZINE 2024年5月21日)',u:'https://gigazine.net/news/20240521-unitree-g1/'});
-   cost='<b>約73万〜250万円から</b>(体の代金)＋ 外装・見た目(未確認)';
+   h+='<table><tr><td>開発用の人型ロボ(R1 EDU・約29kg)</td><td class="y">1万5,950ドルから</td></tr><tr><td>人型ロボ(G1 基本版・身長約127cm・約35kg)</td><td class="y">約370万円から</td></tr></table>';
+   h+='<p class="mini">R1 EDU は米国の販売店、G1 は国内の店の値(税・送料は別)。R1 の安いモデル(4,900ドルから)と G1 の基本版は、自作のプログラムでは動かせません。頭脳をつなぐなら、開発用モデルをえらびます。</p>';
+   srcs.push({n:'R1の値段と開発用モデル(英語)',u:'https://www.roboticscenter.ai/blog/unitree-price-list-2026'});
+   srcs.push({n:'G1の国内の値段(GMO AIR 2026年6月12日)',u:'https://ai-robotics.gmo/blog/article/?id=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E4%BE%A1%E6%A0%BC%E3%81%AF%EF%BC%9F5%E6%A9%9F%E7%A8%AE%E3%82%92%E5%AE%9F%E6%A9%9F%E8%B3%BC'});
+   srcs.push({n:'G1の大きさ(GIGAZINE 2024年5月21日)',u:'https://gigazine.net/news/20240521-unitree-g1/'});
+   cost='<b>約240万円から</b>(開発用モデル。1ドル150円で計算)＋ 外装・見た目(未確認)';
   }else{
    h+='<table><tr><td>家庭向けの人型ロボ(米国で予約受付と報道)</td><td class="y">約2万ドル</td></tr></table>';
    h+='<p class="mini">日本で買えるか、技適マークがあるかは未確認です。</p>';
@@ -199,12 +200,13 @@ function doc(){
    cost='<b>約2万ドル</b>(体の代金。日本での値段は未確認)＋ 外装・見た目(未確認)';
   }
   h+='<div class="sum">費用の目安：'+cost+'</div>';
-  h+='<p class="mini">この大きさを個人が部品から作るのは、費用も安全面もとても難しいです。体は買い、会話や記憶(心)を自分でつくってつなぐのが現実的です。</p>';
-  steps=['無料のシミュレーター(MuJoCo)で、人型ロボを動かしてみる(0円)','選ぶ基準を書く(体幹とバランス・家で使える安全さ・開発キット・技適マーク)','体の代金を積み立てる','体を買う','開発キットで、会話のAIとつなぐ','家で動かすときの安全の決まりをつくる','見た目(外装・顔・髪・服)をつくる'];
+  h+='<p class="mini">この大きさを個人が部品から作るのは、費用も安全面もとても難しいです。体は買い、会話のAIなど中身を自分でつくってつなぐのが現実的です。</p>';
+  steps=['無料のシミュレーター(MuJoCo)で、人型ロボを動かしてみる(0円)','選ぶ基準を書く(体幹とバランス・家で使える安全さ・開発キット・技適マーク)','予算を決める','体を買う','開発キットで、会話のAIとつなぐ','家で動かすときの安全の決まりをつくる','見た目(外装・顔・髪・服)をつくる'];
  }
  h+='<h3>🧭 製作の段階</h3><ol>';steps.forEach(function(s){h+='<li>'+s+'</li>';});h+='</ol>';
  h+='<h3>⚠ 注意</h3><ul><li>値段は目安です。買う前に出どころで確かめてください。</li><li>Wi-FiやBluetoothのある機械は、技適マークがないと日本では原則使えません。</li><li>電池(リチウム系)は、充電中に目をはなさないでください。</li></ul>';
- h+='<h3>📎 出どころ('+CHECKED+'に見た)</h3><ul class="src">';srcs.forEach(function(o){h+=srcLi(o);});h+='</ul>';
+ h+='<h3>📎 出どころ('+(S.size==='mid'?'2026年12月27日':CHECKED)+'に見た)</h3><ul class="src">';srcs.forEach(function(o){h+=srcLi(o);});h+='</ul>';
+ h+='<a class="go" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="kousaku-kiseki.html#'+(S.size==='desk'?'b1':'c1')+'">'+(S.size==='desk'?'2号の説明書で作る ▶':'3号の説明書へ ▶')+'</a><p class="mini">2号は関節4つの入門用です。ここで選んだ体は、2号ができたあとの目標にしてください。</p>';
  h+='<button class="sub" id="ed">⚙ 配分を変える</button><button class="sub" id="nw">はじめから作りなおす</button></div>';
  box.innerHTML=h;top();
  document.getElementById('ed').onclick=s3;
