@@ -160,6 +160,14 @@
    "url": "https://github.com/pollen-robotics/AmazingHand"
   },
   {
+   "name": "PhoneBot",
+   "size": "48cm・1.8kg・二足歩行",
+   "price": "約400ドル＋スマホ",
+   "text": "古い Android スマホが目と頭脳になる。関節は13。歩く、人についていく、会話する、転んでも起きる",
+   "lic": "商用は不可",
+   "url": "https://phonebot.dev"
+  },
+  {
    "name": "DIY Reachy Mini",
    "size": "卓上",
    "price": "約1万5,000円",
@@ -226,7 +234,12 @@
   {
    "when": "now",
    "text": "人型を3Dプリントで自作する",
-   "sub": "設計は公開。上級者向け"
+   "sub": "スマホを使う小型は約400ドルから。大型は上級者向け"
+  },
+  {
+   "when": "now",
+   "text": "人に近い肌と表情をもつ",
+   "sub": "中国や米国で発売・予約が始まった"
   },
   {
    "when": "fut",
@@ -240,11 +253,41 @@
   },
   {
    "when": "fut",
-   "text": "人そっくりの見た目の家庭用",
-   "sub": "日本ですぐ買えるものは見つかっていない"
+   "text": "人そっくりの見た目で、家の仕事もする",
+   "sub": "見た目と会話は人に近づいた。家事はまだできない"
   }
  ],
  "news": [
+  {
+   "date": "2026年12月26日",
+   "text": "2026年の人型ロボの出荷は、中国の会社が世界の9割をこえた。",
+   "src": "CRI",
+   "url": "https://japanese.cri.cn/2026/12/26/ARTI1798274278963753"
+  },
+  {
+   "date": "2026年12月25日",
+   "text": "GMO が、米国のロボットの手「Ability Hand」の注文受け付けを国内で始めた。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
+  {
+   "date": "2026年12月24日",
+   "text": "ルネサスとアトムが、人型ロボのための半導体をいっしょに作ることで合意した。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
+  {
+   "date": "2026年12月22日",
+   "text": "Figure の400台のロボットが、食器洗いの作業を練習しながら、結果を5分ごとに共有している。",
+   "src": "RobotToday(英語)",
+   "url": "https://robottoday.com/article/robottoday-weekly-december-21-25-2026"
+  },
+  {
+   "date": "2026年12月21日",
+   "text": "ドーナッツ ロボティクスが、人型「cinnamon 2」を月25万円で貸し出し始めた。50台限定。",
+   "src": "innovaTopia",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/"
+  },
   {
    "date": "2026年12月8日",
    "text": "学生2人が作った、会話に合わせて顔と口が動く頭「IRIS」が公開された。3Dプリントの部品とシリコーンの肌でできている。",
@@ -274,6 +317,12 @@
    "text": "人工筋肉のアンドロイド「Protoclone」は、つり下げて動かす試作品のまま。売られていない。",
    "src": "Humanoid Observer(英語)",
    "url": "https://humanoid.observer/robots/clone-protoclone/"
+  },
+  {
+   "date": "2026年10月6日",
+   "text": "UCLA の研究チームが、スマホを頭脳にして歩く人型「PhoneBot」を発表。高さ48cm、部品は約400ドル(スマホは別)。",
+   "src": "論文(英語)",
+   "url": "https://arxiv.org/html/2610.08737v1"
   }
  ],
  "sources": [
@@ -382,5 +431,103 @@
    "power": "ずっと続く記憶",
    "now": "記録は残せる。何を覚え、何を忘れるかを決めるしくみは、これから"
   }
+ ],
+ "life": [
+  {
+   "name": "UBTECH U1 シリーズ(中国)",
+   "price": "11万9,800〜99万元",
+   "sub": "約250万〜2,080万円",
+   "text": "女性型と男性型がある。関節は88。座った形の2機種と、自分で歩く最上位の機種。会話は得意だが、家事はできないと報じられている。会社は9月に出荷を始めたと発表",
+   "url": "https://robopulse.net/guides/female-humanoid-robots/"
+  },
+  {
+   "name": "DroidUp Moya(中国)",
+   "price": "約17万3,000ドルから",
+   "sub": "約2,600万円から・報道の値",
+   "text": "身長165cm。人の体温に近い肌と、小さな表情をもち、歩く。展示の段階で、一般への販売は確かめられていない",
+   "url": "https://dreamingofrobots.com/robot/moya"
+  },
+  {
+   "name": "Realbotix Series 1(米国)",
+   "price": "卓上 1万1,950ドル / 全身 5万9,950ドル",
+   "sub": "約180万円 / 約900万円",
+   "text": "卓上型は頭と上半身だけ。高さ約80cm・動く所17。全身型も歩かない。届くのは2027年の後半の予定で、米国だけ",
+   "url": "https://shop.realbotix.com/products/aria"
+  },
+  {
+   "name": "Ameca(英国)",
+   "price": "見積もり・貸し出しのみ",
+   "sub": "",
+   "text": "灰色の肌で、とても細かい表情を作る研究・展示用",
+   "url": "https://en.wikipedia.org/wiki/Ameca_(robot)"
+  }
+ ],
+ "plan": [
+  {
+   "date": "2027年1月",
+   "text": "英国 Humanoid の人型が、ドイツの工場2か所で試験を始める",
+   "url": "https://archyde.com/schaeffler-test-humanoid-robots-german-plants-starting-january-2027",
+   "src": "Archyde(英語)"
+  },
+  {
+   "date": "2027年1月から",
+   "text": "GMO がロボットの手「Ability Hand」を国内で順に届ける",
+   "url": "https://innovatopia.jp/robot/robot-news/124150/",
+   "src": "innovaTopia"
+  },
+  {
+   "date": "2027年4〜6月",
+   "text": "シャオペンの人型「IRON」を、中国の外で売り始める計画",
+   "url": "https://humanoza.com/robots/xpeng-iron",
+   "src": "Humanoza(英語)"
+  },
+  {
+   "date": "2027年",
+   "text": "人工筋肉のアンドロイドが歩く公開実験の予定(Clone Robotics)",
+   "url": "https://humanoza.com/robots/clone-alpha",
+   "src": "Humanoza(英語)"
+  },
+  {
+   "date": "2027年の後半",
+   "text": "人に近い見た目の卓上ロボ「Realbotix Series 1」が米国で届き始める予定",
+   "url": "https://shop.realbotix.com/products/aria",
+   "src": "Realbotix(英語)"
+  },
+  {
+   "date": "2030年ごろ",
+   "text": "たよれる家事ロボがふえるという予測。ほぼ全部の家事を安くまかせられるのは、2030年代より先という見方",
+   "url": "https://newmarketpitch.com/blogs/news/humanoid-robotics-home-when",
+   "src": "New Market Pitch(英語)"
+  }
+ ],
+ "budget": [
+  [
+   "0円",
+   "画面の中で話し、まねるアンドロイド(第1・3・4段)"
+  ],
+  [
+   "約1万5千円",
+   "机の上の体(第2段)"
+  ],
+  [
+   "約6万円＋スマホ",
+   "スマホが頭脳になる、歩く小さな人型(PhoneBot・約400ドル)"
+  ],
+  [
+   "約65万円",
+   "身長80cmの人型を自作(Berkeley Humanoid Lite の部品)"
+  ],
+  [
+   "約180万円",
+   "人に近い顔の卓上型(Realbotix)"
+  ],
+  [
+   "約240万円",
+   "自分で動かせる二足歩行の人型(R1 EDU)"
+  ],
+  [
+   "約1,850万〜2,600万円",
+   "人に近い見た目で歩く全身(U1 の最上位・Moya)"
+  ]
  ]
 }

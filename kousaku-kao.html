@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17120e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと工作 スマホを顔にする</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#17120e;color:#f6ead2;font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;overflow:hidden}
+#face{position:fixed;inset:0;width:100%;height:100%;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#face svg{width:100%;height:100%;display:block}
+.ui{position:fixed;left:0;right:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:10px;transition:opacity .3s}
+#top{top:env(safe-area-inset-top)}#bot{bottom:env(safe-area-inset-bottom)}
+.hide .ui{opacity:0;pointer-events:none}
+.ui a,.ui button{display:flex;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;border:2px solid #7be3f2;background:#17120e;color:#f6ead2;font:800 16px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.ui button[aria-pressed=true]{background:#7be3f2;color:#17120e}
+.ui p{flex-basis:100%;margin:0;text-align:center;font-size:15px;line-height:1.6}
+.eye{fill:#7be3f2}.mouth{fill:none;stroke:#7be3f2;stroke-width:7;stroke-linecap:round}
+</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<button id="face" aria-label="ロボットの顔。さわると反応する"><svg viewBox="0 0 320 240" aria-hidden="true"><g id="eyes"><rect class="eye" id="l"/><rect class="eye" id="r"/></g><path class="mouth" id="m"/></svg></button>
+<div class="ui" id="top"><a href="kousaku-kiseki.html#f1">← もどる</a><button id="talk">🔊 あいさつ</button><button id="full">全画面</button></div>
+<div class="ui" id="bot"><p>5秒たつと、ボタンは消えます。顔をさわると、また出ます。</p><button data-f="n">ふつう</button><button data-f="h">うれしい</button><button data-f="t">考え中</button><button data-f="s">ねむい</button></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},spec={};
+try{spec=(JSON.parse(localStorage.getItem('kousakuAndroid')||'{}').spec)||{};}catch(e){}
+var F={n:{w:34,h:52,y:88,m:'M135 178h50'},h:{w:44,h:16,y:104,m:'M120 168q40 36 80 0'},t:{w:30,h:40,y:74,m:'M142 180l38 -10'},s:{w:46,h:8,y:114,m:'M148 180q12 8 24 0'}};
+var cur='n',blink=1,look=0,open=0,timer,back,calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function draw(){var f=F[cur],h=Math.max(5,f.h*blink),y=f.y+(f.h-h)/2;
+ [['l',92],['r',228]].forEach(function(p){var e=$(p[0]);e.setAttribute('x',p[1]-f.w/2+look);e.setAttribute('y',y);e.setAttribute('width',f.w);e.setAttribute('height',h);e.setAttribute('rx',Math.min(f.w,h)/2);});
+ $('m').setAttribute('d',open?'M136 170q24 '+(12+open*26)+' 48 0q-24 -10 -48 0':f.m);
+ document.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===cur);});}
+function set(f,ms){cur=f;draw();clearTimeout(back);if(ms)back=setTimeout(function(){set('n');},ms);}
+function ui(){document.body.classList.remove('hide');clearTimeout(timer);timer=setTimeout(function(){document.body.classList.add('hide');},5000);}
+(function loop(){setTimeout(function(){if(cur!=='s'){blink=.1;draw();setTimeout(function(){blink=1;draw();},130);}if(!calm){look=[0,0,-12,12][Math.floor(Math.random()*4)];}loop();},2200+Math.random()*2600);})();
+function talk(){ui();if(!('speechSynthesis' in window))return;speechSynthesis.cancel();
+ var u=new SpeechSynthesisUtterance(spec.greeting||'こんにちは。準備ができました。'),t;u.lang='ja-JP';
+ u.onstart=function(){t=setInterval(function(){open=Math.random();draw();},120);};u.onend=u.onerror=function(){clearInterval(t);open=0;set('h',2000);};speechSynthesis.speak(u);}
+$('face').onclick=function(){ui();set('h',2500);};$('talk').onclick=talk;
+$('full').onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen().catch(function(){});};
+document.querySelectorAll('[data-f]').forEach(function(b){b.onclick=function(){ui();set(b.dataset.f);};});
+function wake(){if(navigator.wakeLock&&document.visibilityState==='visible')navigator.wakeLock.request('screen').catch(function(){});}
+document.addEventListener('visibilitychange',wake);document.addEventListener('click',wake,{once:true});
+draw();ui();
+})();
+</script>
+</body>
+</html>

@@ -72,7 +72,7 @@ function vMake(){
   h+='<li class="'+(n===t?'done':k===cur?'cur':'')+'"><a href="#'+k+(nextStep(k)+1)+'"><span class="no">'+(n===t?'✓':x.g)+'</span><span class="bd2"><b>'+x.name+'</b><i class="tag '+x.st+'">'+TAG[x.st]+'</i><span class="pw">'+x.power+'</span><span>'+x.goal+'</span><span class="m">'+x.cost+'</span>'+(n&&n<t?'<span class="bar"><i style="width:'+(n/t*100)+'%"></i></span>':'')+'</span></a></li>';});
  h+='</ol><p class="mini">第6〜9段は、あとに回してもかまいません。第1〜5段ができれば、第10段の「誕生」へ進めます。</p>'+
  '<h2>誕生のあとに育てる力</h2><p>まだ世の中にも完成した物がない力です。新しい部品や設計が出たら、体を取りかえて足していきます。</p><ul>'+(DATA?DATA.future.map(function(f){return '<li><b>'+E(f.power)+'</b>：'+E(f.now)+'</li>';}).join(''):'')+'</ul><a class="go sub" href="#world">世の中の今を見る</a>'+
- '<h2>計画と印刷</h2><a class="go sub" href="kousaku-sekkei.html">📐 どんな体が合うか試す</a><a class="go sub" href="kousaku-kasetsu.html">💴 費用と時期を計算する</a><a class="go sub" href="kousaku-kata.html">✂️ 第2段の型紙(A4)</a><a class="go sub" href="kousaku-a3.html">🗺 全体図(A3)</a>'+
+ '<h2>計画と印刷</h2><a class="go sub" href="kousaku-kao.html">📱 スマホを顔にする</a><a class="go sub" href="kousaku-sekkei.html">📐 どんな体が合うか試す</a><a class="go sub" href="kousaku-kasetsu.html">💴 費用と時期を計算する</a><a class="go sub" href="kousaku-kata.html">✂️ 第2段の型紙(A4)</a><a class="go sub" href="kousaku-a3.html">🗺 全体図(A3)</a>'+
  '<h2>この説明書について</h2><ul><li>プログラムは、画面の中の体と、まね役の基板で動かして確かめました。会話AI・声・マイクと、部品を使った実物の組み立ては、まだ試していません。まちがいがあるかもしれないので、工程ごとの確認を飛ばさないでください。</li><li>チェックと仕様書は、この端末の中だけに保存されます。どこにも送りません。</li><li>応援やお金をお願いするページではありません。</li></ul>'+
  '<p class="mini">転載OK：文・図・プログラムは '+link('https://creativecommons.org/licenses/by/4.0/deed.ja','CC BY 4.0')+' です。「ぷらっと東海 ぷらっと工作」と書けば、転載や作りかえができます。作りかえたときは、そのことも書いてください。</p>';
  P.innerHTML=h;
@@ -153,14 +153,17 @@ function vParts(){
 /* ===== 世の中 ===== */
 function vWorld(){
  var L=[['past','#4f8a4a','もうできる'],['now','#c65f12','動きはじめている'],['fut','#2f6b8f','これから']],G={yes:'自分で動かせる',no:'自作プログラムは不可',ask:'店に確認'};
- var h='<h2>アンドロイド作りの今</h2>';
+ var NEW=DATA.news.map(function(n){return '<div class="rb"><b>'+E(n.date)+'</b><br>'+E(n.text)+link(n.url,n.src)+'</div>';});
+ var h='<h2>世界の新しい動き</h2>'+NEW.slice(0,5).join('')+(NEW.length>5?'<details><summary>もっと見る</summary>'+NEW.slice(5,20).join('')+'</details>':'')+
+ '<h2>これからの予定と予測</h2><table>'+DATA.plan.map(function(p){return '<tr><th>'+E(p.date)+'</th><td>'+E(p.text)+'<br>'+link(p.url,p.src)+'</td></tr>';}).join('')+'</table><p class="mini">会社の計画や、調べた会社の予測です。おくれたり、変わったりすることがあります。</p><h2>アンドロイド作りの今</h2>';
  L.forEach(function(l){h+='<div class="lane" style="--c:'+l[1]+'"><h3>'+l[2]+'</h3><ul>'+DATA.status.filter(function(s){return s.when===l[0];}).map(function(s){return '<li><b>'+E(s.text)+'</b><small>'+E(s.sub)+'</small></li>';}).join('')+'</ul></div>';});
- h+='<h2>買える人型ロボ</h2><p>安いモデルの多くは、自作のプログラムでは動かせません。頭脳をつなぎたい人は、開発用モデルをえらびます。</p>'+
+ h+='<h2>人に近づいたアンドロイド</h2><p>肌、表情、会話は、人にとても近くなりました。一方で、多くは歩かず、家の仕事もまだできません。</p>'+DATA.life.map(function(r){return '<div class="rb"><b class="nm">'+E(r.name)+'</b><br><span class="p">'+E(r.price)+'</span> <small>'+E(r.sub)+'</small><br>'+E(r.text)+'。'+link(r.url,'出どころ')+'</div>';}).join('')+
+ '<h2>予算でできること</h2><table>'+DATA.budget.map(function(b){return '<tr><th>'+E(b[0])+'</th><td>'+E(b[1])+'</td></tr>';}).join('')+'</table><p class="mini">1ドル150円、1元21円で計算した目安です。送料・税・関税・修理は別です。</p><h2>買える人型ロボ</h2><p>安いモデルの多くは、自作のプログラムでは動かせません。頭脳をつなぎたい人は、開発用モデルをえらびます。</p>'+
  DATA.robots.map(function(r){return '<div class="rb"><b class="nm">'+E(r.name)+'</b> <span class="tag '+E(r.program)+'">'+G[r.program]+'</span><br><span class="p">'+E(r.price)+'</span> <small>'+E(r.sub)+'</small><br>'+E(r.text)+'。'+link(r.url,'出どころ')+'</div>';}).join('')+
- '<a class="go sub" href="#c1">買う前に確かめること ▶</a>'+
+ '<a class="go sub" href="#c2">買う前に確かめること ▶</a>'+
  '<h2>設計が公開されている自作ロボ</h2>'+DATA.diy.map(function(r){return '<div class="rb"><b class="nm">'+E(r.name)+'</b><br><span class="p">'+E(r.price)+'</span> <small>'+E(r.size)+'・'+E(r.lic)+'</small><br>'+E(r.text)+'。'+link(r.url,'くわしく')+'</div>';}).join('')+
  '<p class="mini">値段は、作った人やサイトの見積もりです。日本で部品を集めると、変わることがあります。</p>'+
- '<h2>最近の動き</h2>'+DATA.news.map(function(n){return '<div class="rb"><b>'+E(n.date)+'</b><br>'+E(n.text)+link(n.url,n.src)+'</div>';}).join('')+
+ 
  '<h2>出どころ</h2><ul>'+DATA.sources.map(function(s){return '<li>'+link(s.url,s.name)+'</li>';}).join('')+'</ul><p class="mini">最終更新：'+E(DATA.updatedAt.replace(/-0?/,'年').replace(/-0?/,'月'))+'日</p>';
  P.innerHTML=h;
 }
