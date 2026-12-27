@@ -1,7 +1,7 @@
 /* ぷらっと工作 アンドロイド 組み立て説明書: 画面のしくみ */
 (function(){
 'use strict';
-var K=window.ANDROID_KITS,P=document.getElementById('panel'),DATA=null,KEY='kousakuAndroid';
+var K=window.ANDROID_KITS,ORDER=Object.keys(K).sort(function(a,b){return K[a].g-K[b].g;}),TAG={past:'もうできる',now:'動きはじめ'},P=document.getElementById('panel'),DATA=null,KEY='kousakuAndroid';
 var COLORS=['#ffffff','#f7c9b8','#bfe0ea','#cfe3b4','#5b5350'];
 var ROLES=['話し相手','見守りの声かけ','勉強の相手','店やイベントの案内','家族の伝言係'];
 var TONES=['やさしく、ていねいに','明るく、元気に','落ち着いて、短く','友だちのように、くだけた話し方で'];
@@ -64,14 +64,16 @@ function nextStep(k){for(var i=0;i<K[k].steps.length;i++)if(!isDone(k,i))return 
 
 /* ===== つくる ===== */
 function vMake(){
- var h='<div class="hero">'+bot(S.spec.color)+ACTS+'</div>'+
- '<p>画面の中から始めて、同じ頭脳を本物の体に移していく説明書です。1号から順に進めば、はじめてでも作れます。</p>';
- Object.keys(K).forEach(function(k){var x=K[k],n=count(k),t=x.steps.length;
-  h+='<a class="kit" href="#'+k+(nextStep(k)+1)+'"><span class="g">'+x.g+'<small>号</small></span><b>'+x.name+'</b><span>'+x.goal+'</span><span class="m">'+x.cost+'</span>'+
-  (n?'<div class="bar"><i style="width:'+(n/t*100)+'%"></i></div><span></span><span class="mini" style="grid-column:2">'+(n===t?'完成しました':t+'工程のうち '+n+' まで完了')+'</span>':'')+'</a>';});
- h+='<h2>もっと大きな体を自作したい人へ</h2><p>設計図が公開されている人型もあります。3Dプリンターと、2号までの経験があると進めやすくなります。</p><a class="go sub" href="#world">公開されている設計を見る</a>'+
- '<h2>計画と印刷</h2><a class="go sub" href="kousaku-sekkei.html">📐 どんな体が合うか試す</a><a class="go sub" href="kousaku-kasetsu.html">💴 費用と時期を計算する</a><a class="go sub" href="kousaku-kata.html">✂️ 2号の型紙(A4)</a><a class="go sub" href="kousaku-a3.html">🗺 しくみの全体図(A3)</a>'+
- '<h2>この説明書について</h2><ul><li>プログラムは動かして確かめています。1号の会話AI・声・耳と、2号・3号の実機での組み立ては、まだ試していません。まちがいがあるかもしれないので、工程ごとの確認を飛ばさないでください。</li><li>チェックと仕様書は、この端末の中だけに保存されます。どこにも送りません。</li><li>応援やお金をお願いするページではありません。</li></ul>'+
+ var done=ORDER.filter(function(k){return count(k)===K[k].steps.length;}).length,cur=ORDER.filter(function(k){return count(k)<K[k].steps.length;})[0];
+ var h='<div class="hero">'+bot(S.spec.color)+ACTS+(S.birth?'<p class="bd">🎂 '+E(S.spec.name)+' ・ '+E(S.birth)+' 生まれ</p>':'')+'</div>'+
+ '<h2>アンドロイド誕生までの軌跡</h2><p>目をさまし、体をもち、覚え、まね、感じる。10の段を1つずつ作って、1体のアンドロイドを誕生させます。</p>'+
+ '<a class="go" href="#'+(cur?cur+(nextStep(cur)+1):'g3')+'">'+(done||count('a')?(cur?'続きから：第'+K[cur].g+'段 '+K[cur].name:'誕生の記録を見る'):'第1段から始める')+' ▶</a><ol class="road">';
+ ORDER.forEach(function(k){var x=K[k],n=count(k),t=x.steps.length;
+  h+='<li class="'+(n===t?'done':k===cur?'cur':'')+'"><a href="#'+k+(nextStep(k)+1)+'"><span class="no">'+(n===t?'✓':x.g)+'</span><span class="bd2"><b>'+x.name+'</b><i class="tag '+x.st+'">'+TAG[x.st]+'</i><span class="pw">'+x.power+'</span><span>'+x.goal+'</span><span class="m">'+x.cost+'</span>'+(n&&n<t?'<span class="bar"><i style="width:'+(n/t*100)+'%"></i></span>':'')+'</span></a></li>';});
+ h+='</ol><p class="mini">第6〜9段は、あとに回してもかまいません。第1〜5段ができれば、第10段の「誕生」へ進めます。</p>'+
+ '<h2>誕生のあとに育てる力</h2><p>まだ世の中にも完成した物がない力です。新しい部品や設計が出たら、体を取りかえて足していきます。</p><ul>'+(DATA?DATA.future.map(function(f){return '<li><b>'+E(f.power)+'</b>：'+E(f.now)+'</li>';}).join(''):'')+'</ul><a class="go sub" href="#world">世の中の今を見る</a>'+
+ '<h2>計画と印刷</h2><a class="go sub" href="kousaku-sekkei.html">📐 どんな体が合うか試す</a><a class="go sub" href="kousaku-kasetsu.html">💴 費用と時期を計算する</a><a class="go sub" href="kousaku-kata.html">✂️ 第2段の型紙(A4)</a><a class="go sub" href="kousaku-a3.html">🗺 全体図(A3)</a>'+
+ '<h2>この説明書について</h2><ul><li>プログラムは、画面の中の体と、まね役の基板で動かして確かめました。会話AI・声・マイクと、部品を使った実物の組み立ては、まだ試していません。まちがいがあるかもしれないので、工程ごとの確認を飛ばさないでください。</li><li>チェックと仕様書は、この端末の中だけに保存されます。どこにも送りません。</li><li>応援やお金をお願いするページではありません。</li></ul>'+
  '<p class="mini">転載OK：文・図・プログラムは '+link('https://creativecommons.org/licenses/by/4.0/deed.ja','CC BY 4.0')+' です。「ぷらっと東海 ぷらっと工作」と書けば、転載や作りかえができます。作りかえたときは、そのことも書いてください。</p>';
  P.innerHTML=h;
 }
@@ -82,9 +84,9 @@ function cmd(s){
  return s.replace('{py}',w?'py':'python3').replace('{model}',S.spec.model).replace('{sim}',w?'py':(/--test|android\.py sim/.test(s)?'mjpython':'python3'));
 }
 function vStep(k,i){
- var x=K[k],s=x.steps[i],n=x.steps.length,c=S.chk[k+i]||[];
+ var x=K[k],s=x.steps[i],n=x.steps.length,c=S.chk[k+i]||[],nx=ORDER[ORDER.indexOf(k)+1];
  var h='<div class="dots" aria-label="工程">'+x.steps.map(function(y,j){return '<a href="#'+k+(j+1)+'" class="'+(isDone(k,j)?'done':'')+(j===i?' on':'')+'" aria-label="工程'+(j+1)+' '+y.t+'">'+(isDone(k,j)?'✓':j+1)+'</a>';}).join('')+'</div>'+
- '<span class="stepno">'+x.g+'号 工程'+(i+1)+' / '+n+'</span><h2 class="st">'+s.t+'</h2>'+
+ '<span class="stepno">第'+x.g+'段 工程'+(i+1)+' / '+n+'</span><h2 class="st">'+s.t+'</h2>'+
  '<div class="fig">'+(s.fig==='bot'?bot(S.spec.color).replace('<svg ','<svg style="max-width:200px" ')+ACTS:s.fig)+'</div>'+
  '<div class="use"><b>使うもの：</b>'+s.use+'</div>';
  if(s.warn)h+='<div class="warn"><h3>⚠ 安全のために</h3><ul>'+s.warn.map(function(w){return '<li>'+w+'</li>';}).join('')+'</ul></div>';
@@ -93,13 +95,14 @@ function vStep(k,i){
  if(s.link)h+='<a class="go sub" href="'+s.link[0]+'">'+s.link[1]+'</a>';
  h+='<div class="chk"><h3>できたか確かめる</h3>'+s.ok.map(function(o,j){return '<label><input type="checkbox" data-c="'+j+'"'+(c[j]?' checked':'')+'><span>'+o+'</span></label>';}).join('')+'</div>';
  if(s.ng.length)h+='<details><summary>うまくいかないとき</summary><dl>'+s.ng.map(function(g){return '<dt>'+g[0]+'</dt><dd>'+g[1]+'</dd>';}).join('')+'</dl></details>';
- h+='<div id="end"></div><div class="nav2"><a class="go sub" href="#'+(i?k+i:'make')+'">'+(i?'◀ 前の工程':'一覧へ')+'</a>'+
- (i<n-1?'<a class="go" href="#'+k+(i+2)+'">次の工程 ▶</a>':'<a class="go" href="#'+(s.next?s.next+'1':'make')+'">'+(s.next?K[s.next].g+'号へ進む ▶':'一覧へ')+'</a>')+'</div>';
+ h+=(s.birth?'<button class="go" id="birth">🎂 今日を誕生日にする</button><p class="mini" id="bday"></p>':'')+'<div id="end"></div><div class="nav2"><a class="go sub" href="#'+(i?k+i:'make')+'">'+(i?'◀ 前の工程':'一覧へ')+'</a>'+
+ (i<n-1?'<a class="go" href="#'+k+(i+2)+'">次の工程 ▶</a>':'<a class="go" href="#'+(nx?nx+'1':'make')+'">'+(nx?'第'+K[nx].g+'段へ ▶':'軌跡を見る ▶')+'</a>')+'</div>';
  P.innerHTML=h;
  all('.cmd').forEach(function(d){var t=cmd(d.dataset.cmd);d.textContent=t;var b=document.createElement('button');b.type='button';b.textContent='コピー';b.onclick=function(){copy(t,b);};d.appendChild(b);});
- function fin(){$('#end').innerHTML=isDone(k,i)?'<div class="chk"><h3>'+(s.end||'✓ この工程は完了です')+'</h3></div>':'';var d=$('.dots .on');d.classList.toggle('done',isDone(k,i));d.textContent=isDone(k,i)?'✓':i+1;}
+ function fin(){$('#end').innerHTML=isDone(k,i)?'<div class="chk"><h3>'+(s.end||'✓ この工程は完了です')+'</h3>'+(s.end?'<p>'+x.why+'</p>':'')+'</div>':'';var d=$('.dots .on');d.classList.toggle('done',isDone(k,i));d.textContent=isDone(k,i)?'✓':i+1;}
  all('[data-c]').forEach(function(b){b.onchange=function(){c[+b.dataset.c]=b.checked;S.chk[k+i]=c;save();fin();};});
  all('[data-os]').forEach(function(b){b.onclick=function(){S.os=b.dataset.os;save();var y=P.scrollTop;vStep(k,i);after();P.scrollTop=y;};});
+ if(s.birth){var bd=function(){$('#bday').textContent=S.birth?S.spec.name+' ・ '+S.birth+' 生まれ':'';};$('#birth').onclick=function(){var d=new Date();S.birth=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日';save();bd();play('ばんざい');};bd();}
  fin();
 }
 function copy(t,b){
@@ -120,11 +123,11 @@ function vSpec(){
  '<span class="fld">体の色</span><div class="cols">'+COLORS.map(function(c,i){return '<button type="button" data-col="'+c+'" class="'+(c===s.color?'on':'')+'" style="background:'+c+'" aria-label="色'+(i+1)+'"></button>';}).join('')+'</div>'+
  '<button class="go" id="dl">💾 設定ファイル(settei.json)を保存</button><p class="mini">android.py と同じフォルダに入れると、この名前と性格で動きます。実在の人の名前や、住所・電話番号は書かないでください。</p>'+
  '<h2>体の仕様</h2><table>'+
- [['大きさ','2号：高さ約25cm・はば約15cm(うでをふくむ)・奥行き約9cm<br>1号も同じ形'],['関節','4つ。首の左右(±60度)、首の上下(上20度・下25度)、左うで・右うで(0〜150度)'],['目','LED 2つ'],['口・耳','パソコンのスピーカーとマイク'],['頭脳','パソコンの中の会話AI。用意ができれば、ネットなしで動く'],['電源','サーボは5V 4AのACアダプター。電池は使わない'],['通信','USB。無線は使わないので、技適は関係しない'],['記録','会話はパソコンの中の kioku.json だけに残る'],['できないこと','歩く、物を持つ、火や刃物をあつかう、見守りの通報']].map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>';}).join('')+'</table>'+
+ [['大きさ','第2段：高さ約25cm・はば約15cm(うでをふくむ)・奥行き約9cm<br>第1段も同じ形'],['関節','4つ。首の左右(±60度)、首の上下(上20度・下25度)、左うで・右うで(0〜150度)'],['目','LED 2つ。第4段からは、パソコンのカメラで人の動きを見る(映像は保存しない)'],['はだ','第5段から。頭の感圧センサーで、ふれた長さが分かる'],['口・耳','パソコンのスピーカーとマイク'],['頭脳','パソコンの中の会話AI。用意ができれば、ネットなしで動く'],['電源','サーボは5V 4AのACアダプター。電池は使わない'],['通信','USB。無線は使わないので、技適は関係しない'],['記録','会話は kioku.json、教えたことは oboe.json。どちらもパソコンの中だけに残る'],['できないこと','歩く、物を持つ、火や刃物をあつかう、見守りの通報']].map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>';}).join('')+'</table>'+
  '<h2>しくみ</h2><p>「頭脳」と「体」は別の部品です。頭脳が「うなずく」と決めると、「つなぎ目」が関節の角度に直して体へ送ります。体を取りかえても、頭脳と会話の記録はそのまま使えます。</p>'+
  '<h2>うごき</h2><p>うなずく・くびをふる・手をふる・ばんざい・考える・左を見る・右を見る、の7つ。android.py の「うごき表」に書き足せば、ふやせます。</p>'+
- '<h2>変えるときの決まり</h2><ul><li>うごきを足したら、まず1号の画面で試し、そのあと2号に入れる。</li><li>サーボは4個まで。ふやすときは、電源と線を太い物に変える設計が必要。</li><li>実在の人の顔や声をまねるときは、本人の許可をとる。</li></ul>';
- function pull(){$('#pull').textContent='1号の工程4では「ollama pull '+s.model+'」と打ちます。';}
+ '<h2>変えるときの決まり</h2><ul><li>うごきを足したら、まず第1段の画面で試し、そのあと第2段に入れる。</li><li>サーボは4個まで。ふやすときは、電源と線を太い物に変える設計が必要。</li><li>実在の人の顔や声をまねるときは、本人の許可をとる。</li></ul>';
+ function pull(){$('#pull').textContent='第1段の工程4では「ollama pull '+s.model+'」と打ちます。';}
  all('[data-f]').forEach(function(f){f.oninput=function(){s[f.dataset.f]=f.value.trim()||DEF[f.dataset.f];save();pull();draw();};});
  all('[data-col]').forEach(function(b){b.onclick=function(){s.color=b.dataset.col;save();var y=P.scrollTop;vSpec();after();P.scrollTop=y;};});
  $('#dl').onclick=function(){
@@ -136,11 +139,11 @@ function vSpec(){
 
 /* ===== 部品 ===== */
 function vParts(){
- var h='<h2>2号の部品表</h2><p>持っている物にチェックを入れると、残りの金額が出ます。1号に部品はいりません。</p>';
+ var h='<h2>第2段の部品表</h2><p>持っている物にチェックを入れると、残りの金額が出ます。第1・3・4段に部品はいりません。</p>';
  DATA.parts.forEach(function(p){
   h+='<div class="pt" data-p="'+E(p.no)+'"><input type="checkbox" id="p'+E(p.no)+'" aria-label="'+E(p.name)+'を持っている"><span class="n">'+E(p.no)+'</span><label class="t" for="p'+E(p.no)+'"><b>'+E(p.name)+'</b><small>'+E(p.use)+(p.note?'。'+E(p.note):'')+'</small>'+(p.url?'<small>'+link(p.url,p.shop+'で見る')+'</small>':'')+'</label><span class="y">'+(p.qty>1?'×'+p.qty+'<br>':'')+(p.yen?yen(p.yen*p.qty):'要確認')+'</span></div>';});
  h+='<div class="sum" id="sum"></div><p class="mini">値段は'+E(DATA.updatedAt.replace(/-0?/,'年').replace(/-0?/,'月'))+'日までに各店で見た税込みの値です。送料は入っていません。店がちがっても、名前と仕様が合えば使えます。買う前に、店の今の値段をご確認ください。</p>'+
- '<h2>道具</h2><ul><li>カッター、はさみ、定規、カッターマット</li><li>木工用接着剤、両面テープ、セロハンテープ</li><li>小さなプラスドライバー</li><li>パソコン(Windows か Mac)、A4を印刷できるプリンター(コンビニの印刷でもよい)</li></ul><p>はんだごてと3Dプリンターは使いません。</p><a class="go sub" href="kousaku-kata.html">✂️ 型紙を開く</a><a class="go" href="#b1">2号を作る ▶</a>';
+ '<h2>あとの段で使う部品</h2>'+DATA.later.map(function(p){return '<div class="pt"><span class="n">'+E(p.no)+'</span><span class="t"><b>'+E(p.name)+'</b><small>'+E(p.use)+(p.note?'。'+E(p.note):'')+'</small>'+(p.url?'<small>'+link(p.url,p.shop+'で見る')+'</small>':'')+'</span><span class="y">'+(p.yen?yen(p.yen):'要確認')+'</span></div>';}).join('')+'<h2>道具</h2><ul><li>カッター、はさみ、定規、カッターマット</li><li>木工用接着剤、両面テープ、セロハンテープ</li><li>小さなプラスドライバー</li><li>パソコン(Windows か Mac)、A4を印刷できるプリンター(コンビニの印刷でもよい)</li></ul><p>第5段までは、はんだごてと3Dプリンターを使いません。</p><a class="go sub" href="kousaku-kata.html">✂️ 型紙を開く</a><a class="go" href="#b1">第2段を作る ▶</a>';
  P.innerHTML=h;
  function sum(){var t=0,u=0;DATA.parts.forEach(function(p){var o=!!S.have[p.no];$('[data-p="'+p.no+'"]').classList.toggle('have',o);$('#p'+p.no).checked=o;if(!o){if(p.yen)t+=p.yen*p.qty;else u++;}});
   $('#sum').innerHTML='あと <b>'+yen(t)+'</b>'+(u?' ＋ 値段が要確認の部品 '+u+'種類':'');}
@@ -169,10 +172,10 @@ function after(){
  draw();
 }
 function show(){
- var h=location.hash.slice(1)||'make',m=/^([abc])(\d)$/.exec(h),tab=m?'make':h;
+ var h=location.hash.slice(1)||'make',m=/^([a-z])(\d)$/.exec(h),tab=m?'make':h;
  if('speechSynthesis' in window)speechSynthesis.cancel();
  cancelAnimationFrame(raf);now=Object.assign({},HOME);
- if(m&&K[m[1]].steps[m[2]-1])vStep(m[1],m[2]-1);
+ if(m&&K[m[1]]&&K[m[1]].steps[m[2]-1])vStep(m[1],m[2]-1);
  else if(h==='spec')vSpec();
  else if(h==='parts'||h==='world'){if(DATA)(h==='parts'?vParts:vWorld)();else P.innerHTML='<p class="empty">読みこめませんでした。電波のよい所で、開き直してください。</p>';}
  else{tab='make';vMake();}
@@ -182,5 +185,5 @@ function show(){
 }
 window.addEventListener('hashchange',show);
 show();
-fetch('data/android.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){DATA=d;if(/^#(parts|world)$/.test(location.hash))show();}).catch(function(){});
+fetch('data/android.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){DATA=d;if(!/^#(spec|[a-z]\d)$/.test(location.hash))show();}).catch(function(){});
 })();

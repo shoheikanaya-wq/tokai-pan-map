@@ -1,4 +1,4 @@
-// ぷらっと工作 アンドロイド  体のプログラム  1.0
+// ぷらっと工作 アンドロイド  体のプログラム  2.0
 // 対象: Arduino Uno R4 Minima(5V で動く Uno 型)
 // パソコンの android.py から角度を受け取り、サーボ4個と目のLEDを動かします。
 #include <Servo.h>
@@ -45,7 +45,11 @@ void rest() {
 
 void handle() {
   if (line[0] == '?') {
-    Serial.println("ANDROID 1");
+    Serial.println("ANDROID 2");
+  } else if (line[0] == 'A') {      // センサーの値を返す(A0=さわる, A1=筋肉)
+    char out[24];
+    snprintf(out, sizeof(out), "A %d %d", analogRead(A0), analogRead(A1));
+    Serial.println(out);
   } else if (line[0] == 'S') {
     for (int i = 0; i < 4; i++) goalDeg[i] = nowDeg[i];
     rest();

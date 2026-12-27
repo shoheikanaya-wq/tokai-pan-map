@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""ぷらっと工作 アンドロイド  頭脳のプログラム  1.0
+"""ぷらっと工作 アンドロイド  頭脳のプログラム  2.0
 使い方(パソコンの黒い画面で):
   python android.py sim          画面の中の体
   python android.py arduino      机の上の体(Arduino)
@@ -9,14 +9,20 @@
   --test   会話はせず、うごきを順番に試す(試運転)
   --mute   声を出さない
   --ear    マイクで聞く(vosk と sounddevice が必要)
+  --mane   カメラで見て、人の動きをまねる(mediapipe と pose_landmarker_lite.task が必要)
+  --touch  さわられたら反応する(Arduino の A0 に感圧センサー)
+  --muscle 筋肉の合図で右うでを動かす(Arduino の A1 に筋電センサー)
+           ※ センサーを体にはる間は、コンセントにつながった機器を全部外すこと
   --port COM3   Arduino のつなぎ口(人型ロボの時は、有線LANの名前)を自分で決める
 ライセンス: CC BY 4.0(ぷらっと東海 ぷらっと工作)
 """
-import argparse, json, os, re, sys, threading, time, urllib.request
+import argparse, json, math, os, re, sys, threading, time, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SETTEI = os.path.join(HERE, "settei.json")   # 仕様(名前・性格など)
 KIOKU = os.path.join(HERE, "kioku.json")     # 会話の記録(このパソコンの中だけ)
+OBOE = os.path.join(HERE, "oboe.json")       # 「おぼえて」と言われたこと(同じく中だけ)
+POSE_MODEL = os.path.join(HERE, "pose_landmarker_lite.task")
 
 # ===== 1. 仕様 =====
 SPEC = {
@@ -175,10 +181,17 @@ class ArduinoBody:
     def _send(self, text):
         with self.lock:
             self.s.write(text.encode("ascii"))
-            self.s.reset_input_buffer()
 
     def pose(self, j, eye):
         self._send("P %d %d %d %d %d\n" % (round(j["pan"]), round(j["tilt"]), round(j["left"]), round(j["right"]), eye))
+
+    def sensors(self):
+        """センサーの値(さわる, 筋肉)。0〜1023"""
+        with self.lock:
+            self.s.reset_input_buffer()
+            self.s.write(b"A\n")
+            w = self.s.readline().split()
+        return (int(w[1]), int(w[2])) if len(w) == 3 and w[0] == b"A" else None
 
     def stop(self): self._send("S\n")
 
@@ -216,6 +229,7 @@ class Player:
     """うごき表をなめらかに再生する"""
     def __init__(self, body):
         self.body, self.now, self.thread, self.halt = body, dict(HOME), None, threading.Event()
+        self.lock, self.stopped = threading.RLock(), False
         body.pose(self.now, 1)
 
     def play(self, name, wait=False):
@@ -224,10 +238,12 @@ class Player:
         if hasattr(self.body, "gesture"):   # 自分のうごきを持っている体
             self.body.gesture(name)
             return
-        self.cancel()
-        self.halt.clear()
-        self.thread = threading.Thread(target=self._run, args=(MOVES[name],), daemon=True)
-        self.thread.start()
+        with self.lock:
+            self.cancel()
+            self.halt.clear()
+            self.stopped = False
+            self.thread = threading.Thread(target=self._run, args=(MOVES[name],), daemon=True)
+            self.thread.start()
         if wait:
             self.thread.join()
 
@@ -250,19 +266,33 @@ class Player:
         except Exception as e:
             print("\n※ 体との通信が切れました: %s" % e)
 
+    def follow(self, target, speed=8):
+        """まねる・筋肉の合図: 目標へ少しずつ近づける(1回に speed 度まで)"""
+        with self.lock:
+            if self.stopped or (self.thread and self.thread.is_alive()):
+                return
+            for k, v in target.items():
+                lo, hi = LIMIT[k]
+                d = min(hi, max(lo, v)) - self.now[k]
+                self.now[k] += max(-speed, min(speed, d))
+            self.body.pose(self.now, 1)
+
     def cancel(self):
         if self.thread and self.thread.is_alive():
             self.halt.set()
             self.thread.join(1)
 
     def stop(self):
-        self.cancel()
-        self.body.stop()
+        with self.lock:
+            self.stopped = True
+            self.cancel()
+            self.body.stop()
 
 # ===== 4. 頭脳 =====
 class Brain:
     def __init__(self, spec):
         self.spec, self.log, self.warned = spec, load_json(KIOKU, []), False
+        self.facts = load_json(OBOE, [])
         self.system = (
             "あなたは「%(name)s」という名前のロボットです。役目は%(role)s。話し方は%(tone)s。"
             "日本語で、2文までで短く答えます。絵文字や記号は使いません。"
@@ -272,7 +302,10 @@ class Brain:
             + "、".join(MOVES) + "。例: [うなずく]はい、分かりました。")
 
     def think(self, text):
-        msgs = [{"role": "system", "content": self.system}] + self.log[-12:] + [{"role": "user", "content": text}]
+        system = self.system
+        if self.facts:
+            system += "おぼえていること: " + " / ".join(self.facts) + "。関係があるときだけ使います。"
+        msgs = [{"role": "system", "content": system}] + self.log[-12:] + [{"role": "user", "content": text}]
         data = json.dumps({"model": self.spec["model"], "messages": msgs, "stream": False}).encode()
         url = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434") + "/api/chat"
         try:
@@ -302,10 +335,18 @@ class Brain:
                 return move, say
         return "うなずく", "はい。「%s」ですね。" % text
 
-    def forget(self):
+    def remember(self, text):
+        self.facts = (self.facts + [text[:100]])[-50:]
+        with open(OBOE, "w", encoding="utf-8") as f:
+            json.dump(self.facts, f, ensure_ascii=False, indent=1)
+
+    def forget(self, everything=False):
         self.log = []
-        if os.path.exists(KIOKU):
-            os.remove(KIOKU)
+        if everything:
+            self.facts = []
+        for p in [KIOKU] + ([OBOE] if everything else []):
+            if os.path.exists(p):
+                os.remove(p)
 
 
 def split_move(raw):
@@ -362,15 +403,125 @@ class Ear:
                         print(text)
                         return text
 
-# ===== 6. 動かす =====
+# ===== 6. 目とはだ(まねる・さわる・筋肉) =====
+def pose_to_joints(p):
+    """カメラに写った人の点から、ロボットの角度を決める。鏡のように、向かい合って同じ側が動く"""
+    out = {}
+    for shoulder, wrist, joint in ((11, 15, "right"), (12, 16, "left")):   # 人の左うで→ロボットの右うで
+        a, b = p[shoulder], p[wrist]
+        if min(a.visibility, b.visibility) > 0.5:
+            out[joint] = math.degrees(math.atan2(abs(b.x - a.x), b.y - a.y))   # 真下が0、真上が180
+    if min(p[0].visibility, p[7].visibility, p[8].visibility) > 0.5:
+        half = abs(p[7].x - p[8].x) / 2
+        if half > 0.005:
+            out["pan"] = -45 * max(-1, min(1, (p[0].x - (p[7].x + p[8].x) / 2) / half))
+    return out
+
+
+def start_mane(player):
+    if not os.path.exists(POSE_MODEL):
+        sys.exit("pose_landmarker_lite.task が、android.py と同じフォルダにありません。")
+    import cv2
+    import mediapipe as mp
+    from mediapipe.tasks import python as tasks
+    from mediapipe.tasks.python import vision
+    with open(POSE_MODEL, "rb") as f:
+        opt = vision.PoseLandmarkerOptions(base_options=tasks.BaseOptions(model_asset_buffer=f.read()),
+                                           running_mode=vision.RunningMode.VIDEO)
+    cam = cv2.VideoCapture(int(os.environ.get("CAMERA", "0")))
+    if not cam.isOpened():
+        sys.exit("カメラが開けません。ほかのアプリがカメラを使っていないか、許可がオンか見てください。")
+    print("カメラで見ています(映像は保存しません)")
+
+    def loop():
+        t0, seen = time.time(), time.time()
+        with vision.PoseLandmarker.create_from_options(opt) as lm:
+            while True:
+                ok, img = cam.read()
+                if not ok:
+                    time.sleep(0.05)
+                    continue
+                img = mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+                r = lm.detect_for_video(img, int((time.time() - t0) * 1000))
+                j = pose_to_joints(r.pose_landmarks[0]) if r.pose_landmarks else {}
+                if j:
+                    seen = time.time()
+                    player.follow(j)
+                elif time.time() - seen > 1:      # 人がいなくなったら、もとの姿勢へ
+                    player.follow(HOME, 3)
+    threading.Thread(target=loop, daemon=True).start()
+
+
+def read_idle(board, ch):
+    """何もしていない時の値をはかり、反応する境目を決める"""
+    vals = []
+    end = time.time() + 3
+    while time.time() < end:
+        v = board.sensors()
+        if v:
+            vals.append(v[ch])
+        time.sleep(0.02)
+    if not vals:
+        sys.exit("センサーの値が読めません。body.ino の新しい版を書きこんでください。")
+    line = max(vals) + 80
+    if line > 1000:
+        sys.exit("センサーの値が高すぎます。線がぬけていないか見てください。")
+    return line
+
+
+def start_sensor(board, player, touch, muscle, show):
+    lines = {}
+    if touch:
+        print("さわらずに、3秒待ってください…")
+        lines[0] = read_idle(board, 0)
+    if muscle:
+        print("うでの力をぬいて、3秒待ってください…")
+        lines[1] = read_idle(board, 1)
+    print("準備ができました。")
+
+    def loop():
+        since, n = None, 0
+        while True:
+            try:
+                v = board.sensors()
+            except Exception as e:
+                print("\n※ センサーとの通信が切れました: %s" % e)
+                return
+            if v and touch:
+                if v[0] > lines[0]:
+                    since = since or time.time()
+                elif since:                       # はなした時に反応する。長くさわると、ばんざい
+                    player.play("ばんざい" if time.time() - since > 1 else "うなずく")
+                    since = None
+            if v and muscle:
+                player.follow({"right": 90 if v[1] > lines[1] else 0}, 6)
+            n += 1
+            if v and show and n % 25 == 0:
+                print("さわる %4d(境目 %s) 筋肉 %4d(境目 %s)" % (v[0], lines.get(0, "-"), v[1], lines.get(1, "-")))
+            time.sleep(0.02)
+    threading.Thread(target=loop, daemon=True).start()
+
+# ===== 7. 動かす =====
 def main():
     ap = argparse.ArgumentParser(description="ぷらっと工作 アンドロイド")
     ap.add_argument("body", nargs="?", default="sim", choices=["sim", "arduino", "none", "r1", "g1"])
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--mute", action="store_true")
     ap.add_argument("--ear", action="store_true")
+    ap.add_argument("--mane", action="store_true")
+    ap.add_argument("--touch", action="store_true")
+    ap.add_argument("--muscle", action="store_true")
     ap.add_argument("--port")
     a = ap.parse_args()
+    senses = a.mane or a.touch or a.muscle
+    if senses and a.body in ("r1", "g1", "none"):
+        ap.error("--mane --touch --muscle は、sim か arduino の体で使います")
+    if a.mane and a.muscle:
+        ap.error("--mane と --muscle は、いっしょに使えません")
+    if a.muscle:
+        print("⚠ 筋電センサーを使います。パソコンの充電器、ACアダプター、モニターなど、コンセントにつながる線を全部外してください。")
+        if input("全部外したら「はい」と入れてください> ").strip() != "はい":
+            sys.exit("やめました。")
     spec = dict(SPEC)
     spec.update({k: str(v) for k, v in load_json(SETTEI, {}).items() if k in SPEC and v})
     ear = Ear() if a.ear else None
@@ -390,7 +541,16 @@ def main():
         if voice:
             voice = speak(say)
 
+    if a.touch or a.muscle:
+        start_sensor(body if a.body == "arduino" else ArduinoBody(a.port), player, a.touch, a.muscle, a.test)
+    if a.mane:
+        start_mane(player)
+
     try:
+        if a.test and senses:
+            print("試しています。終わるときは Ctrl と C をいっしょにおします。")
+            while True:
+                time.sleep(1)
         if a.test:
             for name in ["手をふる"] if hasattr(body, "gesture") else MOVES:
                 print("試運転:", name)
@@ -400,7 +560,7 @@ def main():
             return
         brain = Brain(spec)
         act("手をふる", spec["greeting"])
-        print("(「とまれ」で体を止める /「わすれて」で記録を消す /「おわり」で終わる)")
+        print("(「とまれ」で体を止める /「おぼえて〇〇」で覚える /「わすれて」で会話の記録、「ぜんぶわすれて」で全部を消す /「おわり」で終わる)")
         while True:
             text = (ear.listen() if ear else input("あなた> ")).strip()
             if not text:
@@ -410,6 +570,15 @@ def main():
             if text in ("とまれ", "止まれ", "ストップ"):
                 player.stop()
                 print("体を止めました。")
+            elif text in ("うごいて", "動いて"):
+                player.stopped = False
+                act("うなずく", "はい、動きます。")
+            elif re.match(r"(おぼえて|覚えて)[、。:：\s]*\S", text):
+                brain.remember(re.sub(r"^(おぼえて|覚えて)[、。:：\s]*", "", text))
+                act("うなずく", "はい、おぼえました。")
+            elif text in ("ぜんぶわすれて", "全部忘れて"):
+                brain.forget(True)
+                act("うなずく", "おぼえたことも、全部消しました。")
             elif text in ("わすれて", "忘れて"):
                 brain.forget()
                 act("うなずく", "会話の記録を消しました。")

@@ -20,14 +20,7 @@
 .go{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin:12px 0 0;border:0;border-radius:14px;background:#7a4b20;color:#fff!important;font-size:18px;font-weight:900;font-family:inherit;text-decoration:none;cursor:pointer;box-sizing:border-box;text-align:center}
 .go.sub{background:#fff;color:#5a3714!important;border:2px solid #7a4b20;font-size:16px;min-height:50px}
 .go[disabled]{background:#cbbfae}
-/* 号のカード */
-.kit{display:grid;grid-template-columns:58px 1fr;gap:2px 12px;align-items:center;margin:10px 0 0;padding:12px;border-radius:16px;border:2px solid #dcc9a2;background:#fffdf8;text-decoration:none;color:#3b2511!important}
-.kit .g{grid-row:1/4;display:flex;flex-direction:column;align-items:center;justify-content:center;width:58px;height:70px;border-radius:12px;background:#d9701f;color:#fff;font-size:30px;font-weight:900;line-height:1}
-.kit .g small{font-size:13px;margin-top:3px}
-.kit b{font-size:19px;line-height:1.3}
-.kit span{font-size:15px;line-height:1.5;font-weight:500}
-.kit .m{font-weight:900;color:#a34a0c}
-.bar{height:10px;border-radius:9px;background:#efe3c9;overflow:hidden;margin:4px 0 0;grid-column:2}
+.bar{height:10px;border-radius:9px;background:#efe3c9;overflow:hidden;margin:6px 0 0}
 .bar i{display:block;height:100%;background:#4f8a4a}
 /* 工程 */
 .dots{display:flex;gap:4px;margin:10px 0 0}
@@ -89,4 +82,22 @@ th{background:#f6eedc;color:#5a3714;width:6.2em}
 .rb .p{font-weight:900;color:#a34a0c}
 .tag{display:inline-block;padding:1px 10px;border-radius:8px;font-size:13px;font-weight:900;color:#fff;background:#6b5a48}
 .tag.yes{background:#3f7a3a}.tag.no{background:#a32a1d}
-@media(min-width:640px){.kits{display:grid;grid-template-columns:1fr;gap:0}}
+/* 軌跡 */
+.road{list-style:none;padding:0!important;margin:14px 0 0!important}
+.road li{position:relative;margin:0!important;padding:0 0 12px}
+.road li::before{content:'';position:absolute;left:22px;top:24px;bottom:-24px;width:4px;background:#e3d3b0}
+.road li:last-child::before{display:none}
+.road li.done::before{background:#4f8a4a}
+.road a{position:relative;display:grid;grid-template-columns:48px 1fr;gap:12px;text-decoration:none;color:#3b2511!important;font-weight:500}
+.road .no{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#fff;border:3px solid #d9701f;color:#a34a0c;font-size:20px;font-weight:900;box-sizing:border-box}
+.road .done .no{background:#4f8a4a;border-color:#4f8a4a;color:#fff}
+.road .cur .no{background:#d9701f;color:#fff;box-shadow:0 0 0 4px #f7d9b8}
+.road .bd2{display:block;padding:10px 12px;border-radius:14px;border:2px solid #e8dabb;background:#fffdf8;font-size:15px;line-height:1.55}
+.road .cur .bd2{border-color:#d9701f}
+.road .bd2>span{display:block}
+.road b{font-size:20px;line-height:1.3;margin-right:8px}
+.road .tag{font-style:normal;font-size:12px;vertical-align:3px;background:#3f7a3a}
+.road .tag.now{background:#b8560d}
+.road .pw{font-weight:900;color:#7a4b20}
+.road .m{font-weight:800;color:#a34a0c;font-size:14px}
+.bd{margin:8px 0 0!important;font-weight:900}

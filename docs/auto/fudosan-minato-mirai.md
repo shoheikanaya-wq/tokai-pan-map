@@ -37,7 +37,7 @@ data/fudosan.json、data/minato.json、mirai.html の ITEMS の中の行だけ�
 - 工作=東海4県の「ものづくり体験・工場見学」(工場見学、陶芸・木工・ガラスなどの体験教室、ものづくりの博物館・科学館など)
 - 既存と同じ形(checkedAt つき)、重複なし、県が偏らないように
 - 工場見学・体験は、受け付けているか・予約の要否・料金を公式で確かめられたものだけ書く。登山道は通行止めがないか自治体などで確かめ、冬の通行止めなど危ない所は分かる範囲で一言
-- 工作のアンドロイドのページ(kousaku-kiseki.html「組み立て説明書」。2026-12-27 に作り直した)は、毎週月曜だけ見直す。書きかえるのは **data/android.json だけ**(部品の値段・販売状況、人型ロボの値段、自作できる設計、世の中の動き、出どころ、updatedAt)。別ブランチ auto/kousaku-android-YYYYMMDD で承認待ちのPR。変化がなければ何もしない
+- 工作のアンドロイドのページ(kousaku-kiseki.html「アンドロイド誕生までの軌跡」。2026-12-27 に作り直した)は、毎週月曜だけ見直す。書きかえるのは **data/android.json だけ**(部品の値段・販売状況(parts・later)、誕生のあとに育てる力の今(future)、人型ロボの値段、自作できる設計、世の中の動き、出どころ、updatedAt)。別ブランチ auto/kousaku-android-YYYYMMDD で承認待ちのPR。変化がなければ何もしない
   - 工程の文(assets/android-steps.js)、画面、型紙(kousaku-kata.html)、プログラム(android-kit/)は自動で変えない。直したほうがよい所を見つけたら、PRの説明と progress に書く
   - 書く相手は「はじめて作る、だれか」。特定の人の計画・名前・進み具合は書かない
   - status の when は past(もうできる)/ now(動きはじめている)/ fut(これから)。robots の program は yes(自作プログラムで動かせる)/ no / ask(店に確認)で、yes・no は出どころで確かめたときだけ
