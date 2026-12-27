@@ -269,6 +269,33 @@
       "area": "田口新田",
       "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
+    },
+    {
+      "placeId": "static-komono-pakupaku",
+      "name": "パン屋PakuPaku 菰野店",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県三重郡菰野町潤田369-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "059-394-5055",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "子どもから大人まで楽しめるパンを焼く、潤田の店",
+      "highlights": [
+        "手づくりのパン",
+        "いなべ市に姉妹店Kollwitz"
+      ],
+      "representativeProduct": "",
+      "area": "潤田",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "pick": true,
+      "zone": "市内"
     }
   ],
   "zones": [
