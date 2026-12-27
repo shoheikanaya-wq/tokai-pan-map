@@ -125,6 +125,34 @@
       "zone": "北勢・藤原"
     },
     {
+      "placeId": "static-inabe-kollwitz",
+      "name": "Kollwitz（コルヴィッツ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県いなべ市北勢町阿下喜729-46",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-86-7614",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "パンとかわいいドーナツが並ぶ、阿下喜のパン屋",
+      "highlights": [
+        "パン",
+        "ドーナツ"
+      ],
+      "representativeProduct": "",
+      "area": "北勢町",
+      "landmark": "阿下喜駅の近く",
+      "checkedAt": "2026-12-27",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "pick": true,
+      "zone": "北勢・藤原"
+    },
+    {
       "placeId": "static-inabe-knutt",
       "name": "Bakery knutt（クヌート）",
       "rating": 0,
