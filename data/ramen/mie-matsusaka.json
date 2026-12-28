@@ -1,0 +1,103 @@
+{
+  "source": "static-public-info",
+  "updatedAt": "2026-12-28",
+  "attribution": "ぷらっと東海が、公式の案内や地域の情報で営業を確認したお店です。お店は場所ごとに地区を分けて「○選」として紹介しています(地区の分け方は、ぷらっと東海が住所をもとに決めました。並びは順位ではありません)。営業時間は、公式の案内で確認できたものだけを載せています。「要確認」とあるお店や、閉店・移転などの最新情報は、お出かけ前に「地図」ボタンや各店の公式情報でご確認ください。",
+  "zones": [
+    {
+      "name": "中心部",
+      "hint": "高町・中央町"
+    },
+    {
+      "name": "北部",
+      "hint": "三雲のあたり・大塚町"
+    }
+  ],
+  "shops": [
+    {
+      "name": "麺屋 龍",
+      "catchphrase": "白菜と豚肉が入る、天理スタミナ系のラーメン",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市高町422-13",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "高町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "中心部"
+    },
+    {
+      "name": "うま屋 松阪店",
+      "catchphrase": "チャーハンも頼める、駅から歩ける豚骨の店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市中央町552-1",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "中央町",
+      "landmark": "松阪駅から歩いて約11分",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "中心部"
+    },
+    {
+      "name": "横浜家系ラーメン 松浦家",
+      "catchphrase": "ゆったりした店内で味わう家系ラーメン",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市大塚町370-1",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "大塚町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "name": "らーめん まるかん 松阪こむぎむら店",
+      "catchphrase": "小麦の店が集まる「こむぎむら」の中のラーメン店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市中道町530-4",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "中道町",
+      "landmark": "フードパークこむぎむらの中",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "name": "ラーメン横綱 松阪店",
+      "catchphrase": "豚骨しょうゆで知られるチェーンの松阪の店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市小津町604-5",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "小津町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部"
+    },
+    {
+      "name": "町田商店 松阪店",
+      "catchphrase": "家系ラーメンのチェーン店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県松阪市久米町1201",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "久米町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部"
+    }
+  ]
+}
