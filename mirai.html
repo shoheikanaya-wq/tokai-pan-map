@@ -28,9 +28,20 @@ main{max-width:600px;margin:0 auto;padding:10px 12px 28px}
 .meta{margin-top:3px;font-size:12px;font-weight:800;color:#2a5aa8}
 .card p{margin:4px 0 0;font-size:13px;line-height:1.55;color:#33415c}
 .src{display:inline-block;margin-top:5px;font-size:11px;color:#6a7894;text-decoration:underline}
-.filter{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:12px 0 0}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0 0}
 .filter button{min-height:44px;border-radius:12px;border:2px solid #c9d6ea;background:#fff;color:#1d3a6e;font-weight:900;font-size:13px;padding:2px}
 .filter button.on{background:#1d3a6e;border-color:#1d3a6e;color:#fff}
+.own{display:inline-block;margin-left:4px;padding:1px 7px;border-radius:999px;background:#e4ecf9;color:#1d3a6e;font-size:11px;font-weight:900}
+details.more{margin-top:7px;border-top:1px dashed #c9d6ea;padding-top:5px}
+details.more summary{cursor:pointer;min-height:32px;display:flex;align-items:center;font-size:13px;font-weight:900;color:#2a5aa8;list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"▶";font-size:10px;margin-right:6px}
+details.more[open] summary::before{content:"▼"}
+details.more ul{margin:2px 0 6px;padding-left:18px;font-size:13px;line-height:1.6;color:#33415c}
+.box{margin:6px 0 0;padding:7px 9px;border-radius:10px;font-size:13px;line-height:1.55}
+.box b{display:block;font-size:12px;margin-bottom:1px}
+.box.tip{background:#eaf7ef;color:#1f5b3a}
+.box.rare{background:#fff4dc;color:#6b4a07}
 .note{margin-top:14px;font-size:11px;line-height:1.6;color:#6a7894}
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -39,14 +50,14 @@ main{max-width:600px;margin:0 auto;padding:10px 12px 28px}
  <div class="hero">
  <div class="top"><div><h1>🚄 ぷらっと未来</h1><div class="sub">東海のこれから — できるもの・変わるもの</div></div><a href="index.html">← ホーム</a></div>
  <div class="banner" role="img" aria-label="ぷらっと未来"></div>
- <p class="lead">東海4県で、これから開業・開通するものを近い順に並べました。「豊田市と周辺」で豊田・岡崎・知立あたり、「交通・道路」で道路や鉄道の予定だけにしぼれます。「あと◯日」は今日から数えた目安です。</p>
+ <p class="lead">東海4県で、これから開業・開通するものを近い順に並べました。「豊田市と周辺」で豊田・岡崎・知立あたり、「交通・道路」で道路や鉄道の予定だけに、「市・県の事業」で市や県が進めている事業だけにしぼれます。「くわしく見る」を開くと、細かい情報や、お出かけ前に知っておくと役立つことが読めます。「あと◯日」は今日から数えた目安です。</p>
  </div>
- <div class="filter" id="filter"><button type="button" data-a="all" class="on">東海ぜんぶ</button><button type="button" data-a="t">🚗 豊田市と周辺</button><button type="button" data-a="k">🚦 交通・道路</button></div>
+ <div class="filter" id="filter"><button type="button" data-a="all" class="on">東海ぜんぶ</button><button type="button" data-a="t">🚗 豊田市と周辺</button><button type="button" data-a="k">🚦 交通・道路</button><button type="button" data-a="c">🏛 市・県の事業</button></div>
  <div id="list"></div>
  <p class="note">日付は各社・行政の公表情報をもとにした予定です。「春」「年度中」などは目安の日付で数えています。予定は変わることがあるので、お出かけ前は出典で最新情報を確かめてください。(各情報は少しずつ見直しています)</p>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっと未来</div>
- <div>Ver.1.22</div>
+ <div>Ver.1.23</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
@@ -65,7 +76,7 @@ var ITEMS=[
  {t:'名鉄三河線 若林駅の高架化',p:'豊田市(若林駅付近)',when:'2026年3月28日 高架に切り替え',date:'2026-03-28',done:true,e:'🚃',a:'t',k:1,
   d:'若林駅が高架ホームになり、国道155号豊田南バイパスに通じる道を含む踏切4か所がなくなりました。仮線の撤去などはこれからです。',
   s:'https://trafficnews.jp/post/636164'},
- {t:'豊田安城線バイパス(安城市新田町〜池浦町)',p:'安城市(新田町〜池浦町)',when:'2026年4月25日 開通',date:'2026-04-25',done:true,e:'🛣',a:'t',r:'mikawa',k:1,
+ {t:'豊田安城線バイパス(安城市新田町〜池浦町)',m:'愛知県の事業',c:1,p:'安城市(新田町〜池浦町)',when:'2026年4月25日 開通',date:'2026-04-25',done:true,e:'🛣',a:'t',r:'mikawa',k:1,
   d:'豊田市と安城市を結ぶ主要地方道の、安城市内の約0.9kmが開通しました。愛知県が整備した新しい道路です。',
   s:'https://www.pref.aichi.jp/soshiki/dourokensetsu/toyotaanjosenkaistuu.html'},
  {t:'μPLAT 豊田市(豊田市駅の高架下)',p:'豊田市若宮町(名鉄豊田市駅)',when:'2026年8月26日 開業',date:'2026-08-26',done:true,e:'🛍',a:'t',
@@ -74,13 +85,21 @@ var ITEMS=[
  {t:'トヨタの新しい研究拠点(フォレスタヒルズ跡)',p:'豊田市(旧フォレスタヒルズ)',when:'2028年3月 完成目標',date:'2028-03-31',e:'🤖',a:'t',
   d:'AIやロボットなどの研究拠点。緑地や歩道、駐車場の一般開放や、市民が使えるホール・レストランも計画されています。',
   s:'https://www.kenbiya.com/ar/ns/region/toukai/10536.html'},
- {t:'豊田市駅まわりの再整備 全面完成',p:'豊田市(豊田市駅・新豊田駅周辺)',when:'2029年度末 完成目標',date:'2030-03-31',e:'🚉',a:'t',k:1,
+ {t:'豊田市駅まわりの再整備 全面完成',m:'豊田市の事業',c:1,
+  more:['西口・駅の中・東口の3エリアを、順に整備します。','駅の中: 北改札の新設、南北通路の混雑をへらす工事、コンコースの拡幅、階段・エレベーター・トイレの新設。','西口: バスのりばの集約。東口: 交通広場と「まちなか広場」。','ペデストリアンデッキは、地震への備えとバリアフリー化を進めます。','(2025年7月時点の情報にもとづきます)'],
+  tip:'西口のバスのりばは段階的に位置が変わり、一般車が通れない道も出ています。バスや送迎で使う日は、市の案内で最新の乗りばを確かめてください。',
+  rare:'東口の交通広場には、一般車の送迎10台分、タクシー3台分、障がい者用1台分がつくられる計画です。',
+p:'豊田市(豊田市駅・新豊田駅周辺)',when:'2029年度末 完成目標',date:'2030-03-31',e:'🚉',a:'t',k:1,
   d:'西口・駅の中・東口の3エリアを順に整備。駅前を人が歩いて楽しめる広い空間に生まれ変わらせる計画です。',
   s:'https://skyscrapers-and-urbandevelopment.com/86117/'},
  {t:'東岡崎駅 北口の新しい駅ビル',p:'岡崎市(名鉄東岡崎駅)',when:'2029年度内 完成予定',date:'2030-03-31',e:'🏢',a:'t',
   d:'北口に地上9階の複合施設。お店・事務所・公共施設が入ります。',
   s:'https://www.watch.impress.co.jp/docs/news/1577309.html'},
- {t:'知立駅の高架化(名鉄名古屋本線・三河線)',p:'知立市(名鉄知立駅)',when:'2027年3月13日 名古屋方面も高架に(全体の完了は2031年度の予定)',date:'2032-03-31',e:'🚃',a:'t',k:1,
+ {t:'知立駅の高架化(名鉄名古屋本線・三河線)',
+  more:['切り替えの作業は、3月12日(金)の終電後から13日(土)の始発前までの予定です。','延期になったときの予備日は3月13日と3月19日です。','名古屋方面の下りホームは、今の5番線から高架の6番線に変わります。','駅の中の一部の通路も変わります(場所はくわしく発表されていません)。','西側の踏切は、工事の前はいちばん混む時間に1時間あたり約41分閉まっていました。東側(名古屋本線と三河線が並ぶ所)は、約47分から約23分になる見込みです。'],
+  tip:'3月13日の朝からは、名古屋方面の乗りばが6番線になります。駅の案内を見て、いつもより少し早めに動くと安心です。',
+  rare:'名古屋本線の豊橋方面は2023年3月21日に高架になりました。三河線は、2024年3月16日(豊田方面)と12月21日(碧南方面)に、仮の線路へ切り替わっています。',
+p:'知立市(名鉄知立駅)',when:'2027年3月13日 名古屋方面も高架に(全体の完了は2031年度の予定)',date:'2032-03-31',e:'🚃',a:'t',k:1,
   d:'知立駅まわり約5kmを高架にして、踏切10か所をなくす工事。豊橋方面は2023年3月に高架になり、名古屋方面も2027年3月13日の始発から高架に切り替わる予定です。三河線は2027年度に切り替える予定です。',
   s:'https://www.pref.aichi.jp/press-release/2026chiryukoukakirikae.html'},
  {t:'ザ・ランドマーク名古屋栄',p:'名古屋市中区(栄)',when:'2026年6月11日 開業',date:'2026-06-11',done:true,e:'🏙',
@@ -107,7 +126,7 @@ var ITEMS=[
  {t:'中部国際空港 代替滑走路',p:'愛知県常滑市(セントレア)',when:'2028年3月31日(供用予定)',date:'2028-03-31',e:'✈',k:1,
   d:'今の滑走路の補修中も空港を動かせるようになり、完全24時間運用をめざします。',
   s:'https://www.mlit.go.jp/report/press/kouku18_hh_000058.html'},
- {t:'名古屋岡崎線バイパス 豊明中央工区',p:'愛知県豊明市(沓掛町勅使〜小所)',when:'2032年度 完成予定(月日は未発表)',date:'2033-03-31',e:'🛣',r:'owari',k:1,
+ {t:'名古屋岡崎線バイパス 豊明中央工区',m:'愛知県の事業',c:1,p:'愛知県豊明市(沓掛町勅使〜小所)',when:'2032年度 完成予定(月日は未発表)',date:'2033-03-31',e:'🛣',r:'owari',k:1,
   d:'名古屋〜岡崎の約26kmのバイパスで、最後に残っている約3kmの4車線道路をつくる愛知県の工事です。2026年3月に刈谷との境の区間が開通し、これで全線がつながることになります。',
   s:'https://www.pref.aichi.jp/uploaded/attachment/492385.pdf'},
  {t:'名古屋駅地区再開発(名鉄名古屋駅)',p:'名古屋市中村区(名駅)',when:'完成時期は未定(2026年度中に見直しの方向性を公表予定)',date:null,e:'🏗',
@@ -126,6 +145,12 @@ var ITEMS=[
  {t:'新東名高速道路 全線開通(新秦野IC〜新御殿場IC)',p:'神奈川県〜静岡県(約25km)',when:'開通時期は未定(2027年度の予定から1年以上の遅れ)',date:null,e:'🛣',r:'shizuoka',k:1,
   d:'新東名で最後に残る区間です。難所の高松トンネルで工事が難しく、2027年度としていた予定より少なくとも1年以上遅れる見込みです。新しい時期は、トンネル完成の見通しが立ってから発表されます。(2025年11月の発表)',
   s:'https://www.c-nexco.co.jp/corporate/pressroom/news_release/6492.html'},
+ {t:'(仮称)豊田上豊田駅周辺土地区画整理事業',m:'豊田市の計画に掲載',c:1,p:'豊田市(上原町・大清水町の一部・名鉄豊田線 上豊田駅まわり)',when:'令和12年度(2030年度)に組合設立・事業着手が目標(計画の段階)',date:null,e:'🏘',a:'t',r:'mikawa',
+  d:'上豊田駅を中心とする約23.8haで、駅前広場・幹線道路・公園・緑地・住宅・商業のゾーンを整える計画です。今は農地や雑木林、戸建て住宅がまばらにある地区で、まだ計画の段階です。',
+  more:['上豊田駅から豊田市駅まで2駅・約6分。市の中心部から北へ約3kmです。','今は市街化調整区域(むやみに家を建てられない地域)です。','令和8年度(2026年度)に、事業化を検討するパートナーを選ぶ予定です。','地権者の発起人会が中心になって準備し、組合の設立をめざします。'],
+  tip:'計画の段階で、ゾーニングや時期は変わることがあります。この地区の土地や家を考える人は、市の最新の公表資料を確かめてください。',
+  rare:'民間の会社のノウハウを使って組合を運営する「業務代行方式」を予定しています。',
+  s:'https://skyscrapers-and-urbandevelopment.com/99826/'},
  {t:'リニア中央新幹線(品川〜名古屋)',p:'名古屋駅',when:'開業時期は未定',date:null,e:'🚄',k:1,
   d:'JR東海は開業時期の年内公表を見送りました。品川〜名古屋の開業は2036年以降と見込まれています。',
   s:'https://news.web.nhk/newsweb/na/nd-20261117de77431'},
@@ -144,7 +169,7 @@ var ITEMS=[
 {t:'国道365号 小牧拡幅 4車線化',p:'三重県四日市市小牧町',when:'2026年度内 完成予定(月日は未発表)',date:'2027-03-31',e:'🛣',r:'mie',k:1,
   d:'四日市市小牧町の約0.8kmで、2車線の国道365号を4車線にひろげる工事です。県は2026年度に完成する予定としていますが、予算の状況で変わることがあるとしています。',
   s:'https://www.pref.mie.lg.jp/common/content/001256579.pdf'},
- {t:'名鉄名古屋本線 新清洲駅付近の高架化',p:'愛知県清須市・稲沢市(新清洲駅付近)',when:'2040年度 完成予定(2026年7月に仮線工事へ着手)',date:'2041-03-31',e:'🚃',r:'owari',k:1,d:'新清洲駅のまわり約3.2kmのうち約2.8kmで線路を高架にして、踏切をなくす愛知県の事業。2026年7月に仮線の工事が始まり、完成は2040年度の予定です。',s:'https://www.pref.aichi.jp/uploaded/attachment/496667.pdf'},
+ {t:'名鉄名古屋本線 新清洲駅付近の高架化',m:'愛知県の事業',c:1,p:'愛知県清須市・稲沢市(新清洲駅付近)',when:'2040年度 完成予定(2026年7月に仮線工事へ着手)',date:'2041-03-31',e:'🚃',r:'owari',k:1,d:'新清洲駅のまわり約3.2kmのうち約2.8kmで線路を高架にして、踏切をなくす愛知県の事業。2026年7月に仮線の工事が始まり、完成は2040年度の予定です。',s:'https://www.pref.aichi.jp/uploaded/attachment/496667.pdf'},
  {t:'鈴鹿環状線 国府バイパス(Ⅰ期) 完成',p:'三重県鈴鹿市(国府町)',when:'2026年度内 完成予定(月日は未発表)',date:'2027-03-31',e:'🛣',r:'mie',k:1,
   d:'鈴鹿市国府町で整備している県道のバイパスで、全長2.0kmのうち0.9kmはすでに使えます。残りが2026年度に完成する予定です。',
   s:'https://www.pref.mie.lg.jp/common/content/001264278.pdf'},
@@ -156,13 +181,13 @@ var ITEMS=[
   s:'https://www.cbr.mlit.go.jp/guidance/yosan/R80423_R8jigyoukeikaku/pdf/R8_gifuken.pdf'},
  {t:'JR武豊線 半田駅付近の高架化',p:'愛知県半田市(JR半田駅付近)',when:'2030年度まで(事業の予定・月日は未発表)',date:'2031-03-31',e:'🚃',r:'owari',k:1,d:'JR半田駅のまわり約2.6kmの線路を高架にして、踏切9か所をなくす工事です。半田市は事業の期間を2030年度までの予定としています。',s:'https://www.city.handa.lg.jp/machi/shigaichi/1005475/1003394.html'},
  {t:'中部横断道 両河内スマートIC(仮称)',p:'静岡市清水区(両河内地区)',when:'2030年3月末まで(事業の予定・開通日は未発表)',date:'2030-03-31',e:'🛣',r:'shizuoka',k:1,d:'中部横断自動車道に、清水区の山あいから出入りできる新しいインターをつくる計画で、災害への備えや救急搬送の時間短縮がねらいです。静岡市の資料では、事業の期間が2028年3月末から2030年3月末へ2年延びています。',s:'https://www.city.shizuoka.lg.jp/documents/7940/1kaigisiryou_20260213_154553621.pdf'},
-  {t:'国道301号 根引・林添バイパス',p:'豊田市(花沢町〜林添町)',when:'2038年度 完成予定(2026年12月13日に着工式)',date:'2039-03-31',e:'🛣',a:'t',r:'mikawa',k:1,
+  {t:'国道301号 根引・林添バイパス',m:'愛知県の事業',c:1,p:'豊田市(花沢町〜林添町)',when:'2038年度 完成予定(2026年12月13日に着工式)',date:'2039-03-31',e:'🛣',a:'t',r:'mikawa',k:1,
    d:'トヨタの研究施設がある下山地区へ向かう主な道に、約4.7km・2車線のバイパスをつくる愛知県の事業です。2026年12月13日に松平地区で着工式が開かれました。',
    s:'https://www.pref.aichi.jp/uploaded/attachment/493568.pdf'},
-  {t:'知多市役所 新庁舎(朝倉駅前へ移転)',p:'知多市緑町(名鉄朝倉駅前)',when:'2027年5月 開庁予定',date:'2027-05-31',e:'🏛',r:'owari',
+  {t:'知多市役所 新庁舎(朝倉駅前へ移転)',m:'知多市の事業',c:1,p:'知多市緑町(名鉄朝倉駅前)',when:'2027年5月 開庁予定',date:'2027-05-31',e:'🏛',r:'owari',
    d:'名鉄朝倉駅前に5階建ての新しい市役所ができます。市民が交流できる場所や屋外の広場も計画されています。',
    s:'https://www.city.chita.lg.jp/'},
-  {t:'市道豊田西部2号線の新しい区間 開通',p:'豊田市(大池町汐取〜市道福谷一色線)',when:'2026年10月31日 開通',date:'2026-10-31',done:true,e:'🛣',a:'t',r:'mikawa',k:1,
+  {t:'市道豊田西部2号線の新しい区間 開通',m:'豊田市の事業',c:1,p:'豊田市(大池町汐取〜市道福谷一色線)',when:'2026年10月31日 開通',date:'2026-10-31',done:true,e:'🛣',a:'t',r:'mikawa',k:1,
    d:'豊田市の西部で、約700mの新しい道路が開通しました。国道155号豊田南バイパスへ出入りしやすくする道として、市が整備しました。',
    s:'https://www.city.toyota.aichi.jp/pressrelease/1079670/1079846.html'},
   {t:'イビデン 岐阜市の新しい研究施設',p:'岐阜県岐阜市(黒野地域)',when:'2028年1月 開設予定',date:'2028-01-31',e:'🔬',r:'gifu',
@@ -190,8 +215,16 @@ function badge(it){
  if(n<=730)return '<div class="cd"><small>あと約</small><b>'+Math.round(n/30.4)+'</b><small>か月</small></div>';
  return '<div class="cd"><small>あと約</small><b>'+Math.round(n/365)+'</b><small>年</small></div>';
 }
+function more(it){
+ if(!(it.more||it.tip||it.rare))return '';
+ var h='<details class="more"><summary>くわしく見る</summary>';
+ if(it.more)h+='<ul>'+it.more.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+ if(it.tip)h+='<div class="box tip"><b>💡 こうすると安心</b>'+esc(it.tip)+'</div>';
+ if(it.rare)h+='<div class="box rare"><b>🔎 知っておくと面白い</b>'+esc(it.rare)+'</div>';
+ return h+'</details>';
+}
 function card(it){
- return '<div class="card">'+badge(it)+'<div><h3>'+it.e+' '+esc(it.t)+'</h3><div class="meta">📅 '+esc(it.when)+' ・ 📍 '+esc(it.p)+'</div><p>'+esc(it.d)+'</p><a class="src" href="'+esc(it.s)+'" target="_blank" rel="noopener">出典を見る</a></div></div>';
+ return '<div class="card">'+badge(it)+'<div><h3>'+it.e+' '+esc(it.t)+'</h3><div class="meta">📅 '+esc(it.when)+' ・ 📍 '+esc(it.p)+(it.m?'<span class="own">'+esc(it.m)+'</span>':'')+'</div><p>'+esc(it.d)+'</p>'+more(it)+'<a class="src" href="'+esc(it.s)+'" target="_blank" rel="noopener">出典を見る</a></div></div>';
 }
 function group(name,arr){return arr.length?'<div class="sec">'+name+'</div>'+arr.map(card).join(''):''}
 function draw(area){
@@ -199,6 +232,7 @@ function draw(area){
  ITEMS.forEach(function(it){
   if(area==='t'&&it.a!=='t')return;
   if(area==='k'&&!it.k)return;
+  if(area==='c'&&!it.c)return;
   if(it.done||(it.date&&days(it.date)<=0))done.push(it);
   else if(!it.date)far.push(it);
   else if(days(it.date)<=365)soon.push(it);
