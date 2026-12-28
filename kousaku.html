@@ -10,6 +10,7 @@
 <link rel="icon" href="icon-192.png">
 <title>ぷらっと工作</title>
 <link rel="stylesheet" href="assets/puratto-main.css">
+<style>.k.koujou{background:#b5481f}.k.taiken{background:#2f6b8f}.k.kan{background:#7a4b20}.k.other{background:#8a7c6b}.row small{white-space:normal;text-align:right}</style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -29,14 +30,18 @@
   <button id="prev">◀ 前へ</button><span class="n" id="pos"></span><button id="next">次へ ▶</button>
  </div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> Ver.1.3 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> Ver.1.4 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
 <script>
 window.PURATTO={
   title:'ぷらっと工作',emoji:'🔧',noun:'ものづくり体験・工場見学',
-  sources:[{url:'spots-kousaku.json'}]
+  sources:[{url:'spots-kousaku.json'}],
+  kinds:[['all','すべて'],['koujou','🏭 工場'],['taiken','✋ 体験'],['kan','🏛 博物館']],
+  kindClass:function(x){return {'工場見学':'koujou','体験':'taiken','館・博物館':'kan'}[x.kind]||'other'},
+  facts:[['costTag','見学・入館の料金'],['bookTag','予約(個人で行くとき)']],
+  rowRight:function(x){return [x.costTag,x.bookTag].filter(function(v){return v&&v!=='要確認'}).join('・')}
 };
 </script>
 <script src="assets/puratto-main.js"></script>
