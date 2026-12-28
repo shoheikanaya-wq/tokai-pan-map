@@ -1,0 +1,123 @@
+{
+  "source": "static-public-info",
+  "updatedAt": "2026-12-28",
+  "attribution": "ぷらっと東海が、公式の案内や地域の情報で営業を確認したお店です。お店は場所ごとに地区を分けて「○選」として紹介しています(地区の分け方は、ぷらっと東海が住所をもとに決めました。並びは順位ではありません)。営業時間は、公式の案内で確認できたものだけを載せています。「要確認」とあるお店や、閉店・移転などの最新情報は、お出かけ前に「地図」ボタンや各店の公式情報でご確認ください。",
+  "zones": [
+    {
+      "name": "駅のまわり",
+      "hint": "伊勢市駅・宇治山田駅"
+    },
+    {
+      "name": "内宮の方面",
+      "hint": "宇治浦田・勢田町"
+    },
+    {
+      "name": "北部・西部",
+      "hint": "御薗町・中須町"
+    }
+  ],
+  "shops": [
+    {
+      "name": "蔵deらーめん",
+      "catchphrase": "蔵を生かした店で、各地のみそを選べるみそラーメン",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市宮後1-9-17",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "宮後",
+      "landmark": "伊勢市駅から歩いて約5分",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "駅のまわり"
+    },
+    {
+      "name": "RYU-竜",
+      "catchphrase": "宇治山田駅のすぐ近く。塩ラーメンが人気の小さな店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市岩渕2-2-18",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "岩渕",
+      "landmark": "宇治山田ショッピングセンター",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "駅のまわり"
+    },
+    {
+      "name": "麺屋やまと",
+      "catchphrase": "ラーメンもつけ麺もある、昔からの店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市神田久志本町1641-5",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "神田久志本町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "駅のまわり"
+    },
+    {
+      "name": "らーめん しまじ",
+      "catchphrase": "みそラーメンが看板。猿田彦神社に近い店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市宇治浦田2-17-33",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "宇治浦田",
+      "landmark": "国道23号沿い",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "内宮の方面"
+    },
+    {
+      "name": "伊勢ラーメン88",
+      "catchphrase": "ラーメンとつけ麺の店。高速に乗る前に寄りやすい",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市勢田町103-101",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "勢田町",
+      "landmark": "伊勢西インターの手前",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "内宮の方面"
+    },
+    {
+      "name": "天理スタミナラーメン 伊勢店",
+      "catchphrase": "奈良県天理市生まれのスタミナラーメン",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市御薗町長屋2923",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "御薗町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部・西部"
+    },
+    {
+      "name": "来来亭 伊勢度会店",
+      "catchphrase": "しょうゆラーメンと定食がそろうチェーン店",
+      "openingHours": [
+        "営業時間は要確認"
+      ],
+      "address": "三重県伊勢市中須町875-2",
+      "verify": true,
+      "type": "ラーメン",
+      "area": "中須町",
+      "checkedAt": "2026-12-28",
+      "pick": true,
+      "zone": "北部・西部"
+    }
+  ]
+}
