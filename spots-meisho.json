@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-28",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -513,6 +513,9 @@
     {"placeId":"meisho-tanigumisan-kegonji","name":"谷汲山華厳寺","area":"揖斐川町","type":"絶景・名所","address":"岐阜県揖斐郡揖斐川町谷汲徳積23","openingHours":["拝観は8:00〜17:00(拝観料は無料)","納経の受付は8:00〜16:30"],"website":"https://www.town.ibigawa.lg.jp/site/kankou/2418.html","catchphrase":"西国三十三所の満願の寺。参道の桜と紅葉でも知られる","highlights":["西国三十三所の33番目のお寺","春は参道の桜、秋はもみじ","「谷汲さん」の名で親しまれている"],"verify":false,"checkedAt":"2026-12-17"},
     {"placeId":"meisho-ryotanji","name":"龍潭寺","area":"浜松市","type":"絶景・名所","address":"静岡県浜松市浜名区引佐町井伊谷1989","openingHours":["拝観は9:00〜16:00(16:30に閉門)","休みは8月15日と12月22日〜27日。行事などで臨時に休むことがある","拝観料は高校生以上700円、小中学生300円"],"website":"https://www.ryotanji.com/","catchphrase":"井伊家ゆかりの、国の名勝の庭園があるお寺","highlights":["小堀遠州の作と伝わる庭園","うぐいす張りの廊下","春はさつき、秋はドウダンツツジの紅葉"],"verify":false,"checkedAt":"2026-12-17"},
     {"placeId":"meisho-iga-ueno-castle","name":"伊賀上野城","area":"伊賀市","type":"絶景・名所","address":"三重県伊賀市上野丸之内106","openingHours":["9:00〜17:00(入館は16:45まで)、休みは12月29日〜31日","入場料は要確認"],"website":"https://www.kankomie.or.jp/spot/3156.html","catchphrase":"高い石垣と白い天守が目立つ、伊賀上野のお城","highlights":["高い石垣","白い天守","お城のまわりを歩ける公園"],"verify":true,"checkedAt":"2026-12-18"},
-    {"placeId":"meisho-izu-shuzenji","name":"修禅寺","area":"伊豆市","type":"絶景・名所","address":"静岡県伊豆市修善寺964","openingHours":["伊豆市観光情報サイトでは、宝物殿は8:30〜16:30(10〜3月は16:00まで)、休みなし","宝物殿の拝観料は大人300円(小中学生は要確認)","境内そのものの開放時間は要確認"],"website":"https://kanko.city.izu.shizuoka.jp/sightseeing/shuzenji-temple/","catchphrase":"修善寺温泉の中心にある、歴史あるお寺","highlights":["修善寺温泉の街歩きの中心","宝物殿がある","近くを散策できる(竹林の小径など)"],"verify":true,"checkedAt":"2026-12-18"}
+    {"placeId":"meisho-izu-shuzenji","name":"修禅寺","area":"伊豆市","type":"絶景・名所","address":"静岡県伊豆市修善寺964","openingHours":["伊豆市観光情報サイトでは、宝物殿は8:30〜16:30(10〜3月は16:00まで)、休みなし","宝物殿の拝観料は大人300円(小中学生は要確認)","境内そのものの開放時間は要確認"],"website":"https://kanko.city.izu.shizuoka.jp/sightseeing/shuzenji-temple/","catchphrase":"修善寺温泉の中心にある、歴史あるお寺","highlights":["修善寺温泉の街歩きの中心","宝物殿がある","近くを散策できる(竹林の小径など)"],"verify":true,"checkedAt":"2026-12-18"},
+    {"placeId":"meisho-toba-ama-terrace","name":"海女のテラス 鳥羽展望台","area":"鳥羽市","type":"絶景・名所","address":"三重県鳥羽市国崎町大岳3-3","openingHours":["9:30〜16:30(忙しい日は延長)","定休は水曜(忙しい時期は営業し、振り替えて休むことがある)","天気などで予告なく臨時休業になることがある","料金は要確認"],"website":"https://www.toba-tenboudai.co.jp/","catchphrase":"海抜162mから、海女漁の海を見わたせる展望台","highlights":["海女漁の漁場や潜るようすを眺められる","カフェとショップがある","歩いて約5分の芝生広場でピクニック"],"verify":true,"checkedAt":"2026-12-28"},
+    {"placeId":"meisho-nihondaira-yume-terrace","name":"日本平夢テラス","area":"静岡市","type":"絶景・名所","address":"静岡県静岡市清水区草薙600-1","openingHours":["9:00〜17:00(土曜は21:00まで)。展望回廊は終日入れる","休館は毎月第2火曜と年末(12月26日ごろから。終わりの日は案内によって違うため要確認)。年末は館内に入れない","館内は2026年10月から有料。一般・高校生100円、中学生・児童50円、未就学児は無料。展望回廊は無料"],"website":"https://nihondaira-yume-terrace.jp/","catchphrase":"富士山・駿河湾・三保松原を見わたす、日本平の展望施設","highlights":["3階の展望フロアと、1周約200mの屋外展望回廊","夜景は日本夜景遺産","日本平ロープウェイで久能山東照宮へ約5分"],"verify":true,"checkedAt":"2026-12-28"},
+    {"placeId":"meisho-tahara-zaosan","name":"蔵王山展望台","area":"田原市","type":"絶景・名所","address":"愛知県田原市浦町蔵王","openingHours":["展望台は9:00〜22:00で無料","体験フロアは10:00〜16:00","展望台は年中無休。3階の体験フロアは火曜定休","年末年始の営業は要確認"],"website":"https://www.tahara-tmo.com/zaosan","catchphrase":"三河湾と太平洋を360度見わたせる、田原の山頂展望台","highlights":["標高約250m","日本夜景100選。季節のライトアップがある","山頂までのハイキングコースがある"],"verify":true,"checkedAt":"2026-12-28"}
   ]
 }

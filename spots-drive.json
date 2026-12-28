@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-28",
   "attribution": "公開情報(愛知県観光サイト・三重県観光連盟・岐阜県観光連盟・静岡市観光ナビ)を基に作成。営業時間や料金は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -523,6 +523,8 @@
     {"placeId":"drive-aichi-bokujo","name":"愛知牧場","area":"日進市","type":"日帰りドライブ","address":"愛知県日進市米野木町南山977","openingHours":["9:00〜17:00(どうぶつ広場は10:00〜16:00、閉場16:30)","休みの日は案内によって「火曜」と「年中無休」で食い違うため要確認","入場は無料。どうぶつ広場は1人300円(2歳以下は無料)。駐車場は有料の日がある"],"website":"https://aichinow.pref.aichi.jp/spots/detail/969/","catchphrase":"牛や羊などの動物と花畑がある、日進の牧場","highlights":["えさやりや乳しぼりの体験がある","季節ごとの花畑","バーベキュー場がある(予約制)"],"verify":true,"checkedAt":"2026-12-17"},
     {"placeId":"drive-matsusaka-bellfarm","name":"松阪農業公園ベルファーム","area":"松阪市","type":"日帰りドライブ","address":"三重県松阪市伊勢寺町551-3","openingHours":["4〜9月は9:00〜19:00、10〜3月は9:00〜18:00(店や施設ごとに異なる)","休みは水曜(祝日を除く)と12月31日・1月1日。臨時に休むことがある","入園と駐車場は無料"],"website":"https://www.bellfarm.jp/","catchphrase":"庭園や直売所がある、松阪の農業公園","highlights":["バラなどを楽しめるイングリッシュガーデン","地元の農産物の直売所","カフェや農業体験がある(体験は予約が必要なものもある)"],"verify":false,"checkedAt":"2026-12-17"},
     {"placeId":"drive-toba-aquarium","name":"鳥羽水族館","area":"鳥羽市","type":"日帰りドライブ","address":"三重県鳥羽市鳥羽3丁目3-6","openingHours":["9:30〜17:00(入館は閉館の1時間前まで。時期により変わる)、年中無休","入館料は大人2,800円、小・中学生1,600円","時間と料金は要確認"],"website":"https://www.kankomie.or.jp/spot/3116","catchphrase":"海の生きものを大きな水族館で楽しめる、鳥羽の定番スポット","highlights":["鳥羽の港の近くにある大きな水族館","海の生きものを展示","家族で1日楽しめる(内容は公式で要確認)"],"verify":true,"checkedAt":"2026-12-18"},
-    {"placeId":"drive-takayama-hida-daishonyudo","name":"飛騨大鍾乳洞","area":"高山市","type":"日帰りドライブ","address":"岐阜県高山市丹生川町日面1147","openingHours":["4〜10月は8:00〜17:00、11〜3月は9:00〜16:00","年末年始は休み(前回は2025年12月31日と2026年1月1日が休館)","入洞料は大人1,100円、小人550円","今年の営業日は要確認"],"website":"https://www.kankou-gifu.jp/spot/detail_1229.html","catchphrase":"標高の高い山の中にある、ひんやり涼しい鍾乳洞","highlights":["歩いて見学できる鍾乳洞","夏でも洞内は涼しい","見学は30〜40分ほどが目安"],"verify":true,"checkedAt":"2026-12-18"}
+    {"placeId":"drive-takayama-hida-daishonyudo","name":"飛騨大鍾乳洞","area":"高山市","type":"日帰りドライブ","address":"岐阜県高山市丹生川町日面1147","openingHours":["4〜10月は8:00〜17:00、11〜3月は9:00〜16:00","年末年始は休み(前回は2025年12月31日と2026年1月1日が休館)","入洞料は大人1,100円、小人550円","今年の営業日は要確認"],"website":"https://www.kankou-gifu.jp/spot/detail_1229.html","catchphrase":"標高の高い山の中にある、ひんやり涼しい鍾乳洞","highlights":["歩いて見学できる鍾乳洞","夏でも洞内は涼しい","見学は30〜40分ほどが目安"],"verify":true,"checkedAt":"2026-12-18"},
+    {"placeId":"drive-toyohashi-nonhoi","name":"のんほいパーク(豊橋総合動植物公園)","area":"豊橋市","type":"日帰りドライブ","address":"愛知県豊橋市大岩町字大穴1-238","openingHours":["9:00〜16:30(入園は16:00まで)。ナイトZOOの日は9:00〜16:00","月曜休園(祝日の場合は翌平日)","入園料は大人600円、小・中学生100円、未就学児は無料","年末年始の休園日は要確認"],"website":"https://www.nonhoi.jp/","catchphrase":"動物園・植物園・遊園地・自然史博物館がそろう大きな公園","highlights":["動物は130種類をこえる","土日祝はナイトZOOの日がある","1日ゆっくり過ごせる"],"verify":true,"checkedAt":"2026-12-28"},
+    {"placeId":"drive-ise-seaparadise","name":"伊勢シーパラダイス","area":"伊勢市","type":"日帰りドライブ","address":"三重県伊勢市二見町江580","openingHours":["営業時間は日によって違い、8:30〜17:00、9:00〜17:00、9:30〜16:30、9:30〜17:00の4通り(最終入館は閉館の30分前)","大人は日によって2,400円・2,500円・2,800円、小人(小・中学生)は1,200円","全館休館は2027年4月13〜14日と12月7〜10日","年末年始の営業は要確認"],"website":"https://ise-seaparadise.com/opening-hours/","catchphrase":"セイウチやカワウソなど海の動物に会える、伊勢の水族館","highlights":["海の動物に近づける","夜の水族館イベントがある","お出かけ前に当日の営業時間を確認"],"verify":true,"checkedAt":"2026-12-28"}
   ]
 }
