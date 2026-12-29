@@ -48,6 +48,17 @@ details.more ul{margin:2px 0 6px;padding-left:18px;font-size:13px;line-height:1.
 .nw.up{background:#d8f0ff;color:#0b4a73}
 .filter button:last-child:nth-child(odd){grid-column:1/-1}
 .emp{margin:16px 4px;padding:14px;border-radius:12px;background:#fff;border:2px dashed #c9d6ea;font-size:13px;line-height:1.6;color:#33415c}
+.ask{margin:12px 0 0;padding:12px;border-radius:14px;background:#fff;border:2px solid #c9d6ea}
+.ask .at{font-size:16px;font-weight:900;color:#1d3a6e}
+.ask .at small{font-size:12px;font-weight:700;color:#6a7894;margin-left:6px}
+.askrow{display:flex;gap:6px;margin-top:8px}
+.askrow input{flex:1;min-width:0;min-height:44px;border-radius:12px;border:2px solid #c9d6ea;padding:0 10px;font-size:16px;font-family:inherit}
+.askrow button{flex:none;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#1d3a6e;color:#fff;font-weight:900;font-size:15px;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips button{min-height:36px;padding:0 12px;border-radius:999px;border:2px solid #c9d6ea;background:#fff;color:#1d3a6e;font-weight:900;font-size:13px;font-family:inherit}
+.askn{margin:10px 2px 6px;font-size:13px;font-weight:800;color:#33415c}
+.askno{margin:10px 0 0;padding:10px;border-radius:10px;background:#fff4dc;color:#6b4a07;font-size:13px;line-height:1.6}
+.askno button{margin-top:6px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #b78a2a;background:#fff;color:#6b4a07;font-weight:900;font-size:13px;font-family:inherit}
 .note{margin-top:14px;font-size:11px;line-height:1.6;color:#6a7894}
 </style>
 <script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -58,12 +69,16 @@ details.more ul{margin:2px 0 6px;padding-left:18px;font-size:13px;line-height:1.
  <div class="banner" role="img" aria-label="ぷらっと未来"></div>
  <p class="lead">東海4県で、これから開業・開通するものを近い順に並べました。「豊田市と周辺」で豊田・岡崎・知立あたり、「交通・道路」で道路や鉄道の予定だけに、「市・県の事業」で市や県が進めている事業だけに、「♡ 気になる」で自分が保存した件だけにしぼれます。新しく足した件や時期が変わった件には、1週間ほど印が付きます。「くわしく見る」を開くと、細かい情報や、お出かけ前に知っておくと役立つことが読めます。「あと◯日」は今日から数えた目安です。</p>
  </div>
+ <div class="ask"><div class="at">💬 おすすめ<small>知りたいことを入れてみてください</small></div>
+  <form class="askrow" id="askform"><input id="askq" type="search" placeholder="例: 豊田 4車線" aria-label="知りたいこと" maxlength="40" autocomplete="off"><button type="submit">さがす</button></form>
+  <div class="chips" id="askchips"><button type="button" data-q="豊田">豊田</button><button type="button" data-q="道路">道路</button><button type="button" data-q="駅">駅</button><button type="button" data-q="4車線">4車線</button><button type="button" data-q="2027">2027</button><button type="button" data-q="休館">休館</button></div>
+  <div id="askres"></div></div>
  <div class="filter" id="filter"><button type="button" data-a="all" class="on">東海ぜんぶ</button><button type="button" data-a="t">🚗 豊田市と周辺</button><button type="button" data-a="k">🚦 交通・道路</button><button type="button" data-a="c">🏛 市・県の事業</button><button type="button" data-a="f" id="favbtn">♡ 気になる</button></div>
  <div id="list"></div>
  <p class="note">日付は各社・行政の公表情報をもとにした予定です。「春」「年度中」などは目安の日付で数えています。予定は変わることがあるので、お出かけ前は出典で最新情報を確かめてください。(各情報は少しずつ見直しています)</p>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっと未来</div>
- <div>Ver.1.26</div>
+ <div>Ver.1.27</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
  <div><a href="hikitsugi.html" style="color:#1d3a6e">📦 保存データの引っこし(機種変のとき)</a></div>
@@ -161,6 +176,12 @@ p:'知立市(名鉄知立駅)',when:'2027年3月13日 名古屋方面も高架�
   tip:'計画の段階で、ゾーニングや時期は変わることがあります。この地区の土地や家を考える人は、市の最新の公表資料を確かめてください。',
   rare:'民間の会社のノウハウを使って組合を運営する「業務代行方式」を予定しています。',
   s:'https://skyscrapers-and-urbandevelopment.com/99826/'},
+ {t:'国道419号 四郷拡幅(上原町〜四郷町)',m:'愛知県の事業',c:1,p:'豊田市(上原町〜四郷町・約1.4km)',when:'2028年度 完成予定(県の2020年の資料・いまの進みぐあいは要確認)',date:null,e:'🛣',a:'t',r:'mikawa',k:1,
+  d:'豊田市の中心部から、東海環状道の豊田藤岡ICへ向かう道です。上原町〜四郷町の約1.4kmを、2車線から4車線にひろげる愛知県の工事で、渋滞しやすい区間をなくすのがねらいです。',
+  more:['幅は28mの計画です。','県の2020年の資料では、用地の取得が約59%、工事の進みぐあいが約17%で、開通した区間はまだありませんでした。','事業費は、はじめの25.0億円から58.9億円に見直されています。','豊田市の道路計画(2025〜2034年度・案)でも、上原町の4車線化は「短期」の整備に入っています(一部は整備ずみ)。'],
+  tip:'いまの工事の進みぐあいは、愛知県の豊田加茂建設事務所に聞くのがいちばん確かです。',
+  rare:'国道419号は、岐阜県瑞浪市から愛知県高浜市まで続く、全長約62kmの国道です。',
+  s:'https://www.pref.aichi.jp/uploaded/attachment/490981.pdf'},
  {t:'リニア中央新幹線(品川〜名古屋)',p:'名古屋駅',when:'開業時期は未定',date:null,e:'🚄',k:1,
   d:'JR東海は開業時期の年内公表を見送りました。品川〜名古屋の開業は2036年以降と見込まれています。',
   s:'https://news.web.nhk/newsweb/na/nd-20261117de77431'},
@@ -283,12 +304,37 @@ function draw(area){
 }
 $('filter').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
  Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});draw(b.dataset.a)});
-$('list').addEventListener('click',function(e){
+document.querySelector('main').addEventListener('click',function(e){
  var h=e.target.closest('.heart');if(!h)return;
  var it=ITEMS[+h.dataset.i];if(!it)return;
  if(fav[it.t])delete fav[it.t];else fav[it.t]=ymd(today);
  try{localStorage.setItem(FK,JSON.stringify(fav))}catch(er){}
- draw(curArea)});
+ draw(curArea);if(lastQ)ask(lastQ,false)});
+var lastQ='',AK='puratto-mirai-ask';
+function norm(t){try{return String(t||'').normalize('NFKC').toLowerCase()}catch(e){return String(t||'').toLowerCase()}}
+function hay(it){return norm([it.t,it.p,it.when,it.d,it.m,(it.more||[]).join(' '),it.tip,it.rare].join(' '))}
+var HAY=ITEMS.map(hay);
+function find(q){
+ var terms=norm(q).replace(/\u3000/g,' ').trim().split(/\s+/).filter(Boolean);if(!terms.length)return [];
+ var idx=[];HAY.forEach(function(h,i){if(terms.every(function(t){return h.indexOf(t)>=0}))idx.push(i)});
+ if(!idx.length&&terms.length>1)HAY.forEach(function(h,i){if(terms.some(function(t){return h.indexOf(t)>=0}))idx.push(i)});
+ return idx.map(function(i){return ITEMS[i]}).sort(function(a,b){return (a.date||'9999')<(b.date||'9999')?-1:1});
+}
+function memo(q){var a=[];try{a=JSON.parse(localStorage.getItem(AK)||'[]')||[]}catch(e){}
+ if(a.every(function(x){return x.q!==q}))a.push({q:q,d:ymd(today)});a=a.slice(-20);try{localStorage.setItem(AK,JSON.stringify(a))}catch(e){}}
+function copyText(t,done){function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done(true)}catch(e){done(false)}ta.remove()}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){done(true)},fb);else fb()}
+function ask(q,save){
+ q=(q||'').trim();lastQ=q;var box=$('askres');
+ if(!q){box.innerHTML='';return}
+ var r=find(q);
+ if(r.length){box.innerHTML='<p class="askn">「'+esc(q)+'」に合う件: '+r.length+'件</p>'+r.map(card).join('');return}
+ if(save)memo(q);
+ box.innerHTML='<div class="askno">「'+esc(q)+'」は、まだ載っていません。質問を、この端末にメモしました。<br>載せてほしいときは、下のボタンで文をコピーして、Claudeに送ってください。<br><button type="button" id="askcopy">調べてもらう文をコピー</button> <span id="askok"></span></div>';
+ $('askcopy').onclick=function(){copyText('ぷらっと未来に「'+q+'」について載せたいので、公式の出どころで調べて追加してください。',function(ok){$('askok').textContent=ok?'コピーしました':'長押しでコピーしてください'})};
+}
+$('askform').addEventListener('submit',function(e){e.preventDefault();ask($('askq').value,true)});
+$('askchips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$('askq').value=b.dataset.q;ask(b.dataset.q,false)});
 draw('all');
 })();
 </script>
