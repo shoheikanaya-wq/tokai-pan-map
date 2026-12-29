@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-29",
   "attribution": "伊勢市観光協会の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
@@ -430,6 +430,54 @@
       "area": "楠部町",
       "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "東部・北部"
+    },
+    {
+      "placeId": "static-ise-972526e6",
+      "name": "COQUELICOT ROUGE（コクリコ ルージュ）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市御薗町王中島766",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0596-36-6677",
+      "website": "https://coquelicotrouge.jp",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "御薗町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "御薗町",
+      "checkedAt": "2026-12-29",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
+    },
+    {
+      "placeId": "static-ise-ae322247",
+      "name": "いせや",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊勢市小俣町明野1580",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "明野にあるパンの店",
+      "highlights": [
+        "不定休"
+      ],
+      "representativeProduct": "",
+      "area": "小俣町",
+      "checkedAt": "2026-12-29",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "小俣・御薗"
     }
   ],
   "zones": [
