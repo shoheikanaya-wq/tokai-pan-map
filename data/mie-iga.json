@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-29",
   "attribution": "三重県観光連盟の公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
@@ -290,6 +290,32 @@
       "highlights": [],
       "representativeProduct": "",
       "area": "平野",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-iga-a73dbd28",
+      "name": "panam（パンナム）",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県伊賀市ゆめが丘4-16-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0595-23-4000",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "ゆめが丘のパン工房",
+      "highlights": [
+        "売り切れ次第終了",
+        "不定休の案内はSNSで"
+      ],
+      "representativeProduct": "",
+      "area": "ゆめが丘",
+      "checkedAt": "2026-12-29",
       "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
