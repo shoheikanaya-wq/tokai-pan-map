@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "attribution": "店舗公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
@@ -222,6 +222,83 @@
       "highlights": [],
       "representativeProduct": "",
       "area": "富貴ケ丘",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-torta-rosso",
+      "name": "トルタロッソ ファミリア",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市元町376 イオン名張店 1F",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "2026年2月にイオン名張店の1階でオープンしたパンの店",
+      "highlights": [
+        "イオン名張店内",
+        "2026年2月オープン"
+      ],
+      "area": "元町",
+      "landmark": "イオン名張店 1階",
+      "checkedAt": "2026-12-30",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-yulnecco",
+      "name": "Yul necco(ゆるねっこ)",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市百合が丘東5番町116",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "パンと洋菓子を売る百合が丘東の小さな店",
+      "highlights": [
+        "パン",
+        "洋菓子",
+        "売り切れ次第閉店"
+      ],
+      "area": "百合が丘東",
+      "checkedAt": "2026-12-30",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内"
+    },
+    {
+      "placeId": "static-nabari-gomame",
+      "name": "ごまめ",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県名張市短野765",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "短野で2017年から続くパン屋",
+      "highlights": [
+        "予約できる",
+        "売り切れ次第終了"
+      ],
+      "area": "短野",
+      "checkedAt": "2026-12-30",
       "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
     }
