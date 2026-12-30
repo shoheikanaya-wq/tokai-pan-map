@@ -171,11 +171,13 @@
    "match": [
     "六野1-2-11"
    ],
-   "website": "https://www.aeonmall.com/facility/detail/2578",
-   "car": "",
-   "bike": "",
+   "website": "https://www.aeon.jp/sc/atsuta/access/parking.html",
+   "car": "約3,700台。3時間まで無料、その後は30分200円・当日最大1,000円(買い物の割引あり)",
+   "bike": "駐輪場は900台・無料、7:45〜23:15。バイク置き場は要確認",
    "tip": "",
    "sources": [
+    "https://www.aeon.jp/sc/atsuta/access/parking.html",
+    "https://www.walkerplus.com/spot/ar0623s23091/map.html",
     "https://www.aeonmall.com/facility/detail/2578"
    ],
    "checkedAt": "2026-12-30",
@@ -192,11 +194,12 @@
    "match": [
     "矢田南4-102-3"
    ],
-   "website": "https://www.aeonmall.com/facility/detail/2601",
-   "car": "",
-   "bike": "",
-   "tip": "",
+   "website": "https://www.aeon.jp/sc/nagoyadomemae/access/parking.html",
+   "car": "有料。料金と無料時間は公式の料金表で確認",
+   "bike": "駐輪場は無料、8:00〜22:00。バイク置き場は要確認",
+   "tip": "ドームのイベント日は車に特別料金がある。金額は出かける前に公式の案内で確認",
    "sources": [
+    "https://www.aeon.jp/sc/nagoyadomemae/access/parking.html",
     "https://www.aeonmall.com/facility/detail/2601"
    ],
    "checkedAt": "2026-12-30",
@@ -213,11 +216,12 @@
    "match": [
     "菊住1-7-10"
    ],
-   "website": "https://www.aeonmall.com/facility/detail/2657",
-   "car": "",
+   "website": "https://aratamabashi.aeonmall.jp/access",
+   "car": "約1,700台。3時間まで無料、その後は30分300円",
    "bike": "",
-   "tip": "",
+   "tip": "イオンモールアプリの会員は、駐車がさらに1時間無料になる",
    "sources": [
+    "https://aratamabashi.aeonmall.jp/access",
     "https://www.aeonmall.com/facility/detail/2657"
    ],
    "checkedAt": "2026-12-30",
@@ -279,11 +283,13 @@
    "match": [
     "高塚5-1"
    ],
-   "website": "https://www.aeonmall.com/facility/detail/3104",
-   "car": "",
-   "bike": "",
+   "website": "https://www.aeon.jp/sc/fuso/access/bicycleparking.html",
+   "car": "約2,800台・無料",
+   "bike": "駐輪場は4か所・無料。イオンバイク西側100台とイオン南入口西側100台は8:00〜23:00、専門店北入口東側30台とペテモ前40台は10:00〜21:00。バイク置き場は要確認",
    "tip": "",
    "sources": [
+    "https://www.aeon.jp/sc/fuso/access/bicycleparking.html",
+    "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E6%89%B6%E6%A1%91%E5%BA%97/shop_info/hours/",
     "https://www.aeonmall.com/facility/detail/3104"
    ],
    "checkedAt": "2026-12-30",
@@ -321,12 +327,15 @@
    "match": [
     "萱場町3-8"
    ],
-   "website": "https://www.aeon.com/store/list/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB/%E4%B8%AD%E9%83%A8%E5%9C%B0%E6%96%B9/%E5%B2%90%E9%98%9C%E7%9C%8C/",
-   "car": "",
-   "bike": "",
-   "tip": "",
+   "website": "https://www.aeon.jp/sc/kakamigahara/mb/access/parking.html",
+   "car": "約6,000台・無料。屋上は9:00から、高さ2.5mまで",
+   "bike": "駐輪場は800台。250cc以下のバイクもとめられる(以前の公式案内。今も同じかは要確認)",
+   "tip": "21時以降の出入口は、1階ペットショップ側と屋上駐車場の映画館側の2か所だけ",
    "sources": [
-    "https://www.aeon.com/store/list/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB/%E4%B8%AD%E9%83%A8%E5%9C%B0%E6%96%B9/%E5%B2%90%E9%98%9C%E7%9C%8C/"
+    "https://www.aeon.jp/sc/kakamigahara/mb/access/parking.html",
+    "https://www.aeonmall.com/facility/detail/2220",
+    "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E5%90%84%E5%8B%99%E5%8E%9F%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC/shop_info/hours/",
+    "https://www.aeoncinema.com/theater/access/81060_access.html"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/gifu-kakamigahara.json",
@@ -452,11 +461,12 @@
     "高茶屋小森町145"
    ],
    "website": "https://www.aeonmall.com/facility/detail/3199",
-   "car": "",
-   "bike": "",
+   "car": "約3,400台・無料",
+   "bike": "駐輪場は約900台。バイク置き場は要確認",
    "tip": "",
    "sources": [
-    "https://www.aeonmall.com/facility/detail/3199"
+    "https://www.aeonmall.com/facility/detail/3199",
+    "https://www.aeoncinema.com/tsuminami/access/"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/mie-tsu.json",
@@ -538,11 +548,12 @@
    "match": [
     "浅間町1-8"
    ],
-   "website": "https://www.aeonmall.com/facility/detail/2558",
-   "car": "",
-   "bike": "",
+   "website": "https://www.aeon.jp/sc/fujinomiya/mb/access/parking.html",
+   "car": "2,480台",
+   "bike": "駐輪場は400台。250cc以下のバイクもとめられる(公式の案内。日付がないため、現地の表示も確認)",
    "tip": "",
    "sources": [
+    "https://www.aeon.jp/sc/fujinomiya/mb/access/parking.html",
     "https://www.aeonmall.com/facility/detail/2558"
    ],
    "checkedAt": "2026-12-30",
