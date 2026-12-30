@@ -1,12 +1,12 @@
 # ぷらっと東海 更新(不動産・港・未来・ストイック・工作)(1日1回)
 
-先に docs/auto/common.md を読む。
+先に docs/auto/common.md を読む。続けて docs/auto/toyokawa-toyohashi.md を読み、**この回の最初に「ぷらっと豊川・豊橋」を進める**(2026-12-30 から。進みぐあいの記録と通知は、この回のものにまとめて書く)。
 
 ## 担当ファイル
 
-data/fudosan.json、data/minato.json、mirai.html の ITEMS の中の行だけ、spots-stoic.json、spots-kousaku.json。ほかは触らない。
+data/fudosan.json、data/minato.json、mirai.html の ITEMS の中の行だけ、spots-stoic.json、spots-kousaku.json、data/toyokawa-toyohashi.json(決まりは toyokawa-toyohashi.md)。ほかは触らない。
 
-## 毎回やること(5つを別々のブランチ・PRに。時間が足りないときは 1→2→3→4→5 の順に、終わったものから反映)
+## 毎回やること(豊川・豊橋のあとに、次の5つを別々のブランチ・PRに。時間が足りないときは 豊川・豊橋→1→2→3→4→5 の順に、終わったものから反映)
 
 ### 1. ぷらっと不動産: **2地域**(ブランチ auto/fudosan-YYYYMMDD)
 
