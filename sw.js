@@ -1,4 +1,4 @@
-const CACHE_NAME = 'puratto-tokai-v252';
+const CACHE_NAME = 'puratto-tokai-v253';
 
 const FILES = [
   './',
