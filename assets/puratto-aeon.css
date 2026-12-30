@@ -17,3 +17,5 @@ details{margin:8px 0}summary{min-height:44px;display:flex;align-items:center;fon
 summary::before{content:"▶";font-size:11px;margin-right:6px}details[open]>summary::before{content:"▼"}
 .course{margin-top:10px;padding:10px;background:#f3efe6;border-radius:12px;font-size:14px;line-height:1.5}
 .course .btns a{min-height:48px}
+.tt{display:block;margin:10px 0;padding:10px 12px;border-radius:12px;background:#b5481f;color:#fff;text-decoration:none}
+.tt b{display:block;font-size:17px}.tt small{font-size:13px;font-weight:700}

@@ -12,6 +12,8 @@
   function load(u){return cache[u]||(cache[u]=fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){return d.shops||[]}).catch(function(){delete cache[u];return []}))}
   function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
 
+  var TT='<a class="tt" href="toyokawa-toyohashi.html"><b>🦊 豊川・豊橋めぐり</b><small>名物・見どころ・パン・ラーメンをまとめて見る ▶</small></a>';
+
   /* ---- カルテ(決まった項目だけを受け取る) ---- */
   var ITEMS=[['roof','駐輪場の屋根',['あり','なし']],['bike','バイクの停めやすさ',['◎','○','△','不可']],['car','車の停めやすさ',['◎','○','△']],['crowd','混みぐあい',['空き','ふつう','混む']],['power','電源のある席',['あり','なし']],['rest','静かな休けい所',['あり','なし']]];
   function clean(o){
@@ -48,6 +50,7 @@
     var h=view.map(function(x,i){var m=g(x),n=(m.visits||[]).length;
       return '<button class="row" data-i="'+i+'"><span class="nm">'+esc(x.name.replace('イオンモール','').trim())+'</span><small>'+(kind==='bike'?'🛵'+esc(moto(x))+' ':'')+(m.fav?'♥ ':'')+(m.roof==='あり'?'☂ ':'')+(n?'🏅'+n+' ':'')+esc(x.area+(x.ward||''))+'</small></button>'}).join('');
     if(h&&kind==='bike')h='<p class="note">公式にバイクの案内がある館と、カルテで「停めた」と記録した館です。ほかの館が停められないという意味ではありません。</p>'+h;
+    if(pref==='愛知県'&&kind==='all')h=TT+h;
     if(!h)h='<p class="empty">'+(kind==='roof'?'屋根ありと記録したモールは、この県にまだありません。<br>くわしい画面のカルテで「あり」を押すと、ここに集まります。':kind==='fav'?'この県で「気になる」はまだありません。':kind==='bike'?'公式にバイクの案内があるモールは、この県にまだ見つかっていません。<br>停められたら、カルテの「バイクの停めやすさ」を押すと、ここに集まります。':'モールの情報は準備中です。')+'</p>';
     h+='<details class="bk"><summary>カルテの控え(機種変更のとき)</summary><p class="note">カルテはこの端末の中だけに保存されます。下の文をコピーして取っておくと、別の端末でもどせます。</p><textarea id="bk" aria-label="カルテの控え"></textarea><div class="two"><button type="button" data-b="out">控えを出す</button><button type="button" data-b="in">控えからもどす</button></div><p class="note" id="bkm" role="status"></p></details>';
     $('panel').innerHTML=h;$('panel').scrollTop=top0;top0=0;
@@ -60,7 +63,7 @@
     $('panel').innerHTML='<div class="card"><h2>'+esc(x.name)+'</h2><div class="addr">📍 '+esc(x.address)+'</div>'+
       '<h3 class="sec">とめる・入る(公式の案内より)</h3>'+fact('🛵 バイク・自転車',x.bike,'要確認')+fact('🚗 車',x.car,'要確認')+fact('💡 ひとこと',x.tip)+
       '<h3 class="sec">自分のカルテ</h3><div id="karte"></div>'+
-      '<h3 class="sec">ついでにぷらっと</h3><div id="near"><p class="note">読みこみ中…</p></div><div id="course"></div>'+
+      '<h3 class="sec">ついでにぷらっと</h3>'+(x.area==='豊川市'?TT:'')+'<div id="near"><p class="note">読みこみ中…</p></div><div id="course"></div>'+
       '<div class="btns"><a href="'+map+'" target="_blank" rel="noopener">🗺 地図で見る</a>'+(safe(x.website)?'<a class="sub" href="'+esc(x.website)+'" target="_blank" rel="noopener">公式の案内</a>':'')+'</div>'+
       '<div class="srcs"><span>確かめた日 '+esc(x.checkedAt)+'</span>'+(x.sources||[]).filter(safe).map(function(u,n){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">出どころ'+(n+1)+'</a>'}).join('')+'</div>'+
       '<p class="note">イオンの公式アプリではありません。台数や場所は変わるため、お出かけ前に公式の案内でご確認ください。</p></div>';
@@ -79,7 +82,7 @@
   /* ---- ぷらっと東海のほかの項目とのつながり ---- */
   function norm(s){return String(s||'').replace(/[\uFF10-\uFF19]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248)}).replace(/[\uFF0D\u2010\u2212\u2013]/g,'-')}
   function nearby(x){
-    var src=[['🍞 パン',x.pan],['🍜 ラーメン',x.ramen],['♨ 温泉','spots-onsen.json'],['🚗 道の駅','spots-michi.json'],['🛣 SA・PA','data/sapa.json'],['📷 絶景','spots-meisho.json']];
+    var src=[['🍞 パン',x.pan],['🍜 ラーメン',x.ramen],['♨ 温泉','spots-onsen.json'],['🚗 道の駅','spots-michi.json'],['🛣 SA・PA','data/sapa.json'],['📷 絶景','spots-meisho.json'],['🦊 名物・見どころ','data/toyokawa-toyohashi.json']];
     Promise.all(src.map(function(s){return s[1]?load(s[1]):[]})).then(function(res){
       if(view[cur]!==x)return;
       var h='',inn='';near=[];

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://puratto-tokai.goatcounter.com https://overpass-api.de https://overpass.private.coffee; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a4b20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>ぷらっと豊川・豊橋</title>
+<link rel="stylesheet" href="assets/puratto-main.css">
+<style>.prefs{grid-template-columns:repeat(2,1fr)}.kinds{grid-template-columns:repeat(3,1fr)}.k{min-width:0;white-space:nowrap}.k.meibutsu{background:#b5481f}.k.miru{background:#2f5fae}.k.yasumi{background:#4f8a4a}.k.ramen{background:#a51a28}.k.pan{background:#8a5a14}</style>
+<script data-goatcounter="https://puratto-tokai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="app">
+ <header>
+  <a href="aeon.html" id="back" aria-label="ぷらっとイオンへ戻る">← もどる</a>
+  <h1 id="title">🦊 ぷらっと豊川・豊橋</h1>
+ </header>
+ <nav class="prefs" id="prefs" aria-label="市をえらぶ"></nav>
+ <nav class="kinds" id="kinds" aria-label="種類をえらぶ"></nav>
+ <div class="stage"><div class="panel" id="panel"><p class="empty">読みこみ中…</p></div></div>
+ <div class="pager" id="pager" hidden>
+  <button id="prev">◀ 前へ</button><span class="n" id="pos"></span><button id="next">次へ ▶</button>
+ </div>
+<footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
+ <div><b style="color:#5d3a1a">ぷらっと豊川・豊橋</b> Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div>&copy; 2026 S.K. All Rights Reserved.</div>
+</footer>
+</div>
+<script>
+/* ぷらっとイオンから行ける、豊川・豊橋だけのページ。新しい名物・見どころ+今までのデータを市でしぼって出す */
+window.PURATTO={
+  title:'ぷらっと豊川・豊橋',emoji:'🦊',noun:'スポット',
+  prefs:['愛知県豊川市','愛知県豊橋市'],prefLabel:function(p){return p.replace('愛知県','')},
+  sources:[{url:'data/toyokawa-toyohashi.json'},{url:'spots-meisho.json',kind:'見る・遊ぶ'},{url:'spots-drive.json',kind:'見る・遊ぶ'},{url:'spots-onsen.json',kind:'ひと休み'},{url:'spots-michi.json',kind:'ひと休み'},{url:'data/sapa.json',kind:'ひと休み'},{url:'data/ramen/aichi-toyokawa.json',kind:'ラーメン'},{url:'data/aichi-toyokawa.json',kind:'パン'},{url:'data/aichi-toyohashi.json',kind:'パン'}],
+  kinds:[['all','すべて'],['meibutsu','名物'],['miru','見る・遊ぶ'],['yasumi','ひと休み'],['ramen','ラーメン'],['pan','パン']],
+  kindClass:function(x){return {'名物':'meibutsu','見る・遊ぶ':'miru','ひと休み':'yasumi','ラーメン':'ramen'}[x.kind]||'pan'},
+  group:function(x){return x.kind},
+  groupIcon:function(x){return {'名物':'🍣','見る・遊ぶ':'📷','ひと休み':'♨','ラーメン':'🍜'}[x.kind]||'🍞'},
+  groupOrder:function(x){return ['名物','見る・遊ぶ','ひと休み','ラーメン','パン'].indexOf(x.kind)},
+  rowRight:function(x){return x.address.replace(/^愛知県(豊川市|豊橋市)/,'').replace(/(町|通|字|[0-9]).*$/,function(m,a){return a==='町'||a==='通'?a:''})},
+  facts:[['tip','ひとこと']]
+};
+</script>
+<script src="assets/puratto-main.js?v=2"></script>
+</body>
+</html>
