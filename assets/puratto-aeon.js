@@ -104,7 +104,7 @@
   function course(x){
     if(!stops.length){$('course').innerHTML='<p class="note">「+ 寄る」を押すと、モールまでのコースを地図で開けます('+MAX+'か所まで)。</p>';return}
     var url='https://www.google.com/maps/dir/?api=1&travelmode=driving&destination='+encodeURIComponent(x.name+' '+x.address)+'&waypoints='+encodeURIComponent(stops.map(function(n){return near[n].name+' '+near[n].address}).join('|'));
-    $('course').innerHTML='<div class="course"><b>今日のコース</b><br>今いる場所 → '+stops.map(function(n){return esc(near[n].name)}).join(' → ')+' → '+esc(x.name)+'<div class="btns"><a href="'+esc(url)+'" target="_blank" rel="noopener">🗺 コースを地図で開く</a></div><p class="note">車の道順で出ます。125cc以下のバイクは高速道路や自動車専用道路を走れないので、地図アプリで「高速道路を使わない」を選んでください。</p></div>';
+    $('course').innerHTML='<div class="course"><b>今日のコース</b><br>今いる場所 → '+stops.map(function(n){return esc(near[n].name)}).join(' → ')+' → '+esc(x.name)+'<div class="btns"><a href="'+esc(url+'&avoid=highways%2Ctolls')+'" target="_blank" rel="noopener">🛵 下道で開く</a><a class="sub" href="'+esc(url)+'" target="_blank" rel="noopener">🚗 高速も使う</a></div><p class="note">「下道」は高速道路と有料道路をさけた車の道順です。125cc以下のバイクが通れないバイパスなどが混じることがあるので、道路の標識にしたがってください。</p></div>';
   }
 
   $('prefs').addEventListener('click',function(e){var b=e.target.closest('button');if(b){pref=b.dataset.p;render()}});
