@@ -65,7 +65,7 @@
   function tabs(){
     $('prefs').innerHTML=PREFS.map(function(p){
       var n=all.filter(function(x){return x.pref===p}).length;
-      return '<button data-p="'+p+'"'+(p===pref?' class="on" aria-pressed="true"':'')+'>'+p.replace('県','')+' <small>'+n+'</small></button>'}).join('');
+      return '<button data-p="'+p+'"'+(p===pref?' class="on" aria-pressed="true"':'')+'>'+(C.prefLabel?esc(C.prefLabel(p)):p.replace('県',''))+' <small>'+n+'</small></button>'}).join('');
     if(KINDS)$('kinds').innerHTML=KINDS.map(function(k){return '<button data-k="'+k[0]+'"'+(k[0]===kind?' class="on" aria-pressed="true"':'')+'>'+k[1]+'</button>'}).join('');
   }
   function group(x){return C.group?C.group(x):(x.area||'')}

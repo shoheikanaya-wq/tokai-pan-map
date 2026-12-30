@@ -1,0 +1,452 @@
+{
+ "source": "static-public-info",
+ "updatedAt": "2026-12-30",
+ "attribution": "公式の案内と地域の情報をもとに、ぷらっと東海がまとめたものです。並びは順位ではありません。営業時間・休み・料金は変わるため、お出かけ前に公式の案内でご確認ください。",
+ "shops": [
+  {
+   "placeId": "hm-okitsune",
+   "name": "おきつね本舗",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前町1 門前テラス縁福1F",
+   "openingHours": [
+    "10:00〜17:00(1月は8:00〜18:00)",
+    "火・水 定休(1月は無休)"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "きつね色のあげでつくる「おきつねバーガー」",
+   "tip": "豊川稲荷の門前。食べ歩きしやすい",
+   "highlights": [
+    "豊川稲荷のすぐ前",
+    "食べ歩き"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-matsuya",
+   "name": "いなり寿司専門店まつや",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前町5",
+   "openingHours": [
+    "10:00〜17:00(売り切れまで)",
+    "月 定休(臨時休業あり)"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "味噌カツやわさびなど、変わり種のいなり寿司",
+   "tip": "1個ずつ選べるので、少しだけ寄りたいときに向く",
+   "highlights": [
+    "創作いなり寿司",
+    "持ち帰り"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-yamabiko",
+   "name": "門前そば 山彦",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前町1 門前テラス縁福1F",
+   "openingHours": [
+    "持ち帰り 8:30〜17:00(売り切れまで)",
+    "食事 9:30〜16:00",
+    "木 定休(1日・祝日などは営業)"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "創業100年をこえる、五目の「いなほ稲荷寿司」",
+   "tip": "朝8時半から買える。早い時間のツーリングに合う",
+   "highlights": [
+    "いなり寿司",
+    "そば・きしめん"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-kiraku",
+   "name": "喜楽 本店",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前町61",
+   "openingHours": [
+    "8:30〜17:00(季節で変わる)",
+    "年中無休"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "宝珠まんじゅうと、手焼きのきつねせんべい",
+   "tip": "軽くてかさばらず、バイクのおみやげにしやすい",
+   "highlights": [
+    "和菓子",
+    "おみやげ"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-taneya",
+   "name": "たねや菓子店",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市豊川元町45",
+   "openingHours": [
+    "10:00〜16:30",
+    "平日はしばらく休み"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "見た目がいなり寿司のシュークリーム",
+   "tip": "土日だけのお楽しみ",
+   "highlights": [
+    "スイーツ",
+    "土日向き"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-kokubunniji",
+   "name": "三河国分尼寺跡史跡公園・天平の里資料館",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市八幡町忍地127-1",
+   "openingHours": [
+    "資料館 9:00〜17:00",
+    "火・祝日の翌日・12/29〜1/3 休み",
+    "無料"
+   ],
+   "website": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/5/3/1/2/4266.html",
+   "catchphrase": "奈良時代の門と回廊を、本物の大きさで復元",
+   "tip": "資料館が休みの日も公園は見られる",
+   "highlights": [
+    "無料",
+    "朱色の回廊",
+    "歴史"
+   ],
+   "sources": [
+    "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/5/3/1/2/4266.html",
+    "https://www.city.toyokawa.lg.jp/material/files/group/47/R8marugoto.pdf"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-ohashiya",
+   "name": "大橋屋(旧旅籠鯉屋)",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市赤坂町紅里127-1",
+   "openingHours": [
+    "10:00〜16:00",
+    "月(祝日は開館)・12/29〜1/3 休み",
+    "無料"
+   ],
+   "website": "https://www.city.toyokawa.lg.jp/material/files/group/47/R8marugoto.pdf",
+   "catchphrase": "東海道・赤坂宿に残る、江戸時代の旅籠",
+   "tip": "すぐ西に、無料の休けい所「よらまいかん」がある",
+   "highlights": [
+    "無料",
+    "東海道",
+    "宿場町"
+   ],
+   "sources": [
+    "https://www.city.toyokawa.lg.jp/material/files/group/47/R8marugoto.pdf",
+    "https://www.toyokawa-map.net/spot/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-goyu",
+   "name": "御油の松並木資料館",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市御油町美世賜183",
+   "openingHours": [
+    "10:00〜12:30・13:30〜16:00",
+    "月(祝日は開館)・年末年始 休み",
+    "無料"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000009.html",
+   "catchphrase": "御油宿の模型や浮世絵。国の天然記念物の松並木も近い",
+   "tip": "約600mの松並木を抜けると、赤坂宿の大橋屋へつながる",
+   "highlights": [
+    "無料",
+    "松並木",
+    "車6台"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000009.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-akatsukayama",
+   "name": "赤塚山公園 ぎょぎょランド",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市市田町東堤上1-30",
+   "openingHours": [
+    "9:00〜17:00",
+    "火・祝日のあとの平日・12/29〜1/3 休み",
+    "無料"
+   ],
+   "website": "https://www.akatsukayama.jp/",
+   "catchphrase": "川の生き物およそ100種がいる、無料の水族館",
+   "tip": "小さな動物広場もあり、駐車場も無料",
+   "highlights": [
+    "無料",
+    "水族館",
+    "動物広場"
+   ],
+   "sources": [
+    "https://www.akatsukayama.jp/",
+    "https://www.city.toyokawa.lg.jp/soshiki/toshiseibi/koenryokuchi/3/2/1886.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-utari",
+   "name": "菟足神社",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市小坂井町宮脇2",
+   "openingHours": [
+    "御朱印 8:00〜16:00(日によって不定期)",
+    "駐車場50台"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000291.html",
+   "catchphrase": "境内にかくれた、およそ50羽のうさぎを探す",
+   "tip": "大きな張り子のうさぎ神輿と、なでうさぎもいる",
+   "highlights": [
+    "うさぎ探し",
+    "御朱印"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000291.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-segawa",
+   "name": "勢川 本店",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市松葉町3-88",
+   "openingHours": [
+    "11:00〜19:30",
+    "月 定休(第3月曜の翌日の火曜も休み)"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/udon/shop_list.html",
+   "catchphrase": "老舗のうどん屋で食べる「豊橋カレーうどん」",
+   "tip": "うどんの下に、とろろとご飯がかくれている",
+   "highlights": [
+    "豊橋カレーうどん",
+    "昼から夕方まで通し"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/udon/shop_list.html",
+    "https://www.hotpepper.jp/strJ000403593/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-taishoan",
+   "name": "大正庵",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市南松山町121-2",
+   "openingHours": [
+    "火〜土 11:00〜14:30・17:00〜20:30",
+    "日 11:00〜14:30・17:00〜19:30",
+    "月 定休(祝日は昼だけ営業し、翌日休み)"
+   ],
+   "website": "https://taisyouan.net/",
+   "catchphrase": "スパイスのきいた「豊橋カレーうどん」",
+   "tip": "駐車場があり、柳生橋駅からもすぐ",
+   "highlights": [
+    "豊橋カレーうどん",
+    "駐車場あり"
+   ],
+   "sources": [
+    "https://taisyouan.net/",
+    "https://www.honokuni.or.jp/toyohashi/udon/shop_list.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-tamagawa",
+   "name": "玉川うどん 広小路本店",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市広小路1-13",
+   "openingHours": [
+    "11:00から(終わりの時間と定休日は要確認)"
+   ],
+   "website": "https://tamagawa-udon.com/",
+   "catchphrase": "1909年創業。昔からのカレーを使う「豊橋カレーうどん」",
+   "tip": "豊橋駅から歩ける",
+   "highlights": [
+    "豊橋カレーうどん",
+    "駅の近く"
+   ],
+   "sources": [
+    "https://tamagawa-udon.com/",
+    "https://www.honokuni.or.jp/toyohashi/udon/shop_list.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-ushikawa",
+   "name": "牛川の渡し",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市牛川町字長池10",
+   "openingHours": [
+    "3〜9月 8:00〜12:00・13:00〜17:00",
+    "10〜2月 8:00〜12:00・13:00〜16:00",
+    "無料。天気や水位で運休あり"
+   ],
+   "website": "https://www.city.toyohashi.lg.jp/2923.htm",
+   "catchphrase": "竹竿で進む、今も現役の渡し船",
+   "tip": "板をたたくと船頭さんが迎えに来る。乗るなら終了10分前までに",
+   "highlights": [
+    "無料",
+    "渡し船",
+    "車7台"
+   ],
+   "sources": [
+    "https://www.city.toyohashi.lg.jp/2923.htm",
+    "https://www.city.toyohashi.lg.jp/37153.htm"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-chika",
+   "name": "豊橋市地下資源館",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市大岩町字火打坂19-16",
+   "openingHours": [
+    "9:00〜16:30",
+    "月(祝日なら次の平日)・12/29〜1/3 休み",
+    "無料(プラネタリウムは有料)"
+   ],
+   "website": "https://ael-net.pref.aichi.jp/spot/detail/150/",
+   "catchphrase": "鉱石や宝石の原石と、鉱山を再現したトンネル",
+   "tip": "ものづくりが好きな人向き。雨の日にもよい",
+   "highlights": [
+    "無料",
+    "鉱石",
+    "雨でもOK"
+   ],
+   "sources": [
+    "https://ael-net.pref.aichi.jp/spot/detail/150/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-imou",
+   "name": "葦毛湿原",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市岩崎町長尾",
+   "openingHours": [
+    "いつでも",
+    "無料"
+   ],
+   "website": "https://aichinavi.jp/spots/detail/2255/",
+   "catchphrase": "「東海のミニ尾瀬」と呼ばれる、わき水の湿原",
+   "tip": "駐車場から少し歩くので、歩きやすいくつで",
+   "highlights": [
+    "無料",
+    "自然",
+    "散歩"
+   ],
+   "sources": [
+    "https://aichinavi.jp/spots/detail/2255/",
+    "https://www.honokuni.or.jp/toyohashi/spot/000079.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-honjin",
+   "name": "二川宿本陣資料館",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市二川町字中町65",
+   "openingHours": [
+    "9:00〜17:00(入館は16:30まで)",
+    "月(祝日なら次の平日)・12/29〜1/1 休み",
+    "大人の料金は、案内によって400円と500円があるため要確認"
+   ],
+   "website": "https://aichinow.pref.aichi.jp/spots/detail/2034/",
+   "catchphrase": "大名が泊まった本陣と、庶民の旅籠を見くらべる",
+   "tip": "駐車場は無料で100台",
+   "highlights": [
+    "東海道",
+    "本陣と旅籠",
+    "駐車場100台"
+   ],
+   "sources": [
+    "https://aichinow.pref.aichi.jp/spots/detail/2034/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-komaya",
+   "name": "商家「駒屋」",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市二川町字新橋町21",
+   "openingHours": [
+    "9:00〜17:00(入館は16:30まで)",
+    "月(祝日なら次の平日)・12/29〜1/1 休み",
+    "無料"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/spot/000286.html",
+   "catchphrase": "江戸から大正の商家を、まるごと8棟",
+   "tip": "本陣資料館から東へ約300m。二川宿の散歩でどうぞ",
+   "highlights": [
+    "無料",
+    "町歩き"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/spot/000286.html",
+    "https://futagawa-honjin.jp/facilities/komaya/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-yoshida",
+   "name": "豊橋公園・吉田城",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市今橋町",
+   "openingHours": [
+    "いつでも",
+    "入園無料"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/spot/000352.html",
+   "catchphrase": "路面電車で行ける、城あとの公園",
+   "tip": "公園の中に美術博物館もある",
+   "highlights": [
+    "無料",
+    "城あと",
+    "路面電車"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/spot/000352.html"
+   ],
+   "checkedAt": "2026-12-30"
+  }
+ ]
+}
