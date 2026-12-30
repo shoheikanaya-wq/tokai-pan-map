@@ -86,7 +86,7 @@
    ],
    "website": "https://higashiura.aeonmall.jp/access",
    "car": "約4,600台・無料。エンジョイライフ館の立体駐車場は、平日3時間・土日祝4時間まで無料",
-   "bike": "",
+   "bike": "駐輪場・バイク置き場とも要確認(電話 0562-82-2700)",
    "tip": "",
    "sources": [
     "https://higashiura.aeonmall.jp/access",
@@ -220,7 +220,7 @@
    ],
    "website": "https://aratamabashi.aeonmall.jp/access",
    "car": "約1,700台。3時間まで無料、その後は30分300円",
-   "bike": "",
+   "bike": "駐輪場・バイク置き場とも要確認(電話 052-829-2111)",
    "tip": "イオンモールアプリの会員は、駐車がさらに1時間無料になる",
    "sources": [
     "https://aratamabashi.aeonmall.jp/access",
@@ -265,11 +265,12 @@
    ],
    "website": "https://kisogawa.aeonmall.jp/access",
    "car": "約4,400台・無料",
-   "bike": "",
+   "bike": "駐輪場あり。場所とバイク置き場は要確認(電話 0586-84-2800)",
    "tip": "平日はイオン側の屋上駐車場が閉まっている(2025年1月の案内)",
    "sources": [
     "https://kisogawa.aeonmall.jp/access",
-    "https://www.aeonmall.com/facility/detail/2990"
+    "https://www.aeonmall.com/facility/detail/2990",
+    "https://www.navitime.co.jp/poi?spot=02022-1054714"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/aichi-ichinomiya.json",
@@ -310,14 +311,16 @@
    ],
    "website": "https://toki.aeonmall.jp/access",
    "car": "約3,600台・無料",
-   "bike": "",
+   "bike": "バイク置き場は20台・無料。イオンスタイルの南西側。自転車の駐輪場は400台・無料。どちらも6:30〜24:00",
    "tip": "",
    "sources": [
-    "https://toki.aeonmall.jp/access"
+    "https://toki.aeonmall.jp/access",
+    "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E5%9C%9F%E5%B2%90/shop_info/hours/"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/gifu-toki.json",
-   "ramen": "data/ramen/gifu-toki.json"
+   "ramen": "data/ramen/gifu-toki.json",
+   "moto": "置き場あり"
   },
   {
    "placeId": "aeon-kakamigahara",
@@ -443,7 +446,7 @@
    ],
    "website": "https://suzuka.aeonmall.jp/access",
    "car": "約4,200台・無料",
-   "bike": "",
+   "bike": "駐輪場・バイク置き場とも要確認(電話 059-375-0666)",
    "tip": "",
    "sources": [
     "https://suzuka.aeonmall.jp/access",
@@ -532,10 +535,11 @@
    ],
    "website": "https://www.aeonmall.com/facility/detail/2475",
    "car": "約4,000台",
-   "bike": "",
+   "bike": "駐輪場は400台。バイク置き場は要確認(電話 053-468-1880)",
    "tip": "",
    "sources": [
-    "https://www.aeonmall.com/facility/detail/2475"
+    "https://www.aeonmall.com/facility/detail/2475",
+    "https://www.hmv.co.jp/store/ahm/"
    ],
    "checkedAt": "2026-12-30",
    "pan": "",
