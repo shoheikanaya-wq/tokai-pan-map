@@ -26,7 +26,7 @@
   <button id="prev">◀ 前へ</button><span class="n" id="pos"></span><button id="next">次へ ▶</button>
  </div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと豊川・豊橋</b> Ver.1.0 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと豊川・豊橋</b> Ver.1.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
@@ -35,7 +35,7 @@
 window.PURATTO={
   title:'ぷらっと豊川・豊橋',emoji:'🦊',noun:'スポット',
   prefs:['愛知県豊川市','愛知県豊橋市'],prefLabel:function(p){return p.replace('愛知県','')},
-  sources:[{url:'data/toyokawa-toyohashi.json'},{url:'spots-meisho.json',kind:'見る・遊ぶ'},{url:'spots-drive.json',kind:'見る・遊ぶ'},{url:'spots-onsen.json',kind:'ひと休み'},{url:'spots-michi.json',kind:'ひと休み'},{url:'data/sapa.json',kind:'ひと休み'},{url:'data/ramen/aichi-toyokawa.json',kind:'ラーメン'},{url:'data/aichi-toyokawa.json',kind:'パン'},{url:'data/aichi-toyohashi.json',kind:'パン'}],
+  sources:[{url:'data/toyokawa-toyohashi.json'},{url:'spots-meisho.json',kind:'見る・遊ぶ'},{url:'spots-drive.json',kind:'見る・遊ぶ'},{url:'spots-onsen.json',kind:'ひと休み'},{url:'spots-michi.json',kind:'ひと休み'},{url:'data/sapa.json',kind:'ひと休み'},{url:'data/ramen/aichi-toyokawa.json',kind:'ラーメン'},{url:'ramen-aichi-toyohashi.json',kind:'ラーメン'},{url:'data/aichi-toyokawa.json',kind:'パン'},{url:'data/aichi-toyohashi.json',kind:'パン'}],
   kinds:[['all','すべて'],['meibutsu','名物'],['miru','見る・遊ぶ'],['yasumi','ひと休み'],['ramen','ラーメン'],['pan','パン']],
   kindClass:function(x){return {'名物':'meibutsu','見る・遊ぶ':'miru','ひと休み':'yasumi','ラーメン':'ramen'}[x.kind]||'pan'},
   group:function(x){return x.kind},

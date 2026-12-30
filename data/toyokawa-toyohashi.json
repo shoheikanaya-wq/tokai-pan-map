@@ -710,6 +710,147 @@
     "https://www.honokuni.or.jp/toyohashi/spot/000043.html"
    ],
    "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-geospace",
+   "name": "豊川市ジオスペース館",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市諏訪1-63 中央図書館内",
+   "openingHours": [
+    "9:30〜18:00(金曜と夏は19:00まで)",
+    "月・第3水曜・祝日の翌日・12/29〜1/4 休み",
+    "上映 平日15:00、土日祝10:30・13:30・15:00"
+   ],
+   "website": "https://libweb.lib.city.toyokawa.aichi.jp/contents/?page_id=8794",
+   "catchphrase": "大人310円で見られるプラネタリウム",
+   "tip": "図書館の中。展示を見るだけなら無料",
+   "highlights": [
+    "310円",
+    "プラネタリウム",
+    "雨でもOK"
+   ],
+   "sources": [
+    "https://libweb.lib.city.toyokawa.aichi.jp/contents/?page_id=8794",
+    "https://ael-net.pref.aichi.jp/spot/detail/159/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-furusato",
+   "name": "東三河ふるさと公園",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市御油町滝ケ入11-2",
+   "openingHours": [
+    "4〜9月 7:00〜18:30",
+    "10〜3月 7:00〜17:30",
+    "無料・年中無休"
+   ],
+   "website": "https://aichinow.pref.aichi.jp/spots/detail/2228/",
+   "catchphrase": "東海道の宿場町がテーマの、山の大きな公園",
+   "tip": "物見台から三河湾が見える。北駐車場は383台",
+   "highlights": [
+    "無料",
+    "展望",
+    "散歩"
+   ],
+   "sources": [
+    "https://aichinow.pref.aichi.jp/spots/detail/2228/",
+    "https://www.aichi-koen.com/furusato/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-musashimaru",
+   "name": "回転すし 武蔵丸 豊川本店",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市馬場町御堂前74",
+   "openingHours": [
+    "平日 11:00〜21:00",
+    "土日祝 11:00〜21:30"
+   ],
+   "website": "https://www.634-jp.com/musashimaru-shop.html",
+   "catchphrase": "東三河で人気の、地元の回転ずし",
+   "tip": "豊川駅から歩いて10分ほど",
+   "highlights": [
+    "回転ずし",
+    "通しで営業"
+   ],
+   "sources": [
+    "https://www.634-jp.com/musashimaru-shop.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-chao",
+   "name": "スパゲッ亭チャオ 本店",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市広小路1-45 2F",
+   "openingHours": [
+    "平日 11:00〜15:30・17:00〜21:30",
+    "土日祝 11:00〜21:30",
+    "元日だけ休み"
+   ],
+   "website": "https://ogi-ya.co.jp/restaurant/honten/",
+   "catchphrase": "1965年から続く、豊橋のあんかけスパ「チャオスパ」",
+   "tip": "本店に駐車場はない。イオンモール豊川にも店がある",
+   "highlights": [
+    "あんかけスパ",
+    "駅の近く"
+   ],
+   "sources": [
+    "https://ogi-ya.co.jp/restaurant/honten/",
+    "https://honokuni.com/area/toyohashi/3414/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-iseume",
+   "name": "炭火うなぎ・和風料理 伊勢梅",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市岩屋町字岩屋下29-74",
+   "openingHours": [
+    "11:00〜14:00・17:00〜(夜の終わりは要確認)",
+    "水 定休(月に一度、連休あり)"
+   ],
+   "website": "https://iseume.com/information",
+   "catchphrase": "炭火のうなぎと、刺身や天ぷらの和食",
+   "tip": "岩屋緑地の近く。昼のほうが手ごろ",
+   "highlights": [
+    "うなぎ",
+    "駐車場あり"
+   ],
+   "sources": [
+    "https://iseume.com/information",
+    "https://honokuni.com/gourmet/6251/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-tomes",
+   "name": "Tome's Cafe(トメズカフェ)",
+   "kind": "ひと休み",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市牟呂町東明治郷下61-2",
+   "openingHours": [
+    "7:30〜17:00(モーニングは11:00まで)",
+    "月 定休"
+   ],
+   "website": "https://www.surprise777.com/tome_cafe_toyohashi/",
+   "catchphrase": "朝7時半から開く、モーニングのカフェ",
+   "tip": "2026年1月に前芝町から引っこした。地図は新しい住所で",
+   "highlights": [
+    "モーニング",
+    "カフェ"
+   ],
+   "sources": [
+    "https://www.surprise777.com/tome_cafe_toyohashi/"
+   ],
+   "checkedAt": "2026-12-30"
   }
  ]
 }
