@@ -447,6 +447,269 @@
     "https://www.honokuni.or.jp/toyohashi/spot/000352.html"
    ],
    "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-chikuwa",
+   "name": "ヤマサちくわの里",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市豊が丘町8",
+   "openingHours": [
+    "9:00〜18:00",
+    "竹輪茶屋(食事)は11:00〜14:00",
+    "年中無休(食事は休みあり)"
+   ],
+   "website": "https://location.yamasachikuwa.com/store/2026052514152487.html",
+   "catchphrase": "職人がちくわを焼くところを見て、買って、食べられる",
+   "tip": "豊川インターの入口の前。駐車場は無料で50台",
+   "highlights": [
+    "ちくわ",
+    "作るところを見学",
+    "おみやげ"
+   ],
+   "sources": [
+    "https://location.yamasachikuwa.com/store/2026052514152487.html",
+    "https://www.toyokawa-map.net/spot/000067.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-ushinotaki",
+   "name": "牛の滝",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市東上町滝ノ入82-34",
+   "openingHours": [
+    "いつでも",
+    "無料"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000793.html",
+   "catchphrase": "高さ10mの雄滝と4mの雌滝。車をおりてすぐの避暑地",
+   "tip": "駐車場は7台。入る道がせまいので対向車に注意",
+   "highlights": [
+    "無料",
+    "滝",
+    "夏に涼しい"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000793.html",
+    "https://aichinow.pref.aichi.jp/spots/detail/2215/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-inajo",
+   "name": "伊奈城趾公園",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市伊奈町柳38",
+   "openingHours": [
+    "年中無休",
+    "無料"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000266.html",
+   "catchphrase": "徳川の「葵の紋」のふるさと。新幹線もよく見える",
+   "tip": "城あとの芝生から、田んぼの中を走る新幹線をながめられる",
+   "highlights": [
+    "無料",
+    "新幹線",
+    "城あと"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000266.html",
+    "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/5/3/1/4088.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-heiwa",
+   "name": "豊川海軍工廠平和公園",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市穂ノ原三丁目13-2",
+   "openingHours": [
+    "9:00〜17:00",
+    "火(祝日は開園)・12/29〜1/3 休み",
+    "無料"
+   ],
+   "website": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/5/4263.html",
+   "catchphrase": "昔の軍需工場の建物や防空壕あとが残る公園",
+   "tip": "開園日は、語り継ぎボランティアの案内がある",
+   "highlights": [
+    "無料",
+    "歴史",
+    "案内あり"
+   ],
+   "sources": [
+    "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/5/4263.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-zaikaji",
+   "name": "財賀寺",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市財賀町観音山3",
+   "openingHours": [
+    "9:00〜17:00",
+    "年中無休"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000101.html",
+   "catchphrase": "大きな仁王像が守る、山の中の古いお寺",
+   "tip": "仁王門と仁王像は国指定の文化財。本堂まで長い石段がある",
+   "highlights": [
+    "仁王像",
+    "石段",
+    "自然"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000101.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-miyaji",
+   "name": "宮路山",
+   "kind": "見る・遊ぶ",
+   "area": "豊川市",
+   "address": "愛知県豊川市赤坂町宮路",
+   "openingHours": [
+    "いつでも",
+    "無料"
+   ],
+   "website": "https://www.toyokawa-map.net/spot/000700.html",
+   "catchphrase": "20分ほど登ると、三河湾が見わたせる山",
+   "tip": "中ほどに駐車場がある。登るのは登山口から約20分。秋は紅葉",
+   "highlights": [
+    "無料",
+    "標高362m",
+    "紅葉"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/spot/000700.html",
+    "https://aichinow.pref.aichi.jp/spots/detail/982/"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-ishimaki",
+   "name": "石巻山・石巻自然科学資料館",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市石巻町南山93-2",
+   "openingHours": [
+    "資料館 9:00〜16:30",
+    "月(祝日なら次の平日)休み",
+    "無料"
+   ],
+   "website": "https://www.toyohaku.gr.jp/sizensi/ishimaki/isimaki.html",
+   "catchphrase": "山頂は石灰岩の大岩。まわりを見わたせる",
+   "tip": "中ほどまで車やバイクで行ける。駐車場は約30台。夜景もよい",
+   "highlights": [
+    "無料",
+    "展望",
+    "標高358m"
+   ],
+   "sources": [
+    "https://www.toyohaku.gr.jp/sizensi/ishimaki/isimaki.html",
+    "https://www.honokuni.or.jp/toyohashi/spot/000072.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-iwaya",
+   "name": "岩屋観音・岩屋緑地",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市大岩町字火打坂",
+   "openingHours": [
+    "いつでも",
+    "無料"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/spot/000088.html",
+   "catchphrase": "岩山の上の観音さまと、豊橋を見わたす展望台",
+   "tip": "地下資源館のすぐ近く。岩場は急なので、雨の日は登らない",
+   "highlights": [
+    "無料",
+    "展望台",
+    "桜"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/spot/000088.html",
+    "https://hagumin-net.pref.aichi.jp/facility/playground_search_detail/266"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-ikobe",
+   "name": "伊古部海岸",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市伊古部町枇杷ケ谷57",
+   "openingHours": [
+    "いつでも",
+    "無料"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/spot/000074.html",
+   "catchphrase": "砂浜とがけが続く、太平洋の大きな景色",
+   "tip": "駐車場は約80台で無料。アカウミガメの産卵地でもある",
+   "highlights": [
+    "無料",
+    "海",
+    "サーフィン"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/spot/000074.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-haristos",
+   "name": "豊橋ハリストス正教会",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市八町通3-15",
+   "openingHours": [
+    "外から見るのは自由",
+    "中の見学は教会の案内を確認",
+    "駐車場なし"
+   ],
+   "website": "https://www.honokuni.or.jp/toyohashi/spot/000039.html",
+   "catchphrase": "白い壁に緑の屋根の、大正時代の聖堂",
+   "tip": "国の重要文化財。市電の「市役所前」から歩いて3分。祈りの場なので静かに",
+   "highlights": [
+    "大正の建物",
+    "路面電車"
+   ],
+   "sources": [
+    "https://www.honokuni.or.jp/toyohashi/spot/000039.html"
+   ],
+   "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-syokusai",
+   "name": "あぐりパーク食彩村",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市東七根町字一の沢113",
+   "openingHours": [
+    "9:00〜18:00",
+    "毎月第1水曜・年末年始 休み"
+   ],
+   "website": "https://www.syokusaimura.com/info/access.php",
+   "catchphrase": "豊橋と田原の朝どり野菜が集まる直売所",
+   "tip": "道の駅とよはしの中。いっしょに寄れる",
+   "highlights": [
+    "野菜・果物",
+    "直売所",
+    "道の駅"
+   ],
+   "sources": [
+    "https://www.syokusaimura.com/info/access.php",
+    "https://www.honokuni.or.jp/toyohashi/spot/000043.html"
+   ],
+   "checkedAt": "2026-12-30"
   }
  ]
 }
