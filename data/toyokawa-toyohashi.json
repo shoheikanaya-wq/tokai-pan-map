@@ -851,6 +851,31 @@
     "https://www.surprise777.com/tome_cafe_toyohashi/"
    ],
    "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-accordiana",
+   "name": "カフェ・アコーディアナ",
+   "kind": "ひと休み",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市佐藤3-11-3",
+   "openingHours": [
+    "9:00〜17:00ごろ(終わりの時間は要確認)",
+    "水曜と第1・第3木曜 休み(第5木曜は要確認)"
+   ],
+   "website": "https://cafe-accordiana.com/",
+   "catchphrase": "自分の店で豆を焼く、2006年からの喫茶店",
+   "tip": "手作りのアップルパイが自慢。持ち帰りもできる",
+   "highlights": [
+    "自家焙煎",
+    "アップルパイ",
+    "カフェ"
+   ],
+   "sources": [
+    "https://cafe-accordiana.com/",
+    "https://cafe-accordiana.com/access",
+    "https://www.threads.com/@cafe.accordiana"
+   ],
+   "checkedAt": "2026-12-30"
   }
  ]
 }
