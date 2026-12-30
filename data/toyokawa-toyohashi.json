@@ -876,6 +876,29 @@
     "https://www.threads.com/@cafe.accordiana"
    ],
    "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-candle",
+   "name": "コーヒー&レストラン キャンドル",
+   "kind": "ひと休み",
+   "area": "豊川市",
+   "address": "愛知県豊川市桜木通3-15",
+   "openingHours": [
+    "営業時間・定休日は要確認"
+   ],
+   "website": "https://info-tahara.com/2026-7-30-toyokawainari-morning-pickup/",
+   "catchphrase": "豊川稲荷のまちで朝からひと休みできる喫茶店",
+   "tip": "モーニングの時間帯がある。参拝の前後に寄りやすい。駐車場の台数は要確認",
+   "highlights": [
+    "モーニング",
+    "喫茶店",
+    "豊川稲荷のまち"
+   ],
+   "sources": [
+    "https://info-tahara.com/2026-7-30-toyokawainari-morning-pickup/",
+    "https://hamoni.jp/shop/eviF1qkJjme7ELunGrR7"
+   ],
+   "checkedAt": "2026-12-30"
   }
  ]
 }
