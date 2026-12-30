@@ -839,7 +839,7 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     <div class="nav-buttons">
       <button class="back" id="back">← 戻る</button>
     </div>
-  </div><h2 id="rankingTitle">豊田市 パン屋 10選</h2><div class="muted" id="rankingNote">ぷらっと東海が、営業を確かめたお店を紹介しています(順位ではありません)。評価や口コミは「地図」ボタンで見られます。</div><div id="areaChips" class="area-chips" hidden></div><div id="list"></div>
+  </div><h2 id="rankingTitle">豊田市 パン屋 10選</h2><div class="muted" id="rankingNote">ぷらっと東海が、営業を確かめたお店を紹介しています(順位ではありません)。評価や口コミは「地図」ボタンで見られます。</div><div id="aeonLink"></div><div id="areaChips" class="area-chips" hidden></div><div id="list"></div>
   <div class="ranking-bottom-nav">
     <button class="back" id="backBottom">← 戻る</button>
   </div>
@@ -880,13 +880,38 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
 </section>
 <footer id="appFooter" class="app-footer">
 <div>ぷらっとパン</div>
-<div>Ver.1.94</div>
+<div>Ver.1.95</div>
   <div>Personal Bakery Discovery Project</div>
   <div>Created & Managed by S.K.</div>
   <div>© 2026 S.K. All Rights Reserved.</div>
 
   <details class="version-history">
-    <summary>更新履歴を見る</summary>\n    <div>Ver.1.94　使っていない管理用の画面を外しました</div>\n    <div>Ver.1.93　画面の文章を読みやすく直しました。止まっていたパンラッシュを直しました</div>\n    <div>Ver.1.92　ホームに「グルテンフリーのパン屋」(小麦を使わない東海3県のお店)の入口を追加</div>\n    <div>Ver.1.91　市町村ページを地区別の「○選」に(地区ボタンで切りかえ、店数は地区ごとにそのまま)</div>\n    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>\n    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>\n    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>\n    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>\n    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>\n    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>\n    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>\n    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>\n    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>\n    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>\n    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>\n    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>\n    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>\n    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>\n    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>\n    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>\n    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>\n    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>\n    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>\n    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
+    <summary>更新履歴を見る</summary>
+    <div>Ver.1.95　市町村のページから、近くのイオンへ行けるようにしました</div>
+    <div>Ver.1.94　使っていない管理用の画面を外しました</div>
+    <div>Ver.1.93　画面の文章を読みやすく直しました。止まっていたパンラッシュを直しました</div>
+    <div>Ver.1.92　ホームに「グルテンフリーのパン屋」(小麦を使わない東海3県のお店)の入口を追加</div>
+    <div>Ver.1.91　市町村ページを地区別の「○選」に(地区ボタンで切りかえ、店数は地区ごとにそのまま)</div>
+    <div>Ver.1.90　地区ボタンを追加。各店に町名と目印(近くの駅など)、営業を確かめた月を表示(押すとその地区の営業中のお店をすべて表示)。各店に地区名を表示</div>
+    <div>Ver.1.89　市町村ページを順位なしの「10選」に変更(星・口コミ数・順位を表示しない)。広域TOP10は作り直しのため準備中</div>
+    <div>Ver.1.88　愛知県TOP10の固定店舗でも実Place IDを再解決して口コミをアプリ内表示</div>
+    <div>Ver.1.85　54市町村完全性・欠損表示・スマホ店名・PWA同期の自動監査を強化</div>
+    <div>Ver.1.82　6インチ級スマホ向けに店舗詳細の情報密度と余白を最終調整</div>
+    <div>Ver.1.82　店舗詳細の空欄を解消し確認導線を統一</div>
+    <div>Ver.1.82　店舗詳細の口コミを地図から分離しアプリ内表示に対応</div>
+    <div>Ver.1.82　TOP10の文字密度と強弱を整理</div>
+    <div>Ver.1.78　スマホTOP10の住所を少し拡大</div>
+    <div>Ver.1.77　スマホTOP10左端の空欄をなくし順位から表示</div>
+    <div>Ver.1.76　順位を左寄せして店舗名の表示幅を拡大</div>
+    <div>Ver.1.75　店名横に特色・口コミ・★評価を集約</div>
+    <div>Ver.1.74　6インチ級スマホ向けTOP10コンパクト表示</div>
+    <div>Ver.1.73　店舗詳細の店名サイズを適正化</div>
+    <div>Ver.1.72　店舗詳細の情報階層と余白を整理</div>
+    <div>Ver.1.71　TOP10の店名横に★評価、住所下に口コミ数を配置</div>
+    <div>Ver.1.70　TOP10の店名折り返し・余白・順位と評価の視認性を調整</div>
+    <div>Ver.1.69　TOP10画像を小型化し店舗名をさらに拡大</div>
+    <div>Ver.1.68　店舗詳細の大型画像枠を撤去し店名を拡大</div>
+    <div>Ver.1.67　TOP10・店舗詳細にワンポイント画像表示を追加</div>
     <div>Ver.1.4　店舗詳細・営業状況・地域表示・画面移動を改善</div>
     <div>Ver.1.2 β　店舗詳細機能を追加</div>
     <div>Ver.1.1 β　市町村・地域ランキングを改善</div>
@@ -898,7 +923,8 @@ body:has(#detail:not(.hidden)) #appFooter,body:has(#ranking:not(.hidden)) #appFo
     店舗データの一部 © OpenStreetMap contributors / ODbL
   </div>
 </footer>
-</main><script>
+</main><script src="assets/aeon-link.js?v=1"></script>
+<script>
 
 let shops = [];
 let currentArea = '';   // 2026-11-27: 地区ボタンで選んだ地区(空=10選)
@@ -1474,6 +1500,7 @@ function showRanking() {
   detail.classList.add('hidden');
   ranking.classList.remove('hidden');
   syncViewHistory('ranking',{prefecture:currentPrefecture,city:currentCity,visualKey:currentVisualKey});
+  window.purattoAeon?.(byId('aeonLink'),currentPrefecture,currentCity);
   list.innerHTML='';
   const rankingNote=byId('rankingNote');
   const usingOsm=shops.some(s=>s.dataSource==='osm-free');
@@ -1845,6 +1872,7 @@ const selectedPrefecture = currentPrefecture;
 const loadSeq=++cityLoadSeq;
 currentCity = city;
 currentVisualKey = '';
+window.purattoAeon?.(byId('aeonLink'),selectedPrefecture,city); // 近くのイオンへのボタン
     try {
     rankingTitle.textContent = `${city} パン屋 ${shops.length >= 10 ? '10選' : '全'+shops.length+'店'}`;
     button.disabled = true;
@@ -2336,5 +2364,11 @@ window.addEventListener('popstate',e=>{
   else showHomeView();
 });
 if(!history.state?.view) history.replaceState({view:'home'},'');
+// ほかのページから「もどる」で帰ってきたとき、見ていた町をもう一度開く
+else if(history.state.view==='ranking' && ['愛知県','岐阜県','三重県'].includes(history.state.prefecture)){
+  const panel={'愛知県':aichiPanel,'岐阜県':gifuPanel,'三重県':miePanel}[history.state.prefecture];
+  const cityBtn=[...panel.querySelectorAll('.cities button')].find(b=>b.textContent.trim()===history.state.city);
+  if(cityBtn){ selectPrefecture(history.state.prefecture); cityBtn.click(); }
+}
 
 </script></body></html>
