@@ -1,4 +1,4 @@
-const CACHE_NAME = 'puratto-tokai-v254';
+const CACHE_NAME = 'puratto-tokai-v255';
 
 const FILES = [
   './',
@@ -15,7 +15,8 @@ const FILES = [
   './toyokawa-toyohashi.html',
   './aeon.html',
   './assets/puratto-aeon.css?v=2',
-  './assets/puratto-aeon.js?v=4',
+  './assets/puratto-aeon.js?v=5',
+  './assets/aeon-link.js?v=1',
   './manifest.webmanifest',
   './data/static-catalog.json',
   './aichi-top10.json',

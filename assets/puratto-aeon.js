@@ -5,7 +5,7 @@
   var KINDS=[['all','すべて'],['bike','バイクOK'],['roof','☂ 屋根'],['fav','♡ 気になる']];
   var q=new URLSearchParams(location.search);
   var pref=PREFS.indexOf(q.get('pref'))>=0?q.get('pref'):PREFS[0],kind='all';
-  var all=[],view=[],cur=-1,top0=0,note='',mine={},stops=[],near=[],cache={};
+  var all=[],view=[],cur=-1,top0=0,note='',mine={},came=false,stops=[],near=[],cache={};
   var $=function(i){return document.getElementById(i)};
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function safe(u){return /^https:\/\//.test(u||'')?u:''}
@@ -36,6 +36,9 @@
     try{mine=clean(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){mine={}}
     if(!all.length){$('panel').innerHTML='<p class="empty">データを読みこめませんでした。<br>少し時間をおいて、もう一度開いてください。</p>';return}
     render();
+    /* パン・ラーメンのページから来たとき: その館をすぐ開く。「もどる」で元のページへ帰る */
+    var id=q.get('id'),n=-1;view.forEach(function(x,i){if(x.placeId===id)n=i});
+    if(n>=0){show(n);if(history.length>1&&document.referrer.indexOf(location.origin+'/')===0){came=true;$('back').textContent='← もどる'}}
   });
 
   /* バイクOK: 自分が停められた館+公式にバイクの案内がある館。自分で「不可」と記録した館は外す */
@@ -129,6 +132,6 @@
       Object.keys(c).forEach(function(i){mine[i]=c[i]});var ok=save();render();$('bkm').parentNode.open=true;$('bkm').textContent=ok?Object.keys(c).length+'館のカルテをもどしました。':'この端末では保存できませんでした。'}
     catch(e){s.textContent='読みこめませんでした。控えの文をそのまま貼ってください。'}
   }
-  $('prev').onclick=function(){show(cur-1)};$('next').onclick=function(){show(cur+1)};
-  $('back').addEventListener('click',function(e){if(cur>=0){e.preventDefault();render()}});
+  $('prev').onclick=function(){came=false;show(cur-1)};$('next').onclick=function(){came=false;show(cur+1)};
+  $('back').addEventListener('click',function(e){if(cur<0)return;e.preventDefault();if(came){came=false;history.back()}else render()});
 })();
