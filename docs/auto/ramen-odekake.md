@@ -34,7 +34,7 @@
 - 4ファイルに**2件ずつ(合計8件)**。件数が少ないファイルは3件にしてよい
 - 東海4県(愛知・岐阜・三重・静岡)の実在する場所。県が偏らないように
 - 既存と同じ形。新しく使ってよい項目名は checkedAt だけ(最後に足す)
-- 確認: onsen.html・sapa-michi.html?pref=<県名>・drive.html・zekkei.html で追加分が出ること
+- 確認: yorimichi.html?pref=<県名>&kind=onsen(絶景は zekkei、道の駅は michi、SA・PAは sapa)・drive.html で追加分が出ること
 
 ### 3. SA・PA(ブランチ auto/sapa-YYYYMMDD)
 
