@@ -23,7 +23,8 @@
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/aichi-nagakute.json",
-   "ramen": "data/ramen/aichi-nagakute.json"
+   "ramen": "data/ramen/aichi-nagakute.json",
+   "moto": "置き場あり"
   },
   {
    "placeId": "aeon-okazaki",
@@ -70,7 +71,8 @@
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/aichi-toyokawa.json",
-   "ramen": "data/ramen/aichi-toyokawa.json"
+   "ramen": "data/ramen/aichi-toyokawa.json",
+   "moto": "大型用あり"
   },
   {
    "placeId": "aeon-higashiura",
@@ -339,7 +341,8 @@
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/gifu-kakamigahara.json",
-   "ramen": "data/ramen/gifu-kakamigahara.json"
+   "ramen": "data/ramen/gifu-kakamigahara.json",
+   "moto": "250ccまで"
   },
   {
    "placeId": "aeon-ogaki",
@@ -558,7 +561,8 @@
    ],
    "checkedAt": "2026-12-30",
    "pan": "",
-   "ramen": ""
+   "ramen": "",
+   "moto": "250ccまで"
   }
  ]
 }

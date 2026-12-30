@@ -2,7 +2,7 @@
    公式の案内(data/aeon.json)+自分で書くカルテ(この端末の中だけ)+ぷらっと東海のほかの項目とのつながり */
 (function(){
   var PREFS=['愛知県','岐阜県','三重県','静岡県'],KEY='puratto-aeon-v1',MAX=3;
-  var KINDS=[['all','すべて'],['bike','🛵 駐輪'],['roof','☂ 屋根'],['fav','♡ 気になる']];
+  var KINDS=[['all','すべて'],['bike','バイクOK'],['roof','☂ 屋根'],['fav','♡ 気になる']];
   var q=new URLSearchParams(location.search);
   var pref=PREFS.indexOf(q.get('pref'))>=0?q.get('pref'):PREFS[0],kind='all';
   var all=[],view=[],cur=-1,top0=0,note='',mine={},stops=[],near=[],cache={};
@@ -13,7 +13,7 @@
   function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
 
   /* ---- カルテ(決まった項目だけを受け取る) ---- */
-  var ITEMS=[['roof','駐輪場の屋根',['あり','なし']],['bike','二輪の停めやすさ',['◎','○','△']],['car','車の停めやすさ',['◎','○','△']],['crowd','混みぐあい',['空き','ふつう','混む']],['power','電源のある席',['あり','なし']],['rest','静かな休けい所',['あり','なし']]];
+  var ITEMS=[['roof','駐輪場の屋根',['あり','なし']],['bike','バイクの停めやすさ',['◎','○','△','不可']],['car','車の停めやすさ',['◎','○','△']],['crowd','混みぐあい',['空き','ふつう','混む']],['power','電源のある席',['あり','なし']],['rest','静かな休けい所',['あり','なし']]];
   function clean(o){
     var r={};if(!o||typeof o!=='object')return r;
     all.forEach(function(x){
@@ -36,7 +36,9 @@
     render();
   });
 
-  function list(){return all.filter(function(x){return x.pref===pref&&(kind==='all'||(kind==='bike'?!!x.bike:kind==='roof'?g(x).roof==='あり':!!g(x).fav))})}
+  /* バイクOK: 自分が停められた館+公式にバイクの案内がある館。自分で「不可」と記録した館は外す */
+  function moto(x){var b=g(x).bike;return b==='不可'?'':b?'停めた '+b:(x.moto||'')}
+  function list(){return all.filter(function(x){return x.pref===pref&&(kind==='all'||(kind==='bike'?!!moto(x):kind==='roof'?g(x).roof==='あり':!!g(x).fav))})}
   function render(){
     $('prefs').innerHTML=PREFS.map(function(p){return '<button data-p="'+p+'"'+(p===pref?' class="on" aria-pressed="true"':'')+'>'+p.replace('県','')+' <small>'+all.filter(function(x){return x.pref===p}).length+'</small></button>'}).join('');
     $('kinds').innerHTML=KINDS.map(function(t){return '<button data-k="'+t[0]+'"'+(t[0]===kind?' class="on" aria-pressed="true"':'')+'>'+t[1]+'</button>'}).join('');
@@ -44,8 +46,9 @@
     $('prefs').hidden=$('kinds').hidden=false;$('prefs').style.display=$('kinds').style.display='';
     view=list();cur=-1;$('pager').hidden=true;$('back').textContent='← もどる';
     var h=view.map(function(x,i){var m=g(x),n=(m.visits||[]).length;
-      return '<button class="row" data-i="'+i+'"><span class="nm">'+esc(x.name.replace('イオンモール','').trim())+'</span><small>'+(m.fav?'♥ ':'')+(m.roof==='あり'?'☂ ':'')+(n?'🏅'+n+' ':'')+esc(x.area+(x.ward||''))+'</small></button>'}).join('');
-    if(!h)h='<p class="empty">'+(kind==='roof'?'屋根ありと記録したモールは、この県にまだありません。<br>くわしい画面のカルテで「あり」を押すと、ここに集まります。':kind==='fav'?'この県で「気になる」はまだありません。':'この県に、駐輪の案内を確かめたモールはまだありません。')+'</p>';
+      return '<button class="row" data-i="'+i+'"><span class="nm">'+esc(x.name.replace('イオンモール','').trim())+'</span><small>'+(kind==='bike'?'🛵'+esc(moto(x))+' ':'')+(m.fav?'♥ ':'')+(m.roof==='あり'?'☂ ':'')+(n?'🏅'+n+' ':'')+esc(x.area+(x.ward||''))+'</small></button>'}).join('');
+    if(h&&kind==='bike')h='<p class="note">公式にバイクの案内がある館と、カルテで「停めた」と記録した館です。ほかの館が停められないという意味ではありません。</p>'+h;
+    if(!h)h='<p class="empty">'+(kind==='roof'?'屋根ありと記録したモールは、この県にまだありません。<br>くわしい画面のカルテで「あり」を押すと、ここに集まります。':kind==='fav'?'この県で「気になる」はまだありません。':kind==='bike'?'公式にバイクの案内があるモールは、この県にまだ見つかっていません。<br>停められたら、カルテの「バイクの停めやすさ」を押すと、ここに集まります。':'モールの情報は準備中です。')+'</p>';
     h+='<details class="bk"><summary>カルテの控え(機種変更のとき)</summary><p class="note">カルテはこの端末の中だけに保存されます。下の文をコピーして取っておくと、別の端末でもどせます。</p><textarea id="bk" aria-label="カルテの控え"></textarea><div class="two"><button type="button" data-b="out">控えを出す</button><button type="button" data-b="in">控えからもどす</button></div><p class="note" id="bkm" role="status"></p></details>';
     $('panel').innerHTML=h;$('panel').scrollTop=top0;top0=0;
   }
