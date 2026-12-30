@@ -1,0 +1,553 @@
+{
+ "source": "static-public-info",
+ "updatedAt": "2026-12-30",
+ "attribution": "イオンモール各館の公式案内をもとに、ぷらっと東海がまとめたものです。イオンの公式アプリではありません。台数や場所は変わるため、お出かけ前に公式の案内でご確認ください。",
+ "shops": [
+  {
+   "placeId": "aeon-nagakute",
+   "name": "イオンモール長久手",
+   "pref": "愛知県",
+   "area": "長久手市",
+   "ward": "",
+   "address": "愛知県長久手市勝入塚501",
+   "match": [
+    "勝入塚501"
+   ],
+   "website": "https://nagakute.aeonmall.jp/access",
+   "car": "無料(時間などの条件は要確認)",
+   "bike": "駐輪場・バイク置き場とも公式の地図に場所あり。無料",
+   "tip": "",
+   "sources": [
+    "https://nagakute.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/3085"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagakute.json",
+   "ramen": "data/ramen/aichi-nagakute.json"
+  },
+  {
+   "placeId": "aeon-okazaki",
+   "name": "イオンモール岡崎",
+   "pref": "愛知県",
+   "area": "岡崎市",
+   "ward": "",
+   "address": "愛知県岡崎市戸崎町字外山38-5",
+   "match": [
+    "外山38-5",
+    "イオンスタイル岡崎"
+   ],
+   "website": "https://okazaki.aeonmall.jp/access",
+   "car": "約4,300台・無料",
+   "bike": "駐輪場は無料。バイク置き場の場所は要確認",
+   "tip": "週末・祝日はシネマ館駐車場が便利。県道483号から左折で入る(以前の公式案内。今も同じかは要確認)",
+   "sources": [
+    "https://okazaki.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2942",
+    "https://okazaki-aeonmall.com/news/information/563"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-okazaki.json",
+   "ramen": "data/ramen/aichi-okazaki.json"
+  },
+  {
+   "placeId": "aeon-toyokawa",
+   "name": "イオンモール豊川",
+   "pref": "愛知県",
+   "area": "豊川市",
+   "ward": "",
+   "address": "愛知県豊川市白鳥町兎足1-16",
+   "match": [
+    "兎足1-16"
+   ],
+   "website": "https://toyokawa.aeonmall.jp/access",
+   "car": "約3,000台・無料",
+   "bike": "大型バイク専用の置き場が2か所。平面B(イオンスタイル東入口の近く・31台)と平面Eの南側。自転車置き場にバイクは不可。小型バイクの置き場所は要確認",
+   "tip": "駐輪場が使えるのは営業中だけ",
+   "sources": [
+    "https://toyokawa.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2919",
+    "https://toyokawa.aeonmall.com/news/information/51"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-toyokawa.json",
+   "ramen": "data/ramen/aichi-toyokawa.json"
+  },
+  {
+   "placeId": "aeon-higashiura",
+   "name": "イオンモール東浦",
+   "pref": "愛知県",
+   "area": "東浦町",
+   "ward": "",
+   "address": "愛知県知多郡東浦町大字緒川字旭13-2",
+   "match": [
+    "字旭13-2"
+   ],
+   "website": "https://higashiura.aeonmall.jp/access",
+   "car": "約4,600台・無料。エンジョイライフ館の立体駐車場は、平日3時間・土日祝4時間まで無料",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://higashiura.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2971"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-higashiura.json",
+   "ramen": "data/ramen/aichi-higashiura.json"
+  },
+  {
+   "placeId": "aeon-tokoname",
+   "name": "イオンモール常滑",
+   "pref": "愛知県",
+   "area": "常滑市",
+   "ward": "",
+   "address": "愛知県常滑市りんくう町2-20-3",
+   "match": [
+    "りんくう町2-20-3"
+   ],
+   "website": "https://tokoname.aeonmall.jp/access",
+   "car": "",
+   "bike": "駐輪場は約660台・無料。自転車マークの場所にとめる。バイク置き場は要確認",
+   "tip": "",
+   "sources": [
+    "https://tokoname.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/3059"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-tokoname.json",
+   "ramen": "data/ramen/aichi-tokoname.json"
+  },
+  {
+   "placeId": "aeon-odaka",
+   "name": "イオンモール大高",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "緑区",
+   "address": "愛知県名古屋市緑区南大高2-450",
+   "match": [
+    "南大高2-450"
+   ],
+   "website": "https://www.aeon.jp/sc/odaka/access/bicycleparking.html",
+   "car": "",
+   "bike": "駐輪場は500台・無料、7:00〜25:00。北入口の北と南、ガーデニング売場の南、地下駐車場の中の4か所。バイク置き場は要確認",
+   "tip": "地下駐車場の中にも駐輪場がある",
+   "sources": [
+    "https://www.aeon.jp/sc/odaka/access/bicycleparking.html",
+    "https://www.aeonmall.com/facility/detail/2622"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-chaya",
+   "name": "イオンモール名古屋茶屋",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "港区",
+   "address": "愛知県名古屋市港区西茶屋2-11",
+   "match": [
+    "西茶屋2-11",
+    "西茶屋2丁目11"
+   ],
+   "website": "https://nagoyachaya.aeonmall.jp/access",
+   "car": "",
+   "bike": "駐輪場は約1,050台・無料。自転車マークの場所にとめる。バイク置き場は要確認",
+   "tip": "休日は混む。国道23号の名古屋方面からは「藤前五丁目」交差点を右折",
+   "sources": [
+    "https://nagoyachaya.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2677"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-atsuta",
+   "name": "イオンモール熱田",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "熱田区",
+   "address": "愛知県名古屋市熱田区六野1-2-11",
+   "match": [
+    "六野1-2-11"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/2578",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/2578"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-dome",
+   "name": "イオンモールナゴヤドーム前",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "東区",
+   "address": "愛知県名古屋市東区矢田南4-102-3",
+   "match": [
+    "矢田南4-102-3"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/2601",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/2601"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-aratama",
+   "name": "イオンモール新瑞橋",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "南区",
+   "address": "愛知県名古屋市南区菊住1-7-10",
+   "match": [
+    "菊住1-7-10"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/2657",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/2657"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-noritake",
+   "name": "イオンモール Nagoya Noritake Garden",
+   "pref": "愛知県",
+   "area": "名古屋市",
+   "ward": "西区",
+   "address": "愛知県名古屋市西区則武新町3-1-17",
+   "match": [
+    "則武新町3-1-17",
+    "則武新町三丁目1"
+   ],
+   "website": "https://nagoya-noritake-garden.aeonmall.jp/access",
+   "car": "",
+   "bike": "決められた駐輪場にとめる。無料。バイク置き場は要確認",
+   "tip": "入庫口は西・東・北の3か所",
+   "sources": [
+    "https://nagoya-noritake-garden.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2698"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-nagoya.json",
+   "ramen": "data/ramen/aichi-nagoya.json"
+  },
+  {
+   "placeId": "aeon-kisogawa",
+   "name": "イオンモール木曽川",
+   "pref": "愛知県",
+   "area": "一宮市",
+   "ward": "",
+   "address": "愛知県一宮市木曽川町黒田字南八ツケ池25-1",
+   "match": [
+    "ツケ池25-1"
+   ],
+   "website": "https://kisogawa.aeonmall.jp/access",
+   "car": "約4,400台・無料",
+   "bike": "",
+   "tip": "平日はイオン側の屋上駐車場が閉まっている(2025年1月の案内)",
+   "sources": [
+    "https://kisogawa.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2990"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-ichinomiya.json",
+   "ramen": ""
+  },
+  {
+   "placeId": "aeon-fuso",
+   "name": "イオンモール扶桑",
+   "pref": "愛知県",
+   "area": "扶桑町",
+   "ward": "",
+   "address": "愛知県丹羽郡扶桑町大字南山名字高塚5-1",
+   "match": [
+    "高塚5-1"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/3104",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/3104"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/aichi-fuso.json",
+   "ramen": "data/ramen/aichi-fuso.json"
+  },
+  {
+   "placeId": "aeon-toki",
+   "name": "イオンモール土岐",
+   "pref": "岐阜県",
+   "area": "土岐市",
+   "ward": "",
+   "address": "岐阜県土岐市土岐津町土岐口1372-1",
+   "match": [
+    "土岐口1372"
+   ],
+   "website": "https://toki.aeonmall.jp/access",
+   "car": "約3,600台・無料",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://toki.aeonmall.jp/access"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/gifu-toki.json",
+   "ramen": "data/ramen/gifu-toki.json"
+  },
+  {
+   "placeId": "aeon-kakamigahara",
+   "name": "イオンモール各務原インター",
+   "pref": "岐阜県",
+   "area": "各務原市",
+   "ward": "",
+   "address": "岐阜県各務原市那加萱場町3-8",
+   "match": [
+    "萱場町3-8"
+   ],
+   "website": "https://www.aeon.com/store/list/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB/%E4%B8%AD%E9%83%A8%E5%9C%B0%E6%96%B9/%E5%B2%90%E9%98%9C%E7%9C%8C/",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeon.com/store/list/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB/%E4%B8%AD%E9%83%A8%E5%9C%B0%E6%96%B9/%E5%B2%90%E9%98%9C%E7%9C%8C/"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/gifu-kakamigahara.json",
+   "ramen": "data/ramen/gifu-kakamigahara.json"
+  },
+  {
+   "placeId": "aeon-ogaki",
+   "name": "イオンモール大垣",
+   "pref": "岐阜県",
+   "area": "大垣市",
+   "ward": "",
+   "address": "岐阜県大垣市外野2-100",
+   "match": [
+    "外野2-100"
+   ],
+   "website": "https://www.aeon.jp/sc/ogaki/access/parking.html",
+   "car": "無料・7:00〜23:00",
+   "bike": "駐輪場は無料・7:00〜23:00。バイク置き場は要確認",
+   "tip": "",
+   "sources": [
+    "https://www.aeon.jp/sc/ogaki/access/parking.html"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/gifu-ogaki.json",
+   "ramen": "data/ramen/gifu-ogaki.json"
+  },
+  {
+   "placeId": "aeon-kuwana",
+   "name": "イオンモール桑名",
+   "pref": "三重県",
+   "area": "桑名市",
+   "ward": "",
+   "address": "三重県桑名市新西方1-22",
+   "match": [
+    "新西方1-22"
+   ],
+   "website": "https://www.aeon.jp/sc/kuwana/access/bicycleparking.html",
+   "car": "",
+   "bike": "駐輪場は無料・8:00〜22:00。1番街1F西入口、P1地下入口スロープ、1F東出入口、3番街1F出入口の付近と、P3駐車場の上側。バイク置き場は要確認",
+   "tip": "",
+   "sources": [
+    "https://www.aeon.jp/sc/kuwana/access/bicycleparking.html",
+    "https://www.aeonmall.com/facility/detail/3294"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-kuwana.json",
+   "ramen": "data/ramen/mie-kuwana.json"
+  },
+  {
+   "placeId": "aeon-toin",
+   "name": "イオンモール東員",
+   "pref": "三重県",
+   "area": "東員町",
+   "ward": "",
+   "address": "三重県員弁郡東員町大字長深字築田510-1",
+   "match": [
+    "築田510"
+   ],
+   "website": "https://toin.aeonmall.jp/access",
+   "car": "約3,500台・無料。第二駐車場(600台)もある",
+   "bike": "駐輪場は約380台・無料。青くぬられた場所にとめる。バイク置き場は要確認",
+   "tip": "",
+   "sources": [
+    "https://toin.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/3262"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-toin.json",
+   "ramen": ""
+  },
+  {
+   "placeId": "aeon-yokkaichikita",
+   "name": "イオンモール四日市北",
+   "pref": "三重県",
+   "area": "四日市市",
+   "ward": "",
+   "address": "三重県四日市市富州原町2-40",
+   "match": [
+    "富州原町2-40"
+   ],
+   "website": "https://www.aeon.jp/sc/yokkaichikita/access/bicycleparking.html",
+   "car": "",
+   "bike": "駐輪場は750台・無料、8:00〜23:00。各入口のほか、建物の南側と西南に大きな置き場。バイク置き場は要確認",
+   "tip": "",
+   "sources": [
+    "https://www.aeon.jp/sc/yokkaichikita/access/bicycleparking.html",
+    "https://www.aeonmall.com/facility/detail/3278"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-yokkaichi.json",
+   "ramen": "data/ramen/mie-yokkaichi.json"
+  },
+  {
+   "placeId": "aeon-suzuka",
+   "name": "イオンモール鈴鹿",
+   "pref": "三重県",
+   "area": "鈴鹿市",
+   "ward": "",
+   "address": "三重県鈴鹿市庄野羽山4-1-2",
+   "match": [
+    "庄野羽山4-1-2"
+   ],
+   "website": "https://suzuka.aeonmall.jp/access",
+   "car": "約4,200台・無料",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://suzuka.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/3208"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-suzuka.json",
+   "ramen": "data/ramen/mie-suzuka.json"
+  },
+  {
+   "placeId": "aeon-tsuminami",
+   "name": "イオンモール津南",
+   "pref": "三重県",
+   "area": "津市",
+   "ward": "",
+   "address": "三重県津市高茶屋小森町145",
+   "match": [
+    "高茶屋小森町145"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/3199",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/3199"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-tsu.json",
+   "ramen": "data/ramen/mie-tsu.json"
+  },
+  {
+   "placeId": "aeon-meiwa",
+   "name": "イオンモール明和",
+   "pref": "三重県",
+   "area": "明和町",
+   "ward": "",
+   "address": "三重県多気郡明和町中村1223",
+   "match": [
+    "中村1223"
+   ],
+   "website": "https://www.aeon.jp/sc/meiwa/access/bicycleparking.html",
+   "car": "",
+   "bike": "駐輪場は461台・無料。シネマ北と南、イオン北、モール南の各入口横、南側駐車場スロープの下、カインズ前。バイク置き場は要確認",
+   "tip": "スロープの下にも駐輪場がある",
+   "sources": [
+    "https://www.aeon.jp/sc/meiwa/access/bicycleparking.html",
+    "https://www.aeonmall.com/facility/detail/3286"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "data/mie-meiwa.json",
+   "ramen": ""
+  },
+  {
+   "placeId": "aeon-shitoro",
+   "name": "イオンモール浜松志都呂",
+   "pref": "静岡県",
+   "area": "浜松市",
+   "ward": "中央区",
+   "address": "静岡県浜松市中央区志都呂2-37-1",
+   "match": [
+    "志都呂2-37-1"
+   ],
+   "website": "https://hamamatsushitoro.aeonmall.jp/access",
+   "car": "約3,500台・無料",
+   "bike": "各入口の近くに駐輪場。無料。地下にも3か所ある。バイク置き場は要確認",
+   "tip": "14〜16時は特に混みやすい(以前の公式案内)",
+   "sources": [
+    "https://hamamatsushitoro.aeonmall.jp/access",
+    "https://www.aeonmall.com/facility/detail/2305",
+    "https://hamamatsushitoro-aeonmall.com/special/lists/facility_information/category_3/"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "",
+   "ramen": ""
+  },
+  {
+   "placeId": "aeon-ichino",
+   "name": "イオンモール浜松市野",
+   "pref": "静岡県",
+   "area": "浜松市",
+   "ward": "中央区",
+   "address": "静岡県浜松市中央区天王町字諏訪1981-3",
+   "match": [
+    "諏訪1981-3"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/2475",
+   "car": "約4,000台",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/2475"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "",
+   "ramen": ""
+  },
+  {
+   "placeId": "aeon-fujinomiya",
+   "name": "イオンモール富士宮",
+   "pref": "静岡県",
+   "area": "富士宮市",
+   "ward": "",
+   "address": "静岡県富士宮市浅間町1-8",
+   "match": [
+    "浅間町1-8"
+   ],
+   "website": "https://www.aeonmall.com/facility/detail/2558",
+   "car": "",
+   "bike": "",
+   "tip": "",
+   "sources": [
+    "https://www.aeonmall.com/facility/detail/2558"
+   ],
+   "checkedAt": "2026-12-30",
+   "pan": "",
+   "ramen": ""
+  }
+ ]
+}

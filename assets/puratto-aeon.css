@@ -1,0 +1,19 @@
+/* ぷらっとイオン だけの見た目(土台は puratto-main.css) */
+.sec{margin:14px 0 4px;font-size:16px;font-weight:900;color:#7a4b20;border-bottom:2px solid #efe3c9;padding-bottom:4px}
+.fact{margin:6px 0;font-size:15px;line-height:1.5}.fact b{display:block;font-size:13px;color:#7a4b20}
+.fact.no{color:#8a7c6b}
+.q{display:flex;align-items:center;gap:6px;margin:7px 0;flex-wrap:wrap}
+.q>span{flex:0 0 92px;font-size:14px;font-weight:800}
+.q button,.big,.shop button,.bk button{min-height:44px;border:2px solid #cdb995;border-radius:10px;background:#fff;color:#5a3714;font-weight:800;font-size:14px;font-family:inherit;padding:4px 10px;flex:1}
+.q button.on,.big.on,.shop button.on{background:#7a4b20;border-color:#7a4b20;color:#fff}
+.two{display:flex;gap:8px;margin-top:8px}
+textarea{width:100%;min-height:64px;border:2px solid #cdb995;border-radius:10px;padding:8px;font:16px/1.5 inherit;font-family:inherit;color:inherit;background:#fff}
+.shop{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #eee3cc}
+.shop div{flex:1;min-width:0;font-size:15px;font-weight:800;line-height:1.35}
+.shop small{display:block;font-weight:600;font-size:12px;color:#6b5a48}
+.shop button{flex:none;min-width:84px}
+.in{background:#efe3c9;color:#5a3714;border-radius:8px;padding:2px 6px;font-size:12px;font-weight:900;flex:none}
+details{margin:8px 0}summary{min-height:44px;display:flex;align-items:center;font-weight:900;color:#5a3714;cursor:pointer}
+summary::before{content:"▶";font-size:11px;margin-right:6px}details[open]>summary::before{content:"▼"}
+.course{margin-top:10px;padding:10px;background:#f3efe6;border-radius:12px;font-size:14px;line-height:1.5}
+.course .btns a{min-height:48px}
