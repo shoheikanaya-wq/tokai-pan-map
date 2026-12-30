@@ -108,15 +108,17 @@
    ],
    "website": "https://tokoname.aeonmall.jp/access",
    "car": "",
-   "bike": "駐輪場は約660台・無料。自転車マークの場所にとめる。バイク置き場は要確認",
+   "bike": "バイク置き場は82台・無料(建物の西側48台、東側34台。屋根なし)。自転車の駐輪場は660台・無料で、自転車マークの場所にとめる。どちらも7:00〜24:00",
    "tip": "",
    "sources": [
     "https://tokoname.aeonmall.jp/access",
-    "https://www.aeonmall.com/facility/detail/3059"
+    "https://www.aeonmall.com/facility/detail/3059",
+    "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E5%B8%B8%E6%BB%91/shop_info/hours/"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/aichi-tokoname.json",
-   "ramen": "data/ramen/aichi-tokoname.json"
+   "ramen": "data/ramen/aichi-tokoname.json",
+   "moto": "置き場あり"
   },
   {
    "placeId": "aeon-odaka",
@@ -130,15 +132,17 @@
    ],
    "website": "https://www.aeon.jp/sc/odaka/access/bicycleparking.html",
    "car": "",
-   "bike": "駐輪場は500台・無料、7:00〜25:00。北入口の北と南、ガーデニング売場の南、地下駐車場の中の4か所。バイク置き場は要確認",
+   "bike": "駐輪場は自転車とバイクあわせて500台・無料、25:00まで。北入口の北と南、ガーデニング売場の南、地下駐車場の中の4か所。バイクをとめる区画は現地の表示を確認",
    "tip": "地下駐車場の中にも駐輪場がある",
    "sources": [
     "https://www.aeon.jp/sc/odaka/access/bicycleparking.html",
-    "https://www.aeonmall.com/facility/detail/2622"
+    "https://www.aeonmall.com/facility/detail/2622",
+    "https://www.aeon.com/store/%E3%82%A4%E3%82%AA%E3%83%B3/%E3%82%A4%E3%82%AA%E3%83%B3%E5%A4%A7%E9%AB%98%E5%BA%97/shop_info/hours/"
    ],
    "checkedAt": "2026-12-30",
    "pan": "data/aichi-nagoya.json",
-   "ramen": "data/ramen/aichi-nagoya.json"
+   "ramen": "data/ramen/aichi-nagoya.json",
+   "moto": "駐輪場OK"
   },
   {
    "placeId": "aeon-chaya",
