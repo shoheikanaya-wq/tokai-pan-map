@@ -1,6 +1,6 @@
 {
  "source": "static-public-info",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "attribution": "公式の案内と地域の情報をもとに、ぷらっと東海がまとめたものです。並びは順位ではありません。営業時間・休み・料金は変わるため、お出かけ前に公式の案内でご確認ください。",
  "shops": [
   {
@@ -899,6 +899,79 @@
     "https://hamoni.jp/shop/eviF1qkJjme7ELunGrR7"
    ],
    "checkedAt": "2026-12-30"
+  },
+  {
+   "placeId": "hm-musubichaya",
+   "name": "精進喫茶店 むすび茶屋",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市幸町27",
+   "openingHours": [
+    "10:00〜17:00",
+    "木曜・第3水曜 定休"
+   ],
+   "website": "https://musubichaya.net/",
+   "catchphrase": "豊川稲荷の総門から歩いてすぐの、いなり寿司と精進料理の店",
+   "tip": "駐車場は8台。持ち帰りもできる。冬は限定のきしめんがある。休みの日は変わることがあるため、お出かけ前にご確認ください",
+   "highlights": [
+    "いなり寿司",
+    "精進料理",
+    "甘味"
+   ],
+   "sources": [
+    "https://musubichaya.net/",
+    "https://hamoni.jp/area/aichi/toyokawa/toyokawainari"
+   ],
+   "checkedAt": "2026-12-31"
+  },
+  {
+   "placeId": "hm-tirolan",
+   "name": "CAFE&GALERIE ちろる庵",
+   "kind": "ひと休み",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市三ノ輪町本興寺2-286",
+   "openingHours": [
+    "9:00〜18:00",
+    "月曜・第4火曜 定休",
+    "年末年始は要確認"
+   ],
+   "website": "https://tirolan514.com/",
+   "catchphrase": "自家焙煎の珈琲と手づくりスイーツが楽しめる、ギャラリー付きのカフェ",
+   "tip": "駐車場は近くの共同駐車場を使う。場所は公式サイトの案内で確認できる。作品展などの催しがある日もある",
+   "highlights": [
+    "自家焙煎コーヒー",
+    "スフレパンケーキ",
+    "ギャラリー"
+   ],
+   "sources": [
+    "https://tirolan514.com/",
+    "https://www.ekiten.jp/shop_1016854/"
+   ],
+   "checkedAt": "2026-12-31"
+  },
+  {
+   "placeId": "hm-inariichiban",
+   "name": "寺部食品 いなり一番店",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市幸町1",
+   "openingHours": [
+    "9:00〜15:00",
+    "水曜 定休(夏は不定休のため要確認)"
+   ],
+   "website": "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+   "catchphrase": "豆腐店がやっている、豆乳ドリンクとドーナツの店",
+   "tip": "持ち帰りができる。参拝の食べ歩きにちょうどよい。夏の休みはインスタグラムで確認するとよい",
+   "highlights": [
+    "豆乳ドリンク",
+    "ドーナツ",
+    "持ち帰り"
+   ],
+   "sources": [
+    "https://www.tabemaro.jp/column/toyokawainaritabearuki/",
+    "https://co-trip.jp/spot/918266"
+   ],
+   "checkedAt": "2026-12-31"
   }
  ]
 }
