@@ -1,6 +1,6 @@
 {
   "source": "static-free-verified",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "attribution": "東員町公式サイトの2026年公開情報を基に確認。来店前に最新情報をご確認ください。 一部の店は三重県「食品営業許可施設」(CC BY 4.0)を加工して作成。",
   "shops": [
     {
@@ -128,6 +128,29 @@
       "area": "山田",
       "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
       "zone": "市内"
+    },
+    {
+      "placeId": "static-toin-chanbery",
+      "name": "シャンベリー",
+      "rating": 0,
+      "reviews": 0,
+      "address": "三重県員弁郡東員町六把野新田492-1",
+      "type": "パン屋",
+      "types": [
+        "bakery"
+      ],
+      "openingHours": [],
+      "phone": "0594-76-5001",
+      "website": "",
+      "googleMaps": "",
+      "photo": "",
+      "catchphrase": "六把野新田にある町のパン屋",
+      "highlights": [],
+      "representativeProduct": "",
+      "area": "六把野新田",
+      "specialNotice": "営業日・営業時間はお出かけ前にご確認ください。",
+      "zone": "市内",
+      "checkedAt": "2026-12-31"
     }
   ],
   "zones": [
