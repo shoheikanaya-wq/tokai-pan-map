@@ -1,6 +1,6 @@
 {
   "source": "static-walkerplus-2026-11-01",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "attribution": "公開情報(ウォーカープラス・愛知県観光サイト・岐阜県観光連盟・各公式サイト)を基に作成。営業時間や休業日は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -518,6 +518,8 @@
     {"placeId":"michi-hourai-mikawa-mitsuishi","name":"道の駅 鳳来三河三石","area":"新城市","type":"道の駅","address":"愛知県新城市下吉田字田中106-1","openingHours":["4〜9月は9:00〜17:30、10〜3月は9:00〜17:00","定休日は木曜日と年末年始"],"website":"https://www.city.shinshiro.lg.jp/mokuteki/shisetu/michinoeki/sangoku.html","catchphrase":"旬の野菜やお土産が並ぶ、新城市の道の駅","highlights":["地元の旬の野菜とお土産","食堂でうどんとおそばを出す","駐車場は普通車26台・大型車2台"],"verify":false,"checkedAt":"2026-12-28"},
     {"placeId":"michi-yanaizu","name":"道の駅 柳津","area":"岐阜市","type":"道の駅","address":"岐阜県岐阜市柳津町仙右城7696番地1","openingHours":["日曜〜金曜は8:30〜17:00、土曜は8:00〜17:00","駐車場とトイレは24時間使える","休みは年末年始(12月31日〜1月3日)。臨時で変わることがあるため要確認"],"website":"https://www.city.gifu.lg.jp/info/shisetsu/1010704/1005141.html","catchphrase":"岐阜市の南の玄関口にある、街なかの道の駅","highlights":["県道1号(岐阜・南濃線)ぞい","物販館と飲食スペースは東エリア","駐車場は東西2か所"],"verify":true,"checkedAt":"2026-12-28"},
     {"placeId":"michi-toyone-miyajima","name":"道の駅 豊根グリーンポート宮嶋","area":"豊根村","type":"道の駅","address":"愛知県北設楽郡豊根村坂宇場字宮ノ嶋29-3","openingHours":["特産品売り場は9:00〜16:00","休みは毎週水曜(祝日の場合は翌日)","食堂の時間と年末年始の営業は要確認(0536-87-2009)","山あいにあるため、冬の道路状況は要確認"],"website":"https://www.aichinow.pref.aichi.jp/spots/detail/1414/","catchphrase":"愛知県で最初に指定された、木のぬくもりを感じる山あいの道の駅","highlights":["国道151号ぞい","食堂でチョウザメや野菜の料理が食べられる","観光協会と郵便局が同じ建物にある"],"verify":true,"checkedAt":"2026-12-30"},
-    {"placeId":"michi-matsusaka-chakura","name":"道の駅 茶倉駅","area":"松阪市","type":"道の駅","address":"三重県松阪市飯南町粥見452-1","openingHours":["営業は9:00〜17:00","休みは火曜(祝日は営業)と年末年始との案内。変わることがあるため要確認","駐車場とトイレは24時間使える"],"website":"https://www.kankomie.or.jp/spot/8440","catchphrase":"蒸し茶を使ったお茶うどんが名物の、国道166号の道の駅","highlights":["2階から櫛田川を見わたせる","茶やしいたけなどの特産品がある","近くに吊り橋がある"],"verify":true,"checkedAt":"2026-12-30"}
+    {"placeId":"michi-matsusaka-chakura","name":"道の駅 茶倉駅","area":"松阪市","type":"道の駅","address":"三重県松阪市飯南町粥見452-1","openingHours":["営業は9:00〜17:00","休みは火曜(祝日は営業)と年末年始との案内。変わることがあるため要確認","駐車場とトイレは24時間使える"],"website":"https://www.kankomie.or.jp/spot/8440","catchphrase":"蒸し茶を使ったお茶うどんが名物の、国道166号の道の駅","highlights":["2階から櫛田川を見わたせる","茶やしいたけなどの特産品がある","近くに吊り橋がある"],"verify":true,"checkedAt":"2026-12-30"},
+    {"placeId":"michi-tsugu-kogen-greenpark","name":"道の駅 つぐ高原グリーンパーク","area":"設楽町","type":"道の駅","address":"愛知県北設楽郡設楽町津具字東山2-156","openingHours":["9:00〜18:00(冬は9:00〜16:00)","定休日:水・木曜(夏休み期間は無休)","12月〜3月末は、オートキャンプのエリアだけの営業","標高が高く、冬はとても寒い。年末年始は要確認"],"website":"https://www.kankoshitara.jp/eat/detail/67","catchphrase":"星空とキャンプが楽しめる、奥三河・津具の高原の道の駅","highlights":["売店と軽食コーナー","冬もオートキャンプができる","夜の星の説明会は宿泊者向け(4月中旬〜11月中旬の土曜・連休)"],"verify":true,"checkedAt":"2026-12-31"},
+    {"placeId":"michi-minami","name":"道の駅 美並","area":"郡上市","type":"道の駅","address":"岐阜県郡上市美並町上田2605","openingHours":["物産館は8:00〜18:00(11〜3月は8:00〜17:00)","休みは12月31日〜1月1日","休憩室は24時間使える","レストランは物産館の閉店30分前まで"],"website":"https://minami-kanko.com/spots/spots-204/","catchphrase":"長良川をながめられる、郡上の特産品がそろう道の駅","highlights":["地元の農家の朝市「旬採市場」","お弁当は2日前までに予約","急速充電器がある"],"verify":true,"checkedAt":"2026-12-31"}
   ]
 }
