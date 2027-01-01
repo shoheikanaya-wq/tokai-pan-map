@@ -1,6 +1,6 @@
 {
  "source": "static-public-info",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "attribution": "公式の案内と地域の情報をもとに、ぷらっと東海がまとめたものです。並びは順位ではありません。営業時間・休み・料金は変わるため、お出かけ前に公式の案内でご確認ください。",
  "shops": [
   {
@@ -972,6 +972,75 @@
     "https://co-trip.jp/spot/918266"
    ],
    "checkedAt": "2026-12-31"
+  },
+  {
+   "placeId": "hm-yamasamonzen",
+   "name": "ヤマサちくわ 豊川門前店",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前1 門前Terrace縁福 1F",
+   "openingHours": [
+    "8:30〜17:00",
+    "定休日は要確認"
+   ],
+   "website": "https://www.yamasachikuwa.com/news/2025123116422399.html",
+   "catchphrase": "豊川稲荷の門前で、揚げたてのちくわが買える店",
+   "tip": "2026年1月に門前Terrace縁福の1階へ移って開いた。揚げたての実演販売があり、参拝のついでに寄りやすい",
+   "highlights": [
+    "ちくわ",
+    "揚げたて",
+    "実演販売"
+   ],
+   "sources": [
+    "https://www.yamasachikuwa.com/news/2025123116422399.html"
+   ],
+   "checkedAt": "2027-01-01"
+  },
+  {
+   "placeId": "hm-chaton",
+   "name": "シャトンミニョン",
+   "kind": "名物",
+   "area": "豊川市",
+   "address": "愛知県豊川市豊川栄町7",
+   "openingHours": [
+    "営業時間・定休日は要確認"
+   ],
+   "website": "https://www.toyokawa-map.net/event/000138.html",
+   "catchphrase": "豊川稲荷のそばにある洋菓子店",
+   "tip": "「きつねのしっぽ」が2026年の豊川お土産グランプリの本選に出た。おみやげ選びの候補になる",
+   "highlights": [
+    "洋菓子",
+    "きつねのしっぽ",
+    "豊川稲荷の近く"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/event/000138.html"
+   ],
+   "checkedAt": "2027-01-01"
+  },
+  {
+   "placeId": "hm-yobitaya",
+   "name": "甘味処 よび田屋",
+   "kind": "ひと休み",
+   "area": "豊川市",
+   "address": "愛知県豊川市門前町40",
+   "openingHours": [
+    "営業時間は要確認",
+    "定休日は月曜とされるが要確認"
+   ],
+   "website": "https://www.toyokawa-map.net/event/000138.html",
+   "catchphrase": "豊川産のキクラゲを使った和菓子が食べられる甘味処",
+   "tip": "「繁盛餅」が2026年の豊川お土産グランプリの本選に出た。参拝の前後に立ち寄れる",
+   "highlights": [
+    "繁盛餅",
+    "キクラゲ",
+    "わらび餅"
+   ],
+   "sources": [
+    "https://www.toyokawa-map.net/event/000138.html",
+    "https://yomu.tv-aichi.co.jp/entry/article-022-00704.html"
+   ],
+   "checkedAt": "2027-01-01"
   }
  ]
 }
