@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "attribution": "公開情報(愛知県観光サイト・三重県観光連盟・岐阜県観光連盟・静岡市観光ナビ)を基に作成。営業時間や料金は変わるため、お出かけ前に公式サイトでご確認ください。",
   "shops": [
     {
@@ -529,6 +529,7 @@
     {"placeId":"drive-minokamo-satoyama","name":"ぎふ清流里山公園","area":"美濃加茂市","type":"日帰りドライブ","address":"岐阜県美濃加茂市山之上町2292-1","openingHours":["開園は9:00〜18:00(11月ごろから2月は17:00まで)","12〜2月は水曜休み","入園は無料。体験メニューは有料","併設の里山の湯は10:00〜22:00(最終受付21:30)","年末年始の営業は要確認"],"website":"https://www.kankou-gifu.jp/spot/detail_5719.html","catchphrase":"日本の里山を再現した、無料で入れる体験型の公園","highlights":["アスレチックや体験メニューがある","みやげ店「おんさい館」と青空市場がある","犬といっしょに入れるドッグランがある"],"verify":true,"checkedAt":"2026-12-30"},
     {"placeId":"drive-susono-fujisafari","name":"富士サファリパーク","area":"裾野市","type":"日帰りドライブ","address":"静岡県裾野市須山2255-27","openingHours":["入園受付は12月1日〜3月10日は10:00〜15:30","日によって受付が早まるため、公式サイトの営業カレンダーで確認","料金と休園日は要確認","年末年始の時間は要確認","ジャングルバスの予約枠は少なく、売り切れる日がある"],"website":"https://www.fujisafari.co.jp/","catchphrase":"マイカーで動物のすぐそばを走れる、富士山麓のサファリ","highlights":["マイカーで回るサファリゾーン","ジャングルバスで動物にえさやりができる","歩いて回るふれあいゾーンがある"],"verify":true,"checkedAt":"2026-12-30"},
     {"placeId":"drive-suzuka-skyline","name":"鈴鹿スカイライン(国道477号)","area":"菰野町","type":"日帰りドライブ","address":"三重県三重郡菰野町〜滋賀県甲賀市(御在所岳と鎌ヶ岳のあいだを通る道・17.2km)","openingHours":["通行無料","冬は通行止め:2026年12月15日 午後3時から2027年3月下旬まで(予定。雪で早まることがあります)","開通は例年4月下旬ごろ"],"website":"https://www.pref.mie.lg.jp/TOPICS/m0038500161.htm","catchphrase":"武平峠を越えて、三重と滋賀を結ぶ山のドライブ道","highlights":["武平峠の展望所から伊勢湾が見える","湯の山温泉街や御在所ロープウエイが見える","冬は通れないので通行止めの案内を確認"],"verify":true,"checkedAt":"2026-12-31"},
-    {"placeId":"drive-fujisan-skyline","name":"富士山スカイライン","area":"富士宮市","type":"日帰りドライブ","address":"静岡県富士宮市(富士宮口五合目へ上る道)","openingHours":["冬は通行止め。例年11月ごろに閉まり、4月下旬ごろに開く","今年の閉鎖と開通の日は要確認"],"website":"https://hellonavi.jp/association/info/20251104-fujisanroad.html","catchphrase":"富士宮口の五合目へ上る、富士山のドライブ道","highlights":["冬は五合目まで行けない","閉鎖中は五合目からの登山道も通れない","出かける前に通行止めの情報を確認"],"verify":true,"checkedAt":"2026-12-31"}
+    {"placeId":"drive-fujisan-skyline","name":"富士山スカイライン","area":"富士宮市","type":"日帰りドライブ","address":"静岡県富士宮市(富士宮口五合目へ上る道)","openingHours":["冬は通行止め。例年11月ごろに閉まり、4月下旬ごろに開く","今年の閉鎖と開通の日は要確認"],"website":"https://hellonavi.jp/association/info/20251104-fujisanroad.html","catchphrase":"富士宮口の五合目へ上る、富士山のドライブ道","highlights":["冬は五合目まで行けない","閉鎖中は五合目からの登山道も通れない","出かける前に通行止めの情報を確認"],"verify":true,"checkedAt":"2026-12-31"},
+    {"placeId":"drive-irago-lighthouse","name":"伊良湖岬灯台","area":"田原市","type":"日帰りドライブ","address":"愛知県田原市伊良湖町古山","openingHours":["灯台のまわりは見学できる。中には入れない","見学の時間・年末年始の扱いは要確認"],"website":"https://www.taharakankou.gr.jp/spot/spot.php?search_category1=&spot_id=8","catchphrase":"渥美半島の先にある灯台。海ぞいを歩いて行く","highlights":["専用の駐車場はない。恋路ヶ浜の駐車場から歩いて約10分","見学は無料","まわりは石畳で、天気によっては水たまりができる","トイレなどの設備はない"],"verify":true,"checkedAt":"2027-01-01"}
   ]
 }

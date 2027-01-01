@@ -1,6 +1,6 @@
 {
   "source": "static",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "attribution": "公開情報を基に作成。お出かけ前に最新情報をご確認ください。",
   "shops": [
     {
@@ -520,6 +520,8 @@
     {"placeId":"meisho-nakatsugawa-tsukechikyo","name":"付知峡","area":"中津川市","type":"絶景・名所","address":"岐阜県中津川市付知町下浦地内","openingHours":["遊歩道は約860m。観音滝と不動滝をめぐる","駐車場は不動公園100台、本谷橋10台、攻橋15台(無料)","紅葉の見ごろは例年11月上旬","冬は道がこおって滑りやすいため、通行止めの有無は要確認(付知町観光協会 0573-82-4737)"],"website":"https://www.kankou-gifu.jp/spot/detail_5700.html","catchphrase":"澄んだ川と2つの滝をめぐれる、中津川の渓谷","highlights":["岩をすべり落ちる観音滝","水量の多い不動滝","キャンプ場がいくつかある"],"verify":true,"checkedAt":"2026-12-30"},
     {"placeId":"meisho-tahara-hii-sekimon","name":"日出の石門","area":"田原市","type":"絶景・名所","address":"愛知県田原市日出町","openingHours":["見学は終日無料","日出駐車場は約100台、日出園地駐車場は約12台","大みそかから元日の初日の出の時期は、駐車場の料金や交通規制が変わることがあるため要確認"],"website":"https://www.aichinow.pref.aichi.jp/tw/spots/detail/219/","catchphrase":"波にけずられた石の門ごしに日の出が見られる、伊良湖岬の海岸","highlights":["沖と岸に石門が1つずつある","10月中旬と2月中旬は恋路ヶ浜側から石門ごしの日の出が見られる","トイレがある"],"verify":true,"checkedAt":"2026-12-30"},
     {"placeId":"meisho-seto-iwayado","name":"岩屋堂公園","area":"瀬戸市","type":"絶景・名所","address":"愛知県瀬戸市岩屋町81","openingHours":["年中無休(時間の決まりは要確認)","入園無料","公園の駐車場は無料で180台。一部の民間駐車場は1回500円","もみじまつりのライトアップ中は駐車場が1,000円"],"website":"https://aichinow.pref.aichi.jp/spots/detail/174/","catchphrase":"滝と岩屋堂があり、紅葉の名所としても知られる渓谷の公園","highlights":["紅葉のもみじまつりとライトアップ","暁明ヶ滝と瀬戸大滝","岩巣山展望台から名古屋駅の方まで見える"],"verify":true,"checkedAt":"2026-12-31"},
-    {"placeId":"meisho-gifu-castle","name":"岐阜城(金華山)","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市天守閣18(金華山の山頂)","openingHours":["天守閣は工事で休館中(2026年5月19日〜2027年10月下旬の予定)","ぎふ金華山ロープウェーは9:00〜18:00。点検で運休:〜2026年12月28日、2027年1月7日〜2月16日","ロープウェーは大人往復1,300円・小人650円","12月29日〜1月6日は動く予定。年末年始は要確認"],"website":"https://www.kankou-gifu.jp/spot/detail_912.html","catchphrase":"織田信長ゆかりの山城。金華山の山頂から岐阜の町が見わたせる","highlights":["金華山の山頂からの眺め","天守閣は休館中","ロープウェーが止まる期間がある"],"verify":true,"checkedAt":"2026-12-31"}
+    {"placeId":"meisho-gifu-castle","name":"岐阜城(金華山)","area":"岐阜市","type":"絶景・名所","address":"岐阜県岐阜市天守閣18(金華山の山頂)","openingHours":["天守閣は工事で休館中(2026年5月19日〜2027年10月下旬の予定)","ぎふ金華山ロープウェーは9:00〜18:00。点検で運休:〜2026年12月28日、2027年1月7日〜2月16日","ロープウェーは大人往復1,300円・小人650円","12月29日〜1月6日は動く予定。年末年始は要確認"],"website":"https://www.kankou-gifu.jp/spot/detail_912.html","catchphrase":"織田信長ゆかりの山城。金華山の山頂から岐阜の町が見わたせる","highlights":["金華山の山頂からの眺め","天守閣は休館中","ロープウェーが止まる期間がある"],"verify":true,"checkedAt":"2026-12-31"},
+    {"placeId":"meisho-atsuta-jingu","name":"熱田神宮","area":"名古屋市熱田区","type":"絶景・名所","address":"愛知県名古屋市熱田区神宮1-1-1","openingHours":["境内の参拝に時間の決まりはない。参拝は無料","宝物館は9:00〜16:30(入館16:00まで)。大人500円・小中学生200円","宝物館と剣の宝庫 草薙館は12月25日〜31日が休み。最終木曜とその前日も休み","1月1日〜3日の開館は要確認"],"website":"https://www.atsutajingu.or.jp/","catchphrase":"名古屋の中心にある、古くからの大きな神社","highlights":["宝物館の休館日に注意","初詣の時期は混む。車は交通規制に注意","地下鉄・名鉄で行ける"],"verify":true,"checkedAt":"2027-01-01"},
+    {"placeId":"meisho-matsusaka-castle","name":"松坂城跡(松阪公園)","area":"松阪市","type":"絶景・名所","address":"三重県松阪市殿町(城跡内に松阪市立歴史民俗資料館 殿町1539)","openingHours":["城跡の入園時間は要確認","城跡内の歴史民俗資料館は9:00〜16:00(10月〜3月)、月曜・祝日の翌日・12月29日〜1月3日は休み","資料館の料金は一般150円、6〜18歳70円"],"website":"https://www.matsusaka-kanko.com/information/information/minzoksiryoukan/","catchphrase":"石垣が残る松阪の城跡。資料館も同じ敷地にある","highlights":["城跡内に歴史民俗資料館(小津安二郎松阪記念館)","資料館は年末年始が休み","企画展は2027年3月7日まで"],"verify":true,"checkedAt":"2027-01-01"}
   ]
 }
