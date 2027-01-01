@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27",
+ "updatedAt": "2027-01-02",
  "parts": [
   {
    "no": "1",
@@ -259,6 +259,12 @@
  ],
  "news": [
   {
+   "date": "2026年12月29日",
+   "text": "家庭向けの人型「NEO」(1X)が、米国で届き始めたと発表。まず会社の関係者の家族や友人から。開発者は2027年から、一般の人の時期は未定。日本での販売は確かめていない(2027年1月2日に確認)。",
+   "src": "1X(公式・英語)",
+   "url": "https://www.1x.tech/discover/1x-delivery-update"
+  },
+  {
    "date": "2026年12月26日",
    "text": "2026年の人型ロボの出荷は、中国の会社が世界の9割をこえた。",
    "src": "CRI",
@@ -293,12 +299,6 @@
    "text": "学生2人が作った、会話に合わせて顔と口が動く頭「IRIS」が公開された。3Dプリントの部品とシリコーンの肌でできている。",
    "src": "PCBWay(英語)",
    "url": "https://www.pcbway.com/project/shareproject/IRIS_Animatronic_Humanoid_Head_with_Conversational_AI_Face_Tracking_and_Real_T_91375eae.html"
-  },
-  {
-   "date": "2026年12月",
-   "text": "家庭向けの人型「NEO」(1X)が、米国で開発者と一部の利用者への出荷を12月に始める予定。11月の時点では、届いたという発表はなし。",
-   "src": "cobesa",
-   "url": "https://www.cobesa.ai/news/1x-neo-december-shipments"
   },
   {
    "date": "2026年11月30日",
