@@ -21,7 +21,7 @@
 - Google Routes API の本番自動取得
 - Firestore
 - 旧 `route-api`（履歴保管のみ）
-- 旧 Cloud Run / Places 監査ワークフロー
+- 旧 Cloud Run / Places 監査ワークフロー(2027-01-01 に削除。中身は Git の履歴に残っている)
 
 ## 変更ルール
 
