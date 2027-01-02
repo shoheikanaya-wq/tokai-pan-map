@@ -67,8 +67,8 @@
       '<h3 class="sec">とめる・入る(公式の案内より)</h3>'+fact('🛵 バイク・自転車',x.bike,'要確認')+fact('🚗 車',x.car,'要確認')+fact('💡 ひとこと',x.tip)+
       '<h3 class="sec">自分のカルテ</h3><div id="karte"></div>'+
       '<h3 class="sec">ついでにぷらっと</h3>'+(x.area==='豊川市'?TT:'')+'<div id="near"><p class="note">読みこみ中…</p></div><div id="course"></div>'+
-      '<div class="btns"><a href="'+map+'" target="_blank" rel="noopener">🗺 地図で見る</a>'+(safe(x.website)?'<a class="sub" href="'+esc(x.website)+'" target="_blank" rel="noopener">公式の案内</a>':'')+'</div>'+
-      '<div class="srcs"><span>確かめた日 '+esc(x.checkedAt)+'</span>'+(x.sources||[]).filter(safe).map(function(u,n){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">出どころ'+(n+1)+'</a>'}).join('')+'</div>'+
+      '<div class="btns"><a href="'+map+'" target="_blank" rel="noopener noreferrer">🗺 地図で見る</a>'+(safe(x.website)?'<a class="sub" href="'+esc(x.website)+'" target="_blank" rel="noopener noreferrer">公式の案内</a>':'')+'</div>'+
+      '<div class="srcs"><span>確かめた日 '+esc(x.checkedAt)+'</span>'+(x.sources||[]).filter(safe).map(function(u,n){return '<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">出どころ'+(n+1)+'</a>'}).join('')+'</div>'+
       '<p class="note">イオンの公式アプリではありません。台数や場所は変わるため、お出かけ前に公式の案内でご確認ください。</p></div>';
     $('panel').scrollTop=0;karte(x);course(x);nearby(x);
     $('pager').hidden=false;$('pos').textContent=(i+1)+'/'+view.length;$('prev').disabled=i===0;$('next').disabled=i===view.length-1;$('back').textContent='← 一覧';
@@ -110,7 +110,7 @@
   function course(x){
     if(!stops.length){$('course').innerHTML='<p class="note">「+ 寄る」を押すと、モールまでのコースを地図で開けます('+MAX+'か所まで)。</p>';return}
     var url='https://www.google.com/maps/dir/?api=1&travelmode=driving&destination='+encodeURIComponent(x.name+' '+x.address)+'&waypoints='+encodeURIComponent(stops.map(function(n){return near[n].name+' '+near[n].address}).join('|'));
-    $('course').innerHTML='<div class="course"><b>今日のコース</b><br>今いる場所 → '+stops.map(function(n){return esc(near[n].name)}).join(' → ')+' → '+esc(x.name)+'<div class="btns"><a href="'+esc(url+'&avoid=highways%2Ctolls')+'" target="_blank" rel="noopener">🛵 下道で開く</a><a class="sub" href="'+esc(url)+'" target="_blank" rel="noopener">🚗 高速も使う</a></div><p class="note">「下道」は高速道路と有料道路をさけた車の道順です。125cc以下のバイクが通れないバイパスなどが混じることがあるので、道路の標識にしたがってください。</p></div>';
+    $('course').innerHTML='<div class="course"><b>今日のコース</b><br>今いる場所 → '+stops.map(function(n){return esc(near[n].name)}).join(' → ')+' → '+esc(x.name)+'<div class="btns"><a href="'+esc(url+'&avoid=highways%2Ctolls')+'" target="_blank" rel="noopener noreferrer">🛵 下道で開く</a><a class="sub" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">🚗 高速も使う</a></div><p class="note">「下道」は高速道路と有料道路をさけた車の道順です。125cc以下のバイクが通れないバイパスなどが混じることがあるので、道路の標識にしたがってください。</p></div>';
   }
 
   $('prefs').addEventListener('click',function(e){var b=e.target.closest('button');if(b){pref=b.dataset.p;render()}});

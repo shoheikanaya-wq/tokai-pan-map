@@ -78,7 +78,7 @@ details.more ul{margin:2px 0 6px;padding-left:18px;font-size:13px;line-height:1.
  <p class="note">日付は各社・行政の公表情報をもとにした予定です。「春」「年度中」などは目安の日付で数えています。予定は変わることがあるので、お出かけ前は出典で最新情報を確かめてください。(各情報は少しずつ見直しています)</p>
 </main><footer style="margin:18px auto 8px;padding:10px 8px calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:11px;line-height:1.6;color:#8a7c6b">
  <div style="font-size:14px;font-weight:bold;color:#5d3a1a">ぷらっと未来</div>
- <div>Ver.1.28</div>
+ <div>Ver.1.28.1</div>
  <div>Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
  <div><a href="hikitsugi.html" style="color:#1d3a6e">📦 保存データの引っこし(機種変のとき)</a></div>
@@ -277,7 +277,7 @@ function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+
 function recent(d){return !!d&&Math.round((today-new Date(d+'T00:00:00'))/86400000)<=7}
 function flag(it){var r=seen.it[it.t]||{};return recent(r.nw)?'<span class="nw">🆕 新着</span>':recent(r.chg)?'<span class="nw up">🔄 更新</span>':''}
 function card(it){
- return '<div class="card">'+badge(it)+'<div><h3>'+it.e+' '+esc(it.t)+flag(it)+'</h3><div class="meta">📅 '+esc(it.when)+' ・ 📍 '+esc(it.p)+(it.m?'<span class="own">'+esc(it.m)+'</span>':'')+'</div><p>'+esc(it.d)+'</p>'+more(it)+'<button type="button" class="heart" data-i="'+ITEMS.indexOf(it)+'" aria-pressed="'+(!!fav[it.t])+'">'+(fav[it.t]?'♥ 保存ずみ':'♡ 気になる')+'</button><br><a class="src" href="'+esc(it.s)+'" target="_blank" rel="noopener">出典を見る</a></div></div>';
+ return '<div class="card">'+badge(it)+'<div><h3>'+it.e+' '+esc(it.t)+flag(it)+'</h3><div class="meta">📅 '+esc(it.when)+' ・ 📍 '+esc(it.p)+(it.m?'<span class="own">'+esc(it.m)+'</span>':'')+'</div><p>'+esc(it.d)+'</p>'+more(it)+'<button type="button" class="heart" data-i="'+ITEMS.indexOf(it)+'" aria-pressed="'+(!!fav[it.t])+'">'+(fav[it.t]?'♥ 保存ずみ':'♡ 気になる')+'</button><br><a class="src" href="'+esc(it.s)+'" target="_blank" rel="noopener noreferrer">出典を見る</a></div></div>';
 }
 function group(name,arr){return arr.length?'<div class="sec">'+name+'</div>'+arr.map(card).join(''):''}
 function draw(area){

@@ -36,7 +36,7 @@
   function safeUrl(u){return /^https:\/\//.test(u||'')?u:''}
   function kcls(x){return C.kindClass?C.kindClass(x):'tag'}
   function facts(x){if(!C.facts)return '';var h='';C.facts.forEach(function(f){var v=x[f[0]];if(v)h+='<dt>'+esc(f[1])+'</dt><dd>'+esc(v)+'</dd>'});return h?'<dl class="facts">'+h+'</dl>':''}
-  function srcs(x){var a=(x.sources||[]).map(safeUrl).filter(Boolean);if(!a.length&&!x.checkedAt)return '';return '<div class="srcs">'+(x.checkedAt?'<span>確かめた日 '+esc(x.checkedAt)+'</span>':'')+a.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">出どころ'+(i+1)+'</a>'}).join('')+'</div>'}
+  function srcs(x){var a=(x.sources||[]).map(safeUrl).filter(Boolean);if(!a.length&&!x.checkedAt)return '';return '<div class="srcs">'+(x.checkedAt?'<span>確かめた日 '+esc(x.checkedAt)+'</span>':'')+a.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">出どころ'+(i+1)+'</a>'}).join('')+'</div>'}
   function caution(){return C.caution?'<p class="caution">'+esc(C.caution)+'</p>':''}
   function load(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
 
@@ -104,7 +104,7 @@
       (x.openingHours&&x.openingHours.length?'<div class="hours">🕒 '+x.openingHours.map(esc).join('<br>')+'</div>':'')+
       facts(x)+
       (x.address?'<div class="addr">📍 '+esc(x.address)+'</div>':'')+srcs(x)+'<div class="spacer"></div>'+
-      mineBtns(x)+'<div class="btns">'+(x.address?'<a href="'+map+'" target="_blank" rel="noopener">🗺 地図で見る</a>':'')+(web?'<a class="sub" href="'+esc(web)+'" target="_blank" rel="noopener">'+esc(C.webLabel||'くわしく')+'</a>':'')+'</div>'+
+      mineBtns(x)+'<div class="btns">'+(x.address?'<a href="'+map+'" target="_blank" rel="noopener noreferrer">🗺 地図で見る</a>':'')+(web?'<a class="sub" href="'+esc(web)+'" target="_blank" rel="noopener noreferrer">'+esc(C.webLabel||'くわしく')+'</a>':'')+'</div>'+
       '<p class="note">'+esc(x._note)+'</p></div>';
     $('panel').innerHTML=h;$('panel').scrollTop=0;paintMine(x);
     $('pager').hidden=false;$('pos').textContent=(i+1)+'/'+view.length;
