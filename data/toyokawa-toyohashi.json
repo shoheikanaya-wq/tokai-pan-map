@@ -1,6 +1,6 @@
 {
  "source": "static-public-info",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "attribution": "公式の案内と地域の情報をもとに、ぷらっと東海がまとめたものです。並びは順位ではありません。営業時間・休み・料金は変わるため、お出かけ前に公式の案内でご確認ください。",
  "shops": [
   {
@@ -1041,6 +1041,76 @@
     "https://yomu.tv-aichi.co.jp/entry/article-022-00704.html"
    ],
    "checkedAt": "2027-01-01"
+  },
+  {
+   "placeId": "hm-toyohashi-bihaku",
+   "name": "豊橋市美術博物館",
+   "kind": "見る・遊ぶ",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市今橋町3-1",
+   "openingHours": [
+    "9:00〜17:00",
+    "休館日は月曜日と年末年始(有料の企画展の期間は、祝日は開館して翌日が休み)"
+   ],
+   "website": "https://aichinow.pref.aichi.jp/spots/detail/1486/",
+   "catchphrase": "豊橋公園の中にある、美術と歴史を見られる市の美術館",
+   "tip": "常設展と一般ギャラリーは無料。企画展は展覧会ごとに料金が違うため要確認。駐車場は有料(1回500円)で、館の利用者は入庫後3時間まで無料",
+   "highlights": [
+    "豊橋公園内",
+    "常設展は無料",
+    "企画展"
+   ],
+   "sources": [
+    "https://aichinow.pref.aichi.jp/spots/detail/1486/"
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "placeId": "hm-yamasa-futagawa",
+   "name": "ヤマサちくわ 二川店",
+   "kind": "名物",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市雲谷町ハシヅメ3-78(産直プラザ二川の敷地内)",
+   "openingHours": [
+    "9:30〜18:30(13:30〜14:30は一時閉店)",
+    "定休日は水曜日。年末年始の休みは要確認"
+   ],
+   "website": "https://location.yamasachikuwa.com/store/2026052516473247.html",
+   "catchphrase": "豊橋名物のちくわを買える、産直プラザ二川の敷地内のお店",
+   "tip": "昼の13:30〜14:30は閉まる。水曜は休みなので、日にちを決めてから出かけたい",
+   "highlights": [
+    "ちくわ",
+    "豊橋名物",
+    "産直プラザ二川の敷地内"
+   ],
+   "sources": [
+    "https://location.yamasachikuwa.com/store/2026052516473247.html"
+   ],
+   "checkedAt": "2027-01-02"
+  },
+  {
+   "placeId": "hm-okamedo-cafe",
+   "name": "古民家caféお亀堂",
+   "kind": "ひと休み",
+   "area": "豊橋市",
+   "address": "愛知県豊橋市南小池町164",
+   "openingHours": [
+    "10:00〜16:00",
+    "定休日は月・火・水曜日(祝日は営業)"
+   ],
+   "website": "https://okamedo.jp/shop/",
+   "catchphrase": "和菓子店お亀堂の工場の隣にある、古民家の甘味カフェ",
+   "tip": "同じ敷地にお亀堂の工場直売店(9:00〜18:00)がある。休みの曜日が多いので、木〜日曜か祝日に行くとよい",
+   "highlights": [
+    "ごろごろいちご氷",
+    "生搾りモンブラン",
+    "古民家"
+   ],
+   "sources": [
+    "https://okamedo.jp/shop/",
+    "https://nagoyadot.jp/go-out/103534/"
+   ],
+   "checkedAt": "2027-01-02"
   }
  ]
 }
