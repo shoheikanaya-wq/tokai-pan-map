@@ -54,7 +54,7 @@
  </header>
  <div class="stage"><div class="box" id="box"></div></div>
 <footer style="flex:none;padding:2px 8px calc(4px + env(safe-area-inset-bottom));text-align:center;font-size:10px;line-height:1.45;color:#8a7c6b">
- <div><b style="color:#5d3a1a">ぷらっと工作</b> 設計シミュレーター Ver.1.1 ・ Created &amp; Managed by S.K.</div>
+ <div><b style="color:#5d3a1a">ぷらっと工作</b> 設計シミュレーター Ver.1.1.1 ・ Created &amp; Managed by S.K.</div>
  <div>&copy; 2026 S.K. All Rights Reserved.</div>
 </footer>
 </div>
@@ -163,7 +163,7 @@ function s4(){
  document.getElementById('nx').onclick=function(){save(S);doc();};
  document.getElementById('bk').onclick=s3;
 }
-function srcLi(o){return '<li>'+o.n+'：<a href="'+o.u+'" target="_blank" rel="noopener">出どころ</a></li>';}
+function srcLi(o){return '<li>'+o.n+'：<a href="'+o.u+'" target="_blank" rel="noopener noreferrer">出どころ</a></li>';}
 function doc(){
  var p=S.p,h='<div class="doc"><p class="step">5 / 5 ・ 設計書</p><h2>📐 わたしのアンドロイド設計書</h2>';
  h+='<table><tr><th>用途</th><td>'+USE[S.use].t+'</td></tr><tr><th>大きさ</th><td>'+SIZE[S.size].t+'</td></tr>';

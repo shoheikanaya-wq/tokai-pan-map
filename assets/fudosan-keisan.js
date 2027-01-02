@@ -210,7 +210,7 @@
   function srcLine(f){
     var u=safeUrl(f.sourceUrl);
     return esc(f.sourceName)+(f.scope?'・'+esc(f.scope):'')+'。'+esc(f.asOf)+(f.count?'。件数 '+esc(f.count)+'件':'')+'。確かめた日 '+esc(f.checkedAt)+'。'+
-      (u?' <a href="'+esc(u)+'" target="_blank" rel="noopener">出どころを見る</a>':'');
+      (u?' <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">出どころを見る</a>':'');
   }
   var SUJI=null;
   function applySuji(d){
